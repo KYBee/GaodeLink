@@ -23,7 +23,7 @@ export default function CopyButton({ label, value }: CopyButtonProps) {
     <button
       type="button"
       onClick={handleCopy}
-      className="rounded-full border border-[color:var(--ring)]/20 px-4 py-2 text-sm font-semibold transition hover:-translate-y-0.5 hover:border-[color:var(--ring)]/40"
+      className="w-full sm:w-auto rounded-full px-5 py-3 text-center text-sm font-semibold transition border border-[color:var(--ring)]/30 bg-transparent text-[color:var(--ink)] hover:border-[color:var(--point)]/40"
     >
       {copied ? "복사됨" : label}
     </button>

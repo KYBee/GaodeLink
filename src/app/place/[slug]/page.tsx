@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import CopyButton from "@/components/CopyButton";
+import ActionButton from "@/components/ActionButton";
+import ButtonGroup from "@/components/ButtonGroup";
 import { buildAmapPoiDetailUrl } from "@/lib/amap";
 import { CATEGORY_LABELS } from "@/lib/constants";
-import { getPlaceBySlug, getSourcesByIds, publishedPlaces } from "@/lib/data";
+import { getPlaceBySlug, publishedPlaces } from "@/lib/data";
 
 export function generateStaticParams() {
   return publishedPlaces.map((place) => ({ slug: place.slug }));
@@ -20,7 +22,6 @@ export default async function PlaceDetailPage({
     notFound();
   }
 
-  const sources = getSourcesByIds(place.source_ids);
   const goUrl = `/go/${place.slug}`;
 
   return (
@@ -31,10 +32,10 @@ export default async function PlaceDetailPage({
             href={`/shanghai/${place.category}`}
             className="text-xs font-semibold uppercase tracking-[0.3em] text-[color:var(--muted)]"
           >
-            {CATEGORY_LABELS[place.category]} 카테고리
+            {CATEGORY_LABELS[place.category]}
           </Link>
           <div className="space-y-2">
-            <h1 className="font-[var(--font-display)] text-3xl font-semibold md:text-5xl">
+            <h1 className="font-[var(--font-display)] text-3xl font-semibold leading-tight md:text-5xl">
               {place.name_ko}
             </h1>
             <p className="text-lg text-[color:var(--muted)]">{place.name_zh}</p>
@@ -51,52 +52,36 @@ export default async function PlaceDetailPage({
           </div>
         </header>
 
-        <div className="surface space-y-6 p-6">
-          <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-            <div>
-              <h2 className="text-lg font-semibold">원클릭 이동</h2>
-              <p className="text-sm text-[color:var(--muted)]">
-                대표 지점 POI 상세로 바로 열립니다.
-              </p>
-            </div>
-            <a
-              href={goUrl}
-              className="rounded-full bg-[color:var(--point)] px-5 py-2 text-sm font-semibold text-white"
-            >
-              고덕지도에서 열기
-            </a>
+        <div className="surface space-y-6 p-5 sm:p-8">
+          <div className="min-w-0 space-y-2">
+            <h2 className="text-lg font-semibold">원클릭 이동</h2>
+            <p className="break-words text-sm leading-relaxed text-[color:var(--muted)]">
+              고덕지도에서 이 장소를 바로 엽니다.
+            </p>
+            <p className="break-words text-xs leading-relaxed text-[color:var(--muted)]">
+              안 열리면 아래 ‘중국어명/링크’를 복사해서 고덕지도 검색창에
+              붙여넣어 주세요.
+            </p>
           </div>
 
-          <div className="flex flex-wrap gap-2">
+          <ButtonGroup>
+            <ActionButton as="a" href={goUrl} variant="primary">
+              고덕지도에서 열기
+            </ActionButton>
             <CopyButton label="중국어명 복사" value={place.name_zh} />
             <CopyButton
-              label="고덕링크 복사"
+              label="링크 복사"
               value={buildAmapPoiDetailUrl(place.amap_poiid)}
             />
-          </div>
-        </div>
+          </ButtonGroup>
 
-        <div className="surface space-y-4 p-6">
-          <h3 className="text-lg font-semibold">출처</h3>
-          <ul className="space-y-3">
-            {sources.map((source) => (
-              <li key={source.id} className="text-sm">
-                <a
-                  href={source.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="flex flex-col gap-1"
-                >
-                  <span className="font-semibold">{source.title}</span>
-                  <span className="text-xs text-[color:var(--muted)]">
-                    {source.author ? `${source.author} · ` : ""}
-                    {source.type}
-                    {source.published_at ? ` · ${source.published_at}` : ""}
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
+          <div className="space-y-1 text-xs leading-relaxed text-[color:var(--muted)]">
+            <p>PC/일부 브라우저에서는 보안 페이지로 이동할 수 있어요.</p>
+            <p>
+              그럴 땐 중국어명을 복사해 고덕지도에서 검색하거나, 링크를
+              복사해 외부 브라우저에서 열어보세요.
+            </p>
+          </div>
         </div>
       </section>
     </main>

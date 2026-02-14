@@ -2,6 +2,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 import CopyButton from "@/components/CopyButton";
+import ActionButton from "@/components/ActionButton";
+import ButtonGroup from "@/components/ButtonGroup";
 
 function resolveTarget(poiid: string) {
   const safe = encodeURIComponent(poiid.trim());
@@ -41,25 +43,23 @@ export default function RedirectClient({
   )}&callnative=1&src=gaodelink`;
 
   return (
-    <div className="surface mx-auto mt-6 flex max-w-md flex-col gap-3 p-6 text-center">
-      <h1 className="text-lg font-semibold">고덕지도 여는 중...</h1>
-      <p className="text-sm text-[color:var(--muted)]">
-        새 창이 열립니다. 막히면 아래 버튼을 사용하세요.
-      </p>
-      <div className="flex flex-wrap items-center justify-center gap-2">
-        <CopyButton label="중국어명 복사" value={nameZh} />
-        <CopyButton label="고덕링크 복사" value={mobileCopyUrl} />
-        {target && (
-          <a
-            href={target}
-            target="_blank"
-            rel="noreferrer"
-            className="rounded-full border border-[color:var(--ring)]/20 px-4 py-2 text-sm font-semibold"
-          >
-            링크로 열기
-          </a>
-        )}
+    <div className="surface mx-auto flex w-full max-w-xl flex-col gap-5 p-5 sm:p-8 text-left">
+      <div className="min-w-0 space-y-2">
+        <h1 className="text-lg font-semibold">고덕지도 여는 중...</h1>
+        <p className="break-words text-sm text-[color:var(--muted)]">
+          자동 이동이 막히면 아래 버튼을 사용하세요.
+        </p>
       </div>
+
+      <ButtonGroup>
+        {target && (
+          <ActionButton as="a" href={target} variant="primary">
+            링크로 열기
+          </ActionButton>
+        )}
+        <CopyButton label="중국어명 복사" value={nameZh} />
+        <CopyButton label="링크 복사" value={mobileCopyUrl} />
+      </ButtonGroup>
     </div>
   );
 }
