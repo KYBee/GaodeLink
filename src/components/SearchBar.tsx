@@ -1,0 +1,28 @@
+"use client";
+
+interface SearchBarProps {
+  value: string;
+  onChange: (value: string) => void;
+  placeholder?: string;
+}
+
+export default function SearchBar({
+  value,
+  onChange,
+  placeholder = "장소 이름/태그로 검색",
+}: SearchBarProps) {
+  return (
+    <div className="flex items-center gap-3 rounded-2xl border border-[color:var(--ring)]/15 bg-white/70 px-4 py-3 shadow-sm">
+      <span className="text-sm font-semibold text-[color:var(--muted)]">
+        Search
+      </span>
+      <input
+        type="text"
+        value={value}
+        onChange={(event) => onChange(event.target.value)}
+        placeholder={placeholder}
+        className="w-full bg-transparent text-sm outline-none placeholder:text-[color:var(--muted)]"
+      />
+    </div>
+  );
+}
