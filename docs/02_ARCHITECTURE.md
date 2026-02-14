@@ -25,3 +25,9 @@ Cloudflare CDN
 ## 4. 확장 가능성
 - Workers로 /go 리다이렉트 추가 가능
 - AMap API 연동으로 브랜드 sync 가능
+
+## 5. 라우팅 규칙
+- /{region}
+- /{region}/{category}
+- /{region}/place/{slug}
+- / → 기본 지역으로 리다이렉트

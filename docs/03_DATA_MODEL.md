@@ -6,7 +6,7 @@
 {
   id: string,
   slug: string,
-  region: "shanghai",
+  region: "shanghai|..."
   category: "travel|food|culture|mart",
   name_ko: string,
   name_zh: string,
@@ -25,7 +25,7 @@
   name_ko: string,
   name_zh: string,
   amap_search_keyword: string,
-  amap_city: "310000"
+  amap_city: "도시코드"
 }
 
 ## sources.json
