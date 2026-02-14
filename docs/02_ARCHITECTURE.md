@@ -22,12 +22,14 @@ Cloudflare CDN
 - Git이 곧 데이터베이스
 - 데이터 변경 = PR
 
-## 4. 확장 가능성
-- Workers로 /go 리다이렉트 추가 가능
-- AMap API 연동으로 브랜드 sync 가능
+## 4. 리다이렉트 전략
+- /go/[slug]에서 환경 판단
+  - 모바일/터치: uri.amap.com (앱 호출)
+  - 데스크탑: ditu.amap.com (웹)
 
-## 5. 라우팅 규칙
-- /{region}
-- /{region}/{category}
-- /{region}/place/{slug}
-- / → 기본 지역으로 리다이렉트
+## 5. 라우팅 규칙 (MVP16)
+- / (홈)
+- /shanghai
+- /shanghai/{category}
+- /place/{slug}
+- /go/{slug}
