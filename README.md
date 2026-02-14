@@ -9,6 +9,16 @@ npm install
 npm run dev
 ```
 
+## 로컬 프리뷰 (정적 export)
+
+```bash
+npm install
+npm run build
+npm run preview
+```
+
+브라우저에서 `http://localhost:3000` 또는 `serve`가 출력한 주소로 접속해 확인합니다.
+
 ## 데이터 구조
 
 - `data/shanghai/places.json`
@@ -29,11 +39,23 @@ npm run validate
 npm run build
 ```
 
-## Cloudflare Pages 설정
+## Cloudflare Pages 배포
 
-- Framework: Next.js (Static Export)
 - Build command: `npx next build`
 - Output directory: `out`
+
+배포 흐름:
+- GitHub에 push
+- Cloudflare Pages가 빌드 및 배포 자동 실행
+
+## 배포 후 체크리스트
+
+- `/` : 홈 정상
+- `/shanghai` : 진입 정상
+- `/shanghai/travel` : 리스트 정상
+- `/place/the-bund` : 상세 정상
+- `/go/the-bund` : 환경 판단 후 이동 시도 정상(PC는 ditu / 모바일은 uri)
+- `/asdf` : 커스텀 404 노출
 
 ## 주요 라우트
 
