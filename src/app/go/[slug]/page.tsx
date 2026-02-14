@@ -1,0 +1,41 @@
+import places from "../../../../data/shanghai/places.json";
+import type { Place } from "@/lib/types";
+import RedirectClient from "./redirect-client";
+
+export function generateStaticParams() {
+  const list = places as Place[];
+  return list.map((place) => ({ slug: place.slug }));
+}
+
+export default async function GoPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const list = places as Place[];
+  const place = list.find((item) => item.slug === slug);
+
+  if (!place) {
+    return (
+      <main className="grid-overlay">
+        <section className="container flex min-h-screen items-center justify-center py-20">
+          <div className="surface max-w-md space-y-2 p-6 text-center">
+            <h1 className="text-lg font-semibold">장소를 찾을 수 없습니다</h1>
+            <p className="text-sm text-[color:var(--muted)]">
+              잘못된 주소이거나 삭제된 장소입니다.
+            </p>
+          </div>
+        </section>
+      </main>
+    );
+  }
+
+  return (
+    <main className="grid-overlay">
+      <section className="container flex min-h-screen items-center justify-center py-20">
+        <RedirectClient poiid={place.amap_poiid} nameZh={place.name_zh} />
+      </section>
+    </main>
+  );
+}
