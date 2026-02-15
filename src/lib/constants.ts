@@ -24,21 +24,15 @@ export const CATEGORIES: Array<{
 }> = [
   {
     id: "travel",
-    label_ko: "여행",
+    label_ko: "여행지",
     label_zh: "旅行",
     blurb: "랜드마크, 뷰포인트",
   },
   {
     id: "food",
-    label_ko: "음식",
+    label_ko: "식당",
     label_zh: "美食",
     blurb: "맛집, 스페셜티",
-  },
-  {
-    id: "culture",
-    label_ko: "문화",
-    label_zh: "文化",
-    blurb: "공연, 전시, 산책",
   },
   {
     id: "mart",
@@ -54,9 +48,8 @@ export const CATEGORY_LABELS = CATEGORIES.reduce<Record<CategoryId, string>>(
     return acc;
   },
   {
-    travel: "여행",
-    food: "음식",
-    culture: "문화",
+    travel: "여행지",
+    food: "식당",
     mart: "마트",
   }
 );

@@ -3,11 +3,21 @@ export function buildAmapPoiDetailUrl(poiid: string): string {
   return `https://uri.amap.com/poidetail?poiid=${safePoiid}&callnative=1&src=gaodelink`;
 }
 
+type SearchParams = { keyword: string; city?: string };
+
 export function buildAmapSearchUrl(
-  keyword: string,
+  keywordOrParams: string | SearchParams,
   city: string = "310000"
 ): string {
+  const keyword =
+    typeof keywordOrParams === "string"
+      ? keywordOrParams
+      : keywordOrParams.keyword;
+  const resolvedCity =
+    typeof keywordOrParams === "string"
+      ? city
+      : keywordOrParams.city ?? city;
   const q = encodeURIComponent(keyword.trim());
-  const c = encodeURIComponent(city.trim());
+  const c = encodeURIComponent(resolvedCity.trim());
   return `https://uri.amap.com/search?keyword=${q}&city=${c}&view=list&callnative=1&src=gaodelink`;
 }

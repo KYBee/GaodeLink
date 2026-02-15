@@ -60,7 +60,7 @@ export default function CategoryPage({
 
         <CategoryTabs active={category} region={region} />
 
-        <PlaceListClient places={places} region={region} />
+        <PlaceListClient places={places} />
       </section>
     </main>
   );
