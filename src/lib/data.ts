@@ -36,6 +36,10 @@ export function getPlacesByRegionCategory(
   );
 }
 
+export function getPlacesByCategory(category: CategoryId): Place[] {
+  return publishedPlaces.filter((place) => place.category === category);
+}
+
 export function getBrandById(id: string): Brand | undefined {
   return brands.find((brand) => brand.id === id);
 }

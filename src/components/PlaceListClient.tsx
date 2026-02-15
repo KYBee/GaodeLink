@@ -7,13 +7,9 @@ import PlaceCard from "@/components/PlaceCard";
 
 interface PlaceListClientProps {
   places: Place[];
-  region: string;
 }
 
-export default function PlaceListClient({
-  places,
-  region,
-}: PlaceListClientProps) {
+export default function PlaceListClient({ places }: PlaceListClientProps) {
   const [query, setQuery] = useState("");
 
   const filtered = useMemo(() => {
@@ -37,7 +33,7 @@ export default function PlaceListClient({
       <SearchBar value={query} onChange={setQuery} />
       <div className="grid gap-4 md:grid-cols-2">
         {filtered.map((place) => (
-          <PlaceCard key={place.id} place={place} region={region} />
+          <PlaceCard key={place.id} place={place} />
         ))}
       </div>
       {filtered.length === 0 && (
