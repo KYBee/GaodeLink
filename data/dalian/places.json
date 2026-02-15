@@ -1,0 +1,312 @@
+[
+    {
+        "id": "dln-0001",
+        "slug": "binhai-road",
+        "region": "dalian",
+        "category": "travel",
+        "name_ko": "빈하이 로드",
+        "name_zh": "滨海路",
+        "tags": [
+            "해안도로",
+            "경치",
+            "산책"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0002",
+        "slug": "jinshitan-scenic-area",
+        "region": "dalian",
+        "category": "travel",
+        "name_ko": "진스탄 풍경구",
+        "name_zh": "金石滩风景区",
+        "tags": [
+            "해변",
+            "지질공원",
+            "휴양"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0003",
+        "slug": "xinghai-park",
+        "region": "dalian",
+        "category": "travel",
+        "name_ko": "싱하이 공원",
+        "name_zh": "星海公园",
+        "tags": [
+            "해변",
+            "놀이시설",
+            "산책"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0004",
+        "slug": "zhongshan-square",
+        "region": "dalian",
+        "category": "travel",
+        "name_ko": "중산 광장",
+        "name_zh": "中山广场",
+        "tags": [
+            "광장",
+            "역사",
+            "건축"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0005",
+        "slug": "tiger-beach-ocean-park",
+        "region": "dalian",
+        "category": "travel",
+        "name_ko": "라오후탄 해양공원",
+        "name_zh": "老虎滩海洋公园",
+        "tags": [
+            "수족관",
+            "놀이공원",
+            "가족"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0006",
+        "slug": "sanasia-ocean-world",
+        "region": "dalian",
+        "category": "travel",
+        "name_ko": "성아 해양세계",
+        "name_zh": "圣亚海洋世界",
+        "tags": [
+            "수족관",
+            "터널",
+            "공연"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0007",
+        "slug": "bangchuidao-scenic-area",
+        "region": "dalian",
+        "category": "travel",
+        "name_ko": "방추이다오 풍경구",
+        "name_zh": "棒棰岛风景区",
+        "tags": [
+            "해변",
+            "자연",
+            "조용한"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0008",
+        "slug": "lvshun-port",
+        "region": "dalian",
+        "category": "travel",
+        "name_ko": "여순구(포트아서)",
+        "name_zh": "旅顺口区",
+        "tags": [
+            "역사",
+            "박물관",
+            "전쟁"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0009",
+        "slug": "russian-folklore-street",
+        "region": "dalian",
+        "category": "travel",
+        "name_ko": "러시아 풍정거리",
+        "name_zh": "俄罗斯风情街",
+        "tags": [
+            "거리",
+            "러시아",
+            "쇼핑"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0010",
+        "slug": "dalian-forest-zoo",
+        "region": "dalian",
+        "category": "travel",
+        "name_ko": "대련 삼림동물원",
+        "name_zh": "大连森林动物园",
+        "tags": [
+            "동물원",
+            "가족",
+            "체험"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0011",
+        "slug": "qingniwaqiao-shopping-area",
+        "region": "dalian",
+        "category": "shopping",
+        "name_ko": "칭니와차오 상권",
+        "name_zh": "青泥洼桥商业区",
+        "tags": [
+            "쇼핑거리",
+            "백화점",
+            "도심"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0012",
+        "slug": "tianjin-walking-street",
+        "region": "dalian",
+        "category": "shopping",
+        "name_ko": "톈진 보행거리",
+        "name_zh": "天津街步行街",
+        "tags": [
+            "쇼핑",
+            "유럽풍",
+            "브랜드"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0013",
+        "slug": "friendship-shopping-city",
+        "region": "dalian",
+        "category": "shopping",
+        "name_ko": "우의 쇼핑몰",
+        "name_zh": "友谊商城",
+        "tags": [
+            "백화점",
+            "브랜드",
+            "쇼핑"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0014",
+        "slug": "mykal-shopping-center",
+        "region": "dalian",
+        "category": "shopping",
+        "name_ko": "마이칼 쇼핑센터",
+        "name_zh": "麦凯乐购物中心",
+        "tags": [
+            "쇼핑몰",
+            "일본",
+            "식당가"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0015",
+        "slug": "parkson-dalian",
+        "region": "dalian",
+        "category": "shopping",
+        "name_ko": "백성 백화점",
+        "name_zh": "百盛大连店",
+        "tags": [
+            "백화점",
+            "쇼핑",
+            "음식"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "dln-0016",
+        "slug": "wanbao-seafood-city",
+        "region": "dalian",
+        "category": "food",
+        "name_ko": "완바오 해산물 식당",
+        "name_zh": "万宝海鲜舫",
+        "tags": [
+            "해산물",
+            "고급",
+            "맛집"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "万宝海鲜舫",
+        "amap_search_city": "210200",
+        "status": "published"
+    },
+    {
+        "id": "dln-0017",
+        "slug": "shuangshengyuan",
+        "region": "dalian",
+        "category": "food",
+        "name_ko": "솽성위안 식당",
+        "name_zh": "双盛园",
+        "tags": [
+            "해산물",
+            "전통",
+            "맛집"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "双盛园",
+        "amap_search_city": "210200",
+        "status": "published"
+    },
+    {
+        "id": "dln-0018",
+        "slug": "tian-tian-yu-gang",
+        "region": "dalian",
+        "category": "food",
+        "name_ko": "톈톈위강 식당",
+        "name_zh": "天天渔港",
+        "tags": [
+            "해산물",
+            "체인",
+            "현지"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "天天渔港",
+        "amap_search_city": "210200",
+        "status": "published"
+    },
+    {
+        "id": "dln-0019",
+        "slug": "pinhailou-seafood",
+        "region": "dalian",
+        "category": "food",
+        "name_ko": "핀하이러우 해산물",
+        "name_zh": "品海楼",
+        "tags": [
+            "해산물",
+            "서비스",
+            "맛집"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "品海楼",
+        "amap_search_city": "210200",
+        "status": "published"
+    },
+    {
+        "id": "dln-0020",
+        "slug": "new-oriental-food-city",
+        "region": "dalian",
+        "category": "food",
+        "name_ko": "신동방 미식성",
+        "name_zh": "新东方美食城",
+        "tags": [
+            "광동요리",
+            "해산물",
+            "고급"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "新东方美食城",
+        "amap_search_city": "210200",
+        "status": "published"
+    }
+]

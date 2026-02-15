@@ -39,8 +39,8 @@ export default async function GoPage({
         <RedirectClient
           poiid={place.amap_poiid}
           nameZh={place.name_zh}
-          searchKeyword={place.amap_search_keyword}
-          searchCity={place.amap_search_city}
+          searchKeyword={place.amap_search_keyword ?? place.name_zh}
+          searchCity={place.amap_search_city ?? ""}
         />
       </section>
     </main>
