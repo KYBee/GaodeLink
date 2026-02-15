@@ -1,9 +1,15 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import CopyButton from "@/components/CopyButton";
 import { buildAmapPoiDetailUrl, buildAmapSearchUrl } from "@/lib/amap";
 import { CATEGORY_LABELS, REGION_LABELS, REGIONS } from "@/lib/constants";
-import { getBrandById, getPlaceBySlug, getSourcesByIds, publishedPlaces } from "@/lib/data";
+import {
+  getBrandById,
+  getPlaceBySlug,
+  getSourcesByIds,
+  normalizeSlugForRegion,
+  publishedPlaces,
+} from "@/lib/data";
 import type { RegionId } from "@/lib/types";
 
 export const dynamic = "force-static";
@@ -15,17 +21,23 @@ export function generateStaticParams() {
   }));
 }
 
-export default function PlaceDetailPage({
+export default async function PlaceDetailPage({
   params,
 }: {
-  params: { region: string; slug: string };
+  params: Promise<{ region: string; slug: string }>;
 }) {
-  const region = params.region as RegionId;
+  const { region: rawRegion, slug: rawSlug } = await params;
+  const region = rawRegion as RegionId;
   if (!REGIONS.find((item) => item.id === region)) {
     notFound();
   }
 
-  const place = getPlaceBySlug(region, params.slug);
+  const normalizedSlug = normalizeSlugForRegion(region, rawSlug);
+  if (normalizedSlug !== rawSlug) {
+    permanentRedirect(`/${region}/place/${normalizedSlug}`);
+  }
+
+  const place = getPlaceBySlug(region, normalizedSlug);
   if (!place) {
     notFound();
   }

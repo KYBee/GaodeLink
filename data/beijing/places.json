@@ -1,0 +1,122 @@
+[
+  {
+    "id": "bj-0001",
+    "slug": "beijing-the-forbidden-city",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "고궁(자금성)",
+    "name_zh": "故宫博物院",
+    "tags": [
+      "궁궐",
+      "역사",
+      "필수"
+    ],
+    "amap_poiid": "B000A8UIN8",
+    "status": "published"
+  },
+  {
+    "id": "bj-0002",
+    "slug": "beijing-temple-of-heaven",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "천단공원",
+    "name_zh": "天坛公园",
+    "tags": [
+      "공원",
+      "역사",
+      "필수"
+    ],
+    "amap_poiid": "B000A81CB2",
+    "status": "published"
+  },
+  {
+    "id": "bj-0003",
+    "slug": "beijing-jingshan-park",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "징산공원",
+    "name_zh": "景山公园",
+    "tags": [
+      "전망",
+      "산책",
+      "필수"
+    ],
+    "amap_poiid": "B000A7I1OL",
+    "status": "published"
+  },
+  {
+    "id": "bj-0004",
+    "slug": "beijing-prince-gong-mansion",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "공왕부",
+    "name_zh": "恭王府博物馆",
+    "tags": [
+      "저택",
+      "역사",
+      "전통"
+    ],
+    "amap_poiid": "B000A645D9",
+    "status": "published"
+  },
+  {
+    "id": "bj-0005",
+    "slug": "beijing-summer-palace-south-ruyi-gate",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "이화원(남여의문)",
+    "name_zh": "颐和园(南如意门)",
+    "tags": [
+      "정원",
+      "호수",
+      "필수"
+    ],
+    "amap_poiid": "B000A7R1S8",
+    "status": "published"
+  },
+  {
+    "id": "bj-0006",
+    "slug": "beijing-beihai-park-white-pagoda",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "북해공원(백탑)",
+    "name_zh": "北海公园白塔",
+    "tags": [
+      "공원",
+      "전통",
+      "산책"
+    ],
+    "amap_poiid": "B000A84CXD",
+    "status": "published"
+  },
+  {
+    "id": "bj-0007",
+    "slug": "beijing-lama-temple-east-gate",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "옹허궁(동문)",
+    "name_zh": "雍和宫(东门)",
+    "tags": [
+      "사찰",
+      "전통",
+      "도심"
+    ],
+    "amap_poiid": "B000A8WATR",
+    "status": "published"
+  },
+  {
+    "id": "bj-0008",
+    "slug": "beijing-peking-university-south-gate",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "베이징대학(남문)",
+    "name_zh": "北京大学(南门)",
+    "tags": [
+      "캠퍼스",
+      "산책",
+      "도심"
+    ],
+    "amap_poiid": "B000A7VMCM",
+    "status": "published"
+  }
+]

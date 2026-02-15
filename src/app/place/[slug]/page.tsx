@@ -1,11 +1,11 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import CopyButton from "@/components/CopyButton";
 import ActionButton from "@/components/ActionButton";
 import ButtonGroup from "@/components/ButtonGroup";
 import { buildAmapPoiDetailUrl, buildAmapSearchUrl } from "@/lib/amap";
 import { CATEGORY_LABELS } from "@/lib/constants";
-import { getPlaceBySlug, publishedPlaces } from "@/lib/data";
+import { publishedPlaces, resolvePlaceBySlugInput } from "@/lib/data";
 
 export function generateStaticParams() {
   return publishedPlaces.map((place) => ({ slug: place.slug }));
@@ -17,27 +17,36 @@ export default async function PlaceDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const place = getPlaceBySlug(slug);
+  const { place, canonicalSlug, wasLegacySlug } = resolvePlaceBySlugInput(slug);
+
+  if (wasLegacySlug) {
+    permanentRedirect(`/place/${canonicalSlug}`);
+  }
+
   if (!place) {
     notFound();
   }
 
-  const isChain = Boolean(place.amap_search_keyword);
-  const searchUrl = isChain
+  const hasPoiid = Boolean(place.amap_poiid?.trim());
+  const hasSearchFallback = Boolean(place.amap_search_keyword?.trim());
+  const searchUrl = hasSearchFallback
     ? buildAmapSearchUrl(
         place.amap_search_keyword ?? "",
         place.amap_search_city ?? "310000"
       )
     : null;
-  const poiUrl = buildAmapPoiDetailUrl(place.amap_poiid);
-  const primaryUrl = isChain && searchUrl ? searchUrl : poiUrl;
+  const poiUrl = hasPoiid ? buildAmapPoiDetailUrl(place.amap_poiid) : null;
+  const primaryUrl = poiUrl ?? searchUrl ?? "";
+  if (!primaryUrl) {
+    notFound();
+  }
 
   return (
     <main className="grid-overlay">
       <section className="container space-y-10 py-12">
         <header className="space-y-4">
           <Link
-            href={`/shanghai/${place.category}`}
+            href={`/${place.region}/${place.category}`}
             className="text-xs font-semibold uppercase tracking-[0.3em] text-[color:var(--muted)]"
           >
             {CATEGORY_LABELS[place.category]}
@@ -70,7 +79,7 @@ export default async function PlaceDetailPage({
               안 열리면 아래 ‘중국어명/링크’를 복사해서 고덕지도 검색창에
               붙여넣어 주세요.
             </p>
-            {isChain && (
+            {!hasPoiid && hasSearchFallback && (
               <p className="text-xs text-[color:var(--muted)]">
                 여러 지점이 있어, 전체 지점 목록을 보여드려요.
               </p>

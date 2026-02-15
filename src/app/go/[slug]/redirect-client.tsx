@@ -28,18 +28,23 @@ export default function RedirectClient({
   searchCity?: string;
 }) {
   const [target, setTarget] = useState<string | null>(null);
+  const hasPoiid = Boolean(poiid?.trim());
+  const hasSearchFallback = Boolean(searchKeyword?.trim());
 
   const urls = useMemo(() => {
     if (typeof navigator === "undefined") return null;
-    if (searchKeyword) {
+    if (hasPoiid) {
+      return resolveTarget(poiid);
+    }
+    if (hasSearchFallback) {
       const searchUrl = buildAmapSearchUrl(
-        searchKeyword,
+        searchKeyword ?? "",
         searchCity ?? "310000"
       );
       return { target: searchUrl, mobileUrl: searchUrl, desktopUrl: searchUrl };
     }
-    return resolveTarget(poiid);
-  }, [poiid, searchKeyword, searchCity]);
+    return null;
+  }, [hasPoiid, hasSearchFallback, poiid, searchKeyword, searchCity]);
 
   useEffect(() => {
     if (!urls) return;
@@ -50,9 +55,9 @@ export default function RedirectClient({
     return () => window.clearTimeout(timer);
   }, [urls]);
 
-  const defaultCopyUrl = searchKeyword
-    ? buildAmapSearchUrl(searchKeyword, searchCity ?? "310000")
-    : buildAmapPoiDetailUrl(poiid);
+  const defaultCopyUrl = hasPoiid
+    ? buildAmapPoiDetailUrl(poiid)
+    : buildAmapSearchUrl(searchKeyword ?? "", searchCity ?? "310000");
 
   return (
     <div className="surface mx-auto flex w-full max-w-xl flex-col gap-5 p-5 sm:p-8 text-left">
@@ -61,7 +66,7 @@ export default function RedirectClient({
         <p className="break-words text-sm text-[color:var(--muted)]">
           자동 이동이 막히면 아래 버튼을 사용하세요.
         </p>
-        {searchKeyword && (
+        {!hasPoiid && hasSearchFallback && (
           <p className="text-xs text-[color:var(--muted)]">
             여러 지점이 있어, 전체 지점 목록을 보여드려요.
           </p>

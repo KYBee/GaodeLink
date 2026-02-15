@@ -14,6 +14,24 @@ export const REGIONS: Array<{
     label_zh: "上海",
     tagline: "도심 랜드마크와 로컬 미식",
   },
+  {
+    id: "beijing",
+    label_ko: "베이징",
+    label_zh: "北京",
+    tagline: "황성 유적과 클래식 명소",
+  },
+  {
+    id: "qingdao",
+    label_ko: "칭다오",
+    label_zh: "青岛",
+    tagline: "해안 산책과 맥주 도시 감성",
+  },
+  {
+    id: "harbin",
+    label_ko: "하얼빈",
+    label_zh: "哈尔滨",
+    tagline: "빙설 축제와 러시아풍 거리",
+  },
 ];
 
 export const CATEGORIES: Array<{
@@ -61,5 +79,8 @@ export const REGION_LABELS = REGIONS.reduce<Record<RegionId, string>>(
   },
   {
     shanghai: "상하이",
+    beijing: "베이징",
+    qingdao: "칭다오",
+    harbin: "하얼빈",
   }
 );

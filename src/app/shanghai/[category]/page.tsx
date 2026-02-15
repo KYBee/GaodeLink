@@ -1,48 +1,27 @@
-import { notFound } from "next/navigation";
-import CategoryTabs from "@/components/CategoryTabs";
-import PlaceListClient from "@/components/PlaceListClient";
-import { CATEGORIES, CATEGORY_LABELS, REGION_LABELS } from "@/lib/constants";
-import { getPlacesByCategory } from "@/lib/data";
-import type { CategoryId } from "@/lib/types";
+import RegionCategoryPage, {
+  generateStaticParams as generateRegionStaticParams,
+} from "../../[region]/[category]/page";
+
+export const dynamic = "force-static";
 
 export function generateStaticParams() {
-  return CATEGORIES.map((category) => ({ category: category.id }));
+  return generateRegionStaticParams()
+    .filter((item) => item.region === "shanghai")
+    .map((item) => ({ category: item.category }));
 }
 
-export default async function CategoryPage({
+export default async function ShanghaiCategoryPage({
   params,
 }: {
   params: Promise<{ category: string }>;
 }) {
-  const { category: rawCategory } = await params;
-  const category = rawCategory as CategoryId;
-
-  if (!CATEGORY_LABELS[category]) {
-    notFound();
-  }
-
-  const places = getPlacesByCategory(category);
-  const current = CATEGORIES.find((item) => item.id === category);
-
+  const { category } = await params;
   return (
-    <main className="grid-overlay">
-      <section className="container space-y-8 py-12">
-        <div className="space-y-2">
-          <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[color:var(--muted)]">
-            {current?.label_zh}
-          </p>
-          <h1 className="font-[var(--font-display)] text-3xl font-semibold">
-            {REGION_LABELS.shanghai} {current?.label_ko}
-          </h1>
-          <p className="text-sm text-[color:var(--muted)]">
-            {places.length}개 장소
-          </p>
-        </div>
-
-        <CategoryTabs active={category} />
-
-        <PlaceListClient places={places} />
-      </section>
-    </main>
+    <RegionCategoryPage
+      params={Promise.resolve({
+        region: "shanghai",
+        category,
+      })}
+    />
   );
 }

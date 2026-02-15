@@ -1,0 +1,156 @@
+[
+  {
+    "id": "hrb-0001",
+    "slug": "harbin-ice-snow-world",
+    "region": "harbin",
+    "category": "travel",
+    "name_ko": "하얼빈 빙설대세계",
+    "name_zh": "哈尔滨冰雪大世界",
+    "tags": [
+      "빙등",
+      "야경",
+      "필수"
+    ],
+    "amap_poiid": "B01C317HZ0",
+    "status": "published"
+  },
+  {
+    "id": "hrb-0002",
+    "slug": "harbin-sun-island-scenic-area",
+    "region": "harbin",
+    "category": "travel",
+    "name_ko": "태양도 풍경구",
+    "name_zh": "太阳岛风景区",
+    "tags": [
+      "자연",
+      "산책",
+      "가족"
+    ],
+    "amap_poiid": "B01C30003A",
+    "status": "published"
+  },
+  {
+    "id": "hrb-0003",
+    "slug": "harbin-saint-sophia-cathedral",
+    "region": "harbin",
+    "category": "travel",
+    "name_ko": "성 소피아 성당",
+    "name_zh": "圣索菲亚教堂",
+    "tags": [
+      "성당",
+      "건축",
+      "필수"
+    ],
+    "amap_poiid": "B01C305G2A",
+    "status": "published"
+  },
+  {
+    "id": "hrb-0004",
+    "slug": "harbin-stalin-park",
+    "region": "harbin",
+    "category": "travel",
+    "name_ko": "스탈린 공원",
+    "name_zh": "哈尔滨市斯大林公园",
+    "tags": [
+      "강변",
+      "산책",
+      "야경"
+    ],
+    "amap_poiid": "B01C305H3T",
+    "status": "published"
+  },
+  {
+    "id": "hrb-0005",
+    "slug": "harbin-polar-park-polar-hall",
+    "region": "harbin",
+    "category": "travel",
+    "name_ko": "하얼빈 극지공원(극지관)",
+    "name_zh": "哈尔滨极地公园·极地馆",
+    "tags": [
+      "수족관",
+      "가족",
+      "체험"
+    ],
+    "amap_poiid": "B01C30IRU3",
+    "status": "published"
+  },
+  {
+    "id": "hrb-0006",
+    "slug": "harbin-central-bookstore",
+    "region": "harbin",
+    "category": "travel",
+    "name_ko": "하얼빈 중앙서점",
+    "name_zh": "哈尔滨中央书店",
+    "tags": [
+      "서점",
+      "감성",
+      "도심"
+    ],
+    "amap_poiid": "B01C304QW7",
+    "status": "published"
+  },
+  {
+    "id": "hrb-0007",
+    "slug": "harbin-zhongyang-street-subway-station",
+    "region": "harbin",
+    "category": "travel",
+    "name_ko": "중앙대가(지하철역)",
+    "name_zh": "中央大街(地铁站)",
+    "tags": [
+      "도심",
+      "산책",
+      "교통"
+    ],
+    "amap_poiid": "BV10784636",
+    "status": "published"
+  },
+  {
+    "id": "hrb-0008",
+    "slug": "harbin-childrens-park-east-gate",
+    "region": "harbin",
+    "category": "travel",
+    "name_ko": "하얼빈 아동공원(동문)",
+    "name_zh": "儿童公园(东门)",
+    "tags": [
+      "공원",
+      "산책",
+      "가족"
+    ],
+    "amap_poiid": "B01C30KGBL",
+    "status": "published"
+  },
+  {
+    "id": "hrb-0101",
+    "slug": "harbin-lao-chang-spring-pancake-zhongyang-street",
+    "region": "harbin",
+    "category": "food",
+    "name_ko": "라오창 춘빙(중앙대가점)",
+    "name_zh": "老昌春饼(中央大街店)",
+    "tags": [
+      "춘빙",
+      "현지",
+      "맛집"
+    ],
+    "amap_poiid": "B01C305ADI",
+    "amap_search_keyword": "老昌春饼",
+    "amap_search_city": "230100",
+    "status": "published"
+  },
+  {
+    "id": "hrb-0102",
+    "slug": "harbin-zhangbaopu-chinese-baroque",
+    "region": "harbin",
+    "category": "food",
+    "name_ko": "장바오푸(중화 바로크 본점)",
+    "name_zh": "张包铺(中华巴洛克总店)",
+    "tags": [
+      "만두",
+      "현지",
+      "간식"
+    ],
+    "amap_poiid": "B01C317Z2D",
+    "amap_search_keyword": "张包铺",
+    "amap_search_city": "230100",
+    "status": "published"
+  }
+]
