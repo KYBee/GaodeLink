@@ -1,11 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CATEGORIES, REGIONS } from "@/lib/constants";
+import { getPublishedPlacesByRegion, getPublishedRegions } from "@/lib/data";
 
 export const dynamic = "force-static";
 
 export function generateStaticParams() {
-  return REGIONS.map((region) => ({ region: region.id }));
+  return getPublishedRegions().map((region) => ({ region }));
 }
 
 export default async function RegionPage({
@@ -14,10 +15,18 @@ export default async function RegionPage({
   params: Promise<{ region: string }>;
 }) {
   const { region: regionParam } = await params;
-  const region = REGIONS.find((item) => item.id === regionParam);
-  if (!region) {
+  const knownRegion = REGIONS.find((item) => item.id === regionParam);
+  const places = getPublishedPlacesByRegion(regionParam);
+  if (places.length === 0) {
     notFound();
   }
+
+  const region = knownRegion ?? {
+    id: regionParam,
+    label_ko: regionParam,
+    label_zh: regionParam.toUpperCase(),
+    tagline: "카테고리에서 대표 지점을 확인하세요",
+  };
 
   return (
     <main className="grid-overlay">

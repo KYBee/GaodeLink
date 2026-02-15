@@ -1,8 +1,10 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
-import { REGIONS } from "@/lib/constants";
+import { getRegionDirectoryCards } from "@/lib/data";
 
 export default function Home() {
+  const regions = getRegionDirectoryCards();
+
   return (
     <main className="grid-overlay">
       <section className="container flex min-h-screen flex-col justify-center gap-10 py-16">
@@ -19,7 +21,7 @@ export default function Home() {
         </header>
 
         <div className="grid gap-4 md:grid-cols-2">
-          {REGIONS.map((region) => (
+          {regions.map((region) => (
             <Link
               key={region.id}
               href={`/${region.id}/travel`}
