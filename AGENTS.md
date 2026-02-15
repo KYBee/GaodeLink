@@ -6,6 +6,8 @@ These rules apply to all automated changes in this repository.
 - Always create a new branch for work (no direct commits to `main`).
 - Open a PR for changes and merge via PR.
 - PR description should be written in Korean.
+- PR description should be concise Markdown focused on high-level changes.
+- Do not dump exhaustive changed-file lists in PR description unless explicitly requested.
 
 ## Commits
 - Use gitmoji in commit messages (e.g. `✨ feat: ...`).
