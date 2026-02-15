@@ -1,0 +1,107 @@
+[
+  {
+    "id": "qd-0001",
+    "slug": "qingdao-badaguan",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "팔대관 풍경구",
+    "name_zh": "八大关风景区",
+    "tags": [
+      "산책",
+      "건축",
+      "필수"
+    ],
+    "amap_poiid": "B0214024B4",
+    "status": "published"
+  },
+  {
+    "id": "qd-0002",
+    "slug": "qingdao-may-fourth-square-may-wind",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "오사광장(5월의 바람)",
+    "name_zh": "五四广场五月的风",
+    "tags": [
+      "랜드마크",
+      "야경",
+      "바다"
+    ],
+    "amap_poiid": "B021406QLO",
+    "status": "published"
+  },
+  {
+    "id": "qd-0003",
+    "slug": "qingdao-laoshan-scenic-area",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "라오산 풍경구",
+    "name_zh": "崂山风景区",
+    "tags": [
+      "자연",
+      "등산",
+      "하루코스"
+    ],
+    "amap_poiid": "B021407PX0",
+    "status": "published"
+  },
+  {
+    "id": "qd-0004",
+    "slug": "qingdao-laoshan-giant-peak-area",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "라오산(거봉 유람구)",
+    "name_zh": "崂山风景区巨峰游览区",
+    "tags": [
+      "전망",
+      "등산",
+      "자연"
+    ],
+    "amap_poiid": "B02140099F",
+    "status": "published"
+  },
+  {
+    "id": "qd-0005",
+    "slug": "qingdao-zhongshan-park",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "칭다오 중산공원",
+    "name_zh": "青岛中山公园",
+    "tags": [
+      "공원",
+      "산책",
+      "가족"
+    ],
+    "amap_poiid": "B0214023A3",
+    "status": "published"
+  },
+  {
+    "id": "qd-0006",
+    "slug": "qingdao-second-bathing-beach",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "칭다오 제2해수욕장",
+    "name_zh": "青岛第二海水浴场",
+    "tags": [
+      "해변",
+      "바다",
+      "일몰"
+    ],
+    "amap_poiid": "B0214024B1",
+    "status": "published"
+  },
+  {
+    "id": "qd-0007",
+    "slug": "qingdao-qingdao-zoo",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "칭다오 동물원",
+    "name_zh": "青岛动物园",
+    "tags": [
+      "동물원",
+      "가족",
+      "체험"
+    ],
+    "amap_poiid": "B021406QHK",
+    "status": "published"
+  }
+]

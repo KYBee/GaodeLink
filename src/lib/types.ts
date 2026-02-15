@@ -1,4 +1,4 @@
-export type RegionId = "shanghai";
+export type RegionId = "shanghai" | "beijing" | "qingdao" | "harbin";
 export type CategoryId = "travel" | "food" | "mart";
 
 export type PlaceStatus = "draft" | "published";

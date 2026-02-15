@@ -1,10 +1,9 @@
-import places from "../../../../data/shanghai/places.json";
-import type { Place } from "@/lib/types";
+import { permanentRedirect } from "next/navigation";
+import { publishedPlaces, resolvePlaceBySlugInput } from "@/lib/data";
 import RedirectClient from "./redirect-client";
 
 export function generateStaticParams() {
-  const list = places as Place[];
-  return list.map((place) => ({ slug: place.slug }));
+  return publishedPlaces.map((place) => ({ slug: place.slug }));
 }
 
 export default async function GoPage({
@@ -13,8 +12,11 @@ export default async function GoPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const list = places as Place[];
-  const place = list.find((item) => item.slug === slug);
+  const { place, canonicalSlug, wasLegacySlug } = resolvePlaceBySlugInput(slug);
+
+  if (wasLegacySlug) {
+    permanentRedirect(`/go/${canonicalSlug}`);
+  }
 
   if (!place) {
     return (
