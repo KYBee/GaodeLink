@@ -12,10 +12,15 @@ export const publishedPlaces = places.filter(
 );
 
 export function getPlaceBySlug(
-  region: RegionId,
-  slug: string
+  regionOrSlug: RegionId | string,
+  slug?: string
 ): Place | undefined {
-  return places.find((place) => place.region === region && place.slug === slug);
+  if (slug) {
+    const region = regionOrSlug as RegionId;
+    return places.find((place) => place.region === region && place.slug === slug);
+  }
+  const onlySlug = regionOrSlug as string;
+  return places.find((place) => place.slug === onlySlug);
 }
 
 export function getPublishedPlacesByRegion(region: RegionId): Place[] {
@@ -31,11 +36,16 @@ export function getPlacesByRegionCategory(
   );
 }
 
+export function getPlacesByCategory(category: CategoryId): Place[] {
+  return publishedPlaces.filter((place) => place.category === category);
+}
+
 export function getBrandById(id: string): Brand | undefined {
   return brands.find((brand) => brand.id === id);
 }
 
-export function getSourcesByIds(ids: string[]): Source[] {
+export function getSourcesByIds(ids?: string[]): Source[] {
+  if (!ids || ids.length === 0) return [];
   const set = new Set(ids);
   return sources.filter((source) => set.has(source.id));
 }

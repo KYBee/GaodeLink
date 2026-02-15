@@ -4,10 +4,10 @@ import type { CategoryId } from "@/lib/types";
 
 interface CategoryTabsProps {
   active?: CategoryId;
-  region: string;
+  region?: string;
 }
 
-export default function CategoryTabs({ active, region }: CategoryTabsProps) {
+export default function CategoryTabs({ active, region = "shanghai" }: CategoryTabsProps) {
   return (
     <div className="flex flex-wrap gap-2">
       {CATEGORIES.map((category) => {
