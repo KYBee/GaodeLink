@@ -39,6 +39,29 @@ export const publishedPlaces = places.filter(
   (place) => place.status === "published"
 );
 
+export function getPublishedRegions(): RegionId[] {
+  const set = new Set<RegionId>();
+  for (const place of publishedPlaces) {
+    if (place.region) set.add(place.region);
+  }
+  return Array.from(set);
+}
+
+export function getPublishedRegionCategoryPairs(): Array<{
+  region: RegionId;
+  category: CategoryId;
+}> {
+  const seen = new Set<string>();
+  const pairs: Array<{ region: RegionId; category: CategoryId }> = [];
+  for (const place of publishedPlaces) {
+    const key = `${place.region}::${place.category}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    pairs.push({ region: place.region, category: place.category });
+  }
+  return pairs;
+}
+
 export function getPlaceBySlug(
   regionOrSlug: RegionId | string,
   slug?: string
@@ -83,7 +106,11 @@ export function getSourcesByIds(ids?: string[]): Source[] {
 
 function hasKnownRegionPrefix(slug: string): boolean {
   if (!slug) return false;
-  return REGIONS.some((region) => slug.startsWith(`${region.id}-`));
+  const regionsInData = new Set(places.map((place) => place.region));
+  for (const region of regionsInData) {
+    if (slug.startsWith(`${region}-`)) return true;
+  }
+  return false;
 }
 
 export function normalizeLegacySlug(slug: string): string {
@@ -117,4 +144,27 @@ export function resolvePlaceBySlugInput(slug: string): {
     canonicalSlug,
     wasLegacySlug: canonicalSlug !== slug,
   };
+}
+
+export function getRegionDirectoryCards(): Array<{
+  id: string;
+  label_ko: string;
+  label_zh: string;
+  tagline: string;
+}> {
+  const publishedRegionSet = new Set(getPublishedRegions());
+  const known = REGIONS.filter((region) => publishedRegionSet.has(region.id));
+  const knownIds = new Set(known.map((item) => item.id));
+
+  const unknown = Array.from(publishedRegionSet)
+    .filter((id) => !knownIds.has(id))
+    .sort()
+    .map((id) => ({
+      id,
+      label_ko: id,
+      label_zh: id.toUpperCase(),
+      tagline: "카테고리별 대표 지점을 확인하세요",
+    }));
+
+  return [...known, ...unknown];
 }

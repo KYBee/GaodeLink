@@ -1,19 +1,17 @@
 import { notFound } from "next/navigation";
 import CategoryTabs from "@/components/CategoryTabs";
 import PlaceListClient from "@/components/PlaceListClient";
-import { CATEGORIES, CATEGORY_LABELS, REGION_LABELS, REGIONS } from "@/lib/constants";
-import { getPlacesByRegionCategory } from "@/lib/data";
+import { CATEGORIES, REGION_LABELS, REGIONS } from "@/lib/constants";
+import { getPlacesByRegionCategory, getPublishedRegionCategoryPairs } from "@/lib/data";
 import type { CategoryId, RegionId } from "@/lib/types";
 
 export const dynamic = "force-static";
 
 export function generateStaticParams() {
-  return REGIONS.flatMap((region) =>
-    CATEGORIES.map((category) => ({
-      region: region.id,
-      category: category.id,
-    }))
-  );
+  return getPublishedRegionCategoryPairs().map((item) => ({
+    region: item.region,
+    category: item.category,
+  }));
 }
 
 export default async function CategoryPage({
@@ -25,15 +23,16 @@ export default async function CategoryPage({
   const region = rawRegion as RegionId;
   const category = rawCategory as CategoryId;
 
-  if (!REGIONS.find((item) => item.id === region)) {
-    notFound();
-  }
-  if (!CATEGORY_LABELS[category]) {
+  const places = getPlacesByRegionCategory(region, category);
+  if (places.length === 0) {
     notFound();
   }
 
-  const places = getPlacesByRegionCategory(region, category);
   const current = CATEGORIES.find((item) => item.id === category);
+  const regionLabel =
+    REGION_LABELS[region] ??
+    REGIONS.find((item) => item.id === region)?.label_ko ??
+    region;
 
   return (
     <main className="grid-overlay">
@@ -43,7 +42,7 @@ export default async function CategoryPage({
             {current?.label_zh}
           </p>
           <h1 className="font-[var(--font-display)] text-3xl font-semibold">
-            {REGION_LABELS[region]} {current?.label_ko}
+            {regionLabel} {current?.label_ko ?? category}
           </h1>
           <p className="text-sm text-[color:var(--muted)]">
             {places.length}개 장소
