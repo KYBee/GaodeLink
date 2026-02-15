@@ -12,3 +12,6 @@ These rules apply to all automated changes in this repository.
 
 ## Communication
 - Summarize changes and list files touched before requesting review/merge.
+
+## UI Stability
+- Do not change UI/UX unless the user explicitly asks for a UI change.
