@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import CopyButton from "@/components/CopyButton";
 import ActionButton from "@/components/ActionButton";
 import ButtonGroup from "@/components/ButtonGroup";
-import { buildAmapPoiDetailUrl } from "@/lib/amap";
+import { buildAmapPoiDetailUrl, buildAmapSearchUrl } from "@/lib/amap";
 import { CATEGORY_LABELS } from "@/lib/constants";
 import { getPlaceBySlug, publishedPlaces } from "@/lib/data";
 
@@ -22,7 +22,15 @@ export default async function PlaceDetailPage({
     notFound();
   }
 
-  const goUrl = `/go/${place.slug}`;
+  const isChain = Boolean(place.amap_search_keyword);
+  const searchUrl = isChain
+    ? buildAmapSearchUrl(
+        place.amap_search_keyword ?? "",
+        place.amap_search_city ?? "310000"
+      )
+    : null;
+  const poiUrl = buildAmapPoiDetailUrl(place.amap_poiid);
+  const primaryUrl = isChain && searchUrl ? searchUrl : poiUrl;
 
   return (
     <main className="grid-overlay">
@@ -62,17 +70,19 @@ export default async function PlaceDetailPage({
               안 열리면 아래 ‘중국어명/링크’를 복사해서 고덕지도 검색창에
               붙여넣어 주세요.
             </p>
+            {isChain && (
+              <p className="text-xs text-[color:var(--muted)]">
+                여러 지점이 있어, 전체 지점 목록을 보여드려요.
+              </p>
+            )}
           </div>
 
           <ButtonGroup>
-            <ActionButton as="a" href={goUrl} variant="primary">
+            <ActionButton as="a" href={`/go/${place.slug}`} variant="primary">
               고덕지도에서 열기
             </ActionButton>
             <CopyButton label="중국어명 복사" value={place.name_zh} />
-            <CopyButton
-              label="링크 복사"
-              value={buildAmapPoiDetailUrl(place.amap_poiid)}
-            />
+            <CopyButton label="링크 복사" value={primaryUrl} />
           </ButtonGroup>
 
           <div className="space-y-1 text-xs leading-relaxed text-[color:var(--muted)]">

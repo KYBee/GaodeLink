@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import CopyButton from "@/components/CopyButton";
 import ActionButton from "@/components/ActionButton";
 import ButtonGroup from "@/components/ButtonGroup";
+import { buildAmapPoiDetailUrl, buildAmapSearchUrl } from "@/lib/amap";
 
 function resolveTarget(poiid: string) {
   const safe = encodeURIComponent(poiid.trim());
@@ -18,16 +19,27 @@ function resolveTarget(poiid: string) {
 export default function RedirectClient({
   poiid,
   nameZh,
+  searchKeyword,
+  searchCity,
 }: {
   poiid: string;
   nameZh: string;
+  searchKeyword?: string;
+  searchCity?: string;
 }) {
   const [target, setTarget] = useState<string | null>(null);
 
   const urls = useMemo(() => {
     if (typeof navigator === "undefined") return null;
+    if (searchKeyword) {
+      const searchUrl = buildAmapSearchUrl(
+        searchKeyword,
+        searchCity ?? "310000"
+      );
+      return { target: searchUrl, mobileUrl: searchUrl, desktopUrl: searchUrl };
+    }
     return resolveTarget(poiid);
-  }, [poiid]);
+  }, [poiid, searchKeyword, searchCity]);
 
   useEffect(() => {
     if (!urls) return;
@@ -38,9 +50,9 @@ export default function RedirectClient({
     return () => window.clearTimeout(timer);
   }, [urls]);
 
-  const mobileCopyUrl = `https://uri.amap.com/poidetail?poiid=${encodeURIComponent(
-    poiid.trim()
-  )}&callnative=1&src=gaodelink`;
+  const defaultCopyUrl = searchKeyword
+    ? buildAmapSearchUrl(searchKeyword, searchCity ?? "310000")
+    : buildAmapPoiDetailUrl(poiid);
 
   return (
     <div className="surface mx-auto flex w-full max-w-xl flex-col gap-5 p-5 sm:p-8 text-left">
@@ -49,6 +61,11 @@ export default function RedirectClient({
         <p className="break-words text-sm text-[color:var(--muted)]">
           자동 이동이 막히면 아래 버튼을 사용하세요.
         </p>
+        {searchKeyword && (
+          <p className="text-xs text-[color:var(--muted)]">
+            여러 지점이 있어, 전체 지점 목록을 보여드려요.
+          </p>
+        )}
       </div>
 
       <ButtonGroup>
@@ -58,7 +75,7 @@ export default function RedirectClient({
           </ActionButton>
         )}
         <CopyButton label="중국어명 복사" value={nameZh} />
-        <CopyButton label="링크 복사" value={mobileCopyUrl} />
+        <CopyButton label="링크 복사" value={defaultCopyUrl} />
       </ButtonGroup>
     </div>
   );

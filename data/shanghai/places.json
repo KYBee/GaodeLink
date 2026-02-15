@@ -1,0 +1,313 @@
+[
+  {
+    "id": "sh-0001",
+    "slug": "the-bund",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "와이탄(번드)",
+    "name_zh": "外滩",
+    "tags": [
+      "야경",
+      "산책",
+      "필수"
+    ],
+    "amap_poiid": "B00155FXB3",
+    "status": "published"
+  },
+  {
+    "id": "sh-0003",
+    "slug": "yu-garden",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "예원",
+    "name_zh": "豫园",
+    "tags": [
+      "전통",
+      "정원",
+      "필수"
+    ],
+    "amap_poiid": "B00155MF55",
+    "status": "published"
+  },
+  {
+    "id": "sh-0004",
+    "slug": "chenghuangmiao",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "성황묘",
+    "name_zh": "城隍庙",
+    "tags": [
+      "전통",
+      "먹거리"
+    ],
+    "amap_poiid": "B00155LWIC",
+    "status": "published"
+  },
+  {
+    "id": "sh-0005",
+    "slug": "oriental-pearl-tower",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "동방명주",
+    "name_zh": "东方明珠塔",
+    "tags": [
+      "전망",
+      "랜드마크"
+    ],
+    "amap_poiid": "B00150F6D6",
+    "status": "published"
+  },
+  {
+    "id": "sh-0007",
+    "slug": "shanghai-world-financial-center",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "상하이 세계금융센터",
+    "name_zh": "上海环球金融中心",
+    "tags": [
+      "전망"
+    ],
+    "amap_poiid": "B00155IR0X",
+    "status": "published"
+  },
+  {
+    "id": "sh-0008",
+    "slug": "jinmao-tower",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "금마오타워",
+    "name_zh": "金茂大厦",
+    "tags": [
+      "전망"
+    ],
+    "amap_poiid": "B00155L3V8",
+    "status": "published"
+  },
+  {
+    "id": "sh-0009",
+    "slug": "xintiandi",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "신천지",
+    "name_zh": "新天地",
+    "tags": [
+      "거리",
+      "카페",
+      "야경"
+    ],
+    "amap_poiid": "B00155KUM0",
+    "status": "published"
+  },
+  {
+    "id": "sh-0010",
+    "slug": "tianzifang",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "톈즈팡",
+    "name_zh": "田子坊",
+    "tags": [
+      "골목",
+      "쇼핑",
+      "카페"
+    ],
+    "amap_poiid": "B00155HO6Y",
+    "status": "published"
+  },
+  {
+    "id": "sh-0014",
+    "slug": "peoples-square",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "인민광장",
+    "name_zh": "人民广场",
+    "tags": [
+      "도심",
+      "산책"
+    ],
+    "amap_poiid": "BV10024678",
+    "status": "published"
+  },
+  {
+    "id": "sh-0016",
+    "slug": "shanghai-disneyland",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "상하이 디즈니랜드",
+    "name_zh": "上海迪士尼乐园",
+    "tags": [
+      "테마파크",
+      "하루코스"
+    ],
+    "amap_poiid": "B00157AW8O",
+    "status": "published"
+  },
+  {
+    "id": "sh-0036",
+    "slug": "shanghai-museum",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "상하이 박물관",
+    "name_zh": "上海博物馆",
+    "tags": [
+      "박물관",
+      "필수"
+    ],
+    "amap_poiid": "B001535BBC",
+    "status": "published"
+  },
+  {
+    "id": "sh-0039",
+    "slug": "shanghai-science-and-technology-museum",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "상하이 과학기술관",
+    "name_zh": "上海科技馆",
+    "tags": [
+      "체험",
+      "가족"
+    ],
+    "amap_poiid": "B00150C4B6",
+    "status": "published"
+  },
+  {
+    "id": "sh-0042",
+    "slug": "jingan-temple",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "징안사",
+    "name_zh": "静安寺",
+    "tags": [
+      "사찰",
+      "도심"
+    ],
+    "amap_poiid": "B00155I3I9",
+    "status": "published"
+  },
+  {
+    "id": "sh-0043",
+    "slug": "jade-buddha-temple",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "옥불사",
+    "name_zh": "玉佛禅寺",
+    "tags": [
+      "사찰",
+      "전통"
+    ],
+    "amap_poiid": "B00153BFA8",
+    "status": "published"
+  },
+  {
+    "id": "sh-0044",
+    "slug": "longhua-temple",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "용화사",
+    "name_zh": "龙华寺",
+    "tags": [
+      "사찰",
+      "전통"
+    ],
+    "amap_poiid": "B00155MVJQ",
+    "status": "published"
+  },
+  {
+    "id": "sh-0045",
+    "slug": "shanghai-circus-world",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "상하이 마시청(서커스)",
+    "name_zh": "上海马戏城",
+    "tags": [
+      "공연",
+      "야간"
+    ],
+    "amap_poiid": "B00157HTQ5",
+    "status": "published"
+  },
+  {
+    "id": "sh-0101",
+    "slug": "henjiuyiqian-lamb-skewers-818-plaza",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "헌지우이치앤(양꼬치)",
+    "name_zh": "很久以前羊肉串(南京西路818广场店)",
+    "tags": [
+      "양꼬치",
+      "체인",
+      "현지"
+    ],
+    "amap_poiid": "B0FFMC0SOK",
+    "amap_search_keyword": "很久以前羊肉串",
+    "amap_search_city": "310000",
+    "status": "published"
+  },
+  {
+    "id": "sh-0102",
+    "slug": "chagee-zhengda-square",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "차히티(패왕차희)",
+    "name_zh": "CHAGEE霸王茶姬(正大广场店)",
+    "tags": [
+      "밀크티",
+      "핫플",
+      "체인"
+    ],
+    "amap_poiid": "B0K6GP1XLZ",
+    "amap_search_keyword": "霸王茶姬",
+    "amap_search_city": "310000",
+    "status": "published"
+  },
+  {
+    "id": "sh-0103",
+    "slug": "heytea-shanghai-raffles-city",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "헤이티(희차)",
+    "name_zh": "喜茶(上海来福士广场店)",
+    "tags": [
+      "치즈티",
+      "밀크티",
+      "체인"
+    ],
+    "amap_poiid": "B0FFI1D28R",
+    "amap_search_keyword": "喜茶",
+    "amap_search_city": "310000",
+    "status": "published"
+  },
+  {
+    "id": "sh-0104",
+    "slug": "ye-shanghai",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "예상하이",
+    "name_zh": "夜上海",
+    "tags": [
+      "상하이요리",
+      "분위기",
+      "저녁"
+    ],
+    "amap_poiid": "B0IB7MTZDZ",
+    "amap_search_keyword": "夜上海",
+    "amap_search_city": "310000",
+    "status": "published"
+  },
+  {
+    "id": "sh-0105",
+    "slug": "rt-mart-pingxingguan",
+    "region": "shanghai",
+    "category": "mart",
+    "name_ko": "따룬파(대윤발) 마트",
+    "name_zh": "大润发(平型关店)",
+    "tags": [
+      "대형마트",
+      "쇼핑",
+      "기념품"
+    ],
+    "amap_poiid": "B00155MQ8D",
+    "amap_search_keyword": "大润发",
+    "amap_search_city": "310000",
+    "status": "published"
+  }
+]

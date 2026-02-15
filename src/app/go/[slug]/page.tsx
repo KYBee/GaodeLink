@@ -34,7 +34,12 @@ export default async function GoPage({
   return (
     <main className="grid-overlay">
       <section className="container flex min-h-screen items-center justify-center py-20">
-        <RedirectClient poiid={place.amap_poiid} nameZh={place.name_zh} />
+        <RedirectClient
+          poiid={place.amap_poiid}
+          nameZh={place.name_zh}
+          searchKeyword={place.amap_search_keyword}
+          searchCity={place.amap_search_city}
+        />
       </section>
     </main>
   );
