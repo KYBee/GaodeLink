@@ -1,0 +1,13 @@
+# Project Agent Rules
+
+These rules apply to all automated changes in this repository.
+
+## Workflow
+- Always create a new branch for work (no direct commits to `main`).
+- Open a PR for changes and merge via PR.
+
+## Commits
+- Use gitmoji in commit messages (e.g. `✨ feat: ...`).
+
+## Communication
+- Summarize changes and list files touched before requesting review/merge.
