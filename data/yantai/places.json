@@ -1,0 +1,314 @@
+[
+    {
+        "id": "ynt-0001",
+        "slug": "penglai-pavilion-scenic-area",
+        "region": "yantai",
+        "category": "travel",
+        "name_ko": "펑라이각 경구",
+        "name_zh": "蓬莱阁景区",
+        "tags": [
+            "전망",
+            "유적",
+            "케이블카"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0002",
+        "slug": "yantai-mountain-scenic-spot",
+        "region": "yantai",
+        "category": "travel",
+        "name_ko": "옌타이산 경구",
+        "name_zh": "烟台山景区",
+        "tags": [
+            "등대",
+            "바다",
+            "역사"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0003",
+        "slug": "changyu-wine-culture-museum",
+        "region": "yantai",
+        "category": "travel",
+        "name_ko": "장위 와인문화박물관",
+        "name_zh": "张裕酒文化博物馆",
+        "tags": [
+            "와인",
+            "박물관",
+            "시음"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0004",
+        "slug": "yantai-gold-beach",
+        "region": "yantai",
+        "category": "travel",
+        "name_ko": "옌타이 골드비치",
+        "name_zh": "烟台金沙滩",
+        "tags": [
+            "해변",
+            "수영",
+            "휴양"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0005",
+        "slug": "penglai-water-city",
+        "region": "yantai",
+        "category": "travel",
+        "name_ko": "펑라이 수성",
+        "name_zh": "蓬莱水城",
+        "tags": [
+            "수군기지",
+            "역사",
+            "풍경"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0006",
+        "slug": "nanshan-park",
+        "region": "yantai",
+        "category": "travel",
+        "name_ko": "난산 공원",
+        "name_zh": "南山公园",
+        "tags": [
+            "공원",
+            "자연",
+            "산책"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0007",
+        "slug": "yangma-island",
+        "region": "yantai",
+        "category": "travel",
+        "name_ko": "양마다오(말 키우는 섬)",
+        "name_zh": "养马岛",
+        "tags": [
+            "섬",
+            "해변",
+            "자연"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0008",
+        "slug": "tashan-scenic-area",
+        "region": "yantai",
+        "category": "travel",
+        "name_ko": "타산 풍경구",
+        "name_zh": "塔山风景区",
+        "tags": [
+            "산",
+            "전망",
+            "케이블카"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0009",
+        "slug": "zhifu-bay",
+        "region": "yantai",
+        "category": "travel",
+        "name_ko": "즈푸만(지푸만)",
+        "name_zh": "芝罘湾",
+        "tags": [
+            "항구",
+            "해산물시장",
+            "산책"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0010",
+        "slug": "yantai-hill-lighthouse",
+        "region": "yantai",
+        "category": "travel",
+        "name_ko": "옌타이 산 등대",
+        "name_zh": "烟台山灯塔",
+        "tags": [
+            "등대",
+            "전망",
+            "바다"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0011",
+        "slug": "penglaichun-restaurant",
+        "region": "yantai",
+        "category": "food",
+        "name_ko": "펑라이춘 레스토랑",
+        "name_zh": "蓬莱春饭店",
+        "tags": [
+            "해산물",
+            "산둥요리",
+            "현지"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "蓬莱春饭店",
+        "amap_search_city": "370600",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0012",
+        "slug": "xile-restaurant",
+        "region": "yantai",
+        "category": "food",
+        "name_ko": "시러 레스토랑",
+        "name_zh": "喜乐餐厅",
+        "tags": [
+            "만두",
+            "해산물",
+            "맛집"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "喜乐餐厅",
+        "amap_search_city": "370600",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0013",
+        "slug": "shunshui-renqing-restaurant",
+        "region": "yantai",
+        "category": "food",
+        "name_ko": "순수인정 레스토랑",
+        "name_zh": "顺水人情饭店",
+        "tags": [
+            "해물탕",
+            "현지",
+            "분위기"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "顺水人情饭店",
+        "amap_search_city": "370600",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0014",
+        "slug": "yantai-renjia-old-restaurant",
+        "region": "yantai",
+        "category": "food",
+        "name_ko": "옌타이런자 올드 레스토랑",
+        "name_zh": "烟台人家老菜馆",
+        "tags": [
+            "산둥요리",
+            "가정식",
+            "맛집"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "烟台人家老菜馆",
+        "amap_search_city": "370600",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0015",
+        "slug": "juxiangyuan-casserole",
+        "region": "yantai",
+        "category": "food",
+        "name_ko": "쥐샹위안 전골집",
+        "name_zh": "聚香园砂锅店",
+        "tags": [
+            "전골",
+            "현지",
+            "보양"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "聚香园砂锅",
+        "amap_search_city": "370600",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0016",
+        "slug": "fushan-noodle-restaurant",
+        "region": "yantai",
+        "category": "food",
+        "name_ko": "푸산 국수집",
+        "name_zh": "福山拉面馆",
+        "tags": [
+            "국수",
+            "로컬",
+            "맛집"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "福山拉面馆",
+        "amap_search_city": "370600",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0017",
+        "slug": "south-avenue-shopping-street",
+        "region": "yantai",
+        "category": "shopping",
+        "name_ko": "남대가 쇼핑거리",
+        "name_zh": "南大街购物街",
+        "tags": [
+            "쇼핑",
+            "의류",
+            "도심"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0018",
+        "slug": "zhenhua-commercial-building",
+        "region": "yantai",
+        "category": "shopping",
+        "name_ko": "정화 상업빌딩",
+        "name_zh": "振华商厦",
+        "tags": [
+            "백화점",
+            "쇼핑",
+            "필수"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0019",
+        "slug": "hualian-commercial-building",
+        "region": "yantai",
+        "category": "shopping",
+        "name_ko": "화롄 백화점",
+        "name_zh": "华联商厦",
+        "tags": [
+            "쇼핑몰",
+            "편의",
+            "슈퍼"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "ynt-0020",
+        "slug": "sanzhan-wholesale-market",
+        "region": "yantai",
+        "category": "shopping",
+        "name_ko": "산잔 도매시장",
+        "name_zh": "三站批发市场",
+        "tags": [
+            "시장",
+            "도매",
+            "저렴"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    }
+]

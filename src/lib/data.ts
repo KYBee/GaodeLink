@@ -27,7 +27,25 @@ function readRegionPlaces(region: RegionId): Place[] {
   return list.filter((place) => place.region === region);
 }
 
-export const places = REGIONS.flatMap((region) => readRegionPlaces(region.id));
+function readDataRegionIds(): RegionId[] {
+  const dataDir = path.join(process.cwd(), "data");
+  try {
+    const entries = fs.readdirSync(dataDir, { withFileTypes: true });
+    const fromDirs = entries
+      .filter((entry) => entry.isDirectory())
+      .map((entry) => entry.name as RegionId);
+
+    const knownOrder = REGIONS.map((region) => region.id);
+    const merged = new Set<RegionId>([...knownOrder, ...fromDirs]);
+    return Array.from(merged);
+  } catch {
+    return REGIONS.map((region) => region.id);
+  }
+}
+
+export const places = readDataRegionIds().flatMap((region) =>
+  readRegionPlaces(region)
+);
 export const brands = readJsonArray<Brand>(
   path.join(process.cwd(), "data", "shanghai", "brands.json")
 );

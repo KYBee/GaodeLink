@@ -28,18 +28,14 @@ export default async function PlaceDetailPage({
   }
 
   const hasPoiid = Boolean(place.amap_poiid?.trim());
-  const hasSearchFallback = Boolean(place.amap_search_keyword?.trim());
+  const searchKeyword =
+    place.amap_search_keyword?.trim() || place.name_zh?.trim() || "";
+  const hasSearchFallback = Boolean(searchKeyword);
   const searchUrl = hasSearchFallback
-    ? buildAmapSearchUrl(
-        place.amap_search_keyword ?? "",
-        place.amap_search_city ?? "310000"
-      )
+    ? buildAmapSearchUrl(searchKeyword, place.amap_search_city ?? "")
     : null;
   const poiUrl = hasPoiid ? buildAmapPoiDetailUrl(place.amap_poiid) : null;
   const primaryUrl = poiUrl ?? searchUrl ?? "";
-  if (!primaryUrl) {
-    notFound();
-  }
 
   return (
     <main className="grid-overlay">

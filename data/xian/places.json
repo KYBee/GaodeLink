@@ -1,0 +1,312 @@
+[
+    {
+        "id": "xan-0001",
+        "slug": "terracotta-army-museum",
+        "region": "xian",
+        "category": "travel",
+        "name_ko": "진시황 병마용 박물관",
+        "name_zh": "秦始皇兵马俑博物馆",
+        "tags": [
+            "유적",
+            "박물관",
+            "세계문화유산"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0002",
+        "slug": "xian-city-wall",
+        "region": "xian",
+        "category": "travel",
+        "name_ko": "시안 성벽",
+        "name_zh": "西安城墙",
+        "tags": [
+            "성벽",
+            "역사",
+            "산책"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0003",
+        "slug": "huaqing-palace",
+        "region": "xian",
+        "category": "travel",
+        "name_ko": "화칭궁(화청궁)",
+        "name_zh": "华清宫",
+        "tags": [
+            "온천",
+            "궁궐",
+            "역사"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0004",
+        "slug": "great-tang-everbright-city",
+        "region": "xian",
+        "category": "travel",
+        "name_ko": "대당불야성",
+        "name_zh": "大唐不夜城",
+        "tags": [
+            "야경",
+            "거리",
+            "문화"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0005",
+        "slug": "bell-tower-xian",
+        "region": "xian",
+        "category": "travel",
+        "name_ko": "시안 종루",
+        "name_zh": "西安钟楼",
+        "tags": [
+            "랜드마크",
+            "역사",
+            "도심"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0006",
+        "slug": "giant-wild-goose-pagoda",
+        "region": "xian",
+        "category": "travel",
+        "name_ko": "대안탑",
+        "name_zh": "大雁塔",
+        "tags": [
+            "사원",
+            "문화",
+            "필수"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0007",
+        "slug": "muslim-quarter",
+        "region": "xian",
+        "category": "travel",
+        "name_ko": "회민가(무슬림 거리)",
+        "name_zh": "回民街",
+        "tags": [
+            "시장",
+            "길거리음식",
+            "필수"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0008",
+        "slug": "yongxingfang-food-street",
+        "region": "xian",
+        "category": "travel",
+        "name_ko": "영흥방 먹거리 거리",
+        "name_zh": "永兴坊",
+        "tags": [
+            "음식거리",
+            "전통",
+            "체험"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0009",
+        "slug": "shaanxi-history-museum",
+        "region": "xian",
+        "category": "travel",
+        "name_ko": "섬서 역사 박물관",
+        "name_zh": "陕西历史博物馆",
+        "tags": [
+            "박물관",
+            "역사",
+            "문화"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0010",
+        "slug": "great-mosque-of-xian",
+        "region": "xian",
+        "category": "travel",
+        "name_ko": "시안 대청진사",
+        "name_zh": "西安大清真寺",
+        "tags": [
+            "사원",
+            "이슬람",
+            "건축"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0011",
+        "slug": "mount-hua",
+        "region": "xian",
+        "category": "travel",
+        "name_ko": "화산",
+        "name_zh": "华山",
+        "tags": [
+            "산",
+            "등산",
+            "자연"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0012",
+        "slug": "tang-paradise-park",
+        "region": "xian",
+        "category": "travel",
+        "name_ko": "대당부용원",
+        "name_zh": "大唐芙蓉园",
+        "tags": [
+            "공원",
+            "문화",
+            "야경"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0013",
+        "slug": "xian-museum",
+        "region": "xian",
+        "category": "travel",
+        "name_ko": "시안 박물관",
+        "name_zh": "西安博物院",
+        "tags": [
+            "박물관",
+            "역사",
+            "문화"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0014",
+        "slug": "kaiyuan-shopping-mall",
+        "region": "xian",
+        "category": "shopping",
+        "name_ko": "개원 쇼핑몰",
+        "name_zh": "开元商城",
+        "tags": [
+            "쇼핑몰",
+            "도심",
+            "패션"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0015",
+        "slug": "saga-it-mall",
+        "region": "xian",
+        "category": "shopping",
+        "name_ko": "시안 사가 IT 몰",
+        "name_zh": "赛格国际购物中心",
+        "tags": [
+            "전자제품",
+            "쇼핑",
+            "몰"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "xan-0016",
+        "slug": "de-fa-chang",
+        "region": "xian",
+        "category": "food",
+        "name_ko": "더파창 만두집",
+        "name_zh": "德发长饺子馆",
+        "tags": [
+            "만두",
+            "전통",
+            "맛집"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "德发长饺子馆",
+        "amap_search_city": "610100",
+        "status": "published"
+    },
+    {
+        "id": "xan-0017",
+        "slug": "liu-xiang-noodle-restaurant",
+        "region": "xian",
+        "category": "food",
+        "name_ko": "류샹 비앙비앙면",
+        "name_zh": "刘翔面馆",
+        "tags": [
+            "비앙비앙면",
+            "노포",
+            "현지"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "刘翔面馆",
+        "amap_search_city": "610100",
+        "status": "published"
+    },
+    {
+        "id": "xan-0018",
+        "slug": "jiasan-soup-dumpling",
+        "region": "xian",
+        "category": "food",
+        "name_ko": "자산 탕바오",
+        "name_zh": "贾三灌汤包子",
+        "tags": [
+            "탕바오",
+            "만두",
+            "현지"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "贾三灌汤包子",
+        "amap_search_city": "610100",
+        "status": "published"
+    },
+    {
+        "id": "xan-0019",
+        "slug": "ma-hu-noodle-house",
+        "region": "xian",
+        "category": "food",
+        "name_ko": "마후 국수집",
+        "name_zh": "马虎面馆",
+        "tags": [
+            "할랄",
+            "양고기",
+            "국수"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "马虎面馆",
+        "amap_search_city": "610100",
+        "status": "published"
+    },
+    {
+        "id": "xan-0020",
+        "slug": "aihua-kudai-noodles",
+        "region": "xian",
+        "category": "food",
+        "name_ko": "아이화 쿠다이면",
+        "name_zh": "爱华裤带面馆",
+        "tags": [
+            "쿠다이면",
+            "현지",
+            "맛집"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "爱华裤带面",
+        "amap_search_city": "610100",
+        "status": "published"
+    }
+]

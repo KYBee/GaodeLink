@@ -32,6 +32,30 @@ export const REGIONS: Array<{
     label_zh: "哈尔滨",
     tagline: "빙설 축제와 러시아풍 거리",
   },
+  {
+    id: "xian",
+    label_ko: "시안",
+    label_zh: "西安",
+    tagline: "고도 유적과 야시장 미식",
+  },
+  {
+    id: "dalian",
+    label_ko: "다롄",
+    label_zh: "大连",
+    tagline: "해안 뷰와 도심 산책",
+  },
+  {
+    id: "yantai",
+    label_ko: "옌타이",
+    label_zh: "烟台",
+    tagline: "해변 풍경과 로컬 해산물",
+  },
+  {
+    id: "nanjing",
+    label_ko: "난징",
+    label_zh: "南京",
+    tagline: "역사 명소와 강남 감성",
+  },
 ];
 
 export const CATEGORIES: Array<{
@@ -82,5 +106,9 @@ export const REGION_LABELS = REGIONS.reduce<Record<RegionId, string>>(
     beijing: "베이징",
     qingdao: "칭다오",
     harbin: "하얼빈",
+    xian: "시안",
+    dalian: "다롄",
+    yantai: "옌타이",
+    nanjing: "난징",
   }
 );

@@ -1,0 +1,312 @@
+[
+    {
+        "id": "nkg-0001",
+        "slug": "sun-yat-sen-mausoleum",
+        "region": "nanjing",
+        "category": "travel",
+        "name_ko": "중산릉",
+        "name_zh": "中山陵",
+        "tags": [
+            "역사",
+            "영웅",
+            "건축"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0002",
+        "slug": "xiaoling-mausoleum-of-ming-dynasty",
+        "region": "nanjing",
+        "category": "travel",
+        "name_ko": "명효릉",
+        "name_zh": "明孝陵",
+        "tags": [
+            "세계문화유산",
+            "역사",
+            "능묘"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0003",
+        "slug": "qinhuai-river",
+        "region": "nanjing",
+        "category": "travel",
+        "name_ko": "친화이강",
+        "name_zh": "秦淮河",
+        "tags": [
+            "강",
+            "야경",
+            "배투어"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0004",
+        "slug": "zhonghua-gate-city-wall",
+        "region": "nanjing",
+        "category": "travel",
+        "name_ko": "중화문 성벽",
+        "name_zh": "中华门城堡",
+        "tags": [
+            "성벽",
+            "역사",
+            "전망"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0005",
+        "slug": "presidential-palace-nanjing",
+        "region": "nanjing",
+        "category": "travel",
+        "name_ko": "난징 대통령부",
+        "name_zh": "总统府",
+        "tags": [
+            "역사",
+            "건축",
+            "박물관"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0006",
+        "slug": "purple-mountain",
+        "region": "nanjing",
+        "category": "travel",
+        "name_ko": "자금산",
+        "name_zh": "紫金山",
+        "tags": [
+            "산",
+            "자연",
+            "하이킹"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0007",
+        "slug": "confucius-temple-fuzimiao",
+        "region": "nanjing",
+        "category": "travel",
+        "name_ko": "부자묘(공자 사원)",
+        "name_zh": "夫子庙",
+        "tags": [
+            "사원",
+            "문화",
+            "먹거리"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0008",
+        "slug": "xuanwu-lake",
+        "region": "nanjing",
+        "category": "travel",
+        "name_ko": "현무호",
+        "name_zh": "玄武湖",
+        "tags": [
+            "호수",
+            "산책",
+            "보트"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0009",
+        "slug": "nanjing-museum",
+        "region": "nanjing",
+        "category": "travel",
+        "name_ko": "난징 박물관",
+        "name_zh": "南京博物院",
+        "tags": [
+            "박물관",
+            "역사",
+            "문화"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0010",
+        "slug": "zhanyuan-garden",
+        "region": "nanjing",
+        "category": "travel",
+        "name_ko": "잔위안 정원",
+        "name_zh": "瞻园",
+        "tags": [
+            "정원",
+            "고택",
+            "문화"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0011",
+        "slug": "ma-xiang-xing-restaurant",
+        "region": "nanjing",
+        "category": "food",
+        "name_ko": "마샹싱 레스토랑",
+        "name_zh": "马祥兴菜馆",
+        "tags": [
+            "할랄",
+            "만다린피쉬",
+            "가성비"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "马祥兴菜馆",
+        "amap_search_city": "320100",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0012",
+        "slug": "han-fu-xing-restaurant",
+        "region": "nanjing",
+        "category": "food",
+        "name_ko": "한푸싱 레스토랑",
+        "name_zh": "韩复兴",
+        "tags": [
+            "소금오리",
+            "전통",
+            "간식"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "韩复兴",
+        "amap_search_city": "320100",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0013",
+        "slug": "qi-fang-ge-restaurant",
+        "region": "nanjing",
+        "category": "food",
+        "name_ko": "치팡거 레스토랑",
+        "name_zh": "奇芳阁",
+        "tags": [
+            "전통요리",
+            "참깨케이크",
+            "만두"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "奇芳阁",
+        "amap_search_city": "320100",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0014",
+        "slug": "jiang-you-ji-restaurant",
+        "region": "nanjing",
+        "category": "food",
+        "name_ko": "장유지 포스티커",
+        "name_zh": "蒋有记",
+        "tags": [
+            "쇠고기만두",
+            "노포",
+            "간식"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "蒋有记",
+        "amap_search_city": "320100",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0015",
+        "slug": "liu-chang-xing-restaurant",
+        "region": "nanjing",
+        "category": "food",
+        "name_ko": "류창싱 레스토랑",
+        "name_zh": "刘长兴",
+        "tags": [
+            "게살샤오롱바오",
+            "아침식사",
+            "현지"
+        ],
+        "amap_poiid": "",
+        "amap_search_keyword": "刘长兴",
+        "amap_search_city": "320100",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0016",
+        "slug": "xinjiekou-shopping-district",
+        "region": "nanjing",
+        "category": "shopping",
+        "name_ko": "신제커우 상업지구",
+        "name_zh": "新街口商圈",
+        "tags": [
+            "도심",
+            "백화점",
+            "브랜드"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0017",
+        "slug": "hunan-road-shopping-street",
+        "region": "nanjing",
+        "category": "shopping",
+        "name_ko": "후난로 쇼핑거리",
+        "name_zh": "湖南路商业街",
+        "tags": [
+            "쇼핑",
+            "음식거리",
+            "도심"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0018",
+        "slug": "taiping-nanlu-shopping-street",
+        "region": "nanjing",
+        "category": "shopping",
+        "name_ko": "태평남로 쇼핑가",
+        "name_zh": "太平南路购物街",
+        "tags": [
+            "쇼핑",
+            "명품",
+            "도심"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0019",
+        "slug": "jinling-department-store",
+        "region": "nanjing",
+        "category": "shopping",
+        "name_ko": "금릉 백화점",
+        "name_zh": "金陵百货",
+        "tags": [
+            "백화점",
+            "브랜드",
+            "쇼핑"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    },
+    {
+        "id": "nkg-0020",
+        "slug": "chaotiangong-antique-market",
+        "region": "nanjing",
+        "category": "shopping",
+        "name_ko": "차오톈궁 골동시장",
+        "name_zh": "朝天宫古玩市场",
+        "tags": [
+            "골동품",
+            "시장",
+            "문화"
+        ],
+        "amap_poiid": "",
+        "status": "published"
+    }
+]
