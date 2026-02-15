@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Logo from "@/components/Logo";
 import { REGIONS } from "@/lib/constants";
 
 export default function Home() {
@@ -6,9 +7,12 @@ export default function Home() {
     <main className="grid-overlay">
       <section className="container flex min-h-screen flex-col justify-center gap-10 py-16">
         <header className="space-y-4">
-          <h1 className="font-[var(--font-display)] text-4xl font-semibold leading-tight md:text-6xl">
-            고덕링크
-          </h1>
+          <div className="flex items-center gap-3">
+            <h1 className="font-[var(--font-display)] text-4xl font-semibold leading-tight md:text-6xl">
+              고덕링크
+            </h1>
+            <Logo className="h-10 w-10 shrink-0" />
+          </div>
           <p className="max-w-2xl text-base text-[color:var(--muted)] md:text-lg">
             고덕지도 사용 시 한자 타이핑이 어려워 만들어버린 사이트.
           </p>
