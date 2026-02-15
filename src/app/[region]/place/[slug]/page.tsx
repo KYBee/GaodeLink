@@ -28,9 +28,6 @@ export default async function PlaceDetailPage({
 }) {
   const { region: rawRegion, slug: rawSlug } = await params;
   const region = rawRegion as RegionId;
-  if (!REGIONS.find((item) => item.id === region)) {
-    notFound();
-  }
 
   const normalizedSlug = normalizeSlugForRegion(region, rawSlug);
   if (normalizedSlug !== rawSlug) {
@@ -45,6 +42,10 @@ export default async function PlaceDetailPage({
   const brand = place.brand_id ? getBrandById(place.brand_id) : undefined;
   const sources = getSourcesByIds(place.source_ids);
   const poiUrl = buildAmapPoiDetailUrl(place.amap_poiid);
+  const regionLabel =
+    REGION_LABELS[region] ??
+    REGIONS.find((item) => item.id === region)?.label_ko ??
+    region;
   const searchUrl = brand
     ? buildAmapSearchUrl({ keyword: brand.amap_search_keyword })
     : undefined;
@@ -105,7 +106,7 @@ export default async function PlaceDetailPage({
                 rel="noreferrer"
                 className="rounded-full border border-[color:var(--ring)]/20 px-4 py-2 text-sm font-semibold"
               >
-                더보기: {brand.name_ko} {REGION_LABELS[region]} 지점
+                더보기: {brand.name_ko} {regionLabel} 지점
               </a>
             )}
           </div>
