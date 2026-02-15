@@ -1,107 +1,346 @@
 [
   {
     "id": "qd-0001",
-    "slug": "qingdao-badaguan",
+    "slug": "zhanqiao",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "팔대관 풍경구",
+    "name_ko": "잔차오(栈桥)",
+    "name_zh": "栈桥景区",
+    "tags": [
+      "바다",
+      "산책",
+      "필수"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "栈桥景区",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0002",
+    "slug": "badaguan",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "바다관(팔대관)",
     "name_zh": "八大关风景区",
     "tags": [
       "산책",
-      "건축",
+      "거리",
       "필수"
     ],
     "amap_poiid": "B0214024B4",
     "status": "published"
   },
   {
-    "id": "qd-0002",
-    "slug": "qingdao-may-fourth-square-may-wind",
+    "id": "qd-0003",
+    "slug": "may-fourth-square",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "오사광장(5월의 바람)",
+    "name_ko": "오사광장(五月的风)",
     "name_zh": "五四广场五月的风",
     "tags": [
       "랜드마크",
       "야경",
-      "바다"
+      "필수"
     ],
     "amap_poiid": "B021406QLO",
     "status": "published"
   },
   {
-    "id": "qd-0003",
-    "slug": "qingdao-laoshan-scenic-area",
+    "id": "qd-0004",
+    "slug": "olympic-sailing-center",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "라오산 풍경구",
+    "name_ko": "올림픽 세일링 센터(奥帆中心)",
+    "name_zh": "奥帆中心",
+    "tags": [
+      "야경",
+      "바다",
+      "산책"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "青岛 奥帆中心",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0005",
+    "slug": "tsingtao-beer-museum",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "칭다오 맥주박물관",
+    "name_zh": "青岛啤酒博物馆",
+    "tags": [
+      "박물관",
+      "필수",
+      "맥주"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "青岛啤酒博物馆",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0006",
+    "slug": "laoshan-scenic-area",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "라오산(崂山) 풍경구",
     "name_zh": "崂山风景区",
     "tags": [
+      "하루코스",
       "자연",
-      "등산",
-      "하루코스"
+      "전망"
     ],
     "amap_poiid": "B021407PX0",
     "status": "published"
   },
   {
-    "id": "qd-0004",
-    "slug": "qingdao-laoshan-giant-peak-area",
+    "id": "qd-0007",
+    "slug": "signal-hill-park",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "라오산(거봉 유람구)",
-    "name_zh": "崂山风景区巨峰游览区",
+    "name_ko": "신호산 공원",
+    "name_zh": "信号山公园",
     "tags": [
       "전망",
-      "등산",
-      "자연"
+      "산책"
     ],
-    "amap_poiid": "B02140099F",
+    "amap_poiid": "",
+    "amap_search_keyword": "信号山公园",
+    "amap_search_city": "370200",
     "status": "published"
   },
   {
-    "id": "qd-0005",
-    "slug": "qingdao-zhongshan-park",
+    "id": "qd-0008",
+    "slug": "xiaoyushan-park",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "칭다오 중산공원",
-    "name_zh": "青岛中山公园",
+    "name_ko": "샤오위산 공원",
+    "name_zh": "小鱼山公园",
     "tags": [
-      "공원",
-      "산책",
-      "가족"
+      "전망",
+      "산책"
     ],
-    "amap_poiid": "B0214023A3",
+    "amap_poiid": "",
+    "amap_search_keyword": "小鱼山公园",
+    "amap_search_city": "370200",
     "status": "published"
   },
   {
-    "id": "qd-0006",
-    "slug": "qingdao-second-bathing-beach",
+    "id": "qd-0009",
+    "slug": "st-michaels-cathedral",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "칭다오 제2해수욕장",
-    "name_zh": "青岛第二海水浴场",
+    "name_ko": "성미카엘 성당",
+    "name_zh": "圣弥厄尔教堂",
     "tags": [
-      "해변",
+      "전통",
+      "건축"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "圣弥厄尔教堂",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0010",
+    "slug": "german-governors-mansion-museum",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "독일 총독부 옛터 박물관",
+    "name_zh": "青岛德国总督楼旧址博物馆",
+    "tags": [
+      "역사",
+      "박물관"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "青岛德国总督楼旧址博物馆",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0011",
+    "slug": "taidong-pedestrian-street",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "타이둥 보행자거리",
+    "name_zh": "台东步行街",
+    "tags": [
+      "쇼핑",
+      "먹거리",
+      "도심"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "台东步行街",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0012",
+    "slug": "pichaiyuan",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "피차이위안(먹거리 골목)",
+    "name_zh": "劈柴院",
+    "tags": [
+      "전통",
+      "먹거리",
+      "야경"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "劈柴院",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0013",
+    "slug": "shilaoren-bathing-beach",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "스라오런 해수욕장",
+    "name_zh": "石老人海水浴场",
+    "tags": [
       "바다",
-      "일몰"
+      "산책",
+      "필수"
     ],
-    "amap_poiid": "B0214024B1",
+    "amap_poiid": "",
+    "amap_search_keyword": "石老人海水浴场",
+    "amap_search_city": "370200",
     "status": "published"
   },
   {
-    "id": "qd-0007",
-    "slug": "qingdao-qingdao-zoo",
+    "id": "qd-0014",
+    "slug": "qingdao-underwater-world",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "칭다오 동물원",
-    "name_zh": "青岛动物园",
+    "name_ko": "칭다오 해저세계(수족관)",
+    "name_zh": "青岛海底世界",
     "tags": [
-      "동물원",
       "가족",
       "체험"
     ],
-    "amap_poiid": "B021406QHK",
+    "amap_poiid": "",
+    "amap_search_keyword": "青岛海底世界",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0015",
+    "slug": "zhongshan-park-qingdao",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "칭다오 중산공원",
+    "name_zh": "中山公园",
+    "tags": [
+      "산책",
+      "가족"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "青岛 中山公园",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0016",
+    "slug": "little-qingdao-island-park",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "샤오칭다오(작은 칭다오)",
+    "name_zh": "小青岛公园",
+    "tags": [
+      "바다",
+      "산책"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "小青岛公园",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0101",
+    "slug": "chuange-yu-shuijiao-minjiang",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "촨거(선거) · 생선만두",
+    "name_zh": "船歌鱼水饺(闽江二路店)",
+    "tags": [
+      "만두",
+      "현지",
+      "핫플"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "船歌鱼水饺 闽江二路",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0102",
+    "slug": "kaihai-seafood-dumplings",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "카이하이 · 해산물/만두",
+    "name_zh": "开海·红岛海鲜虾水饺",
+    "tags": [
+      "해산물",
+      "현지",
+      "저녁"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "开海 红岛 海鲜 虾水饺",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0103",
+    "slug": "tsingtao-beer-1903",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "칭다오 맥주 1903(분위기)",
+    "name_zh": "青岛啤酒1903",
+    "tags": [
+      "맥주",
+      "분위기",
+      "저녁"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "青岛啤酒1903",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0104",
+    "slug": "chagee-qingdao",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "차히티(패왕차희) · 밀크티",
+    "name_zh": "霸王茶姬",
+    "tags": [
+      "밀크티",
+      "체인",
+      "핫플"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "霸王茶姬",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0105",
+    "slug": "rt-mart-qingdao",
+    "region": "qingdao",
+    "category": "mart",
+    "name_ko": "따룬파(대윤발) 마트",
+    "name_zh": "大润发",
+    "tags": [
+      "대형마트",
+      "쇼핑",
+      "기념품"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "大润发",
+    "amap_search_city": "370200",
     "status": "published"
   }
 ]

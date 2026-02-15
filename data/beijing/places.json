@@ -1,14 +1,14 @@
 [
   {
     "id": "bj-0001",
-    "slug": "beijing-the-forbidden-city",
+    "slug": "the-palace-museum",
     "region": "beijing",
     "category": "travel",
-    "name_ko": "고궁(자금성)",
+    "name_ko": "고궁(자금성) · 고궁박물원",
     "name_zh": "故宫博物院",
     "tags": [
-      "궁궐",
-      "역사",
+      "전통",
+      "박물관",
       "필수"
     ],
     "amap_poiid": "B000A8UIN8",
@@ -16,22 +16,52 @@
   },
   {
     "id": "bj-0002",
-    "slug": "beijing-temple-of-heaven",
+    "slug": "temple-of-heaven-qiniandian",
     "region": "beijing",
     "category": "travel",
-    "name_ko": "천단공원",
-    "name_zh": "天坛公园",
+    "name_ko": "천단공원(기년전)",
+    "name_zh": "祈年殿",
     "tags": [
-      "공원",
-      "역사",
+      "전통",
+      "랜드마크",
       "필수"
     ],
-    "amap_poiid": "B000A81CB2",
+    "amap_poiid": "B000A843UD",
     "status": "published"
   },
   {
     "id": "bj-0003",
-    "slug": "beijing-jingshan-park",
+    "slug": "summer-palace",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "이화원",
+    "name_zh": "颐和园(北宫门)",
+    "tags": [
+      "전통",
+      "정원",
+      "필수"
+    ],
+    "amap_poiid": "B000A85V4D",
+    "status": "published"
+  },
+  {
+    "id": "bj-0004",
+    "slug": "mutianyu-great-wall",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "만리장성(무톈위)",
+    "name_zh": "慕田峪长城(正关口)",
+    "tags": [
+      "하루코스",
+      "전망",
+      "필수"
+    ],
+    "amap_poiid": "B0FFGO6V8O",
+    "status": "published"
+  },
+  {
+    "id": "bj-0005",
+    "slug": "jingshan-park",
     "region": "beijing",
     "category": "travel",
     "name_ko": "징산공원",
@@ -45,78 +75,253 @@
     "status": "published"
   },
   {
-    "id": "bj-0004",
-    "slug": "beijing-prince-gong-mansion",
-    "region": "beijing",
-    "category": "travel",
-    "name_ko": "공왕부",
-    "name_zh": "恭王府博物馆",
-    "tags": [
-      "저택",
-      "역사",
-      "전통"
-    ],
-    "amap_poiid": "B000A645D9",
-    "status": "published"
-  },
-  {
-    "id": "bj-0005",
-    "slug": "beijing-summer-palace-south-ruyi-gate",
-    "region": "beijing",
-    "category": "travel",
-    "name_ko": "이화원(남여의문)",
-    "name_zh": "颐和园(南如意门)",
-    "tags": [
-      "정원",
-      "호수",
-      "필수"
-    ],
-    "amap_poiid": "B000A7R1S8",
-    "status": "published"
-  },
-  {
     "id": "bj-0006",
-    "slug": "beijing-beihai-park-white-pagoda",
+    "slug": "beihai-park",
     "region": "beijing",
     "category": "travel",
-    "name_ko": "북해공원(백탑)",
-    "name_zh": "北海公园白塔",
+    "name_ko": "베이하이공원",
+    "name_zh": "北海公园(北门)",
     "tags": [
-      "공원",
+      "산책",
       "전통",
-      "산책"
+      "정원"
     ],
-    "amap_poiid": "B000A84CXD",
+    "amap_poiid": "B0FFG732R9",
     "status": "published"
   },
   {
     "id": "bj-0007",
-    "slug": "beijing-lama-temple-east-gate",
+    "slug": "lama-temple",
     "region": "beijing",
     "category": "travel",
-    "name_ko": "옹허궁(동문)",
+    "name_ko": "용허궁(라마사원)",
     "name_zh": "雍和宫(东门)",
     "tags": [
       "사찰",
       "전통",
-      "도심"
+      "필수"
     ],
     "amap_poiid": "B000A8WATR",
     "status": "published"
   },
   {
     "id": "bj-0008",
-    "slug": "beijing-peking-university-south-gate",
+    "slug": "qianmen-street",
     "region": "beijing",
     "category": "travel",
-    "name_ko": "베이징대학(남문)",
-    "name_zh": "北京大学(南门)",
+    "name_ko": "치엔먼 거리",
+    "name_zh": "前门大街",
     "tags": [
-      "캠퍼스",
-      "산책",
-      "도심"
+      "거리",
+      "먹거리",
+      "야경"
     ],
-    "amap_poiid": "B000A7VMCM",
+    "amap_poiid": "B000A8UR3U",
+    "status": "published"
+  },
+  {
+    "id": "bj-0009",
+    "slug": "wangfujing",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "왕푸징 거리",
+    "name_zh": "王府井步行街",
+    "tags": [
+      "쇼핑",
+      "도심",
+      "거리"
+    ],
+    "amap_poiid": "B000A48169",
+    "status": "published"
+  },
+  {
+    "id": "bj-0010",
+    "slug": "sanlitun-taikooli",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "싼리툰 타이쿠리",
+    "name_zh": "三里屯太古里",
+    "tags": [
+      "쇼핑",
+      "야경",
+      "핫플"
+    ],
+    "amap_poiid": "B0FFFT5A1C",
+    "status": "published"
+  },
+  {
+    "id": "bj-0011",
+    "slug": "beijing-olympic-park",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "베이징 올림픽공원",
+    "name_zh": "北京奥林匹克公园",
+    "tags": [
+      "랜드마크",
+      "산책",
+      "야경"
+    ],
+    "amap_poiid": "B0I13APEW5",
+    "status": "published"
+  },
+  {
+    "id": "bj-0012",
+    "slug": "universal-beijing-resort",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "베이징 유니버설 스튜디오(环球度假区)",
+    "name_zh": "北京环球度假区",
+    "tags": [
+      "테마파크",
+      "하루코스"
+    ],
+    "amap_poiid": "B0J6Y54SEO",
+    "status": "published"
+  },
+  {
+    "id": "bj-0013",
+    "slug": "prince-gongs-mansion",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "공왕부",
+    "name_zh": "恭王府博物馆",
+    "tags": [
+      "전통",
+      "박물관"
+    ],
+    "amap_poiid": "B000A645D9",
+    "status": "published"
+  },
+  {
+    "id": "bj-0014",
+    "slug": "national-centre-for-the-performing-arts",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "국가대극원(공연/야간)",
+    "name_zh": "国家大剧院(售票处)",
+    "tags": [
+      "공연",
+      "도심",
+      "야간"
+    ],
+    "amap_poiid": "B0FFG96W7P",
+    "status": "published"
+  },
+  {
+    "id": "bj-0015",
+    "slug": "capital-museum",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "수도박물관",
+    "name_zh": "首都博物馆",
+    "tags": [
+      "박물관",
+      "필수"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "首都博物馆",
+    "amap_search_city": "110000",
+    "status": "published"
+  },
+  {
+    "id": "bj-0016",
+    "slug": "tiananmen-gate-tower",
+    "region": "beijing",
+    "category": "travel",
+    "name_ko": "톈안먼(성루)",
+    "name_zh": "天安门城楼",
+    "tags": [
+      "랜드마크",
+      "필수"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "天安门城楼",
+    "amap_search_city": "110000",
+    "status": "published"
+  },
+  {
+    "id": "bj-0101",
+    "slug": "quanjude-qianmen",
+    "region": "beijing",
+    "category": "food",
+    "name_ko": "취안쥐더(전취덕) · 북경오리",
+    "name_zh": "全聚德(前门店)",
+    "tags": [
+      "북경오리",
+      "전통",
+      "저녁"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "全聚德 前门店",
+    "amap_search_city": "110000",
+    "status": "published"
+  },
+  {
+    "id": "bj-0102",
+    "slug": "siji-minfu-roast-duck",
+    "region": "beijing",
+    "category": "food",
+    "name_ko": "스지민푸 · 북경오리",
+    "name_zh": "四季民福烤鸭店",
+    "tags": [
+      "북경오리",
+      "현지",
+      "핫플"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "四季民福烤鸭店",
+    "amap_search_city": "110000",
+    "status": "published"
+  },
+  {
+    "id": "bj-0103",
+    "slug": "haidilao-hotpot",
+    "region": "beijing",
+    "category": "food",
+    "name_ko": "하이디라오 훠궈",
+    "name_zh": "海底捞火锅",
+    "tags": [
+      "훠궈",
+      "체인",
+      "가족"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "海底捞火锅",
+    "amap_search_city": "110000",
+    "status": "published"
+  },
+  {
+    "id": "bj-0104",
+    "slug": "chagee-beijing",
+    "region": "beijing",
+    "category": "food",
+    "name_ko": "차히티(패왕차희) · 밀크티",
+    "name_zh": "霸王茶姬",
+    "tags": [
+      "밀크티",
+      "핫플",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "霸王茶姬",
+    "amap_search_city": "110000",
+    "status": "published"
+  },
+  {
+    "id": "bj-0105",
+    "slug": "hema-fresh",
+    "region": "beijing",
+    "category": "mart",
+    "name_ko": "허마셴성(盒马鲜生) 마트",
+    "name_zh": "盒马鲜生",
+    "tags": [
+      "대형마트",
+      "쇼핑",
+      "기념품"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "盒马鲜生",
+    "amap_search_city": "110000",
     "status": "published"
   }
 ]
