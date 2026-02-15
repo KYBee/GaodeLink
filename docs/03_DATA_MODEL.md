@@ -6,32 +6,16 @@
 {
   id: string,
   slug: string,
-  region: "shanghai|..."
-  category: "travel|food|culture|mart",
+  region: "shanghai",
+  category: "travel|food|mart",
   name_ko: string,
   name_zh: string,
   tags: string[],
   amap_poiid: string,
-  brand_id?: string,
-  source_ids: string[],
-  status: "draft|published"
+  status: "draft|published",
+  amap_search_keyword?: string,
+  amap_search_city?: string
 }
 
 ## brands.json
-체인 단위 (더보기 검색용)
-
-{
-  id: string,
-  name_ko: string,
-  name_zh: string,
-  amap_search_keyword: string,
-  amap_city: "도시코드"
-}
-
-## sources.json
-{
-  id: string,
-  type: "youtube|blog|etc",
-  title: string,
-  url: string
-}
+현재 단계에서는 빈 배열([])로 유지 가능
