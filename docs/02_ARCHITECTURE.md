@@ -24,8 +24,8 @@ Cloudflare CDN
 
 ## 4. 리다이렉트 전략
 - /go/[slug]에서 환경 판단
-  - 모바일/터치: uri.amap.com (앱 호출)
-  - 데스크탑: ditu.amap.com (웹)
+  - 체인(검색 키워드 있음): AMap 검색 링크로 이동
+  - 비체인: 모바일/터치 = uri.amap.com, 데스크탑 = ditu.amap.com
 
 ## 5. 라우팅 규칙 (MVP16)
 - / (홈)

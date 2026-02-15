@@ -8,12 +8,13 @@ export function generateStaticParams() {
   return REGIONS.map((region) => ({ region: region.id }));
 }
 
-export default function RegionPage({
+export default async function RegionPage({
   params,
 }: {
-  params: { region: string };
+  params: Promise<{ region: string }>;
 }) {
-  const region = REGIONS.find((item) => item.id === params.region);
+  const { region: regionParam } = await params;
+  const region = REGIONS.find((item) => item.id === regionParam);
   if (!region) {
     notFound();
   }

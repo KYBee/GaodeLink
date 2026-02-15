@@ -4,6 +4,9 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "고덕링크",
   description: "고덕지도 POI 원클릭 큐레이션",
+  icons: {
+    icon: "/gaodelink.png",
+  },
 };
 
 export default function RootLayout({

@@ -9,10 +9,15 @@ export function generateStaticParams() {
     .map((place) => ({ slug: place.slug }));
 }
 
-export default function ShanghaiPlacePage({
+export default async function ShanghaiPlacePage({
   params,
 }: {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
 }) {
-  return <PlaceDetailPage params={{ region: "shanghai", slug: params.slug }} />;
+  const { slug } = await params;
+  return (
+    <PlaceDetailPage
+      params={Promise.resolve({ region: "shanghai", slug })}
+    />
+  );
 }

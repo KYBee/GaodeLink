@@ -1,7 +1,7 @@
 [
   {
     "id": "sh-0001",
-    "slug": "the-bund",
+    "slug": "shanghai-the-bund",
     "region": "shanghai",
     "category": "travel",
     "name_ko": "와이탄(번드)",
@@ -16,7 +16,7 @@
   },
   {
     "id": "sh-0003",
-    "slug": "yu-garden",
+    "slug": "shanghai-yu-garden",
     "region": "shanghai",
     "category": "travel",
     "name_ko": "예원",
@@ -31,7 +31,7 @@
   },
   {
     "id": "sh-0004",
-    "slug": "chenghuangmiao",
+    "slug": "shanghai-chenghuangmiao",
     "region": "shanghai",
     "category": "travel",
     "name_ko": "성황묘",
@@ -45,7 +45,7 @@
   },
   {
     "id": "sh-0005",
-    "slug": "oriental-pearl-tower",
+    "slug": "shanghai-oriental-pearl-tower",
     "region": "shanghai",
     "category": "travel",
     "name_ko": "동방명주",
@@ -72,7 +72,7 @@
   },
   {
     "id": "sh-0008",
-    "slug": "jinmao-tower",
+    "slug": "shanghai-jinmao-tower",
     "region": "shanghai",
     "category": "travel",
     "name_ko": "금마오타워",
@@ -85,7 +85,7 @@
   },
   {
     "id": "sh-0009",
-    "slug": "xintiandi",
+    "slug": "shanghai-xintiandi",
     "region": "shanghai",
     "category": "travel",
     "name_ko": "신천지",
@@ -100,7 +100,7 @@
   },
   {
     "id": "sh-0010",
-    "slug": "tianzifang",
+    "slug": "shanghai-tianzifang",
     "region": "shanghai",
     "category": "travel",
     "name_ko": "톈즈팡",
@@ -115,7 +115,7 @@
   },
   {
     "id": "sh-0014",
-    "slug": "peoples-square",
+    "slug": "shanghai-peoples-square",
     "region": "shanghai",
     "category": "travel",
     "name_ko": "인민광장",
@@ -171,7 +171,7 @@
   },
   {
     "id": "sh-0042",
-    "slug": "jingan-temple",
+    "slug": "shanghai-jingan-temple",
     "region": "shanghai",
     "category": "travel",
     "name_ko": "징안사",
@@ -185,7 +185,7 @@
   },
   {
     "id": "sh-0043",
-    "slug": "jade-buddha-temple",
+    "slug": "shanghai-jade-buddha-temple",
     "region": "shanghai",
     "category": "travel",
     "name_ko": "옥불사",
@@ -199,7 +199,7 @@
   },
   {
     "id": "sh-0044",
-    "slug": "longhua-temple",
+    "slug": "shanghai-longhua-temple",
     "region": "shanghai",
     "category": "travel",
     "name_ko": "용화사",
@@ -227,7 +227,7 @@
   },
   {
     "id": "sh-0101",
-    "slug": "henjiuyiqian-lamb-skewers-818-plaza",
+    "slug": "shanghai-henjiuyiqian-lamb-skewers-818-plaza",
     "region": "shanghai",
     "category": "food",
     "name_ko": "헌지우이치앤(양꼬치)",
@@ -244,7 +244,7 @@
   },
   {
     "id": "sh-0102",
-    "slug": "chagee-zhengda-square",
+    "slug": "shanghai-chagee-zhengda-square",
     "region": "shanghai",
     "category": "food",
     "name_ko": "차히티(패왕차희)",
@@ -261,7 +261,7 @@
   },
   {
     "id": "sh-0103",
-    "slug": "heytea-shanghai-raffles-city",
+    "slug": "shanghai-heytea-shanghai-raffles-city",
     "region": "shanghai",
     "category": "food",
     "name_ko": "헤이티(희차)",
@@ -278,7 +278,7 @@
   },
   {
     "id": "sh-0104",
-    "slug": "ye-shanghai",
+    "slug": "shanghai-ye-shanghai",
     "region": "shanghai",
     "category": "food",
     "name_ko": "예상하이",
@@ -295,7 +295,7 @@
   },
   {
     "id": "sh-0105",
-    "slug": "rt-mart-pingxingguan",
+    "slug": "shanghai-rt-mart-pingxingguan",
     "region": "shanghai",
     "category": "mart",
     "name_ko": "따룬파(대윤발) 마트",
