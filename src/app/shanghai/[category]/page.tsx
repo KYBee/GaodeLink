@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import CategoryTabs from "@/components/CategoryTabs";
 import PlaceListClient from "@/components/PlaceListClient";
-import { CATEGORIES, CATEGORY_LABELS } from "@/lib/constants";
+import { CATEGORIES, CATEGORY_LABELS, REGION_LABELS } from "@/lib/constants";
 import { getPlacesByCategory } from "@/lib/data";
 import type { CategoryId } from "@/lib/types";
 
@@ -32,7 +32,7 @@ export default async function CategoryPage({
             {current?.label_zh}
           </p>
           <h1 className="font-[var(--font-display)] text-3xl font-semibold">
-            {current?.label_ko}
+            {REGION_LABELS.shanghai} {current?.label_ko}
           </h1>
           <p className="text-sm text-[color:var(--muted)]">
             {places.length}개 장소

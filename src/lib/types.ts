@@ -1,5 +1,5 @@
 export type RegionId = "shanghai";
-export type CategoryId = "travel" | "food" | "mart" | "culture";
+export type CategoryId = "travel" | "food" | "mart";
 
 export type PlaceStatus = "draft" | "published";
 
