@@ -10,8 +10,11 @@ export interface Place {
   category: CategoryId;
   name_ko: string;
   name_zh: string;
+  short_desc?: string;
+  long_desc?: string;
   tags: string[];
   amap_poiid: string;
+  amap_uri?: string;
   status: PlaceStatus;
   amap_search_keyword?: string;
   amap_search_city?: string;

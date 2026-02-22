@@ -24,7 +24,13 @@ function readRegionPlaces(region: RegionId): Place[] {
   const list =
     pluralList.length > 0 ? pluralList : readJsonArray<Place>(singularPath);
 
-  return list.filter((place) => place.region === region);
+  return list
+    .filter((place) => place.region === region)
+    .map((place) => ({
+      ...place,
+      category:
+        place.category === "shopping" ? ("mart" as CategoryId) : place.category,
+    }));
 }
 
 function readDataRegionIds(): RegionId[] {
