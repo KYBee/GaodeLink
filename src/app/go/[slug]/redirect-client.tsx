@@ -6,35 +6,32 @@ import ActionButton from "@/components/ActionButton";
 import ButtonGroup from "@/components/ButtonGroup";
 import { buildAmapPoiDetailUrl, buildAmapSearchUrl } from "@/lib/amap";
 
-function resolveTarget(poiid: string) {
-  const safe = encodeURIComponent(poiid.trim());
-  const isMobileUA = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-  const isTouch = (navigator.maxTouchPoints ?? 0) > 0;
-  const useMobile = isMobileUA || isTouch;
-  const mobileUrl = `https://uri.amap.com/poidetail?poiid=${safe}&callnative=1&src=gaodelink`;
-  const desktopUrl = `https://ditu.amap.com/place/${safe}`;
-  return { target: useMobile ? mobileUrl : desktopUrl, mobileUrl, desktopUrl };
-}
-
 export default function RedirectClient({
   poiid,
+  amapUri,
   nameZh,
   searchKeyword,
   searchCity,
 }: {
   poiid: string;
+  amapUri?: string;
   nameZh: string;
   searchKeyword?: string;
   searchCity?: string;
 }) {
   const [target, setTarget] = useState<string | null>(null);
   const hasPoiid = Boolean(poiid?.trim());
+  const hasAmapUri = Boolean(amapUri?.trim());
   const hasSearchFallback = Boolean(searchKeyword?.trim());
 
   const urls = useMemo(() => {
-    if (typeof navigator === "undefined") return null;
+    if (hasAmapUri) {
+      const uri = amapUri?.trim() ?? "";
+      return { target: uri, mobileUrl: uri, desktopUrl: uri };
+    }
     if (hasPoiid) {
-      return resolveTarget(poiid);
+      const poiUrl = buildAmapPoiDetailUrl(poiid);
+      return { target: poiUrl, mobileUrl: poiUrl, desktopUrl: poiUrl };
     }
     if (hasSearchFallback) {
       const searchUrl = buildAmapSearchUrl(
@@ -44,7 +41,7 @@ export default function RedirectClient({
       return { target: searchUrl, mobileUrl: searchUrl, desktopUrl: searchUrl };
     }
     return null;
-  }, [hasPoiid, hasSearchFallback, poiid, searchKeyword, searchCity]);
+  }, [hasAmapUri, amapUri, hasPoiid, hasSearchFallback, poiid, searchKeyword, searchCity]);
 
   useEffect(() => {
     if (!urls) return;
@@ -55,7 +52,9 @@ export default function RedirectClient({
     return () => window.clearTimeout(timer);
   }, [urls]);
 
-  const defaultCopyUrl = hasPoiid
+  const defaultCopyUrl = hasAmapUri
+    ? amapUri?.trim() ?? ""
+    : hasPoiid
     ? buildAmapPoiDetailUrl(poiid)
     : buildAmapSearchUrl(searchKeyword ?? "", searchCity ?? "310000");
 

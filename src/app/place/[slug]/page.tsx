@@ -28,6 +28,7 @@ export default async function PlaceDetailPage({
   }
 
   const hasPoiid = Boolean(place.amap_poiid?.trim());
+  const amapUri = place.amap_uri?.trim() || "";
   const searchKeyword =
     place.amap_search_keyword?.trim() || place.name_zh?.trim() || "";
   const hasSearchFallback = Boolean(searchKeyword);
@@ -35,7 +36,7 @@ export default async function PlaceDetailPage({
     ? buildAmapSearchUrl(searchKeyword, place.amap_search_city ?? "")
     : null;
   const poiUrl = hasPoiid ? buildAmapPoiDetailUrl(place.amap_poiid) : null;
-  const primaryUrl = poiUrl ?? searchUrl ?? "";
+  const primaryUrl = amapUri || poiUrl || searchUrl || "";
 
   return (
     <main className="grid-overlay">

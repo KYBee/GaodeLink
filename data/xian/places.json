@@ -1,624 +1,660 @@
 [
-    {
-        "id": "xan-0001",
-        "slug": "terracotta-army-museum",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "진시황 병마용 박물관",
-        "name_zh": "秦始皇兵马俑博物馆",
-        "tags": [
-            "유적",
-            "박물관",
-            "세계문화유산"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "진시황릉을 지키던 6000여 기의 병마용과 전차가 세워진 거대한 피트",
-        "long_desc": "린퉁구에 위치한 진시황 병마용 박물관은 1974년 농부들이 우물을 파다가 발견한 유적지로, 첫 번째 피트만 14,260㎡에 달하며 약 6,000기의 병사·마차가 전투 대열을 이룬다. 두 번째 피트에는 기병대와 전차대를 포함한 다양한 군종이 재현돼 있고, 세 번째 피트는 지휘본부로 여겨진다. 이 박물관은 ‘세계 제8대 불가사의’로 불리며 진시황릉을 수호하는 부장품의 규모와 정교함을 보여준다."
-    },
-    {
-        "id": "xan-0002",
-        "slug": "xian-city-wall",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "시안 성벽",
-        "name_zh": "西安城墙",
-        "tags": [
-            "성벽",
-            "역사",
-            "산책"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "명나라 때 완성된 13.7km 길이의 직사각형 성벽과 네 개의 성문",
-        "long_desc": "서안 성벽은 명나라 홍무제 때 당나라 수도 장안의 옛 성터를 기반으로 축조한 중국 최대·최고 보존 상태의 고성벽이다. 전체 둘레는 약 13.75㎞, 높이 12m로 상부 폭은 12~14m여서 성곽 위를 걷거나 자전거를 탈 수 있다. 성벽 주변에는 해자와 홍예문, 포루 등이 이중 삼중으로 배치돼 방어력을 높였으며 네 방향에 성문과 망루가 남아 있다."
-    },
-    {
-        "id": "xan-0003",
-        "slug": "huaqing-palace",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "화칭궁(화청궁)",
-        "name_zh": "华清宫",
-        "tags": [
-            "온천",
-            "궁궐",
-            "역사"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "리산 기슭에 자리한 온천과 당 현종·양귀비의 사랑 이야기로 유명한 별궁",
-        "long_desc": "화칭궁(화청궁)은 시안 동쪽 리산 기슭의 온천궁으로 서주 시대부터 황실 휴양지였으며 당나라 현종과 양귀비가 사랑을 나눴던 곳으로 유명하다. 단풍원·구중룡지 등 정원과 함께 연못이 자리하고 연꽃 모양의 귀비탕 등 5개의 황실 온천탕 유적이 남아 있다. 또한 1936년 서안 사건 당시 장제스가 머물렀던 오실루 건물이 보존돼 있어 근대사의 현장도 함께 볼 수 있다."
-    },
-    {
-        "id": "xan-0004",
-        "slug": "great-tang-everbright-city",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "대당불야성",
-        "name_zh": "大唐不夜城",
-        "tags": [
-            "야경",
-            "거리",
-            "문화"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "대안탑 남쪽 1.5㎞ 길이의 보행자 거리에서 펼쳐지는 당나라 테마 야간 쇼핑거리",
-        "long_desc": "대당불야성은 대안탑 남쪽 약 1.5㎞ 구간을 따라 조성된 무료 보행자 거리로, 밤마다 화려한 조명과 공연으로 ‘당나라의 찬란한 밤’을 재현한다. 거리 양쪽에는 당나라 시대 인물 조각과 조명쇼, 배우들이 한푸를 입고 퍼레이드를 펼치며, 길거리 음식과 기념품 상점이 즐비하다. 가족 단위 관광객들이 손전등과 풍등을 들고 즐기는 인기 야경 명소로 손꼽힌다."
-    },
-    {
-        "id": "xan-0005",
-        "slug": "bell-tower-xian",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "시안 종루",
-        "name_zh": "西安钟楼",
-        "tags": [
-            "랜드마크",
-            "역사",
-            "도심"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "도심 한가운데 우뚝 선 명·청 시대 목조건 종루",
-        "long_desc": "시안 종루는 1384년에 지어진 목조건물로 삼중 처마와 다락형 지붕이 특징이다. 높이 36m, 밑면 35.5m의 벽돌 받침 위에 세워졌으며 도시 중심을 표시하는 상징물이다. 과거에는 매일 새벽 큰 종을 쳐서 성문을 열고 해질 무렵 북을 두들겨 성문을 닫았다. 내부에는 서예·장식품과 종루의 역사 자료가 전시돼 있다."
-    },
-    {
-        "id": "xan-0006",
-        "slug": "giant-wild-goose-pagoda",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "대안탑",
-        "name_zh": "大雁塔",
-        "tags": [
-            "사원",
-            "문화",
-            "필수"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "서역에서 가져온 불경을 보관하기 위해 652년에 세운 64m 높이의 벽돌 탑",
-        "long_desc": "대안탑은 당 고종 3년(652)에 현장법사가 인도에서 가져온 불경과 불상을 보관하기 위해 세운 벽돌탑이다. 원래 5층으로 지어졌으나 이후 7층(높이 64.5m)으로 증축됐다. 대자은사 경내에 자리해 내부를 오르며 서안 시내와 대명궁터를 조망할 수 있으며, 탑 내부에는 당대 서예석과 불교 벽화가 전시돼 있다."
-    },
-    {
-        "id": "xan-0007",
-        "slug": "muslim-quarter",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "회민가(무슬림 거리)",
-        "name_zh": "回民街",
-        "tags": [
-            "시장",
-            "길거리음식",
-            "필수"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "드럼타워 북쪽 500m 거리의 회족 거주지와 길거리 음식 천국",
-        "long_desc": "회민가는 드럼타워 북쪽의 베이위안먼과 베이광지제 등 골목 일대를 가리키며 약 500m 구간에 6만 명 이상의 무슬림이 거주하는 지역이다. 양육파모(찢은 빵을 넣은 양고기 수프), 비앙비앙면, 량피(찬면), 로우지아모(육전빵) 등 시안 특산 음식을 파는 노점과 레스토랑이 빽빽이 늘어서 있다. 골목 깊숙한 곳에는 742년에 건립된 대청진사가 있어 중국식 목조건물과 이슬람 예배당이 공존하는 독특한 풍경을 볼 수 있다."
-    },
-    {
-        "id": "xan-0008",
-        "slug": "yongxingfang-food-street",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "영흥방 먹거리 거리",
-        "name_zh": "永兴坊",
-        "tags": [
-            "음식거리",
-            "전통",
-            "체험"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "시안 성 안의 전통 건축과 등불이 어우러진 샤안시 대표 음식거리",
-        "long_desc": "영흥방 먹거리 거리는 시안 성벽 안쪽에 있는 문화·음식 거리로, 샤안시 전통 음식을 비롯해 중국 각지의 길거리 음식을 맛볼 수 있는 노점과 한옥풍 건물이 늘어서 있다. 비앙비앙면과 량피 같은 면 요리, 츠마화 같은 간식 등을 즐길 수 있으며 저녁에는 등불이 켜져 활기찬 야경을 선사한다."
-    },
-    {
-        "id": "xan-0009",
-        "slug": "shaanxi-history-museum",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "섬서 역사 박물관",
-        "name_zh": "陕西历史博物馆",
-        "tags": [
-            "박물관",
-            "역사",
-            "문화"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "13개 왕조의 유물이 모인 섬서성 대표 역사박물관",
-        "long_desc": "섬서 역사 박물관은 시안을 수도로 삼았던 13개 왕조의 문화를 한눈에 볼 수 있는 곳으로, 기본전시관·특별전시관·임시전시관으로 구성된다. 주나라부터 당나라에 이르는 13만여 점의 문화재를 소장하고 있으며 금·은·도자기·청동기·서예·옥기 등 다양한 유물을 통해 서안 3000년 역사의 흥망을 살펴볼 수 있다."
-    },
-    {
-        "id": "xan-0010",
-        "slug": "great-mosque-of-xian",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "시안 대청진사",
-        "name_zh": "西安大清真寺",
-        "tags": [
-            "사원",
-            "이슬람",
-            "건축"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "742년에 세워진 중국 최대 규모의 이슬람 사원",
-        "long_desc": "시안 대청진사는 742년 당나라 때 처음 세워진 후 여러 차례 중수된 중국 최대의 이슬람 사원으로, 드럼타워에서 북서쪽 화주향 골목에 자리한다. 약 1.2㏊ 부지에 네 개의 중정과 정원으로 구성된 목조·벽돌 건축은 전통 중국식 정원과 이슬람식 회당이 조화를 이루며, 1,000명을 수용하는 예배당에서는 하루 다섯 번 기도가 행해진다. 사원 안에는 명·청대 서예 석비와 목조 아치 등이 보존돼 있어 역사적 가치가 높다."
-    },
-    {
-        "id": "xan-0011",
-        "slug": "mount-hua",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "화산",
-        "name_zh": "华山",
-        "tags": [
-            "산",
-            "등산",
-            "자연"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "오악 중 하나인 험준한 절벽과 5개 봉우리를 가진 도교의 성산",
-        "long_desc": "화산은 서안에서 동쪽으로 약 120㎞ 떨어진 중국 5대 도교 명산 중 하나로, 동·서·남·북·중의 다섯 봉우리로 구성된다. 남봉은 높이 2,155m로 가장 높으며, 산 전체는 가파른 절벽과 좁은 나무길, 절벽에 매단 판자길 등 아찔한 코스로 유명하다. 정상에는 도교 사원과 전설이 전해지며, 일출과 운해가 아름답기로 알려졌다."
-    },
-    {
-        "id": "xan-0012",
-        "slug": "tang-paradise-park",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "대당부용원",
-        "name_zh": "大唐芙蓉园",
-        "tags": [
-            "공원",
-            "문화",
-            "야경"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "곡강 신구에 위치한 165에이커 규모의 당나라 풍 왕실 문화 공원",
-        "long_desc": "대당부용원은 대안탑 근처 곡강 신구에 있는 165에이커 규모의 테마공원으로, 12개의 구역과 300무의 호수를 갖춘 당나라 왕실 정원이다. 공원 내에서는 당나라 의상과 음악, 전통 음식을 체험할 수 있으며, 밤에는 물막 영화와 조명쇼가 펼쳐져 화려한 야경을 즐길 수 있다. 설날과 원소절 등 명절에는 대형 등축제가 열려 더욱 볼거리가 많다."
-    },
-    {
-        "id": "xan-0013",
-        "slug": "xian-museum",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "시안 박물관",
-        "name_zh": "西安博物院",
-        "tags": [
-            "박물관",
-            "역사",
-            "문화"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "소안탑 옆에 자리한 현대식 박물관으로 서안의 역사와 예술을 전시",
-        "long_desc": "시안 박물관은 2007년에 개관한 현대식 박물관으로 소안탑이 있는 건복사와 함께 자리한다. 기본 전시관, 특별 전시관, 임시 전시관으로 구성돼 주나라부터 당나라까지 서안의 역사를 소개하며, 13만여 점의 문화재를 소장한다. 도자기와 청동기, 금은보석, 서예, 불상 등 다양한 유물이 전시돼 있어 역사 애호가들에게 필수 코스다."
-    },
-    {
-        "id": "xan-0014",
-        "slug": "kaiyuan-shopping-mall",
-        "region": "xian",
-        "category": "shopping",
-        "name_ko": "개원 쇼핑몰",
-        "name_zh": "开元商城",
-        "tags": [
-            "쇼핑몰",
-            "도심",
-            "패션"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "중심가에 위치한 종합 백화점",
-        "long_desc": "중심가에 위치한 종합 백화점"
-    },
-    {
-        "id": "xan-0015",
-        "slug": "saga-it-mall",
-        "region": "xian",
-        "category": "shopping",
-        "name_ko": "시안 사가 IT 몰",
-        "name_zh": "赛格国际购物中心",
-        "tags": [
-            "전자제품",
-            "쇼핑",
-            "몰"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "전자제품과 IT 기기를 전문적으로 판매하는 대형 쇼핑몰",
-        "long_desc": "전자제품과 IT 기기를 전문적으로 판매하는 대형 쇼핑몰"
-    },
-    {
-        "id": "xan-0016",
-        "slug": "de-fa-chang",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "더파창 만두집",
-        "name_zh": "德发长饺子馆",
-        "tags": [
-            "만두",
-            "전통",
-            "맛집"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "德发长饺子馆",
-        "amap_search_city": "610100",
-        "status": "published",
-        "short_desc": "정교한 모양과 다양한 속이 특징인 만두 전문점",
-        "long_desc": "정교한 모양과 다양한 속이 특징인 만두 전문점"
-    },
-    {
-        "id": "xan-0017",
-        "slug": "liu-xiang-noodle-restaurant",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "류샹 비앙비앙면",
-        "name_zh": "刘翔面馆",
-        "tags": [
-            "비앙비앙면",
-            "노포",
-            "현지"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "刘翔面馆",
-        "amap_search_city": "610100",
-        "status": "published",
-        "short_desc": "두꺼운 면발에 매콤한 양념을 올린 비앙비앙면",
-        "long_desc": "두꺼운 면발에 매콤한 양념을 올린 비앙비앙면"
-    },
-    {
-        "id": "xan-0018",
-        "slug": "jiasan-soup-dumpling",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "자산 탕바오",
-        "name_zh": "贾三灌汤包子",
-        "tags": [
-            "탕바오",
-            "만두",
-            "현지"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "贾三灌汤包子",
-        "amap_search_city": "610100",
-        "status": "published",
-        "short_desc": "육즙이 풍부한 탕바오 만두",
-        "long_desc": "육즙이 풍부한 탕바오 만두"
-    },
-    {
-        "id": "xan-0019",
-        "slug": "ma-hu-noodle-house",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "마후 국수집",
-        "name_zh": "马虎面馆",
-        "tags": [
-            "할랄",
-            "양고기",
-            "국수"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "马虎面馆",
-        "amap_search_city": "610100",
-        "status": "published",
-        "short_desc": "할랄 양고기 국수",
-        "long_desc": "할랄 양고기 국수"
-    },
-    {
-        "id": "xan-0020",
-        "slug": "aihua-kudai-noodles",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "아이화 쿠다이면",
-        "name_zh": "爱华裤带面馆",
-        "tags": [
-            "쿠다이면",
-            "현지",
-            "맛집"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "爱华裤带面",
-        "amap_search_city": "610100",
-        "status": "published",
-        "short_desc": "폭이 넓은 쿠다이면",
-        "long_desc": "폭이 넓은 쿠다이면"
-    },
-    {
-        "id": "xan-0021",
-        "slug": "drum-tower-xian",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "시안 고루",
-        "name_zh": "西安鼓楼",
-        "tags": [
-            "랜드마크",
-            "역사",
-            "도심"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "1380년에 건립된 목조 북루와 전통 북이 보관된 건물",
-        "long_desc": "시안 고루는 1380년 명나라 초기에 건립된 목조건물로 높이 36m, 밑면 53×38m의 거대한 건축물이다. 못을 사용하지 않는 전통 짜맞춤 공법으로 지어졌으며, 과거에는 해질 무렵 북을 쳐서 성문 폐쇄 시간을 알리는 역할을 했다. 현재 내부에는 옛 북과 장식품이 전시돼 있으며 밤마다 조명을 밝히는 아름다운 야경으로 유명하다."
-    },
-    {
-        "id": "xan-0022",
-        "slug": "small-wild-goose-pagoda",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "소안탑",
-        "name_zh": "小雁塔",
-        "tags": [
-            "사원",
-            "문화",
-            "역사"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "707년에 지어진 13층 벽돌탑으로 지진 후 자연적으로 균열이 봉합된 전설의 탑",
-        "long_desc": "소안탑은 당 중종 시기인 707~709년에 건립된 승탑으로, 원래 15층이었으나 1556년 진산 대지진으로 13층(43.4m)만 남았다. 회색 벽돌과 다져진 흙 기단으로 지어져 여러 차례 지진에도 균열이 생겼다가 다시 붙는 ‘삼합삼열’의 기적적인 일화로 유명하다. 건복사와 시안 박물관이 함께 위치해 고요한 정원 속에서 문화재 관람과 산책을 즐길 수 있다."
-    },
-    {
-        "id": "xan-0023",
-        "slug": "daming-palace",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "대명궁",
-        "name_zh": "大明宫",
-        "tags": [
-            "궁궐",
-            "역사",
-            "유적"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "634년에 건립된 당나라 황궁 터, 3.2㎢ 규모의 대형 유적공원",
-        "long_desc": "대명궁은 634년에 건립된 당나라 황실의 정치·문화 중심지로, 면적 3.2㎢에 둘레 7.6㎞의 성벽과 11개의 문, 40여 개의 궁전·정자를 갖춘 거대한 궁궐군이었다. 건국 이후 역대 황제들이 정사를 보고 외국 사신을 접견한 한원전·선정전·자천전 등 주요 전각이 있었으며, 북쪽은 거실과 정원 구역인 능덕궁·삼청전 등이 자리했다. 전쟁으로 소실되었지만 현재는 유적공원으로 복원돼 일부 궁전과 유물 전시관을 둘러볼 수 있으며 2014년 실크로드 세계문화유산의 일부로 등재되었다."
-    },
-    {
-        "id": "xan-0024",
-        "slug": "tang-west-market",
-        "region": "xian",
-        "category": "travel",
-        "name_ko": "대당서시",
-        "name_zh": "大唐西市",
-        "tags": [
-            "거리",
-            "문화",
-            "쇼핑"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "옛 서시터에 조성된 실크로드 테마의 복합 문화·쇼핑 지구",
-        "long_desc": "대당서시는 장안성 서시 유적 위에 세운 문화·쇼핑 지구로, 중국 최초의 민간 고고학 박물관을 품은 복합 공간이다. 이곳에는 실크로드와 상업 문화를 주제로 하는 박물관이 자리하고 있으며 2만여 점의 유물을 소장한다. 주변에는 서역과 당나라 스타일을 재현한 건물과 조각, 광장과 함께 현대적 쇼핑몰과 식당이 들어서 있어 고대 무역시장과 현대 상업이 공존하는 독특한 분위기를 즐길 수 있다."
-    },
-    {
-        "id": "xan-0025",
-        "slug": "joy-city-xian",
-        "region": "xian",
-        "category": "shopping",
-        "name_ko": "조이시티",
-        "name_zh": "大悦城",
-        "tags": [
-            "대형몰",
-            "패션",
-            "엔터테인먼트"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "도심에 위치한 대형 쇼핑·엔터테인먼트 몰",
-        "long_desc": "도심에 위치한 대형 쇼핑·엔터테인먼트 몰"
-    },
-    {
-        "id": "xan-0026",
-        "slug": "wanda-mall-xian",
-        "region": "xian",
-        "category": "shopping",
-        "name_ko": "완다몰",
-        "name_zh": "万达广场",
-        "tags": [
-            "대형몰",
-            "쇼핑",
-            "식당"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "다양한 브랜드와 식당을 갖춘 대형 쇼핑몰",
-        "long_desc": "다양한 브랜드와 식당을 갖춘 대형 쇼핑몰"
-    },
-    {
-        "id": "xan-0027",
-        "slug": "century-jinhua-mall",
-        "region": "xian",
-        "category": "shopping",
-        "name_ko": "Century Jinhua Mall",
-        "name_zh": "世纪金花购物中心",
-        "tags": [
-            "쇼핑몰",
-            "패션",
-            "레저"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "고급 브랜드와 식당을 갖춘 현대식 쇼핑몰",
-        "long_desc": "고급 브랜드와 식당을 갖춘 현대식 쇼핑몰"
-    },
-    {
-        "id": "xan-0101",
-        "slug": "changan-daepae-dang",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "장안대패당",
-        "name_zh": "长安大牌档",
-        "tags": [
-            "샤안시요리",
-            "현지",
-            "체인"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "샤안시 전통 요리를 맛볼 수 있는 대형 음식점",
-        "long_desc": "샤안시 전통 요리를 맛볼 수 있는 대형 음식점"
-    },
-    {
-        "id": "xan-0102",
-        "slug": "laowujia-youcha-mahua",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "라오우자 유차마화",
-        "name_zh": "老乌家油茶麻花",
-        "tags": [
-            "간식",
-            "마화",
-            "전통"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "유차와 꽈배기 같은 전통 간식",
-        "long_desc": "유차와 꽈배기 같은 전통 간식"
-    },
-    {
-        "id": "xan-0103",
-        "slug": "de-fazhang-dumplings",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "덕발장",
-        "name_zh": "德发长",
-        "tags": [
-            "만두",
-            "전통",
-            "맛집"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "다양한 종류의 시안식 만두",
-        "long_desc": "다양한 종류의 시안식 만두"
-    },
-    {
-        "id": "xan-0104",
-        "slug": "youpo-noodles-shangzhai",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "유포면(尚寨嫽扎咧면관)",
-        "name_zh": "尚寨嫽扎咧面馆",
-        "tags": [
-            "면요리",
-            "현지",
-            "매운"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "매운 양념의 유포면",
-        "long_desc": "매운 양념의 유포면"
-    },
-    {
-        "id": "xan-0105",
-        "slug": "shangzai-cai",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "상자이췌차이",
-        "name_zh": "尚寨炊菜",
-        "tags": [
-            "가정식",
-            "현지",
-            "요리"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "샤안시 전통 가정식 요리",
-        "long_desc": "샤안시 전통 가정식 요리"
-    },
-    {
-        "id": "xan-0106",
-        "slug": "huru-tou-shaocao",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "후루터우 샤오차오",
-        "name_zh": "葫芦头小炒",
-        "tags": [
-            "볶음요리",
-            "내장",
-            "현지"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "내장과 채소를 볶은 후루터우 요리",
-        "long_desc": "내장과 채소를 볶은 후루터우 요리"
-    },
-    {
-        "id": "xan-0107",
-        "slug": "heytea",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "헤이티",
-        "name_zh": "喜茶",
-        "tags": [
-            "버블티",
-            "차",
-            "디저트"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "치즈 크림을 올린 중국식 버블티",
-        "long_desc": "치즈 크림을 올린 중국식 버블티"
-    },
-    {
-        "id": "xan-0108",
-        "slug": "bawang-chaji",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "패왕차히(Chagee)",
-        "name_zh": "霸王茶姬",
-        "tags": [
-            "차",
-            "버블티",
-            "디저트"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "장원영이 선택한 밀크티 브랜드",
-        "long_desc": "장원영이 선택한 밀크티 브랜드"
-    },
-    {
-        "id": "xan-0109",
-        "slug": "luckin-coffee",
-        "region": "xian",
-        "category": "food",
-        "name_ko": "루이싱커피",
-        "name_zh": "瑞幸咖啡",
-        "tags": [
-            "커피",
-            "카페",
-            "체인"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "중국 프랜차이즈 커피전문점",
-        "long_desc": "중국 프랜차이즈 커피전문점"
-    }
+  {
+    "id": "xan-0001",
+    "slug": "terracotta-army-museum",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "진시황 병마용 박물관",
+    "name_zh": "秦始皇兵马俑博物馆",
+    "tags": [
+      "유적",
+      "박물관",
+      "세계문화유산"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "진시황릉을 지키던 6000여 기의 병마용과 전차가 세워진 거대한 피트",
+    "long_desc": "린퉁구에 위치한 진시황 병마용 박물관은 1974년 농부들이 우물을 파다가 발견한 유적지로, 첫 번째 피트만 14,260㎡에 달하며 약 6,000기의 병사·마차가 전투 대열을 이룬다. 두 번째 피트에는 기병대와 전차대를 포함한 다양한 군종이 재현돼 있고, 세 번째 피트는 지휘본부로 여겨진다. 이 박물관은 ‘세계 제8대 불가사의’로 불리며 진시황릉을 수호하는 부장품의 규모와 정교함을 보여준다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%A7%A6%E5%A7%8B%E7%9A%87%E5%85%B5%E9%A9%AC%E4%BF%91%E5%8D%9A%E7%89%A9%E9%A6%86&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0002",
+    "slug": "xian-city-wall",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "시안 성벽",
+    "name_zh": "西安城墙",
+    "tags": [
+      "성벽",
+      "역사",
+      "산책"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "명나라 때 완성된 13.7km 길이의 직사각형 성벽과 네 개의 성문",
+    "long_desc": "서안 성벽은 명나라 홍무제 때 당나라 수도 장안의 옛 성터를 기반으로 축조한 중국 최대·최고 보존 상태의 고성벽이다. 전체 둘레는 약 13.75㎞, 높이 12m로 상부 폭은 12~14m여서 성곽 위를 걷거나 자전거를 탈 수 있다. 성벽 주변에는 해자와 홍예문, 포루 등이 이중 삼중으로 배치돼 방어력을 높였으며 네 방향에 성문과 망루가 남아 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%E5%9F%8E%E5%A2%99&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0003",
+    "slug": "huaqing-palace",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "화칭궁(화청궁)",
+    "name_zh": "华清宫",
+    "tags": [
+      "온천",
+      "궁궐",
+      "역사"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "리산 기슭에 자리한 온천과 당 현종·양귀비의 사랑 이야기로 유명한 별궁",
+    "long_desc": "화칭궁(화청궁)은 시안 동쪽 리산 기슭의 온천궁으로 서주 시대부터 황실 휴양지였으며 당나라 현종과 양귀비가 사랑을 나눴던 곳으로 유명하다. 단풍원·구중룡지 등 정원과 함께 연못이 자리하고 연꽃 모양의 귀비탕 등 5개의 황실 온천탕 유적이 남아 있다. 또한 1936년 서안 사건 당시 장제스가 머물렀던 오실루 건물이 보존돼 있어 근대사의 현장도 함께 볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%8E%E6%B8%85%E5%AE%AB&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0004",
+    "slug": "great-tang-everbright-city",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "대당불야성",
+    "name_zh": "大唐不夜城",
+    "tags": [
+      "야경",
+      "거리",
+      "문화"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "대안탑 남쪽 1.5㎞ 길이의 보행자 거리에서 펼쳐지는 당나라 테마 야간 쇼핑거리",
+    "long_desc": "대당불야성은 대안탑 남쪽 약 1.5㎞ 구간을 따라 조성된 무료 보행자 거리로, 밤마다 화려한 조명과 공연으로 ‘당나라의 찬란한 밤’을 재현한다. 거리 양쪽에는 당나라 시대 인물 조각과 조명쇼, 배우들이 한푸를 입고 퍼레이드를 펼치며, 길거리 음식과 기념품 상점이 즐비하다. 가족 단위 관광객들이 손전등과 풍등을 들고 즐기는 인기 야경 명소로 손꼽힌다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E5%94%90%E4%B8%8D%E5%A4%9C%E5%9F%8E&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0005",
+    "slug": "bell-tower-xian",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "시안 종루",
+    "name_zh": "西安钟楼",
+    "tags": [
+      "랜드마크",
+      "역사",
+      "도심"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "도심 한가운데 우뚝 선 명·청 시대 목조건 종루",
+    "long_desc": "시안 종루는 1384년에 지어진 목조건물로 삼중 처마와 다락형 지붕이 특징이다. 높이 36m, 밑면 35.5m의 벽돌 받침 위에 세워졌으며 도시 중심을 표시하는 상징물이다. 과거에는 매일 새벽 큰 종을 쳐서 성문을 열고 해질 무렵 북을 두들겨 성문을 닫았다. 내부에는 서예·장식품과 종루의 역사 자료가 전시돼 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%E9%92%9F%E6%A5%BC&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0006",
+    "slug": "giant-wild-goose-pagoda",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "대안탑",
+    "name_zh": "大雁塔",
+    "tags": [
+      "사원",
+      "문화",
+      "필수"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "서역에서 가져온 불경을 보관하기 위해 652년에 세운 64m 높이의 벽돌 탑",
+    "long_desc": "대안탑은 당 고종 3년(652)에 현장법사가 인도에서 가져온 불경과 불상을 보관하기 위해 세운 벽돌탑이다. 원래 5층으로 지어졌으나 이후 7층(높이 64.5m)으로 증축됐다. 대자은사 경내에 자리해 내부를 오르며 서안 시내와 대명궁터를 조망할 수 있으며, 탑 내부에는 당대 서예석과 불교 벽화가 전시돼 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E9%9B%81%E5%A1%94&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0007",
+    "slug": "muslim-quarter",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "회민가(무슬림 거리)",
+    "name_zh": "回民街",
+    "tags": [
+      "시장",
+      "길거리음식",
+      "필수"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "드럼타워 북쪽 500m 거리의 회족 거주지와 길거리 음식 천국",
+    "long_desc": "회민가는 드럼타워 북쪽의 베이위안먼과 베이광지제 등 골목 일대를 가리키며 약 500m 구간에 6만 명 이상의 무슬림이 거주하는 지역이다. 양육파모(찢은 빵을 넣은 양고기 수프), 비앙비앙면, 량피(찬면), 로우지아모(육전빵) 등 시안 특산 음식을 파는 노점과 레스토랑이 빽빽이 늘어서 있다. 골목 깊숙한 곳에는 742년에 건립된 대청진사가 있어 중국식 목조건물과 이슬람 예배당이 공존하는 독특한 풍경을 볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%9B%9E%E6%B0%91%E8%A1%97&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0008",
+    "slug": "yongxingfang-food-street",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "영흥방 먹거리 거리",
+    "name_zh": "永兴坊",
+    "tags": [
+      "음식거리",
+      "전통",
+      "체험"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "시안 성 안의 전통 건축과 등불이 어우러진 샤안시 대표 음식거리",
+    "long_desc": "영흥방 먹거리 거리는 시안 성벽 안쪽에 있는 문화·음식 거리로, 샤안시 전통 음식을 비롯해 중국 각지의 길거리 음식을 맛볼 수 있는 노점과 한옥풍 건물이 늘어서 있다. 비앙비앙면과 량피 같은 면 요리, 츠마화 같은 간식 등을 즐길 수 있으며 저녁에는 등불이 켜져 활기찬 야경을 선사한다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B0%B8%E5%85%B4%E5%9D%8A&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0009",
+    "slug": "shaanxi-history-museum",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "섬서 역사 박물관",
+    "name_zh": "陕西历史博物馆",
+    "tags": [
+      "박물관",
+      "역사",
+      "문화"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "13개 왕조의 유물이 모인 섬서성 대표 역사박물관",
+    "long_desc": "섬서 역사 박물관은 시안을 수도로 삼았던 13개 왕조의 문화를 한눈에 볼 수 있는 곳으로, 기본전시관·특별전시관·임시전시관으로 구성된다. 주나라부터 당나라에 이르는 13만여 점의 문화재를 소장하고 있으며 금·은·도자기·청동기·서예·옥기 등 다양한 유물을 통해 서안 3000년 역사의 흥망을 살펴볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%99%95%E8%A5%BF%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0010",
+    "slug": "great-mosque-of-xian",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "시안 대청진사",
+    "name_zh": "西安大清真寺",
+    "tags": [
+      "사원",
+      "이슬람",
+      "건축"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "742년에 세워진 중국 최대 규모의 이슬람 사원",
+    "long_desc": "시안 대청진사는 742년 당나라 때 처음 세워진 후 여러 차례 중수된 중국 최대의 이슬람 사원으로, 드럼타워에서 북서쪽 화주향 골목에 자리한다. 약 1.2㏊ 부지에 네 개의 중정과 정원으로 구성된 목조·벽돌 건축은 전통 중국식 정원과 이슬람식 회당이 조화를 이루며, 1,000명을 수용하는 예배당에서는 하루 다섯 번 기도가 행해진다. 사원 안에는 명·청대 서예 석비와 목조 아치 등이 보존돼 있어 역사적 가치가 높다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%E5%A4%A7%E6%B8%85%E7%9C%9F%E5%AF%BA&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0011",
+    "slug": "mount-hua",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "화산",
+    "name_zh": "华山",
+    "tags": [
+      "산",
+      "등산",
+      "자연"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "오악 중 하나인 험준한 절벽과 5개 봉우리를 가진 도교의 성산",
+    "long_desc": "화산은 서안에서 동쪽으로 약 120㎞ 떨어진 중국 5대 도교 명산 중 하나로, 동·서·남·북·중의 다섯 봉우리로 구성된다. 남봉은 높이 2,155m로 가장 높으며, 산 전체는 가파른 절벽과 좁은 나무길, 절벽에 매단 판자길 등 아찔한 코스로 유명하다. 정상에는 도교 사원과 전설이 전해지며, 일출과 운해가 아름답기로 알려졌다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%8E%E5%B1%B1&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0012",
+    "slug": "tang-paradise-park",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "대당부용원",
+    "name_zh": "大唐芙蓉园",
+    "tags": [
+      "공원",
+      "문화",
+      "야경"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "곡강 신구에 위치한 165에이커 규모의 당나라 풍 왕실 문화 공원",
+    "long_desc": "대당부용원은 대안탑 근처 곡강 신구에 있는 165에이커 규모의 테마공원으로, 12개의 구역과 300무의 호수를 갖춘 당나라 왕실 정원이다. 공원 내에서는 당나라 의상과 음악, 전통 음식을 체험할 수 있으며, 밤에는 물막 영화와 조명쇼가 펼쳐져 화려한 야경을 즐길 수 있다. 설날과 원소절 등 명절에는 대형 등축제가 열려 더욱 볼거리가 많다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E5%94%90%E8%8A%99%E8%93%89%E5%9B%AD&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0013",
+    "slug": "xian-museum",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "시안 박물관",
+    "name_zh": "西安博物院",
+    "tags": [
+      "박물관",
+      "역사",
+      "문화"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "소안탑 옆에 자리한 현대식 박물관으로 서안의 역사와 예술을 전시",
+    "long_desc": "시안 박물관은 2007년에 개관한 현대식 박물관으로 소안탑이 있는 건복사와 함께 자리한다. 기본 전시관, 특별 전시관, 임시 전시관으로 구성돼 주나라부터 당나라까지 서안의 역사를 소개하며, 13만여 점의 문화재를 소장한다. 도자기와 청동기, 금은보석, 서예, 불상 등 다양한 유물이 전시돼 있어 역사 애호가들에게 필수 코스다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%E5%8D%9A%E7%89%A9%E9%99%A2&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0014",
+    "slug": "kaiyuan-shopping-mall",
+    "region": "xian",
+    "category": "shopping",
+    "name_ko": "개원 쇼핑몰",
+    "name_zh": "开元商城",
+    "tags": [
+      "쇼핑몰",
+      "도심",
+      "패션"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "중심가에 위치한 종합 백화점",
+    "long_desc": "중심가에 위치한 종합 백화점",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BC%80%E5%85%83%E5%95%86%E5%9F%8E&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0015",
+    "slug": "saga-it-mall",
+    "region": "xian",
+    "category": "shopping",
+    "name_ko": "시안 사가 IT 몰",
+    "name_zh": "赛格国际购物中心",
+    "tags": [
+      "전자제품",
+      "쇼핑",
+      "몰"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "전자제품과 IT 기기를 전문적으로 판매하는 대형 쇼핑몰",
+    "long_desc": "전자제품과 IT 기기를 전문적으로 판매하는 대형 쇼핑몰",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%B5%9B%E6%A0%BC%E5%9B%BD%E9%99%85%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0016",
+    "slug": "de-fa-chang",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "더파창 만두집",
+    "name_zh": "德发长饺子馆",
+    "tags": [
+      "만두",
+      "전통",
+      "맛집"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "德发长饺子馆",
+    "amap_search_city": "610100",
+    "status": "published",
+    "short_desc": "정교한 모양과 다양한 속이 특징인 만두 전문점",
+    "long_desc": "정교한 모양과 다양한 속이 특징인 만두 전문점",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BE%B7%E5%8F%91%E9%95%BF%E9%A5%BA%E5%AD%90%E9%A6%86&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0017",
+    "slug": "liu-xiang-noodle-restaurant",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "류샹 비앙비앙면",
+    "name_zh": "刘翔面馆",
+    "tags": [
+      "비앙비앙면",
+      "노포",
+      "현지"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "刘翔面馆",
+    "amap_search_city": "610100",
+    "status": "published",
+    "short_desc": "두꺼운 면발에 매콤한 양념을 올린 비앙비앙면",
+    "long_desc": "두꺼운 면발에 매콤한 양념을 올린 비앙비앙면",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%88%98%E7%BF%94%E9%9D%A2%E9%A6%86&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0018",
+    "slug": "jiasan-soup-dumpling",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "자산 탕바오",
+    "name_zh": "贾三灌汤包子",
+    "tags": [
+      "탕바오",
+      "만두",
+      "현지"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "贾三灌汤包子",
+    "amap_search_city": "610100",
+    "status": "published",
+    "short_desc": "육즙이 풍부한 탕바오 만두",
+    "long_desc": "육즙이 풍부한 탕바오 만두",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%B4%BE%E4%B8%89%E7%81%8C%E6%B1%A4%E5%8C%85%E5%AD%90&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0019",
+    "slug": "ma-hu-noodle-house",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "마후 국수집",
+    "name_zh": "马虎面馆",
+    "tags": [
+      "할랄",
+      "양고기",
+      "국수"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "马虎面馆",
+    "amap_search_city": "610100",
+    "status": "published",
+    "short_desc": "할랄 양고기 국수",
+    "long_desc": "할랄 양고기 국수",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%A9%AC%E8%99%8E%E9%9D%A2%E9%A6%86&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0020",
+    "slug": "aihua-kudai-noodles",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "아이화 쿠다이면",
+    "name_zh": "爱华裤带面馆",
+    "tags": [
+      "쿠다이면",
+      "현지",
+      "맛집"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "爱华裤带面",
+    "amap_search_city": "610100",
+    "status": "published",
+    "short_desc": "폭이 넓은 쿠다이면",
+    "long_desc": "폭이 넓은 쿠다이면",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%88%B1%E5%8D%8E%E8%A3%A4%E5%B8%A6%E9%9D%A2&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0021",
+    "slug": "drum-tower-xian",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "시안 고루",
+    "name_zh": "西安鼓楼",
+    "tags": [
+      "랜드마크",
+      "역사",
+      "도심"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "1380년에 건립된 목조 북루와 전통 북이 보관된 건물",
+    "long_desc": "시안 고루는 1380년 명나라 초기에 건립된 목조건물로 높이 36m, 밑면 53×38m의 거대한 건축물이다. 못을 사용하지 않는 전통 짜맞춤 공법으로 지어졌으며, 과거에는 해질 무렵 북을 쳐서 성문 폐쇄 시간을 알리는 역할을 했다. 현재 내부에는 옛 북과 장식품이 전시돼 있으며 밤마다 조명을 밝히는 아름다운 야경으로 유명하다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%E9%BC%93%E6%A5%BC&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0022",
+    "slug": "small-wild-goose-pagoda",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "소안탑",
+    "name_zh": "小雁塔",
+    "tags": [
+      "사원",
+      "문화",
+      "역사"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "707년에 지어진 13층 벽돌탑으로 지진 후 자연적으로 균열이 봉합된 전설의 탑",
+    "long_desc": "소안탑은 당 중종 시기인 707~709년에 건립된 승탑으로, 원래 15층이었으나 1556년 진산 대지진으로 13층(43.4m)만 남았다. 회색 벽돌과 다져진 흙 기단으로 지어져 여러 차례 지진에도 균열이 생겼다가 다시 붙는 ‘삼합삼열’의 기적적인 일화로 유명하다. 건복사와 시안 박물관이 함께 위치해 고요한 정원 속에서 문화재 관람과 산책을 즐길 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B0%8F%E9%9B%81%E5%A1%94&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0023",
+    "slug": "daming-palace",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "대명궁",
+    "name_zh": "大明宫",
+    "tags": [
+      "궁궐",
+      "역사",
+      "유적"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "634년에 건립된 당나라 황궁 터, 3.2㎢ 규모의 대형 유적공원",
+    "long_desc": "대명궁은 634년에 건립된 당나라 황실의 정치·문화 중심지로, 면적 3.2㎢에 둘레 7.6㎞의 성벽과 11개의 문, 40여 개의 궁전·정자를 갖춘 거대한 궁궐군이었다. 건국 이후 역대 황제들이 정사를 보고 외국 사신을 접견한 한원전·선정전·자천전 등 주요 전각이 있었으며, 북쪽은 거실과 정원 구역인 능덕궁·삼청전 등이 자리했다. 전쟁으로 소실되었지만 현재는 유적공원으로 복원돼 일부 궁전과 유물 전시관을 둘러볼 수 있으며 2014년 실크로드 세계문화유산의 일부로 등재되었다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%98%8E%E5%AE%AB&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0024",
+    "slug": "tang-west-market",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "대당서시",
+    "name_zh": "大唐西市",
+    "tags": [
+      "거리",
+      "문화",
+      "쇼핑"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "옛 서시터에 조성된 실크로드 테마의 복합 문화·쇼핑 지구",
+    "long_desc": "대당서시는 장안성 서시 유적 위에 세운 문화·쇼핑 지구로, 중국 최초의 민간 고고학 박물관을 품은 복합 공간이다. 이곳에는 실크로드와 상업 문화를 주제로 하는 박물관이 자리하고 있으며 2만여 점의 유물을 소장한다. 주변에는 서역과 당나라 스타일을 재현한 건물과 조각, 광장과 함께 현대적 쇼핑몰과 식당이 들어서 있어 고대 무역시장과 현대 상업이 공존하는 독특한 분위기를 즐길 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E5%94%90%E8%A5%BF%E5%B8%82&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0025",
+    "slug": "joy-city-xian",
+    "region": "xian",
+    "category": "shopping",
+    "name_ko": "조이시티",
+    "name_zh": "大悦城",
+    "tags": [
+      "대형몰",
+      "패션",
+      "엔터테인먼트"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "도심에 위치한 대형 쇼핑·엔터테인먼트 몰",
+    "long_desc": "도심에 위치한 대형 쇼핑·엔터테인먼트 몰",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%82%A6%E5%9F%8E&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0026",
+    "slug": "wanda-mall-xian",
+    "region": "xian",
+    "category": "shopping",
+    "name_ko": "완다몰",
+    "name_zh": "万达广场",
+    "tags": [
+      "대형몰",
+      "쇼핑",
+      "식당"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다양한 브랜드와 식당을 갖춘 대형 쇼핑몰",
+    "long_desc": "다양한 브랜드와 식당을 갖춘 대형 쇼핑몰",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%87%E8%BE%BE%E5%B9%BF%E5%9C%BA&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0027",
+    "slug": "century-jinhua-mall",
+    "region": "xian",
+    "category": "shopping",
+    "name_ko": "Century Jinhua Mall",
+    "name_zh": "世纪金花购物中心",
+    "tags": [
+      "쇼핑몰",
+      "패션",
+      "레저"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "고급 브랜드와 식당을 갖춘 현대식 쇼핑몰",
+    "long_desc": "고급 브랜드와 식당을 갖춘 현대식 쇼핑몰",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%96%E7%BA%AA%E9%87%91%E8%8A%B1%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0101",
+    "slug": "changan-daepae-dang",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "장안대패당",
+    "name_zh": "长安大牌档",
+    "tags": [
+      "샤안시요리",
+      "현지",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "샤안시 전통 요리를 맛볼 수 있는 대형 음식점",
+    "long_desc": "샤안시 전통 요리를 맛볼 수 있는 대형 음식점",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%95%BF%E5%AE%89%E5%A4%A7%E7%89%8C%E6%A1%A3&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0102",
+    "slug": "laowujia-youcha-mahua",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "라오우자 유차마화",
+    "name_zh": "老乌家油茶麻花",
+    "tags": [
+      "간식",
+      "마화",
+      "전통"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "유차와 꽈배기 같은 전통 간식",
+    "long_desc": "유차와 꽈배기 같은 전통 간식",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%80%81%E4%B9%8C%E5%AE%B6%E6%B2%B9%E8%8C%B6%E9%BA%BB%E8%8A%B1&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0103",
+    "slug": "de-fazhang-dumplings",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "덕발장",
+    "name_zh": "德发长",
+    "tags": [
+      "만두",
+      "전통",
+      "맛집"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다양한 종류의 시안식 만두",
+    "long_desc": "다양한 종류의 시안식 만두",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BE%B7%E5%8F%91%E9%95%BF&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0104",
+    "slug": "youpo-noodles-shangzhai",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "유포면(尚寨嫽扎咧면관)",
+    "name_zh": "尚寨嫽扎咧面馆",
+    "tags": [
+      "면요리",
+      "현지",
+      "매운"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "매운 양념의 유포면",
+    "long_desc": "매운 양념의 유포면",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B0%9A%E5%AF%A8%E5%AB%BD%E6%89%8E%E5%92%A7%E9%9D%A2%E9%A6%86&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0105",
+    "slug": "shangzai-cai",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "상자이췌차이",
+    "name_zh": "尚寨炊菜",
+    "tags": [
+      "가정식",
+      "현지",
+      "요리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "샤안시 전통 가정식 요리",
+    "long_desc": "샤안시 전통 가정식 요리",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B0%9A%E5%AF%A8%E7%82%8A%E8%8F%9C&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0106",
+    "slug": "huru-tou-shaocao",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "후루터우 샤오차오",
+    "name_zh": "葫芦头小炒",
+    "tags": [
+      "볶음요리",
+      "내장",
+      "현지"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "내장과 채소를 볶은 후루터우 요리",
+    "long_desc": "내장과 채소를 볶은 후루터우 요리",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%91%AB%E8%8A%A6%E5%A4%B4%E5%B0%8F%E7%82%92&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0107",
+    "slug": "heytea",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "헤이티",
+    "name_zh": "喜茶",
+    "tags": [
+      "버블티",
+      "차",
+      "디저트"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "치즈 크림을 올린 중국식 버블티",
+    "long_desc": "치즈 크림을 올린 중국식 버블티",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0108",
+    "slug": "bawang-chaji",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "패왕차히(Chagee)",
+    "name_zh": "霸王茶姬",
+    "tags": [
+      "차",
+      "버블티",
+      "디저트"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "장원영이 선택한 밀크티 브랜드",
+    "long_desc": "장원영이 선택한 밀크티 브랜드",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=610100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "xan-0109",
+    "slug": "luckin-coffee",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "루이싱커피",
+    "name_zh": "瑞幸咖啡",
+    "tags": [
+      "커피",
+      "카페",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "중국 프랜차이즈 커피전문점",
+    "long_desc": "중국 프랜차이즈 커피전문점",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1&city=610100&view=list&callnative=1&src=gaodelink"
+  }
 ]

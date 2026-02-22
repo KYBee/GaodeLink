@@ -1,706 +1,746 @@
 [
-    {
-        "id": "nkg-0001",
-        "slug": "sun-yat-sen-mausoleum",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "중산릉",
-        "name_zh": "中山陵",
-        "tags": [
-            "역사",
-            "영웅",
-            "건축"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "민주혁명가 쑨원의 묘가 있는 영묘",
-        "long_desc": "자금산 남쪽 기슭에 위치한 이 영묘는 중국 혁명가 쑨원이 잠든 곳이다. 1926년부터 1929년까지 건설되었으며, 파란색 기와를 얹은 아치문과 480m 길이의 돌계단, 백색 대리석으로 장식된 제당과 묘실로 이루어져 있다. 건축과 자연이 조화롭게 어우러져 ‘현대 중국 건축사 최초의 영묘’로 불린다."
-    },
-    {
-        "id": "nkg-0002",
-        "slug": "xiaoling-mausoleum-of-ming-dynasty",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "명효릉",
-        "name_zh": "明孝陵",
-        "tags": [
-            "세계문화유산",
-            "역사",
-            "능묘"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "명 태조 주원장과 황후가 합장된 능",
-        "long_desc": "1381년에 건조를 시작해 명나라 태조 주원장과 황후가 1398년에 안치된 황릉이다. 참배길, 금수문, 성도 등 부속 시설과 매화계곡·자하호 등 주변 명소로 이뤄져 있으며, 정교한 석조 조각과 거대한 규모로 유명하다. 명청 시대 제왕릉의 원형으로 2003년 세계문화유산으로 등재되었다."
-    },
-    {
-        "id": "nkg-0003",
-        "slug": "qinhuai-river",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "친화이강",
-        "name_zh": "秦淮河",
-        "tags": [
-            "강",
-            "야경",
-            "배투어"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "역사와 야경이 아름다운 친화이강",
-        "long_desc": "양쯔강의 지류로 길이 110km에 달하는 난징 최대의 강이다. 내강은 도심을 관통하고 외강은 명대 성벽을 따라 흐르며, 수천 년 동안 나성의 문화를 키워왔다【195894833010746†L27-L33】. 유람선에서 바라보는 야경이 유명해 공자사원, 잔위안 정원, 중화문 등 역사 유적과 화려한 등롱을 함께 감상할 수 있다【195894833010746†L49-L63】."
-    },
-    {
-        "id": "nkg-0004",
-        "slug": "zhonghua-gate-city-wall",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "중화문 성벽",
-        "name_zh": "中华门城堡",
-        "tags": [
-            "성벽",
-            "역사",
-            "전망"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "명대 난징성 남문인 중화문 성문과 성벽",
-        "long_desc": "명나라 초기에 21년에 걸쳐 축조된 난징성벽 남쪽의 주 출입문이다. 성벽 전체는 원둘레 약 35km로 높이 14~21m, 폭 14m이며【41220629684276†L32-L41】, 350만 장의 벽돌마다 산지와 감독자의 이름이 새겨져 있다【41220629684276†L45-L50】. 중화문은 계단식으로 4개 성루와 방어시설을 갖춘 중국 최대의 보루식 문루로, 성벽 위 산책과 시내 조망을 즐길 수 있다."
-    },
-    {
-        "id": "nkg-0005",
-        "slug": "presidential-palace-nanjing",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "난징 대통령부",
-        "name_zh": "总统府",
-        "tags": [
-            "역사",
-            "건축",
-            "박물관"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "중국 근대사의 무대가 된 대통령부",
-        "long_desc": "장쑤성 난징시 창장로에 자리한 현대 중국 최대 규모의 근대 건축군으로 면적은 약 9만㎡에 이른다【881614380659482†L151-L159】. 명대 왕공의 저택으로 시작해 청대 강소총독부, 1921년 쑨원이 임시대총통 취임식을 치른 곳, 1927년 국민정부 청사로 쓰였으며【881614380659482†L165-L172】, 이후 현대사 박물관으로 탈바꿈했다. 서원·중원·동원으로 나뉘며 중국식 정원과 서양식 건축이 어우러져 있다."
-    },
-    {
-        "id": "nkg-0006",
-        "slug": "purple-mountain",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "자금산",
-        "name_zh": "紫金山",
-        "tags": [
-            "산",
-            "자연",
-            "하이킹"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "역사와 자연이 어우러진 자금산 명승",
-        "long_desc": "난징 동부 교외에 우뚝 솟은 자금산은 정상에 자줏빛 구름이 떠 이름 붙여진 명산이다. 총 면적 약 31㎢에 200여 개의 명승지가 있으며【354215381563825†L36-L49】, 남쪽의 중산릉, 서쪽의 명효릉, 동쪽의 영곡사, 산정의 투퉈령 등 네 핵심 관광지로 구성된다【354215381563825†L42-L49】. 아름다운 자연풍경과 역사문화 유적을 동시에 감상할 수 있다."
-    },
-    {
-        "id": "nkg-0007",
-        "slug": "confucius-temple-fuzimiao",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "부자묘(공자 사원)",
-        "name_zh": "夫子庙",
-        "tags": [
-            "사원",
-            "문화",
-            "먹거리"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "공자를 모시는 사당과 전통 상가거리",
-        "long_desc": "1034년에 처음 지어진 이 사원은 공자를 숭배하기 위해 세워졌다가 여러 차례 화재와 전쟁으로 파괴되어 1984년에 명·청식 건물군으로 재건됐다【156386731651279†L30-L44】. 단일 사당이 아닌 중국 과거제도의 전시관과 학궁을 포함한 복합 단지로, 강남 공원이 위치한 110m 길이의 벽화가 있다. 대성전에는 중국 최대 크기의 공자상과 옥·금·은으로 만든 38개의 판이 전시돼 있으며, 주변의 상가와 먹거리 골목에서는 전통 간식과 상품을 즐길 수 있다【156386731651279†L49-L76】."
-    },
-    {
-        "id": "nkg-0008",
-        "slug": "xuanwu-lake",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "현무호",
-        "name_zh": "玄武湖",
-        "tags": [
-            "호수",
-            "산책",
-            "보트"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "도심 속 5섬이 연결된 왕실 호수공원",
-        "long_desc": "난징 도심 북동쪽에 위치한 현무호는 면적 444헥타르로 5개의 섬이 아치형 다리로 연결된 왕실 호수공원이다【890704613824202†L170-L179】. 호수 주변에는 사당, 탑, 정자, 찻집, 레스토랑이 있고 작은 동물원과 놀이시설도 있다. 과거에는 황실의 군사 훈련장과 금지된 정원이었지만 1911년 공원으로 개방되었으며, 봄의 벚꽃과 여름의 연꽃, 가을의 국화와 단풍이 유명하다【890704613824202†L251-L260】."
-    },
-    {
-        "id": "nkg-0009",
-        "slug": "nanjing-museum",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "난징 박물관",
-        "name_zh": "南京博物院",
-        "tags": [
-            "박물관",
-            "역사",
-            "문화"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "중국 2대 규모의 종합 박물관",
-        "long_desc": "자금산 남쪽 기슭에 자리한 이 박물관은 1933년 교육자 차이위안페이의 제안으로 설립된 중국 제2의 규모를 자랑하는 종합 박물관이다【373317453828906†L30-L37】. 8만5000㎡의 전시 공간에 옥기, 청동기, 도자기, 회화 등 43만여 점의 소장품을 보유하며【373317453828906†L33-L44】, 역사관·예술관·디지털관·중화민국관·무형문화유산관·특별전시관 등 6개 전시관으로 구성돼 있다【373317453828906†L43-L45】."
-    },
-    {
-        "id": "nkg-0010",
-        "slug": "zhanyuan-garden",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "잔위안 정원",
-        "name_zh": "瞻园",
-        "tags": [
-            "정원",
-            "고택",
-            "문화"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "명대 장군의 사저였던 전통 정원",
-        "long_desc": "친화이강 근처에 자리한 잔위안 정원은 명대 초 장군 서달의 사가 정원으로 조성되었다가 태평천국 시기에는 지도자들의 거처로 이용되며 파괴와 재건을 거듭했다【903404865709184†L104-L118】. 현재 약 2만5100㎡ 규모의 전통 정원으로, 20여 개의 정원 풍경과 명·청대 건축물, 기암괴석이 어우러져 난징에서 가장 오래된 명대 양식의 건축군으로 손꼽힌다【903404865709184†L118-L124】. 정원 안에는 태평천국역사박물관이 있어 난징의 역사와 문화를 함께 체험할 수 있다【903404865709184†L118-L126】."
-    },
-    {
-        "id": "nkg-0011",
-        "slug": "ma-xiang-xing-restaurant",
-        "region": "nanjing",
-        "category": "food",
-        "name_ko": "마샹싱 레스토랑",
-        "name_zh": "马祥兴菜馆",
-        "tags": [
-            "할랄",
-            "만다린피쉬",
-            "가성비"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "马祥兴菜馆",
-        "amap_search_city": "320100",
-        "status": "published",
-        "short_desc": "할랄 중국식 요리와 만다린피시",
-        "long_desc": "할랄 중국식 요리와 만다린피시"
-    },
-    {
-        "id": "nkg-0012",
-        "slug": "han-fu-xing-restaurant",
-        "region": "nanjing",
-        "category": "food",
-        "name_ko": "한푸싱 레스토랑",
-        "name_zh": "韩复兴",
-        "tags": [
-            "소금오리",
-            "전통",
-            "간식"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "韩复兴",
-        "amap_search_city": "320100",
-        "status": "published",
-        "short_desc": "소금오리와 남경식 전통 간식",
-        "long_desc": "소금오리와 남경식 전통 간식"
-    },
-    {
-        "id": "nkg-0013",
-        "slug": "qi-fang-ge-restaurant",
-        "region": "nanjing",
-        "category": "food",
-        "name_ko": "치팡거 레스토랑",
-        "name_zh": "奇芳阁",
-        "tags": [
-            "전통요리",
-            "참깨케이크",
-            "만두"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "奇芳阁",
-        "amap_search_city": "320100",
-        "status": "published",
-        "short_desc": "참깨케이크와 전통 만두",
-        "long_desc": "참깨케이크와 전통 만두"
-    },
-    {
-        "id": "nkg-0014",
-        "slug": "jiang-you-ji-restaurant",
-        "region": "nanjing",
-        "category": "food",
-        "name_ko": "장유지 포스티커",
-        "name_zh": "蒋有记",
-        "tags": [
-            "쇠고기만두",
-            "노포",
-            "간식"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "蒋有记",
-        "amap_search_city": "320100",
-        "status": "published",
-        "short_desc": "쇠고기 만두와 포스티커",
-        "long_desc": "쇠고기 만두와 포스티커"
-    },
-    {
-        "id": "nkg-0015",
-        "slug": "liu-chang-xing-restaurant",
-        "region": "nanjing",
-        "category": "food",
-        "name_ko": "류창싱 레스토랑",
-        "name_zh": "刘长兴",
-        "tags": [
-            "게살샤오롱바오",
-            "아침식사",
-            "현지"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "刘长兴",
-        "amap_search_city": "320100",
-        "status": "published",
-        "short_desc": "게살 샤오롱바오와 현지 딤섬",
-        "long_desc": "게살 샤오롱바오와 현지 딤섬"
-    },
-    {
-        "id": "nkg-0016",
-        "slug": "xinjiekou-shopping-district",
-        "region": "nanjing",
-        "category": "shopping",
-        "name_ko": "신제커우 상업지구",
-        "name_zh": "新街口商圈",
-        "tags": [
-            "도심",
-            "백화점",
-            "브랜드"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "난징 시내 최대 상업지구, 백화점과 명품 매장",
-        "long_desc": "난징 시내 최대 상업지구, 백화점과 명품 매장"
-    },
-    {
-        "id": "nkg-0017",
-        "slug": "hunan-road-shopping-street",
-        "region": "nanjing",
-        "category": "shopping",
-        "name_ko": "후난로 쇼핑거리",
-        "name_zh": "湖南路商业街",
-        "tags": [
-            "쇼핑",
-            "음식거리",
-            "도심"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "후난루의 음식과 쇼핑 거리",
-        "long_desc": "후난루의 음식과 쇼핑 거리"
-    },
-    {
-        "id": "nkg-0018",
-        "slug": "taiping-nanlu-shopping-street",
-        "region": "nanjing",
-        "category": "shopping",
-        "name_ko": "태평남로 쇼핑가",
-        "name_zh": "太平南路购物街",
-        "tags": [
-            "쇼핑",
-            "명품",
-            "도심"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "태평남로의 명품 패션 거리",
-        "long_desc": "태평남로의 명품 패션 거리"
-    },
-    {
-        "id": "nkg-0019",
-        "slug": "jinling-department-store",
-        "region": "nanjing",
-        "category": "shopping",
-        "name_ko": "금릉 백화점",
-        "name_zh": "金陵百货",
-        "tags": [
-            "백화점",
-            "브랜드",
-            "쇼핑"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "지역 대표 백화점",
-        "long_desc": "지역 대표 백화점"
-    },
-    {
-        "id": "nkg-0020",
-        "slug": "chaotiangong-antique-market",
-        "region": "nanjing",
-        "category": "shopping",
-        "name_ko": "차오톈궁 골동시장",
-        "name_zh": "朝天宫古玩市场",
-        "tags": [
-            "골동품",
-            "시장",
-            "문화"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "골동품과 수집품을 파는 시장",
-        "long_desc": "골동품과 수집품을 파는 시장"
-    },
-    {
-        "id": "nkg-0021",
-        "slug": "laomendong",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "라오먼동",
-        "name_zh": "老门东",
-        "tags": [
-            "역사",
-            "문화",
-            "산책"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "명대 성벽 옆 전통과 현대가 공존하는 라오먼동",
-        "long_desc": "중화문 동쪽 진화이구에 자리한 라오먼동은 약 15만㎡ 규모로 구성된 역사 문화 거리다【58886781145415†L10-L17】. 명·청대에 번성한 주민·상가 지역이었으며 현재는 부자묘–친화이 관광벨트의 일부로 책방, 예술관, 몰입형 공연장이 들어서 있다. 회색 벽돌과 마패형 벽, 안마당 등 전통 가옥을 현대적 공간과 조화시켰으며, 인근에 난징성벽의 가장 길고 잘 보존된 구간이 있어 성벽을 오르며 자금산과 옛 시내를 내려다볼 수 있다【58886781145415†L88-L97】【58886781145415†L103-L114】."
-    },
-    {
-        "id": "nkg-0022",
-        "slug": "nanjing-massacre-memorial-hall",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "난징대학살 기념관",
-        "name_zh": "侵华日军南京大屠杀遇难同胞纪念馆",
-        "tags": [
-            "역사",
-            "추모",
-            "박물관"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "1937년 대학살 희생자를 추모하는 기념관",
-        "long_desc": "1937년 난징대학살 희생자들을 추모하고 침략의 역사를 기억하기 위해 1985년 개관한 기념관이다. 전시관에는 4천여 점의 사진, 9,992점의 문화유물과 262편의 영상 자료가 있어 잔혹·투쟁·승리·평화라는 주제로 역사를 전달한다【524433005421735†L16-L19】. 국내외 지도자들이 방문하는 국가 애국주의 교육기지이자 국가급 박물관으로, 2014년 12월부터 국가추모식이 이곳에서 열린다【524433005421735†L24-L38】."
-    },
-    {
-        "id": "nkg-0023",
-        "slug": "yangtze-river-bridge",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "양쯔강 대교",
-        "name_zh": "南京长江大桥",
-        "tags": [
-            "랜드마크",
-            "야경",
-            "교량"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "중국 첫 자체 설계의 양쯔강 도로·철도교",
-        "long_desc": "1960년부터 1968년까지 중국 기술로 설계·건설된 최초의 양쯔강 도로·철도교다. 교량은 길이 4,589m의 상층 도로와 6,772m의 하층 철도로 구성되어 있으며, 1,577m 길이의 주교와 3,012m의 접근교에 9개의 교각이 있다【78896905821883†L32-L70】. 양면에는 주철 부조 200여 점과 가로등 150쌍이 장식되어 있으며 1,024개의 투광등이 밤하늘을 밝힌다. 완공으로 강을 건너는 시간이 몇 시간에서 몇 분으로 줄어들어 난징의 상징적인 야경 명소가 되었다."
-    },
-    {
-        "id": "nkg-0024",
-        "slug": "nanjing-city-wall",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "난징성벽",
-        "name_zh": "南京城墙",
-        "tags": [
-            "역사",
-            "성벽",
-            "하이킹"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "원둘레 35km 중 21km가 남은 명나라 수도 성벽",
-        "long_desc": "명나라 초 황제가 남경을 수도로 삼으면서 1366년부터 21년간 축조한 도성 성벽으로 원둘레는 약 35km, 높이 14~21m, 폭 14m에 달한다【41220629684276†L32-L41】. 현재는 약 21km가 남아 있으며 난징이 중국에서 몇 안 되는 성벽 도시라는 사실을 보여준다【41220629684276†L36-L39】. 축성에는 약 3억5000만 장의 벽돌이 사용됐고 각 벽돌에는 제작지와 감독관 이름이 새겨져 있어 역사적 가치를 더한다【41220629684276†L45-L50】. 성벽은 외성, 내성, 황성, 궁성 네 부분으로 구성되며 산과 강을 지형에 따라 활용한 뛰어난 도시 방어 유적으로 평가된다【41220629684276†L52-L58】【41220629684276†L61-L65】."
-    },
-    {
-        "id": "nkg-0025",
-        "slug": "1912-block",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "1912 블록",
-        "name_zh": "南京1912街区",
-        "tags": [
-            "야간",
-            "바",
-            "도심"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "중화민국 건물을 활용한 난징의 밤문화 거리",
-        "long_desc": "옛 중화민국 시절의 건물을 리모델링한 1912 거리에는 그 시대의 건축물이 17채와 4개의 엔터테인먼트 광장이 남아 있다【326717664378766†L36-L42】. 회색 벽돌, 꽃문양 창문, 처마가 있는 중국식 건축에 서양식 카페와 바가 어우러져 상하이 신톈디를 연상시키는 분위기를 만든다【326717664378766†L44-L49】. 밤이 되면 젊은이와 관광객이 몰려 바·펍·디스코·찻집을 즐기며 난징의 현대적 야경을 체험하는 곳이다【326717664378766†L36-L53】."
-    },
-    {
-        "id": "nkg-0026",
-        "slug": "jiming-temple",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "남경 고계명사",
-        "name_zh": "鸡鸣寺",
-        "tags": [
-            "사찰",
-            "역사",
-            "벚꽃"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "300년에 세워진 난징의 고찰과 벚꽃 명소",
-        "long_desc": "현무호 북쪽에 자리한 짐밍사(고계명사)는 서진 시기인 300년에 세워진 난징에서 가장 오래된 사찰 가운데 하나다【311056506632941†L63-L76】. 처음에는 도교 사원이었으나 남북조와 명나라를 거치며 불교 사찰로 확장되었고 1387년 명 태조가 대규모로 중건하면서 ‘짐밍사’라 명명했다【311056506632941†L70-L79】. 청명절에는 사찰 앞 도로를 따라 벚꽃이 만개하고 여름에는 약사불탑에 올라 현무호의 연꽃을 내려다볼 수 있어 많은 관광객이 찾는다【311056506632941†L63-L68】."
-    },
-    {
-        "id": "nkg-0027",
-        "slug": "usnisa-palace",
-        "region": "nanjing",
-        "category": "travel",
-        "name_ko": "우수산 불정궁",
-        "name_zh": "牛首山佛顶宫",
-        "tags": [
-            "사찰",
-            "불교",
-            "건축"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "불정사리를 봉안한 거대한 지하 궁전",
-        "long_desc": "우수산 문화공원에 자리한 불정궁은 부처님의 두정 사리를 모시기 위해 지하에 건설된 궁전형 사찰이다. 건물은 길이 220m, 너비 160m, 높이 89.3m에 달하며 면적이 약 13만6000㎡에 이르는 대규모 복합 단지로, 지상에는 큰 돔과 작은 돔이 솟아 Foding 광장 위 52m 높이를 자랑한다【653665695957316†L364-L370】. 지하에는 56개의 비천문과 구름문 기둥으로 이뤄진 연꽃좌가 있으며, 1930~1950년대 철광 채굴로 생긴 깊이 60m의 갱도를 활용해 조성되었다【653665695957316†L372-L378】. 내부에는 천불전과 만불회랑 등이 있어 장엄한 불교 예술을 감상할 수 있다【653665695957316†L384-L410】."
-    },
-    {
-        "id": "nkg-0028",
-        "slug": "nanjing-dapaidang",
-        "region": "nanjing",
-        "category": "food",
-        "name_ko": "남경대패당",
-        "name_zh": "南京大牌档",
-        "tags": [
-            "가정식",
-            "현지",
-            "체인"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "南京大牌档",
-        "amap_search_city": "320100",
-        "status": "published",
-        "short_desc": "난징식 가정식 요리 체인",
-        "long_desc": "난징식 가정식 요리 체인"
-    },
-    {
-        "id": "nkg-0029",
-        "slug": "waipojia",
-        "region": "nanjing",
-        "category": "food",
-        "name_ko": "와이포지아",
-        "name_zh": "外婆家",
-        "tags": [
-            "가정식",
-            "체인",
-            "맛집"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "外婆家",
-        "amap_search_city": "320100",
-        "status": "published",
-        "short_desc": "중국식 가정식 요리 체인",
-        "long_desc": "중국식 가정식 요리 체인"
-    },
-    {
-        "id": "nkg-0030",
-        "slug": "henjiuyiqian",
-        "region": "nanjing",
-        "category": "food",
-        "name_ko": "헌지우이치앤",
-        "name_zh": "很久以前羊肉串",
-        "tags": [
-            "양꼬치",
-            "현지",
-            "체인"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "很久以前羊肉串",
-        "amap_search_city": "320100",
-        "status": "published",
-        "short_desc": "양꼬치 전문 체인",
-        "long_desc": "양꼬치 전문 체인"
-    },
-    {
-        "id": "nkg-0031",
-        "slug": "fangcun-tucai",
-        "region": "nanjing",
-        "category": "food",
-        "name_ko": "芳村土菜硏究所",
-        "name_zh": "芳村土菜研究所",
-        "tags": [
-            "가정식",
-            "현지",
-            "맛집"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "芳村土菜研究所",
-        "amap_search_city": "320100",
-        "status": "published",
-        "short_desc": "지역 가정식 요리 연구소",
-        "long_desc": "지역 가정식 요리 연구소"
-    },
-    {
-        "id": "nkg-0032",
-        "slug": "liji-halal",
-        "region": "nanjing",
-        "category": "food",
-        "name_ko": "李记清真馆",
-        "name_zh": "李记清真馆",
-        "tags": [
-            "할랄",
-            "소고기",
-            "맛집"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "李记清真馆",
-        "amap_search_city": "320100",
-        "status": "published",
-        "short_desc": "할랄 요리와 소고기 국수",
-        "long_desc": "할랄 요리와 소고기 국수"
-    },
-    {
-        "id": "nkg-0033",
-        "slug": "heytea",
-        "region": "nanjing",
-        "category": "food",
-        "name_ko": "헤이티",
-        "name_zh": "喜茶",
-        "tags": [
-            "음료",
-            "치즈폼",
-            "체인"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "喜茶",
-        "amap_search_city": "320100",
-        "status": "published",
-        "short_desc": "치즈폼과 과일차 전문 티 브랜드",
-        "long_desc": "치즈폼과 과일차 전문 티 브랜드"
-    },
-    {
-        "id": "nkg-0034",
-        "slug": "bawangchaji",
-        "region": "nanjing",
-        "category": "food",
-        "name_ko": "패왕차히(Chagee)",
-        "name_zh": "霸王茶姬",
-        "tags": [
-            "밀크티",
-            "체인",
-            "음료"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "霸王茶姬",
-        "amap_search_city": "320100",
-        "status": "published",
-        "short_desc": "장원영이 선택한 밀크티 브랜드",
-        "long_desc": "장원영이 선택한 밀크티 브랜드"
-    },
-    {
-        "id": "nkg-0035",
-        "slug": "darunfa",
-        "region": "nanjing",
-        "category": "shopping",
-        "name_ko": "따룬파",
-        "name_zh": "大润发",
-        "tags": [
-            "대형마트",
-            "쇼핑",
-            "생활"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "대형마트",
-        "long_desc": "대형마트"
-    },
-    {
-        "id": "nkg-0036",
-        "slug": "metro",
-        "region": "nanjing",
-        "category": "shopping",
-        "name_ko": "METRO",
-        "name_zh": "麦德龙",
-        "tags": [
-            "대형마트",
-            "도매",
-            "할인"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "창고형 도매 마트",
-        "long_desc": "창고형 도매 마트"
-    },
-    {
-        "id": "nkg-0037",
-        "slug": "wanda-mall",
-        "region": "nanjing",
-        "category": "shopping",
-        "name_ko": "완다몰",
-        "name_zh": "万达广场",
-        "tags": [
-            "쇼핑몰",
-            "레저",
-            "브랜드"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "복합 쇼핑몰",
-        "long_desc": "복합 쇼핑몰"
-    },
-    {
-        "id": "nkg-0038",
-        "slug": "deji-plaza",
-        "region": "nanjing",
-        "category": "shopping",
-        "name_ko": "Techi Plaza",
-        "name_zh": "德基广场",
-        "tags": [
-            "백화점",
-            "쇼핑몰",
-            "고급"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "고급 백화점과 쇼핑몰",
-        "long_desc": "고급 백화점과 쇼핑몰"
-    },
-    {
-        "id": "nkg-0039",
-        "slug": "miniso",
-        "region": "nanjing",
-        "category": "shopping",
-        "name_ko": "MINISO",
-        "name_zh": "名创优品",
-        "tags": [
-            "생활용품",
-            "체인",
-            "저렴"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "저가 생활용품 체인",
-        "long_desc": "저가 생활용품 체인"
-    },
-    {
-        "id": "nkg-0040",
-        "slug": "pop-mart",
-        "region": "nanjing",
-        "category": "shopping",
-        "name_ko": "POP MART",
-        "name_zh": "泡泡玛特",
-        "tags": [
-            "캐릭터",
-            "피규어",
-            "굿즈"
-        ],
-        "amap_poiid": "",
-        "status": "published",
-        "short_desc": "캐릭터 피규어와 굿즈 전문",
-        "long_desc": "캐릭터 피규어와 굿즈 전문"
-    }
+  {
+    "id": "nkg-0001",
+    "slug": "sun-yat-sen-mausoleum",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "중산릉",
+    "name_zh": "中山陵",
+    "tags": [
+      "역사",
+      "영웅",
+      "건축"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "민주혁명가 쑨원의 묘가 있는 영묘",
+    "long_desc": "자금산 남쪽 기슭에 위치한 이 영묘는 중국 혁명가 쑨원이 잠든 곳이다. 1926년부터 1929년까지 건설되었으며, 파란색 기와를 얹은 아치문과 480m 길이의 돌계단, 백색 대리석으로 장식된 제당과 묘실로 이루어져 있다. 건축과 자연이 조화롭게 어우러져 ‘현대 중국 건축사 최초의 영묘’로 불린다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%AD%E5%B1%B1%E9%99%B5&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0002",
+    "slug": "xiaoling-mausoleum-of-ming-dynasty",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "명효릉",
+    "name_zh": "明孝陵",
+    "tags": [
+      "세계문화유산",
+      "역사",
+      "능묘"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "명 태조 주원장과 황후가 합장된 능",
+    "long_desc": "1381년에 건조를 시작해 명나라 태조 주원장과 황후가 1398년에 안치된 황릉이다. 참배길, 금수문, 성도 등 부속 시설과 매화계곡·자하호 등 주변 명소로 이뤄져 있으며, 정교한 석조 조각과 거대한 규모로 유명하다. 명청 시대 제왕릉의 원형으로 2003년 세계문화유산으로 등재되었다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%98%8E%E5%AD%9D%E9%99%B5&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0003",
+    "slug": "qinhuai-river",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "친화이강",
+    "name_zh": "秦淮河",
+    "tags": [
+      "강",
+      "야경",
+      "배투어"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "역사와 야경이 아름다운 친화이강",
+    "long_desc": "양쯔강의 지류로 길이 110km에 달하는 난징 최대의 강이다. 내강은 도심을 관통하고 외강은 명대 성벽을 따라 흐르며, 수천 년 동안 나성의 문화를 키워왔다【195894833010746†L27-L33】. 유람선에서 바라보는 야경이 유명해 공자사원, 잔위안 정원, 중화문 등 역사 유적과 화려한 등롱을 함께 감상할 수 있다【195894833010746†L49-L63】.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%A7%A6%E6%B7%AE%E6%B2%B3&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0004",
+    "slug": "zhonghua-gate-city-wall",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "중화문 성벽",
+    "name_zh": "中华门城堡",
+    "tags": [
+      "성벽",
+      "역사",
+      "전망"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "명대 난징성 남문인 중화문 성문과 성벽",
+    "long_desc": "명나라 초기에 21년에 걸쳐 축조된 난징성벽 남쪽의 주 출입문이다. 성벽 전체는 원둘레 약 35km로 높이 14~21m, 폭 14m이며【41220629684276†L32-L41】, 350만 장의 벽돌마다 산지와 감독자의 이름이 새겨져 있다【41220629684276†L45-L50】. 중화문은 계단식으로 4개 성루와 방어시설을 갖춘 중국 최대의 보루식 문루로, 성벽 위 산책과 시내 조망을 즐길 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%AD%E5%8D%8E%E9%97%A8%E5%9F%8E%E5%A0%A1&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0005",
+    "slug": "presidential-palace-nanjing",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "난징 대통령부",
+    "name_zh": "总统府",
+    "tags": [
+      "역사",
+      "건축",
+      "박물관"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "중국 근대사의 무대가 된 대통령부",
+    "long_desc": "장쑤성 난징시 창장로에 자리한 현대 중국 최대 규모의 근대 건축군으로 면적은 약 9만㎡에 이른다【881614380659482†L151-L159】. 명대 왕공의 저택으로 시작해 청대 강소총독부, 1921년 쑨원이 임시대총통 취임식을 치른 곳, 1927년 국민정부 청사로 쓰였으며【881614380659482†L165-L172】, 이후 현대사 박물관으로 탈바꿈했다. 서원·중원·동원으로 나뉘며 중국식 정원과 서양식 건축이 어우러져 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%80%BB%E7%BB%9F%E5%BA%9C&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0006",
+    "slug": "purple-mountain",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "자금산",
+    "name_zh": "紫金山",
+    "tags": [
+      "산",
+      "자연",
+      "하이킹"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "역사와 자연이 어우러진 자금산 명승",
+    "long_desc": "난징 동부 교외에 우뚝 솟은 자금산은 정상에 자줏빛 구름이 떠 이름 붙여진 명산이다. 총 면적 약 31㎢에 200여 개의 명승지가 있으며【354215381563825†L36-L49】, 남쪽의 중산릉, 서쪽의 명효릉, 동쪽의 영곡사, 산정의 투퉈령 등 네 핵심 관광지로 구성된다【354215381563825†L42-L49】. 아름다운 자연풍경과 역사문화 유적을 동시에 감상할 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%B4%AB%E9%87%91%E5%B1%B1&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0007",
+    "slug": "confucius-temple-fuzimiao",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "부자묘(공자 사원)",
+    "name_zh": "夫子庙",
+    "tags": [
+      "사원",
+      "문화",
+      "먹거리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "공자를 모시는 사당과 전통 상가거리",
+    "long_desc": "1034년에 처음 지어진 이 사원은 공자를 숭배하기 위해 세워졌다가 여러 차례 화재와 전쟁으로 파괴되어 1984년에 명·청식 건물군으로 재건됐다【156386731651279†L30-L44】. 단일 사당이 아닌 중국 과거제도의 전시관과 학궁을 포함한 복합 단지로, 강남 공원이 위치한 110m 길이의 벽화가 있다. 대성전에는 중국 최대 크기의 공자상과 옥·금·은으로 만든 38개의 판이 전시돼 있으며, 주변의 상가와 먹거리 골목에서는 전통 간식과 상품을 즐길 수 있다【156386731651279†L49-L76】.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%AB%E5%AD%90%E5%BA%99&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0008",
+    "slug": "xuanwu-lake",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "현무호",
+    "name_zh": "玄武湖",
+    "tags": [
+      "호수",
+      "산책",
+      "보트"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "도심 속 5섬이 연결된 왕실 호수공원",
+    "long_desc": "난징 도심 북동쪽에 위치한 현무호는 면적 444헥타르로 5개의 섬이 아치형 다리로 연결된 왕실 호수공원이다【890704613824202†L170-L179】. 호수 주변에는 사당, 탑, 정자, 찻집, 레스토랑이 있고 작은 동물원과 놀이시설도 있다. 과거에는 황실의 군사 훈련장과 금지된 정원이었지만 1911년 공원으로 개방되었으며, 봄의 벚꽃과 여름의 연꽃, 가을의 국화와 단풍이 유명하다【890704613824202†L251-L260】.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%8E%84%E6%AD%A6%E6%B9%96&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0009",
+    "slug": "nanjing-museum",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "난징 박물관",
+    "name_zh": "南京博物院",
+    "tags": [
+      "박물관",
+      "역사",
+      "문화"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "중국 2대 규모의 종합 박물관",
+    "long_desc": "자금산 남쪽 기슭에 자리한 이 박물관은 1933년 교육자 차이위안페이의 제안으로 설립된 중국 제2의 규모를 자랑하는 종합 박물관이다【373317453828906†L30-L37】. 8만5000㎡의 전시 공간에 옥기, 청동기, 도자기, 회화 등 43만여 점의 소장품을 보유하며【373317453828906†L33-L44】, 역사관·예술관·디지털관·중화민국관·무형문화유산관·특별전시관 등 6개 전시관으로 구성돼 있다【373317453828906†L43-L45】.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0010",
+    "slug": "zhanyuan-garden",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "잔위안 정원",
+    "name_zh": "瞻园",
+    "tags": [
+      "정원",
+      "고택",
+      "문화"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "명대 장군의 사저였던 전통 정원",
+    "long_desc": "친화이강 근처에 자리한 잔위안 정원은 명대 초 장군 서달의 사가 정원으로 조성되었다가 태평천국 시기에는 지도자들의 거처로 이용되며 파괴와 재건을 거듭했다【903404865709184†L104-L118】. 현재 약 2만5100㎡ 규모의 전통 정원으로, 20여 개의 정원 풍경과 명·청대 건축물, 기암괴석이 어우러져 난징에서 가장 오래된 명대 양식의 건축군으로 손꼽힌다【903404865709184†L118-L124】. 정원 안에는 태평천국역사박물관이 있어 난징의 역사와 문화를 함께 체험할 수 있다【903404865709184†L118-L126】.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9E%BB%E5%9B%AD&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0011",
+    "slug": "ma-xiang-xing-restaurant",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "마샹싱 레스토랑",
+    "name_zh": "马祥兴菜馆",
+    "tags": [
+      "할랄",
+      "만다린피쉬",
+      "가성비"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "马祥兴菜馆",
+    "amap_search_city": "320100",
+    "status": "published",
+    "short_desc": "할랄 중국식 요리와 만다린피시",
+    "long_desc": "할랄 중국식 요리와 만다린피시",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%A9%AC%E7%A5%A5%E5%85%B4%E8%8F%9C%E9%A6%86&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0012",
+    "slug": "han-fu-xing-restaurant",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "한푸싱 레스토랑",
+    "name_zh": "韩复兴",
+    "tags": [
+      "소금오리",
+      "전통",
+      "간식"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "韩复兴",
+    "amap_search_city": "320100",
+    "status": "published",
+    "short_desc": "소금오리와 남경식 전통 간식",
+    "long_desc": "소금오리와 남경식 전통 간식",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9F%A9%E5%A4%8D%E5%85%B4&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0013",
+    "slug": "qi-fang-ge-restaurant",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "치팡거 레스토랑",
+    "name_zh": "奇芳阁",
+    "tags": [
+      "전통요리",
+      "참깨케이크",
+      "만두"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "奇芳阁",
+    "amap_search_city": "320100",
+    "status": "published",
+    "short_desc": "참깨케이크와 전통 만두",
+    "long_desc": "참깨케이크와 전통 만두",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A5%87%E8%8A%B3%E9%98%81&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0014",
+    "slug": "jiang-you-ji-restaurant",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "장유지 포스티커",
+    "name_zh": "蒋有记",
+    "tags": [
+      "쇠고기만두",
+      "노포",
+      "간식"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "蒋有记",
+    "amap_search_city": "320100",
+    "status": "published",
+    "short_desc": "쇠고기 만두와 포스티커",
+    "long_desc": "쇠고기 만두와 포스티커",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%92%8B%E6%9C%89%E8%AE%B0&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0015",
+    "slug": "liu-chang-xing-restaurant",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "류창싱 레스토랑",
+    "name_zh": "刘长兴",
+    "tags": [
+      "게살샤오롱바오",
+      "아침식사",
+      "현지"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "刘长兴",
+    "amap_search_city": "320100",
+    "status": "published",
+    "short_desc": "게살 샤오롱바오와 현지 딤섬",
+    "long_desc": "게살 샤오롱바오와 현지 딤섬",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%88%98%E9%95%BF%E5%85%B4&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0016",
+    "slug": "xinjiekou-shopping-district",
+    "region": "nanjing",
+    "category": "shopping",
+    "name_ko": "신제커우 상업지구",
+    "name_zh": "新街口商圈",
+    "tags": [
+      "도심",
+      "백화점",
+      "브랜드"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "난징 시내 최대 상업지구, 백화점과 명품 매장",
+    "long_desc": "난징 시내 최대 상업지구, 백화점과 명품 매장",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B0%E8%A1%97%E5%8F%A3%E5%95%86%E5%9C%88&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0017",
+    "slug": "hunan-road-shopping-street",
+    "region": "nanjing",
+    "category": "shopping",
+    "name_ko": "후난로 쇼핑거리",
+    "name_zh": "湖南路商业街",
+    "tags": [
+      "쇼핑",
+      "음식거리",
+      "도심"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "후난루의 음식과 쇼핑 거리",
+    "long_desc": "후난루의 음식과 쇼핑 거리",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B9%96%E5%8D%97%E8%B7%AF%E5%95%86%E4%B8%9A%E8%A1%97&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0018",
+    "slug": "taiping-nanlu-shopping-street",
+    "region": "nanjing",
+    "category": "shopping",
+    "name_ko": "태평남로 쇼핑가",
+    "name_zh": "太平南路购物街",
+    "tags": [
+      "쇼핑",
+      "명품",
+      "도심"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "태평남로의 명품 패션 거리",
+    "long_desc": "태평남로의 명품 패션 거리",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%AA%E5%B9%B3%E5%8D%97%E8%B7%AF%E8%B4%AD%E7%89%A9%E8%A1%97&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0019",
+    "slug": "jinling-department-store",
+    "region": "nanjing",
+    "category": "shopping",
+    "name_ko": "금릉 백화점",
+    "name_zh": "金陵百货",
+    "tags": [
+      "백화점",
+      "브랜드",
+      "쇼핑"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "지역 대표 백화점",
+    "long_desc": "지역 대표 백화점",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%87%91%E9%99%B5%E7%99%BE%E8%B4%A7&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0020",
+    "slug": "chaotiangong-antique-market",
+    "region": "nanjing",
+    "category": "shopping",
+    "name_ko": "차오톈궁 골동시장",
+    "name_zh": "朝天宫古玩市场",
+    "tags": [
+      "골동품",
+      "시장",
+      "문화"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "골동품과 수집품을 파는 시장",
+    "long_desc": "골동품과 수집품을 파는 시장",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%9C%9D%E5%A4%A9%E5%AE%AB%E5%8F%A4%E7%8E%A9%E5%B8%82%E5%9C%BA&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0021",
+    "slug": "laomendong",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "라오먼동",
+    "name_zh": "老门东",
+    "tags": [
+      "역사",
+      "문화",
+      "산책"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "명대 성벽 옆 전통과 현대가 공존하는 라오먼동",
+    "long_desc": "중화문 동쪽 진화이구에 자리한 라오먼동은 약 15만㎡ 규모로 구성된 역사 문화 거리다【58886781145415†L10-L17】. 명·청대에 번성한 주민·상가 지역이었으며 현재는 부자묘–친화이 관광벨트의 일부로 책방, 예술관, 몰입형 공연장이 들어서 있다. 회색 벽돌과 마패형 벽, 안마당 등 전통 가옥을 현대적 공간과 조화시켰으며, 인근에 난징성벽의 가장 길고 잘 보존된 구간이 있어 성벽을 오르며 자금산과 옛 시내를 내려다볼 수 있다【58886781145415†L88-L97】【58886781145415†L103-L114】.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%80%81%E9%97%A8%E4%B8%9C&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0022",
+    "slug": "nanjing-massacre-memorial-hall",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "난징대학살 기념관",
+    "name_zh": "侵华日军南京大屠杀遇难同胞纪念馆",
+    "tags": [
+      "역사",
+      "추모",
+      "박물관"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "1937년 대학살 희생자를 추모하는 기념관",
+    "long_desc": "1937년 난징대학살 희생자들을 추모하고 침략의 역사를 기억하기 위해 1985년 개관한 기념관이다. 전시관에는 4천여 점의 사진, 9,992점의 문화유물과 262편의 영상 자료가 있어 잔혹·투쟁·승리·평화라는 주제로 역사를 전달한다【524433005421735†L16-L19】. 국내외 지도자들이 방문하는 국가 애국주의 교육기지이자 국가급 박물관으로, 2014년 12월부터 국가추모식이 이곳에서 열린다【524433005421735†L24-L38】.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%BE%B5%E5%8D%8E%E6%97%A5%E5%86%9B%E5%8D%97%E4%BA%AC%E5%A4%A7%E5%B1%A0%E6%9D%80%E9%81%87%E9%9A%BE%E5%90%8C%E8%83%9E%E7%BA%AA%E5%BF%B5%E9%A6%86&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0023",
+    "slug": "yangtze-river-bridge",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "양쯔강 대교",
+    "name_zh": "南京长江大桥",
+    "tags": [
+      "랜드마크",
+      "야경",
+      "교량"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "중국 첫 자체 설계의 양쯔강 도로·철도교",
+    "long_desc": "1960년부터 1968년까지 중국 기술로 설계·건설된 최초의 양쯔강 도로·철도교다. 교량은 길이 4,589m의 상층 도로와 6,772m의 하층 철도로 구성되어 있으며, 1,577m 길이의 주교와 3,012m의 접근교에 9개의 교각이 있다【78896905821883†L32-L70】. 양면에는 주철 부조 200여 점과 가로등 150쌍이 장식되어 있으며 1,024개의 투광등이 밤하늘을 밝힌다. 완공으로 강을 건너는 시간이 몇 시간에서 몇 분으로 줄어들어 난징의 상징적인 야경 명소가 되었다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%E9%95%BF%E6%B1%9F%E5%A4%A7%E6%A1%A5&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0024",
+    "slug": "nanjing-city-wall",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "난징성벽",
+    "name_zh": "南京城墙",
+    "tags": [
+      "역사",
+      "성벽",
+      "하이킹"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "원둘레 35km 중 21km가 남은 명나라 수도 성벽",
+    "long_desc": "명나라 초 황제가 남경을 수도로 삼으면서 1366년부터 21년간 축조한 도성 성벽으로 원둘레는 약 35km, 높이 14~21m, 폭 14m에 달한다【41220629684276†L32-L41】. 현재는 약 21km가 남아 있으며 난징이 중국에서 몇 안 되는 성벽 도시라는 사실을 보여준다【41220629684276†L36-L39】. 축성에는 약 3억5000만 장의 벽돌이 사용됐고 각 벽돌에는 제작지와 감독관 이름이 새겨져 있어 역사적 가치를 더한다【41220629684276†L45-L50】. 성벽은 외성, 내성, 황성, 궁성 네 부분으로 구성되며 산과 강을 지형에 따라 활용한 뛰어난 도시 방어 유적으로 평가된다【41220629684276†L52-L58】【41220629684276†L61-L65】.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%E5%9F%8E%E5%A2%99&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0025",
+    "slug": "1912-block",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "1912 블록",
+    "name_zh": "南京1912街区",
+    "tags": [
+      "야간",
+      "바",
+      "도심"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "중화민국 건물을 활용한 난징의 밤문화 거리",
+    "long_desc": "옛 중화민국 시절의 건물을 리모델링한 1912 거리에는 그 시대의 건축물이 17채와 4개의 엔터테인먼트 광장이 남아 있다【326717664378766†L36-L42】. 회색 벽돌, 꽃문양 창문, 처마가 있는 중국식 건축에 서양식 카페와 바가 어우러져 상하이 신톈디를 연상시키는 분위기를 만든다【326717664378766†L44-L49】. 밤이 되면 젊은이와 관광객이 몰려 바·펍·디스코·찻집을 즐기며 난징의 현대적 야경을 체험하는 곳이다【326717664378766†L36-L53】.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC1912%E8%A1%97%E5%8C%BA&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0026",
+    "slug": "jiming-temple",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "남경 고계명사",
+    "name_zh": "鸡鸣寺",
+    "tags": [
+      "사찰",
+      "역사",
+      "벚꽃"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "300년에 세워진 난징의 고찰과 벚꽃 명소",
+    "long_desc": "현무호 북쪽에 자리한 짐밍사(고계명사)는 서진 시기인 300년에 세워진 난징에서 가장 오래된 사찰 가운데 하나다【311056506632941†L63-L76】. 처음에는 도교 사원이었으나 남북조와 명나라를 거치며 불교 사찰로 확장되었고 1387년 명 태조가 대규모로 중건하면서 ‘짐밍사’라 명명했다【311056506632941†L70-L79】. 청명절에는 사찰 앞 도로를 따라 벚꽃이 만개하고 여름에는 약사불탑에 올라 현무호의 연꽃을 내려다볼 수 있어 많은 관광객이 찾는다【311056506632941†L63-L68】.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%B8%A1%E9%B8%A3%E5%AF%BA&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0027",
+    "slug": "usnisa-palace",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "우수산 불정궁",
+    "name_zh": "牛首山佛顶宫",
+    "tags": [
+      "사찰",
+      "불교",
+      "건축"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "불정사리를 봉안한 거대한 지하 궁전",
+    "long_desc": "우수산 문화공원에 자리한 불정궁은 부처님의 두정 사리를 모시기 위해 지하에 건설된 궁전형 사찰이다. 건물은 길이 220m, 너비 160m, 높이 89.3m에 달하며 면적이 약 13만6000㎡에 이르는 대규모 복합 단지로, 지상에는 큰 돔과 작은 돔이 솟아 Foding 광장 위 52m 높이를 자랑한다【653665695957316†L364-L370】. 지하에는 56개의 비천문과 구름문 기둥으로 이뤄진 연꽃좌가 있으며, 1930~1950년대 철광 채굴로 생긴 깊이 60m의 갱도를 활용해 조성되었다【653665695957316†L372-L378】. 내부에는 천불전과 만불회랑 등이 있어 장엄한 불교 예술을 감상할 수 있다【653665695957316†L384-L410】.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%89%9B%E9%A6%96%E5%B1%B1%E4%BD%9B%E9%A1%B6%E5%AE%AB&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0028",
+    "slug": "nanjing-dapaidang",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "남경대패당",
+    "name_zh": "南京大牌档",
+    "tags": [
+      "가정식",
+      "현지",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "南京大牌档",
+    "amap_search_city": "320100",
+    "status": "published",
+    "short_desc": "난징식 가정식 요리 체인",
+    "long_desc": "난징식 가정식 요리 체인",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%E5%A4%A7%E7%89%8C%E6%A1%A3&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0029",
+    "slug": "waipojia",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "와이포지아",
+    "name_zh": "外婆家",
+    "tags": [
+      "가정식",
+      "체인",
+      "맛집"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "外婆家",
+    "amap_search_city": "320100",
+    "status": "published",
+    "short_desc": "중국식 가정식 요리 체인",
+    "long_desc": "중국식 가정식 요리 체인",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0030",
+    "slug": "henjiuyiqian",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "헌지우이치앤",
+    "name_zh": "很久以前羊肉串",
+    "tags": [
+      "양꼬치",
+      "현지",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "很久以前羊肉串",
+    "amap_search_city": "320100",
+    "status": "published",
+    "short_desc": "양꼬치 전문 체인",
+    "long_desc": "양꼬치 전문 체인",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BE%88%E4%B9%85%E4%BB%A5%E5%89%8D%E7%BE%8A%E8%82%89%E4%B8%B2&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0031",
+    "slug": "fangcun-tucai",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "芳村土菜硏究所",
+    "name_zh": "芳村土菜研究所",
+    "tags": [
+      "가정식",
+      "현지",
+      "맛집"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "芳村土菜研究所",
+    "amap_search_city": "320100",
+    "status": "published",
+    "short_desc": "지역 가정식 요리 연구소",
+    "long_desc": "지역 가정식 요리 연구소",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8A%B3%E6%9D%91%E5%9C%9F%E8%8F%9C%E7%A0%94%E7%A9%B6%E6%89%80&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0032",
+    "slug": "liji-halal",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "李记清真馆",
+    "name_zh": "李记清真馆",
+    "tags": [
+      "할랄",
+      "소고기",
+      "맛집"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "李记清真馆",
+    "amap_search_city": "320100",
+    "status": "published",
+    "short_desc": "할랄 요리와 소고기 국수",
+    "long_desc": "할랄 요리와 소고기 국수",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%9D%8E%E8%AE%B0%E6%B8%85%E7%9C%9F%E9%A6%86&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0033",
+    "slug": "heytea",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "헤이티",
+    "name_zh": "喜茶",
+    "tags": [
+      "음료",
+      "치즈폼",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "喜茶",
+    "amap_search_city": "320100",
+    "status": "published",
+    "short_desc": "치즈폼과 과일차 전문 티 브랜드",
+    "long_desc": "치즈폼과 과일차 전문 티 브랜드",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0034",
+    "slug": "bawangchaji",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "패왕차히(Chagee)",
+    "name_zh": "霸王茶姬",
+    "tags": [
+      "밀크티",
+      "체인",
+      "음료"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "霸王茶姬",
+    "amap_search_city": "320100",
+    "status": "published",
+    "short_desc": "장원영이 선택한 밀크티 브랜드",
+    "long_desc": "장원영이 선택한 밀크티 브랜드",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0035",
+    "slug": "darunfa",
+    "region": "nanjing",
+    "category": "shopping",
+    "name_ko": "따룬파",
+    "name_zh": "大润发",
+    "tags": [
+      "대형마트",
+      "쇼핑",
+      "생활"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "대형마트",
+    "long_desc": "대형마트",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%B6%A6%E5%8F%91&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0036",
+    "slug": "metro",
+    "region": "nanjing",
+    "category": "shopping",
+    "name_ko": "METRO",
+    "name_zh": "麦德龙",
+    "tags": [
+      "대형마트",
+      "도매",
+      "할인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "창고형 도매 마트",
+    "long_desc": "창고형 도매 마트",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%BA%A6%E5%BE%B7%E9%BE%99&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0037",
+    "slug": "wanda-mall",
+    "region": "nanjing",
+    "category": "shopping",
+    "name_ko": "완다몰",
+    "name_zh": "万达广场",
+    "tags": [
+      "쇼핑몰",
+      "레저",
+      "브랜드"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "복합 쇼핑몰",
+    "long_desc": "복합 쇼핑몰",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%87%E8%BE%BE%E5%B9%BF%E5%9C%BA&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0038",
+    "slug": "deji-plaza",
+    "region": "nanjing",
+    "category": "shopping",
+    "name_ko": "Techi Plaza",
+    "name_zh": "德基广场",
+    "tags": [
+      "백화점",
+      "쇼핑몰",
+      "고급"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "고급 백화점과 쇼핑몰",
+    "long_desc": "고급 백화점과 쇼핑몰",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BE%B7%E5%9F%BA%E5%B9%BF%E5%9C%BA&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0039",
+    "slug": "miniso",
+    "region": "nanjing",
+    "category": "shopping",
+    "name_ko": "MINISO",
+    "name_zh": "名创优品",
+    "tags": [
+      "생활용품",
+      "체인",
+      "저렴"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "저가 생활용품 체인",
+    "long_desc": "저가 생활용품 체인",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=320100&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "nkg-0040",
+    "slug": "pop-mart",
+    "region": "nanjing",
+    "category": "shopping",
+    "name_ko": "POP MART",
+    "name_zh": "泡泡玛特",
+    "tags": [
+      "캐릭터",
+      "피규어",
+      "굿즈"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "캐릭터 피규어와 굿즈 전문",
+    "long_desc": "캐릭터 피규어와 굿즈 전문",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9&city=320100&view=list&callnative=1&src=gaodelink"
+  }
 ]

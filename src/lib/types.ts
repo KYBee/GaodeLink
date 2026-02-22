@@ -14,6 +14,7 @@ export interface Place {
   long_desc?: string;
   tags: string[];
   amap_poiid: string;
+  amap_uri?: string;
   status: PlaceStatus;
   amap_search_keyword?: string;
   amap_search_city?: string;
