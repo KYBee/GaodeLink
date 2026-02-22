@@ -1,314 +1,680 @@
 [
-    {
-        "id": "ynt-0001",
-        "slug": "penglai-pavilion-scenic-area",
-        "region": "yantai",
-        "category": "travel",
-        "name_ko": "펑라이각 경구",
-        "name_zh": "蓬莱阁景区",
-        "tags": [
-            "전망",
-            "유적",
-            "케이블카"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0002",
-        "slug": "yantai-mountain-scenic-spot",
-        "region": "yantai",
-        "category": "travel",
-        "name_ko": "옌타이산 경구",
-        "name_zh": "烟台山景区",
-        "tags": [
-            "등대",
-            "바다",
-            "역사"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0003",
-        "slug": "changyu-wine-culture-museum",
-        "region": "yantai",
-        "category": "travel",
-        "name_ko": "장위 와인문화박물관",
-        "name_zh": "张裕酒文化博物馆",
-        "tags": [
-            "와인",
-            "박물관",
-            "시음"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0004",
-        "slug": "yantai-gold-beach",
-        "region": "yantai",
-        "category": "travel",
-        "name_ko": "옌타이 골드비치",
-        "name_zh": "烟台金沙滩",
-        "tags": [
-            "해변",
-            "수영",
-            "휴양"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0005",
-        "slug": "penglai-water-city",
-        "region": "yantai",
-        "category": "travel",
-        "name_ko": "펑라이 수성",
-        "name_zh": "蓬莱水城",
-        "tags": [
-            "수군기지",
-            "역사",
-            "풍경"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0006",
-        "slug": "nanshan-park",
-        "region": "yantai",
-        "category": "travel",
-        "name_ko": "난산 공원",
-        "name_zh": "南山公园",
-        "tags": [
-            "공원",
-            "자연",
-            "산책"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0007",
-        "slug": "yangma-island",
-        "region": "yantai",
-        "category": "travel",
-        "name_ko": "양마다오(말 키우는 섬)",
-        "name_zh": "养马岛",
-        "tags": [
-            "섬",
-            "해변",
-            "자연"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0008",
-        "slug": "tashan-scenic-area",
-        "region": "yantai",
-        "category": "travel",
-        "name_ko": "타산 풍경구",
-        "name_zh": "塔山风景区",
-        "tags": [
-            "산",
-            "전망",
-            "케이블카"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0009",
-        "slug": "zhifu-bay",
-        "region": "yantai",
-        "category": "travel",
-        "name_ko": "즈푸만(지푸만)",
-        "name_zh": "芝罘湾",
-        "tags": [
-            "항구",
-            "해산물시장",
-            "산책"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0010",
-        "slug": "yantai-hill-lighthouse",
-        "region": "yantai",
-        "category": "travel",
-        "name_ko": "옌타이 산 등대",
-        "name_zh": "烟台山灯塔",
-        "tags": [
-            "등대",
-            "전망",
-            "바다"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0011",
-        "slug": "penglaichun-restaurant",
-        "region": "yantai",
-        "category": "food",
-        "name_ko": "펑라이춘 레스토랑",
-        "name_zh": "蓬莱春饭店",
-        "tags": [
-            "해산물",
-            "산둥요리",
-            "현지"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "蓬莱春饭店",
-        "amap_search_city": "370600",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0012",
-        "slug": "xile-restaurant",
-        "region": "yantai",
-        "category": "food",
-        "name_ko": "시러 레스토랑",
-        "name_zh": "喜乐餐厅",
-        "tags": [
-            "만두",
-            "해산물",
-            "맛집"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "喜乐餐厅",
-        "amap_search_city": "370600",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0013",
-        "slug": "shunshui-renqing-restaurant",
-        "region": "yantai",
-        "category": "food",
-        "name_ko": "순수인정 레스토랑",
-        "name_zh": "顺水人情饭店",
-        "tags": [
-            "해물탕",
-            "현지",
-            "분위기"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "顺水人情饭店",
-        "amap_search_city": "370600",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0014",
-        "slug": "yantai-renjia-old-restaurant",
-        "region": "yantai",
-        "category": "food",
-        "name_ko": "옌타이런자 올드 레스토랑",
-        "name_zh": "烟台人家老菜馆",
-        "tags": [
-            "산둥요리",
-            "가정식",
-            "맛집"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "烟台人家老菜馆",
-        "amap_search_city": "370600",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0015",
-        "slug": "juxiangyuan-casserole",
-        "region": "yantai",
-        "category": "food",
-        "name_ko": "쥐샹위안 전골집",
-        "name_zh": "聚香园砂锅店",
-        "tags": [
-            "전골",
-            "현지",
-            "보양"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "聚香园砂锅",
-        "amap_search_city": "370600",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0016",
-        "slug": "fushan-noodle-restaurant",
-        "region": "yantai",
-        "category": "food",
-        "name_ko": "푸산 국수집",
-        "name_zh": "福山拉面馆",
-        "tags": [
-            "국수",
-            "로컬",
-            "맛집"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "福山拉面馆",
-        "amap_search_city": "370600",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0017",
-        "slug": "south-avenue-shopping-street",
-        "region": "yantai",
-        "category": "shopping",
-        "name_ko": "남대가 쇼핑거리",
-        "name_zh": "南大街购物街",
-        "tags": [
-            "쇼핑",
-            "의류",
-            "도심"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0018",
-        "slug": "zhenhua-commercial-building",
-        "region": "yantai",
-        "category": "shopping",
-        "name_ko": "정화 상업빌딩",
-        "name_zh": "振华商厦",
-        "tags": [
-            "백화점",
-            "쇼핑",
-            "필수"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0019",
-        "slug": "hualian-commercial-building",
-        "region": "yantai",
-        "category": "shopping",
-        "name_ko": "화롄 백화점",
-        "name_zh": "华联商厦",
-        "tags": [
-            "쇼핑몰",
-            "편의",
-            "슈퍼"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "ynt-0020",
-        "slug": "sanzhan-wholesale-market",
-        "region": "yantai",
-        "category": "shopping",
-        "name_ko": "산잔 도매시장",
-        "name_zh": "三站批发市场",
-        "tags": [
-            "시장",
-            "도매",
-            "저렴"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    }
+  {
+    "id": "ynt-0001",
+    "slug": "penglai-pavilion-scenic-area",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "펑라이각 경구",
+    "name_zh": "蓬莱阁景区",
+    "tags": [
+      "전망",
+      "유적",
+      "케이블카"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "해안 절벽 위에 세워진 북송 시대의 고루와 궁전 건축이 모인 경관",
+    "long_desc": "북송 시대(1061) 단애산의 절벽 위에 지어진 봉래각 경구는 아미타사, 용왕궁, 천후궁, 삼청전, 노족전 등 여섯 개의 주요 건물로 이루어진 복합적인 절승지다. 건물들은 지세에 맞춰 배치되어 하늘과 인간의 조화라는 옛 철학을 표현하며, 옥빛이 도는 황해와 발해가 만나는 바다 풍경을 한눈에 볼 수 있어 고대부터 신선이 머무는 상상의 섬으로 알려져 왔다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%93%AC%E8%8E%B1%E9%98%81%E6%99%AF%E5%8C%BA&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0002",
+    "slug": "yantai-mountain-scenic-spot",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "옌타이산 경구",
+    "name_zh": "烟台山景区",
+    "tags": [
+      "등대",
+      "바다",
+      "역사"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "도시 중심에서 항구와 구시가지를 내려다보는 언덕 공원",
+    "long_desc": "옌타이산 경구는 도심의 낮은 언덕과 해안 산책로를 중심으로 한 공원으로, 정상에는 11층까지 올라갈 수 있는 등대가 있어 항구와 도시 전경을 한눈에 볼 수 있다. 언덕 주변에는 영국, 미국, 일본, 덴마크 등 19세기 조계시대에 세워진 서양식 영사관 건물이 남아 있고, 수목이 우거진 산책길과 전망대에서 항구와 노을을 즐길 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E5%B1%B1%E6%99%AF%E5%8C%BA&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0003",
+    "slug": "changyu-wine-culture-museum",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "장위 와인문화박물관",
+    "name_zh": "张裕酒文化博物馆",
+    "tags": [
+      "와인",
+      "박물관",
+      "시음"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "중국 최초의 전문 와인 박물관과 백년 된 지하 셀러",
+    "long_desc": "1892년 장유 와이너리를 설립한 장비시의 역사를 소개하는 박물관으로, 1992년에 개관해 국내 최초의 전문 와인 박물관으로 자리 잡았다. 1894년 건설된 지하 셀러(면적 약 3,054㎡)에는 600개가 넘는 오크통과 1908년 프랑스산 오크로 만든 대형 와인통이 보존되어 있으며, 전시관에서는 장유 와인의 발전사와 포도주 제조 과정을 사진과 유물로 살펴볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BC%A0%E8%A3%95%E9%85%92%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0004",
+    "slug": "yantai-gold-beach",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "옌타이 골드비치",
+    "name_zh": "烟台金沙滩",
+    "tags": [
+      "해변",
+      "수영",
+      "휴양"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "길게 뻗은 모래사장과 깨끗한 바닷물이 인기인 휴양해변",
+    "long_desc": "도심에서 가까운 금사탄해변은 편평한 모래사장과 투명한 물빛으로 유명한 휴양지로, 샤워 시설과 놀이터 등 편의시설이 잘 갖춰져 있다. 해안선을 따라 수 킬로미터 길이로 펼쳐진 모래사장에 고래 모양 조형물이 있어 포토 스폿으로 인기이며, 여름에는 수영과 해양 스포츠를 즐기고 겨울에는 바닷바람을 맞으며 산책하기 좋다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E9%87%91%E6%B2%99%E6%BB%A9&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0005",
+    "slug": "penglai-water-city",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "펑라이 수성",
+    "name_zh": "蓬莱水城",
+    "tags": [
+      "수군기지",
+      "역사",
+      "풍경"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "명나라 때 축조된 수군 기지와 항만 유적지",
+    "long_desc": "봉래 수성은 북송과 원나라 때 해상 방어 거점으로 형성된 후 홍무 9년(1376)에 본격적으로 조성된 수군 요새로, 해변 절벽과 작은 인공 해자를 활용해 천연 요새를 만들었다. 직사각형 평면의 성벽 둘레는 약 2.2km이며, 남문(육지)과 북문(바다) 두 개의 출입문을 통해 육상과 해상으로 나갈 수 있다. 내부의 소해(小海)는 길이 655m의 수역으로 배를 정박하고 훈련하는 공간이었으며, 파도 방지 시설과 병영, 등대 등이 남아 중국 해방 시대의 해안 방어 체계를 보여준다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%93%AC%E8%8E%B1%E6%B0%B4%E5%9F%8E&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0006",
+    "slug": "nanshan-park",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "난산 공원",
+    "name_zh": "南山公园",
+    "tags": [
+      "공원",
+      "자연",
+      "산책"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "호수와 꽃길, 동물원이 있는 도심 속 종합 공원",
+    "long_desc": "난산 공원은 자연경관과 레저, 놀이 시설이 어우러진 종합 도시 공원으로, 버드나무가 늘어선 인공호수와 돌다리, 피오니와 장미정원 등 계절별 꽃길이 펼쳐진다. 공원 내에는 80여 종 1,200마리 이상의 동물을 보유한 동물원과 시내 전경을 감상할 수 있는 대형 관람차 ‘스카이 크리스털 볼’, 아이들을 위한 놀이터와 장식이 화려한 장고롱 통로, 멀리 바다와 산을 바라볼 수 있는 기운정(岐云阁) 등 다양한 시설이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E5%B1%B1%E5%85%AC%E5%9B%AD&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0007",
+    "slug": "yangma-island",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "양마다오(말 키우는 섬)",
+    "name_zh": "养马岛",
+    "tags": [
+      "섬",
+      "해변",
+      "자연"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "황제의 말목장에서 시작된 푸른 바다와 기암의 휴양섬",
+    "long_desc": "‘말 키우는 섬’이라는 뜻의 양마다오는 진시황이 왕실 목장을 설치했던 데서 유래한 섬으로 면적 약 13.5㎢의 휴양지다. 해수에 포함된 광물질 때문에 에메랄드빛에서 티파니 블루까지 색이 변하는 바다와 하트 모양 동굴, 코끼리코 바위 등 기암괴석이 독특하며, 썰물 때에는 불가사리와 게를 잡을 수 있는 갯벌 체험도 가능하다. 고즈넉한 어촌 마을에는 붉은 기와집과 민박이 있어 신선한 해산물을 맛보고 현지 생활을 체험할 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%BB%E9%A9%AC%E5%B2%9B&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0008",
+    "slug": "tashan-scenic-area",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "타산 풍경구",
+    "name_zh": "塔山风景区",
+    "tags": [
+      "산",
+      "전망",
+      "케이블카"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "삼화탑과 고찰이 있는 자연·놀이형 산악공원",
+    "long_desc": "타산 풍경구는 도심 동남쪽에 자리한 산악공원으로, 주봉에 삼화탑이 세워져 ‘탑산’이라는 이름이 붙었다. 수백 년 역사의 태평암과 관음각, 용왕전 등 사찰과 삼화탑을 둘러보며 케이블카를 타고 정상까지 오를 수 있다. 산 아래에는 놀이 시설과 열대우림관, 동물 마을, 폭포 등 현대적 오락 공간이 있어 휴식과 즐길 거리를 모두 제공한다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A1%94%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0009",
+    "slug": "zhifu-bay",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "즈푸만(지푸만)",
+    "name_zh": "芝罘湾",
+    "tags": [
+      "항구",
+      "해산물시장",
+      "산책"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "항구와 해산물 시장이 어우러진 지푸만 해안",
+    "long_desc": "지푸만은 옛 ‘치푸’ 조계지였던 항만 지역으로, 현재도 조개와 생선을 실어나르는 어선과 여객선이 왕래하는 활기찬 항구다. 아침에는 신선한 해산물을 파는 시장이 열리고, 방문객은 원하는 해산물을 구입해 즉석에서 요리해 먹을 수 있으며, 저녁에는 산책로를 따라 항구와 석양을 바라보며 로컬 음식을 맛볼 수 있다. 산둥성의 옛 항구 분위기와 현대적인 마리나가 공존해 사진 촬영과 산책에 적합하다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8A%9D%E7%BD%98%E6%B9%BE&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0010",
+    "slug": "yantai-hill-lighthouse",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "옌타이 산 등대",
+    "name_zh": "烟台山灯塔",
+    "tags": [
+      "등대",
+      "전망",
+      "바다"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "옌타이산 정상에 서 있는 백색 등대 전망대",
+    "long_desc": "옌타이산 등대는 1900년대 초 세워진 11층짜리 등대로, 야간에는 항로를 밝혀주고 낮에는 관광객들이 계단을 따라 올라 도시와 항구의 전경을 감상할 수 있는 명소다. 서양식 영사관과 정원이 남아 있는 옌타이산 공원 내에 위치해 옛 조계지의 역사와 함께 해안 풍경을 한눈에 볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E5%B1%B1%E7%81%AF%E5%A1%94&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0011",
+    "slug": "penglaichun-restaurant",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "봉래춘",
+    "name_zh": "蓬莱春饭店",
+    "tags": [
+      "해산물",
+      "산둥요리",
+      "현지"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "蓬莱春饭店",
+    "amap_search_city": "370600",
+    "status": "published",
+    "short_desc": "이연복 쉐프가 선택한 맛집",
+    "long_desc": "해산물과 산둥요리를 맛볼 수 있는 현지 식당",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%93%AC%E8%8E%B1%E6%98%A5%E9%A5%AD%E5%BA%97&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0012",
+    "slug": "xile-restaurant",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "시러 레스토랑",
+    "name_zh": "喜乐餐厅",
+    "tags": [
+      "만두",
+      "해산물",
+      "맛집"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "喜乐餐厅",
+    "amap_search_city": "370600",
+    "status": "published",
+    "short_desc": "만두와 해산물이 유명한 현지 맛집",
+    "long_desc": "만두와 해산물이 유명한 현지 맛집",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E4%B9%90%E9%A4%90%E5%8E%85&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0013",
+    "slug": "shunshui-renqing-restaurant",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "순수인정 레스토랑",
+    "name_zh": "顺水人情饭店",
+    "tags": [
+      "해물탕",
+      "현지",
+      "분위기"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "顺水人情饭店",
+    "amap_search_city": "370600",
+    "status": "published",
+    "short_desc": "해물탕과 분위기 좋은 현지 식당",
+    "long_desc": "해물탕과 분위기 좋은 현지 식당",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%A1%BA%E6%B0%B4%E4%BA%BA%E6%83%85%E9%A5%AD%E5%BA%97&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0014",
+    "slug": "yantai-renjia-old-restaurant",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "옌타이런자 올드 레스토랑",
+    "name_zh": "烟台人家老菜馆",
+    "tags": [
+      "산둥요리",
+      "가정식",
+      "맛집"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "烟台人家老菜馆",
+    "amap_search_city": "370600",
+    "status": "published",
+    "short_desc": "산둥식 가정식 요리를 선보이는 식당",
+    "long_desc": "산둥식 가정식 요리를 선보이는 식당",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E4%BA%BA%E5%AE%B6%E8%80%81%E8%8F%9C%E9%A6%86&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0015",
+    "slug": "juxiangyuan-casserole",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "쥐샹위안 전골집",
+    "name_zh": "聚香园砂锅店",
+    "tags": [
+      "전골",
+      "현지",
+      "보양"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "聚香园砂锅",
+    "amap_search_city": "370600",
+    "status": "published",
+    "short_desc": "전골과 보양식을 즐길 수 있는 현지 식당",
+    "long_desc": "전골과 보양식을 즐길 수 있는 현지 식당",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%81%9A%E9%A6%99%E5%9B%AD%E7%A0%82%E9%94%85&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0016",
+    "slug": "fushan-noodle-restaurant",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "푸산 국수집",
+    "name_zh": "福山拉面馆",
+    "tags": [
+      "국수",
+      "로컬",
+      "맛집"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "福山拉面馆",
+    "amap_search_city": "370600",
+    "status": "published",
+    "short_desc": "현지식 라면을 맛볼 수 있는 국수집",
+    "long_desc": "현지식 라면을 맛볼 수 있는 국수집",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%A6%8F%E5%B1%B1%E6%8B%89%E9%9D%A2%E9%A6%86&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0017",
+    "slug": "south-avenue-shopping-street",
+    "region": "yantai",
+    "category": "shopping",
+    "name_ko": "남대가 쇼핑거리",
+    "name_zh": "南大街购物街",
+    "tags": [
+      "쇼핑",
+      "의류",
+      "도심"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "의류와 잡화를 구매할 수 있는 도심 쇼핑 거리",
+    "long_desc": "의류와 잡화를 구매할 수 있는 도심 쇼핑 거리",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E5%A4%A7%E8%A1%97%E8%B4%AD%E7%89%A9%E8%A1%97&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0018",
+    "slug": "zhenhua-commercial-building",
+    "region": "yantai",
+    "category": "shopping",
+    "name_ko": "정화 상업빌딩",
+    "name_zh": "振华商厦",
+    "tags": [
+      "백화점",
+      "쇼핑",
+      "필수"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다양한 브랜드가 입점한 대형 백화점",
+    "long_desc": "다양한 브랜드가 입점한 대형 백화점",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%8C%AF%E5%8D%8E%E5%95%86%E5%8E%A6&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0019",
+    "slug": "hualian-commercial-building",
+    "region": "yantai",
+    "category": "shopping",
+    "name_ko": "화롄 백화점",
+    "name_zh": "华联商厦",
+    "tags": [
+      "쇼핑몰",
+      "편의",
+      "슈퍼"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "백화점과 슈퍼마켓이 결합된 쇼핑몰",
+    "long_desc": "백화점과 슈퍼마켓이 결합된 쇼핑몰",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%8E%E8%81%94%E5%95%86%E5%8E%A6&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0020",
+    "slug": "sanzhan-wholesale-market",
+    "region": "yantai",
+    "category": "shopping",
+    "name_ko": "산잔 도매시장",
+    "name_zh": "三站批发市场",
+    "tags": [
+      "시장",
+      "도매",
+      "저렴"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "의류와 잡화를 저렴하게 살 수 있는 도매시장",
+    "long_desc": "의류와 잡화를 저렴하게 살 수 있는 도매시장",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%89%E7%AB%99%E6%89%B9%E5%8F%91%E5%B8%82%E5%9C%BA&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0021",
+    "slug": "suochengli",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "소청리",
+    "name_zh": "所城里",
+    "tags": [
+      "역사",
+      "문화거리",
+      "산책"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "옛 군사기지가 문화예술 거리로 변신한 역사 골목",
+    "long_desc": "원래는 연해 방어를 위한 수비대 거점이었으나, 오늘날에는 전통 건축과 현대적 예술 공간이 공존하는 문화 랜드마크로 탈바꿈했다. 차와 공예품을 파는 상점과 갤러리, 카페가 늘어서 있어 옛 골목의 풍경을 걸으며 사진을 찍고 공연을 관람할 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%89%80%E5%9F%8E%E9%87%8C&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0022",
+    "slug": "chaoyang-street",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "조양가",
+    "name_zh": "朝阳街",
+    "tags": [
+      "거리",
+      "역사",
+      "쇼핑"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "청나라 개항 이후 번창한 조계지 상점가",
+    "long_desc": "1872년에 개설된 조양가는 개항 이후 외국 기업과 우체국, 상점들이 들어서며 번화한 거리로 발전했으며, 중국과 서양식 건축이 조화를 이루어 연태의 항구문화를 보여준다. 19세기 말에는 17개 국가의 영사관이 조양가 일대에 자리했고 지금도 카페와 해산물 식당, 야외 테이블이 있는 보행자 거리로 재단장되어 150여 년의 역사를 느낄 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%9C%9D%E9%98%B3%E8%A1%97&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0023",
+    "slug": "hongkou-1920",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "홍커우 1920",
+    "name_zh": "虹口1920",
+    "tags": [
+      "문화거리",
+      "카페",
+      "역사"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "1920년대 중국·서양식 별장과 공방이 모인 미니 휴가 거리",
+    "long_desc": "1920년에 지어진 중국·서양식 빌라 21채를 리모델링한 거리로, 과거 연태의 핵심 상업구역을 ‘마이크로 휴가’ 공간으로 재생했다. 무료로 24시간 개방되어 있으며 바다를 바라보는 빨간사과하우스와 ‘Hello Yantai’ 벽화, 딸기곰 마당과 은공예 체험 공방, 카페와 서점 같은 문화 공간이 있어 산책과 체험을 즐길 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%99%B9%E5%8F%A31920&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0024",
+    "slug": "haichang-fishermans-wharf",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "해창 어인부두",
+    "name_zh": "海昌渔人码头",
+    "tags": [
+      "리조트",
+      "해양",
+      "테마파크"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "아쿠아리움과 온천이 있는 해양 테마 리조트",
+    "long_desc": "라이산 지구 빈하이중로에 자리한 해창 어인부두는 관광·요식·엔터테인먼트·쇼핑이 결합된 휴양지로, 거대한 고래상어 아쿠아리움에서는 해양 생물을 관람하고 공연을 즐길 수 있고, 옥외식 노천탕과 일본식 온천을 갖춘 해창 옥대산 온천에서 휴식을 취할 수 있다. 북미풍의 건물과 바다 풍경이 조화를 이루어 여유로운 산책과 사진 촬영에 적합하다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%B7%E6%98%8C%E6%B8%94%E4%BA%BA%E7%A0%81%E5%A4%B4&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0025",
+    "slug": "binhai-square",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "빈하이 광장",
+    "name_zh": "滨海广场",
+    "tags": [
+      "광장",
+      "산책",
+      "역사"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "해변 산책로와 19세기 건물이 어우러진 광장",
+    "long_desc": "빈하이 광장은 연태의 항구 문화를 테마로 조성한 해변 보행거리로, 파도 소리를 들으며 산책할 수 있는 조각과 녹지가 조화를 이루고 있다. 남쪽으로 들어가면 19세기 개항 시절의 중국·서양식 건축물이 늘어서 있어 옛 분위기를 느낄 수 있고, 사각지대 없이 정비된 거리에서 바다와 역사적 건축을 동시에 감상할 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%BB%A8%E6%B5%B7%E5%B9%BF%E5%9C%BA&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0026",
+    "slug": "weiku-kaoyu",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "위쿠 카오위",
+    "name_zh": "鱼酷烤鱼",
+    "tags": [
+      "카오위",
+      "생선",
+      "현지"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "활어를 재료로 한 카오위 생선구이 전문점",
+    "long_desc": "활어를 재료로 한 카오위 생선구이 전문점",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%B1%BC%E9%85%B7%E7%83%A4%E9%B1%BC&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0027",
+    "slug": "yishi-geda-tang",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "이씨거다탕",
+    "name_zh": "一氏疙瘩汤",
+    "tags": [
+      "거다탕",
+      "현지",
+      "맛집"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "연태식 덩어리 국인 거다탕을 맛볼 수 있는 식당",
+    "long_desc": "연태식 덩어리 국인 거다탕을 맛볼 수 있는 식당",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%80%E6%B0%8F%E7%96%99%E7%98%A9%E6%B1%A4&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0028",
+    "slug": "sanbei",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "SanBei",
+    "name_zh": "三倍",
+    "tags": [
+      "중식",
+      "핫플",
+      "퓨전"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다양한 중국 요리를 맛볼 수 있는 레스토랑",
+    "long_desc": "다양한 중국 요리를 맛볼 수 있는 레스토랑",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%89%E5%80%8D&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0029",
+    "slug": "wangpo-daxia-shrimp-hotpot",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "왕포따샤 새우훠궈",
+    "name_zh": "王婆大虾火锅",
+    "tags": [
+      "새우훠궈",
+      "해산물",
+      "현지"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "신선한 새우로 만든 훠궈 전문점",
+    "long_desc": "신선한 새우로 만든 훠궈 전문점",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%8E%8B%E5%A9%86%E5%A4%A7%E8%99%BE%E7%81%AB%E9%94%85&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0030",
+    "slug": "yantai-university-food-alley",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "연태 대학교 먹자골목",
+    "name_zh": "烟台大学美食街",
+    "tags": [
+      "거리",
+      "간식",
+      "학생"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "대학생들이 찾는 먹거리 골목",
+    "long_desc": "대학생들이 찾는 먹거리 골목",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E5%A4%A7%E5%AD%A6%E7%BE%8E%E9%A3%9F%E8%A1%97&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0031",
+    "slug": "more-yogurt",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "More Yogurt",
+    "name_zh": "茉酸奶",
+    "tags": [
+      "요거트",
+      "체인",
+      "디저트"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "요거트 음료와 디저트를 판매하는 체인",
+    "long_desc": "요거트 음료와 디저트를 판매하는 체인",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8C%89%E9%85%B8%E5%A5%B6&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0032",
+    "slug": "heytea",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "헤이티",
+    "name_zh": "喜茶",
+    "tags": [
+      "치즈티",
+      "체인",
+      "밀크티"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "치즈폼이 올라간 과일차와 밀크티로 유명한 체인",
+    "long_desc": "치즈폼이 올라간 과일차와 밀크티로 유명한 체인",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0033",
+    "slug": "bawang-chaji",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "패왕차히(Chagee)",
+    "name_zh": "霸王茶姬",
+    "tags": [
+      "밀크티",
+      "체인",
+      "과일차"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "장원영이 선택한 밀크티 브랜드",
+    "long_desc": "장원영이 선택한 밀크티 브랜드",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0034",
+    "slug": "joy-city",
+    "region": "yantai",
+    "category": "shopping",
+    "name_ko": "조이시티",
+    "name_zh": "大悦城",
+    "tags": [
+      "쇼핑몰",
+      "레스토랑",
+      "엔터테인먼트"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다양한 패션 매장과 레스토랑이 있는 대형 쇼핑몰",
+    "long_desc": "다양한 패션 매장과 레스토랑이 있는 대형 쇼핑몰",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%82%A6%E5%9F%8E&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0035",
+    "slug": "wanda-mall",
+    "region": "yantai",
+    "category": "shopping",
+    "name_ko": "완다몰",
+    "name_zh": "万达广场",
+    "tags": [
+      "쇼핑몰",
+      "오락",
+      "식사"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "쇼핑, 영화관, 식당이 모여 있는 복합몰",
+    "long_desc": "쇼핑, 영화관, 식당이 모여 있는 복합몰",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%87%E8%BE%BE%E5%B9%BF%E5%9C%BA&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0036",
+    "slug": "miniso-yantai",
+    "region": "yantai",
+    "category": "shopping",
+    "name_ko": "MINISO",
+    "name_zh": "名创优品",
+    "tags": [
+      "생활용품",
+      "저렴",
+      "디자인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "생활용품을 판매하는 미니소 체인점",
+    "long_desc": "생활용품을 판매하는 미니소 체인점",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=370600&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "ynt-0037",
+    "slug": "pop-mart",
+    "region": "yantai",
+    "category": "shopping",
+    "name_ko": "POP MART",
+    "name_zh": "泡泡玛特",
+    "tags": [
+      "캐릭터굿즈",
+      "토이",
+      "수집"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "캐릭터 피규어와 굿즈를 판매하는 팝마트 매장",
+    "long_desc": "캐릭터 피규어와 굿즈를 판매하는 팝마트 매장",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9&city=370600&view=list&callnative=1&src=gaodelink"
+  }
 ]

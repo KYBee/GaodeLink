@@ -1,312 +1,488 @@
 [
-    {
-        "id": "dln-0001",
-        "slug": "binhai-road",
-        "region": "dalian",
-        "category": "travel",
-        "name_ko": "빈하이 로드",
-        "name_zh": "滨海路",
-        "tags": [
-            "해안도로",
-            "경치",
-            "산책"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0002",
-        "slug": "jinshitan-scenic-area",
-        "region": "dalian",
-        "category": "travel",
-        "name_ko": "진스탄 풍경구",
-        "name_zh": "金石滩风景区",
-        "tags": [
-            "해변",
-            "지질공원",
-            "휴양"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0003",
-        "slug": "xinghai-park",
-        "region": "dalian",
-        "category": "travel",
-        "name_ko": "싱하이 공원",
-        "name_zh": "星海公园",
-        "tags": [
-            "해변",
-            "놀이시설",
-            "산책"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0004",
-        "slug": "zhongshan-square",
-        "region": "dalian",
-        "category": "travel",
-        "name_ko": "중산 광장",
-        "name_zh": "中山广场",
-        "tags": [
-            "광장",
-            "역사",
-            "건축"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0005",
-        "slug": "tiger-beach-ocean-park",
-        "region": "dalian",
-        "category": "travel",
-        "name_ko": "라오후탄 해양공원",
-        "name_zh": "老虎滩海洋公园",
-        "tags": [
-            "수족관",
-            "놀이공원",
-            "가족"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0006",
-        "slug": "sanasia-ocean-world",
-        "region": "dalian",
-        "category": "travel",
-        "name_ko": "성아 해양세계",
-        "name_zh": "圣亚海洋世界",
-        "tags": [
-            "수족관",
-            "터널",
-            "공연"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0007",
-        "slug": "bangchuidao-scenic-area",
-        "region": "dalian",
-        "category": "travel",
-        "name_ko": "방추이다오 풍경구",
-        "name_zh": "棒棰岛风景区",
-        "tags": [
-            "해변",
-            "자연",
-            "조용한"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0008",
-        "slug": "lvshun-port",
-        "region": "dalian",
-        "category": "travel",
-        "name_ko": "여순구(포트아서)",
-        "name_zh": "旅顺口区",
-        "tags": [
-            "역사",
-            "박물관",
-            "전쟁"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0009",
-        "slug": "russian-folklore-street",
-        "region": "dalian",
-        "category": "travel",
-        "name_ko": "러시아 풍정거리",
-        "name_zh": "俄罗斯风情街",
-        "tags": [
-            "거리",
-            "러시아",
-            "쇼핑"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0010",
-        "slug": "dalian-forest-zoo",
-        "region": "dalian",
-        "category": "travel",
-        "name_ko": "대련 삼림동물원",
-        "name_zh": "大连森林动物园",
-        "tags": [
-            "동물원",
-            "가족",
-            "체험"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0011",
-        "slug": "qingniwaqiao-shopping-area",
-        "region": "dalian",
-        "category": "shopping",
-        "name_ko": "칭니와차오 상권",
-        "name_zh": "青泥洼桥商业区",
-        "tags": [
-            "쇼핑거리",
-            "백화점",
-            "도심"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0012",
-        "slug": "tianjin-walking-street",
-        "region": "dalian",
-        "category": "shopping",
-        "name_ko": "톈진 보행거리",
-        "name_zh": "天津街步行街",
-        "tags": [
-            "쇼핑",
-            "유럽풍",
-            "브랜드"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0013",
-        "slug": "friendship-shopping-city",
-        "region": "dalian",
-        "category": "shopping",
-        "name_ko": "우의 쇼핑몰",
-        "name_zh": "友谊商城",
-        "tags": [
-            "백화점",
-            "브랜드",
-            "쇼핑"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0014",
-        "slug": "mykal-shopping-center",
-        "region": "dalian",
-        "category": "shopping",
-        "name_ko": "마이칼 쇼핑센터",
-        "name_zh": "麦凯乐购物中心",
-        "tags": [
-            "쇼핑몰",
-            "일본",
-            "식당가"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0015",
-        "slug": "parkson-dalian",
-        "region": "dalian",
-        "category": "shopping",
-        "name_ko": "백성 백화점",
-        "name_zh": "百盛大连店",
-        "tags": [
-            "백화점",
-            "쇼핑",
-            "음식"
-        ],
-        "amap_poiid": "",
-        "status": "published"
-    },
-    {
-        "id": "dln-0016",
-        "slug": "wanbao-seafood-city",
-        "region": "dalian",
-        "category": "food",
-        "name_ko": "완바오 해산물 식당",
-        "name_zh": "万宝海鲜舫",
-        "tags": [
-            "해산물",
-            "고급",
-            "맛집"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "万宝海鲜舫",
-        "amap_search_city": "210200",
-        "status": "published"
-    },
-    {
-        "id": "dln-0017",
-        "slug": "shuangshengyuan",
-        "region": "dalian",
-        "category": "food",
-        "name_ko": "솽성위안 식당",
-        "name_zh": "双盛园",
-        "tags": [
-            "해산물",
-            "전통",
-            "맛집"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "双盛园",
-        "amap_search_city": "210200",
-        "status": "published"
-    },
-    {
-        "id": "dln-0018",
-        "slug": "tian-tian-yu-gang",
-        "region": "dalian",
-        "category": "food",
-        "name_ko": "톈톈위강 식당",
-        "name_zh": "天天渔港",
-        "tags": [
-            "해산물",
-            "체인",
-            "현지"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "天天渔港",
-        "amap_search_city": "210200",
-        "status": "published"
-    },
-    {
-        "id": "dln-0019",
-        "slug": "pinhailou-seafood",
-        "region": "dalian",
-        "category": "food",
-        "name_ko": "핀하이러우 해산물",
-        "name_zh": "品海楼",
-        "tags": [
-            "해산물",
-            "서비스",
-            "맛집"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "品海楼",
-        "amap_search_city": "210200",
-        "status": "published"
-    },
-    {
-        "id": "dln-0020",
-        "slug": "new-oriental-food-city",
-        "region": "dalian",
-        "category": "food",
-        "name_ko": "신동방 미식성",
-        "name_zh": "新东方美食城",
-        "tags": [
-            "광동요리",
-            "해산물",
-            "고급"
-        ],
-        "amap_poiid": "",
-        "amap_search_keyword": "新东方美食城",
-        "amap_search_city": "210200",
-        "status": "published"
-    }
+  {
+    "id": "dln-0021",
+    "slug": "xinghai-square",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "성해광장",
+    "name_zh": "星海广场",
+    "tags": [
+      "광장",
+      "해변",
+      "조형물"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "대련의 대표적인 광장과 휴식 공간",
+    "long_desc": "도시 100주년 기념으로 조성된 15만 m² 규모의 아치형 광장으로 해변과 도심을 동시에 감상할 수 있으며, 밤에는 성해만대교 조명과 분수 공연으로 유명합니다",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0022",
+    "slug": "dongfang-shuicheng",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "동방수성",
+    "name_zh": "东方水城",
+    "tags": [
+      "운하",
+      "유럽풍",
+      "곤돌라"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "4km 운하와 유럽풍 건물로 꾸민 워터파크",
+    "long_desc": "중국의 베네치아라고 불리는 워터파크로 약 4km 길이의 인공 운하를 따라 유럽풍 건물과 카페가 늘어서 있으며 곤돌라를 타고 둘러볼 수 있다. 입장료는 무료이며 곤돌라 탑승은 유료",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%9C%E6%96%B9%E6%B0%B4%E5%9F%8E&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0023",
+    "slug": "west-street-night-market",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "서안로 야시장",
+    "name_zh": "西安路夜市",
+    "tags": [
+      "야시장",
+      "쇼핑",
+      "간식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "지하층에 위치한 실내 대형 야시장",
+    "long_desc": "서안로 지하층에 자리한 대형 실내 야시장으로 의류·애완동물·식품 등 다양한 상점이 입점해 있으며 빅유마트와 미니소도 들어서 있다. 현지 먹거리와 쇼핑을 한 번에 즐길 수 있는 야시장",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%E8%B7%AF%E5%A4%9C%E5%B8%82&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0024",
+    "slug": "lushun-prison",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "뤼순감옥",
+    "name_zh": "旅顺监狱旧址",
+    "tags": [
+      "역사",
+      "감옥",
+      "독립운동"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "러일 전쟁 시기에 지어진 역사 감옥",
+    "long_desc": "1902년 러시아가 건립하고 일본이 확장한 감옥으로, 중국·한국의 독립운동가들과 러시아인이 수감되었으며 안중근 의사가 처형된 장소로 유명하다. 현재는 박물관으로 개방돼 당시 생활상을 소개한다",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%97%85%E9%A1%BA%E7%9B%91%E7%8B%B1%E6%97%A7%E5%9D%80&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0025",
+    "slug": "fishermans-wharf",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "어인부두",
+    "name_zh": "渔人码头",
+    "tags": [
+      "항구",
+      "산책",
+      "해산물"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "유럽풍 건축과 해산물 시장이 어우러진 항구",
+    "long_desc": "대련 남동쪽에 위치한 항구 지역으로 유럽풍 건물과 신선한 해산물 시장, 산책로가 어우러져 있어 사진 촬영과 해산물 식사를 즐길 수 있다",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B8%94%E4%BA%BA%E7%A0%81%E5%A4%B4&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0026",
+    "slug": "shell-museum",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "조개박물관",
+    "name_zh": "贝壳博物馆",
+    "tags": [
+      "박물관",
+      "조개",
+      "전시"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "조개 모양 건물의 패각 전시관",
+    "long_desc": "성해광장 근처에 자리한 거대한 조개 모양의 건물로 내부 나선형 통로가 달팽이 껍질을 연상시키며, 다양한 조개와 패각을 연대와 종류별로 전시하고 있다",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%B4%9D%E5%A3%B3%E5%8D%9A%E7%89%A9%E9%A6%86&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0027",
+    "slug": "mingji-kaoyu",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "밍지카오위",
+    "name_zh": "鸣记烤鱼",
+    "tags": [
+      "생선요리",
+      "매운",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "튀긴 생선에 매운 국물을 끼얹어 먹는 카오위 전문점",
+    "long_desc": "튀긴 생선에 매운 국물을 끼얹어 먹는 카오위 전문점",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%B8%A3%E8%AE%B0%E7%83%A4%E9%B1%BC&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0028",
+    "slug": "xi-ding",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "시딩",
+    "name_zh": "喜鼎",
+    "tags": [
+      "성게알만두",
+      "해산물",
+      "만두"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "신선한 성게알을 넣은 만두로 유명한 해산물 식당",
+    "long_desc": "신선한 성게알을 넣은 만두로 유명한 해산물 식당",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E9%BC%8E&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0029",
+    "slug": "waipojia",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "와이포지아",
+    "name_zh": "外婆家",
+    "tags": [
+      "가정식",
+      "중국식",
+      "식당"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "중국 가정식 요리를 맛볼 수 있는 레스토랑",
+    "long_desc": "중국 가정식 요리를 맛볼 수 있는 레스토랑",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0030",
+    "slug": "sanliqiao-seafood-barbecue",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "산리차오",
+    "name_zh": "三里桥海鲜烧烤",
+    "tags": [
+      "바베큐",
+      "해산물",
+      "특색"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "랴오닝 삼리차오 마을 출신의 해산물 바베큐 전문점으로 신선한 고기와 희귀 부위를 숯불에 굽는 곳",
+    "long_desc": "랴오닝 삼리차오 마을 출신의 해산물 바베큐 전문점으로 신선한 고기와 희귀 부위를 숯불에 굽는 곳",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%89%E9%87%8C%E6%A1%A5%E6%B5%B7%E9%B2%9C%E7%83%A7%E7%83%A4&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0031",
+    "slug": "sanqing-hotpot",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "산청훠궈",
+    "name_zh": "三清火锅",
+    "tags": [
+      "훠궈",
+      "육수",
+      "자율소스"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "여러 종류의 육수와 셀프 소스바를 갖춘 현대적인 훠궈 전문점",
+    "long_desc": "여러 종류의 육수와 셀프 소스바를 갖춘 현대적인 훠궈 전문점",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%89%E6%B8%85%E7%81%AB%E9%94%85&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0032",
+    "slug": "haichu-daxiang",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "하이추더샹",
+    "name_zh": "海厨德湘",
+    "tags": [
+      "후난요리",
+      "가정식",
+      "청정"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "편안한 분위기에서 매콤함이 덜한 후난 요리를 즐길 수 있는 식당",
+    "long_desc": "편안한 분위기에서 매콤함이 덜한 후난 요리를 즐길 수 있는 식당",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%B7%E5%8E%A8%E5%BE%B7%E6%B9%98&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0033",
+    "slug": "haipai-xiaochu",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "해파소주",
+    "name_zh": "海派小厨",
+    "tags": [
+      "상하이요리",
+      "홍샤오러우",
+      "면"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "홍샤오러우와 파향 국수 등 상하이식 가정 요리를 선보이는 식당",
+    "long_desc": "홍샤오러우와 파향 국수 등 상하이식 가정 요리를 선보이는 식당",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%B7%E6%B4%BE%E5%B0%8F%E5%8E%A8&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0034",
+    "slug": "dadi-chunbing",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "따띠춘빙",
+    "name_zh": "大地春饼",
+    "tags": [
+      "춘빙",
+      "밀전병",
+      "현지식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "얇은 밀전병에 채소와 고기를 싸먹는 춘빙 전문점",
+    "long_desc": "얇은 밀전병에 채소와 고기를 싸먹는 춘빙 전문점",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E5%9C%B0%E6%98%A5%E9%A5%BC&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0035",
+    "slug": "yijing-jiujia",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "이징 지우지아",
+    "name_zh": "怡景酒家",
+    "tags": [
+      "중식",
+      "가정식",
+      "현지"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "현지 스타일의 중국 가정식을 제공하는 식당",
+    "long_desc": "현지 스타일의 중국 가정식을 제공하는 식당",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%80%A1%E6%99%AF%E9%85%92%E5%AE%B6&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0036",
+    "slug": "hediu-yizixie",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "허디우이즈시에",
+    "name_zh": "赫蒂味之家",
+    "tags": [
+      "중식",
+      "현지",
+      "식당"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "지역 식재료로 요리한 중식 요리를 맛볼 수 있는 식당",
+    "long_desc": "지역 식재료로 요리한 중식 요리를 맛볼 수 있는 식당",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%B5%AB%E8%92%82%E5%91%B3%E4%B9%8B%E5%AE%B6&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0037",
+    "slug": "zhenghuangqi-seafood-barbecue",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "Zhenghuangqi Seafood Barbecue",
+    "name_zh": "正皇旗海鲜烧烤",
+    "tags": [
+      "해산물",
+      "바베큐",
+      "숯불"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "신선한 해산물과 고기를 숯불에 구워 먹는 해산물 바베큐 레스토랑",
+    "long_desc": "신선한 해산물과 고기를 숯불에 구워 먹는 해산물 바베큐 레스토랑",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%AD%A3%E7%9A%87%E6%97%97%E6%B5%B7%E9%B2%9C%E7%83%A7%E7%83%A4&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0038",
+    "slug": "lubuli-restaurant",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "루부리 레스토랑",
+    "name_zh": "卢布里西餐厅",
+    "tags": [
+      "러시아요리",
+      "고기",
+      "보르쉬"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "러시아풍 숯불구이와 보르쉬, 샤슬릭 등을 제공하는 레스토랑",
+    "long_desc": "러시아풍 숯불구이와 보르쉬, 샤슬릭 등을 제공하는 레스토랑",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%A2%E5%B8%83%E9%87%8C%E8%A5%BF%E9%A4%90%E5%8E%85&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0039",
+    "slug": "heytea",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "헤이티",
+    "name_zh": "喜茶",
+    "tags": [
+      "차음료",
+      "버블티",
+      "프리미엄"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "진짜 우유와 차, 과일로 만든 프리미엄 차 음료 브랜드로 해외에서도 인기를 얻고 있다",
+    "long_desc": "진짜 우유와 차, 과일로 만든 프리미엄 차 음료 브랜드로 해외에서도 인기를 얻고 있다",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0040",
+    "slug": "mixue",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "MiXue",
+    "name_zh": "蜜雪冰城",
+    "tags": [
+      "빙수",
+      "차음료",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "1997년 허난에서 아이스크림 가게로 시작해 전 세계적으로 확장된 아이스크림·차 음료 체인 브랜드",
+    "long_desc": "1997년 허난에서 아이스크림 가게로 시작해 전 세계적으로 확장된 아이스크림·차 음료 체인 브랜드",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0041",
+    "slug": "bawang-chaji",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "패왕차히(Chagee)",
+    "name_zh": "霸王茶姬",
+    "tags": [
+      "차음료",
+      "국풍",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "장원영이 선택한 밀크티 브랜드",
+    "long_desc": "장원영이 선택한 밀크티 브랜드",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0042",
+    "slug": "luckin-coffee",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "뤼싱커피",
+    "name_zh": "瑞幸咖啡",
+    "tags": [
+      "커피",
+      "체인",
+      "모바일주문"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "모바일 주문 기반의 중국 커피 체인으로 2023년 기준 전국 1만여 매장을 운영하며 합리적인 가격의 커피를 제공",
+    "long_desc": "모바일 주문 기반의 중국 커피 체인으로 2023년 기준 전국 1만여 매장을 운영하며 합리적인 가격의 커피를 제공",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0043",
+    "slug": "pavilion-department-store",
+    "region": "dalian",
+    "category": "shopping",
+    "name_ko": "파빌리온 백화점",
+    "name_zh": "Pavilion百货",
+    "tags": [
+      "백화점",
+      "쇼핑",
+      "패션"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다양한 해외 브랜드와 패션·생활용품을 갖춘 대형 백화점",
+    "long_desc": "다양한 해외 브랜드와 패션·생활용품을 갖춘 대형 백화점",
+    "amap_uri": "https://uri.amap.com/search?keyword=Pavilion%E7%99%BE%E8%B4%A7&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0044",
+    "slug": "new-mart",
+    "region": "dalian",
+    "category": "shopping",
+    "name_ko": "뉴마트",
+    "name_zh": "新玛特",
+    "tags": [
+      "쇼핑몰",
+      "브랜드",
+      "엔터테인먼트"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "중앙역 근처에 위치한 대형 쇼핑몰로 의류·잡화·식당가와 슈퍼마켓까지 다양한 매장이 모여 있는 쇼핑 명소",
+    "long_desc": "중앙역 근처에 위치한 대형 쇼핑몰로 의류·잡화·식당가와 슈퍼마켓까지 다양한 매장이 모여 있는 쇼핑 명소",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B0%E7%8E%9B%E7%89%B9&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0045",
+    "slug": "miniso",
+    "region": "dalian",
+    "category": "shopping",
+    "name_ko": "MINISO",
+    "name_zh": "名创优品",
+    "tags": [
+      "생활용품",
+      "저가",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "생활용품과 캐릭터 상품을 저렴하게 판매하는 글로벌 체인으로 전 세계 6200여 매장을 운영",
+    "long_desc": "생활용품과 캐릭터 상품을 저렴하게 판매하는 글로벌 체인으로 전 세계 6200여 매장을 운영",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0046",
+    "slug": "pop-mart",
+    "region": "dalian",
+    "category": "shopping",
+    "name_ko": "POP MART",
+    "name_zh": "泡泡玛特",
+    "tags": [
+      "캐릭터굿즈",
+      "피규어",
+      "블라인드박스"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "캐릭터 피규어와 블라인드박스를 판매하는 중국 캐릭터 굿즈 브랜드로 20여 개국에 매장을 운영",
+    "long_desc": "캐릭터 피규어와 블라인드박스를 판매하는 중국 캐릭터 굿즈 브랜드로 20여 개국에 매장을 운영",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9&city=210200&view=list&callnative=1&src=gaodelink"
+  },
+  {
+    "id": "dln-0047",
+    "slug": "big-u-supermarket",
+    "region": "dalian",
+    "category": "shopping",
+    "name_ko": "Big-U 슈퍼마켓",
+    "name_zh": "Big-U超市",
+    "tags": [
+      "슈퍼마켓",
+      "식료품",
+      "현지"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "서안로 야시장에 자리한 현지 대형 슈퍼마켓",
+    "long_desc": "서안로 야시장에 자리한 현지 대형 슈퍼마켓",
+    "amap_uri": "https://uri.amap.com/search?keyword=Big-U%E8%B6%85%E5%B8%82&city=210200&view=list&callnative=1&src=gaodelink"
+  }
 ]

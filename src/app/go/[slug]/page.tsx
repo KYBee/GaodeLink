@@ -38,6 +38,7 @@ export default async function GoPage({
       <section className="container flex min-h-screen items-center justify-center py-20">
         <RedirectClient
           poiid={place.amap_poiid}
+          amapUri={place.amap_uri}
           nameZh={place.name_zh}
           searchKeyword={place.amap_search_keyword ?? place.name_zh}
           searchCity={place.amap_search_city ?? ""}

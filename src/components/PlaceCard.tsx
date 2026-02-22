@@ -18,6 +18,11 @@ export default function PlaceCard({ place }: PlaceCardProps) {
         {place.name_ko}
       </h3>
       <p className="text-sm text-[color:var(--muted)]">{place.name_zh}</p>
+      {place.short_desc && (
+        <p className="mt-2 text-sm text-[color:var(--muted)]">
+          {place.short_desc}
+        </p>
+      )}
       <div className="mt-4 flex flex-wrap gap-2">
         {place.tags.map((tag) => (
           <span

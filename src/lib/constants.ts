@@ -40,13 +40,13 @@ export const REGIONS: Array<{
   },
   {
     id: "dalian",
-    label_ko: "다롄",
+    label_ko: "대련",
     label_zh: "大连",
     tagline: "해안 뷰와 도심 산책",
   },
   {
     id: "yantai",
-    label_ko: "옌타이",
+    label_ko: "연태",
     label_zh: "烟台",
     tagline: "해변 풍경과 로컬 해산물",
   },
@@ -107,8 +107,8 @@ export const REGION_LABELS = REGIONS.reduce<Record<RegionId, string>>(
     qingdao: "칭다오",
     harbin: "하얼빈",
     xian: "시안",
-    dalian: "다롄",
-    yantai: "옌타이",
+    dalian: "대련",
+    yantai: "연태",
     nanjing: "난징",
   }
 );
