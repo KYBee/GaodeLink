@@ -592,7 +592,7 @@
         "slug": "bawang-chaji",
         "region": "xian",
         "category": "food",
-        "name_ko": "패황차히",
+        "name_ko": "패왕차히(Chagee)",
         "name_zh": "霸王茶姬",
         "tags": [
             "차",
@@ -601,8 +601,8 @@
         ],
         "amap_poiid": "",
         "status": "published",
-        "short_desc": "말차와 우롱차를 활용한 현대식 차 음료",
-        "long_desc": "말차와 우롱차를 활용한 현대식 차 음료"
+        "short_desc": "장원영이 선택한 밀크티 브랜드",
+        "long_desc": "장원영이 선택한 밀크티 브랜드"
     },
     {
         "id": "xan-0109",

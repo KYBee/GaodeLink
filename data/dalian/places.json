@@ -344,7 +344,7 @@
         "slug": "bawang-chaji",
         "region": "dalian",
         "category": "food",
-        "name_ko": "패황차히",
+        "name_ko": "패왕차히(Chagee)",
         "name_zh": "霸王茶姬",
         "tags": [
             "차음료",
@@ -353,8 +353,8 @@
         ],
         "amap_poiid": "",
         "status": "published",
-        "short_desc": "윈난에서 탄생해 전국에 2,900여 매장을 둔 중국식 차 음료 브랜드로 '伯牙绝弦' 등 제품이 유명",
-        "long_desc": "윈난에서 탄생해 전국에 2,900여 매장을 둔 중국식 차 음료 브랜드로 '伯牙绝弦' 등 제품이 유명"
+        "short_desc": "장원영이 선택한 밀크티 브랜드",
+        "long_desc": "장원영이 선택한 밀크티 브랜드"
     },
     {
         "id": "dln-0042",

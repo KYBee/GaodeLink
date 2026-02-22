@@ -587,7 +587,7 @@
         "slug": "bawangchaji",
         "region": "nanjing",
         "category": "food",
-        "name_ko": "패왕차히",
+        "name_ko": "패왕차히(Chagee)",
         "name_zh": "霸王茶姬",
         "tags": [
             "밀크티",
@@ -598,8 +598,8 @@
         "amap_search_keyword": "霸王茶姬",
         "amap_search_city": "320100",
         "status": "published",
-        "short_desc": "우롱차와 밀크티 전문 브랜드",
-        "long_desc": "우롱차와 밀크티 전문 브랜드"
+        "short_desc": "장원영이 선택한 밀크티 브랜드",
+        "long_desc": "장원영이 선택한 밀크티 브랜드"
     },
     {
         "id": "nkg-0035",

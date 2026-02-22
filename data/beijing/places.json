@@ -389,7 +389,7 @@
     "slug": "chagee-beijing",
     "region": "beijing",
     "category": "food",
-    "name_ko": "차히티(패왕차희) · 밀크티",
+    "name_ko": "패왕차히(Chagee)",
     "name_zh": "霸王茶姬",
     "tags": [
       "밀크티",
@@ -400,8 +400,8 @@
     "amap_search_keyword": "霸王茶姬",
     "amap_search_city": "110000",
     "status": "published",
-    "short_desc": "밀크티 체인",
-    "long_desc": "밀크티 체인"
+    "short_desc": "장원영이 선택한 밀크티 브랜드",
+    "long_desc": "장원영이 선택한 밀크티 브랜드"
   },
   {
     "id": "bj-0105",
