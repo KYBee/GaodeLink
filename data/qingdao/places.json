@@ -4,67 +4,57 @@
     "slug": "zhanqiao",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "잔차오(栈桥)",
-    "name_zh": "栈桥景区",
+    "name_ko": "잔교",
+    "name_zh": "栈桥",
     "tags": [
       "바다",
       "산책",
       "필수"
     ],
-    "amap_poiid": "",
-    "amap_search_keyword": "栈桥景区",
+    "short_desc": "칭다오 대표 바다 위 산책 다리",
+    "long_desc": "칭다오 구시가지 앞바다로 길게 뻗은 상징적인 목조 다리로, 바다 풍경과 도심 전경을 함께 보기 좋은 대표 산책 코스",
+    "amap_search_keyword": "栈桥 Qingdao Pier",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
     "id": "qd-0002",
-    "slug": "badaguan",
-    "region": "qingdao",
-    "category": "travel",
-    "name_ko": "바다관(팔대관)",
-    "name_zh": "八大关风景区",
-    "tags": [
-      "산책",
-      "거리",
-      "필수"
-    ],
-    "amap_poiid": "B0214024B4",
-    "status": "published"
-  },
-  {
-    "id": "qd-0003",
     "slug": "may-fourth-square",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "오사광장(五月的风)",
-    "name_zh": "五四广场五月的风",
+    "name_ko": "5·4 광장",
+    "name_zh": "五四广场",
     "tags": [
       "랜드마크",
       "야경",
       "필수"
     ],
-    "amap_poiid": "B021406QLO",
+    "short_desc": "5월의 바람 조형물이 있는 해안 광장",
+    "long_desc": "붉은 조형물 ‘五月的风(5월의 바람)’으로 유명한 도심 해안 광장으로, 저녁 시간 조명과 주변 스카이라인이 어우러져 야경 산책 코스로 인기",
+    "amap_search_keyword": "五四广场 五月的风",
+    "amap_search_city": "370200",
     "status": "published"
   },
   {
-    "id": "qd-0004",
+    "id": "qd-0003",
     "slug": "olympic-sailing-center",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "올림픽 세일링 센터(奥帆中心)",
+    "name_ko": "올림픽 요트 센터",
     "name_zh": "奥帆中心",
     "tags": [
       "야경",
       "바다",
       "산책"
     ],
-    "amap_poiid": "",
+    "short_desc": "마리나와 요트 야경 산책 명소",
+    "long_desc": "2008 올림픽 요트 경기장이었던 마리나 지역으로, 요트 정박 풍경과 야경이 인상적이며 해안 산책로가 잘 정비된 포토 스팟",
     "amap_search_keyword": "青岛 奥帆中心",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
-    "id": "qd-0005",
+    "id": "qd-0004",
     "slug": "tsingtao-beer-museum",
     "region": "qingdao",
     "category": "travel",
@@ -73,26 +63,48 @@
     "tags": [
       "박물관",
       "필수",
-      "맥주"
+      "체험"
     ],
-    "amap_poiid": "",
-    "amap_search_keyword": "青岛啤酒博物馆",
+    "short_desc": "칭다오 맥주 역사와 시음 체험 공간",
+    "long_desc": "칭다오 맥주의 제조 과정과 역사 전시를 볼 수 있는 대표 관광지로, 체험/시음 코스가 있어 일정에 넣기 좋은 실내 명소",
+    "amap_search_keyword": "青岛啤酒博물馆",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
-    "id": "qd-0006",
+    "id": "qd-0005",
     "slug": "laoshan-scenic-area",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "라오산(崂山) 풍경구",
+    "name_ko": "라오산 풍경구",
     "name_zh": "崂山风景区",
     "tags": [
       "하루코스",
       "자연",
       "전망"
     ],
-    "amap_poiid": "B021407PX0",
+    "short_desc": "바다와 맞닿은 칭다오 대표 명산",
+    "long_desc": "칭다오 외곽의 명산으로 기암절벽과 해안 풍경이 함께 펼쳐지는 자연 명소이며, 케이블카/트레킹 등으로 하루 코스로 많이 방문",
+    "amap_search_keyword": "崂山风景区",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0006",
+    "slug": "xiaoyushan-scenic-area",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "소어산 풍경구",
+    "name_zh": "小鱼山公园",
+    "tags": [
+      "전망",
+      "산책",
+      "사진"
+    ],
+    "short_desc": "붉은 정자와 붉은 지붕 풍경 전망대",
+    "long_desc": "붉은 정자에서 칭다오 특유의 ‘붉은 지붕+바다’ 뷰를 한눈에 담기 좋은 전망 포인트로, 짧게 오르기 좋은 도심 산책 코스",
+    "amap_search_keyword": "小鱼山公园",
+    "amap_search_city": "370200",
     "status": "published"
   },
   {
@@ -104,242 +116,624 @@
     "name_zh": "信号山公园",
     "tags": [
       "전망",
-      "산책"
+      "산책",
+      "사진"
     ],
-    "amap_poiid": "",
+    "short_desc": "구시가지 붉은 지붕을 내려다보는 언덕 공원",
+    "long_desc": "칭다오 구시가지의 붉은 지붕 건물들과 바다 라인을 동시에 내려다볼 수 있는 대표 전망 공원으로, 맑은 날 사진 찍기 좋은 스팟",
     "amap_search_keyword": "信号山公园",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
     "id": "qd-0008",
-    "slug": "xiaoyushan-park",
-    "region": "qingdao",
-    "category": "travel",
-    "name_ko": "샤오위산 공원",
-    "name_zh": "小鱼山公园",
-    "tags": [
-      "전망",
-      "산책"
-    ],
-    "amap_poiid": "",
-    "amap_search_keyword": "小鱼山公园",
-    "amap_search_city": "370200",
-    "status": "published"
-  },
-  {
-    "id": "qd-0009",
     "slug": "st-michaels-cathedral",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "성미카엘 성당",
+    "name_ko": "성 미카엘 성당",
     "name_zh": "圣弥厄尔教堂",
     "tags": [
-      "전통",
-      "건축"
+      "건축",
+      "유럽풍",
+      "사진"
     ],
-    "amap_poiid": "",
+    "short_desc": "독일식 쌍탑 성당 건축물",
+    "long_desc": "독일 조계지 시절 분위기를 느낄 수 있는 대표 성당으로, 유럽풍 외관과 주변 골목 풍경이 어우러져 산책·사진 코스로 인기가 많음",
     "amap_search_keyword": "圣弥厄尔教堂",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
-    "id": "qd-0010",
-    "slug": "german-governors-mansion-museum",
+    "id": "qd-0009",
+    "slug": "pichaiyuan",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "독일 총독부 옛터 박물관",
-    "name_zh": "青岛德国总督楼旧址博物馆",
+    "name_ko": "피차이위안",
+    "name_zh": "劈柴院",
     "tags": [
-      "역사",
-      "박물관"
+      "먹거리",
+      "야경",
+      "전통"
     ],
-    "amap_poiid": "",
-    "amap_search_keyword": "青岛德国总督楼旧址博物馆",
+    "short_desc": "현지 야시장 느낌의 먹거리 골목",
+    "long_desc": "현지 간식과 해산물, 꼬치류 등을 한 번에 즐기기 좋은 전통 먹거리 골목으로, 저녁 시간대 활기찬 분위기와 야시장 감성이 특징",
+    "amap_search_keyword": "劈柴院",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
-    "id": "qd-0011",
+    "id": "qd-0010",
     "slug": "taidong-pedestrian-street",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "타이둥 보행자거리",
+    "name_ko": "타이동 보행자거리",
     "name_zh": "台东步行街",
     "tags": [
       "쇼핑",
       "먹거리",
       "도심"
     ],
-    "amap_poiid": "",
+    "short_desc": "현지 쇼핑과 길거리 먹거리 밀집 거리",
+    "long_desc": "칭다오 현지인들이 많이 찾는 도심 상권으로, 쇼핑과 간식거리, 다양한 로컬 가게를 한 번에 즐기기 좋은 보행자 거리",
     "amap_search_keyword": "台东步行街",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
-    "id": "qd-0012",
-    "slug": "pichaiyuan",
-    "region": "qingdao",
-    "category": "travel",
-    "name_ko": "피차이위안(먹거리 골목)",
-    "name_zh": "劈柴院",
-    "tags": [
-      "전통",
-      "먹거리",
-      "야경"
-    ],
-    "amap_poiid": "",
-    "amap_search_keyword": "劈柴院",
-    "amap_search_city": "370200",
-    "status": "published"
-  },
-  {
-    "id": "qd-0013",
-    "slug": "shilaoren-bathing-beach",
-    "region": "qingdao",
-    "category": "travel",
-    "name_ko": "스라오런 해수욕장",
-    "name_zh": "石老人海水浴场",
-    "tags": [
-      "바다",
-      "산책",
-      "필수"
-    ],
-    "amap_poiid": "",
-    "amap_search_keyword": "石老人海水浴场",
-    "amap_search_city": "370200",
-    "status": "published"
-  },
-  {
-    "id": "qd-0014",
+    "id": "qd-0011",
     "slug": "qingdao-underwater-world",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "칭다오 해저세계(수족관)",
+    "name_ko": "칭다오 해저세계",
     "name_zh": "青岛海底世界",
     "tags": [
       "가족",
-      "체험"
+      "체험",
+      "수족관"
     ],
-    "amap_poiid": "",
+    "short_desc": "실내 수족관 체험 관광지",
+    "long_desc": "비 오는 날이나 가족 여행에 넣기 좋은 실내형 수족관 관광지로, 다양한 해양 생물을 관람하고 체험 콘텐츠를 즐길 수 있는 코스",
     "amap_search_keyword": "青岛海底世界",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
-    "id": "qd-0015",
+    "id": "qd-0012",
     "slug": "zhongshan-park-qingdao",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "칭다오 중산공원",
+    "name_ko": "중산공원",
     "name_zh": "中山公园",
     "tags": [
       "산책",
-      "가족"
+      "가족",
+      "공원"
     ],
-    "amap_poiid": "",
-    "amap_search_keyword": "青岛 中山公园",
+    "short_desc": "도심에서 쉬기 좋은 대형 공원",
+    "long_desc": "현지인 산책 코스로 유명한 도심 공원으로, 계절마다 분위기가 달라 가볍게 쉬어가기 좋은 힐링 스팟",
+    "amap_search_keyword": "中山公园 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0013",
+    "slug": "xiaoqingdao-island",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "소청도",
+    "name_zh": "小青岛",
+    "tags": [
+      "바다",
+      "산책",
+      "사진"
+    ],
+    "short_desc": "하얀 등대가 있는 작은 섬 공원",
+    "long_desc": "칭다오 앞바다의 작은 섬으로, 하얀 등대와 해안 풍경이 어우러져 짧은 산책 코스로 좋은 포토 스팟",
+    "amap_search_keyword": "小青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0014",
+    "slug": "qingdao-tv-tower",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "TV타워",
+    "name_zh": "青岛电视塔",
+    "tags": [
+      "전망",
+      "야경",
+      "랜드마크"
+    ],
+    "short_desc": "도심 전망을 한눈에 보는 타워 전망대",
+    "long_desc": "칭다오 도심 전경을 높은 곳에서 조망할 수 있는 전망 타워로, 맑은 날엔 바다 라인까지 시원하게 펼쳐지는 뷰가 강점",
+    "amap_search_keyword": "青岛电视塔",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0015",
+    "slug": "badaguan-scenic-area",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "팔대관풍경구",
+    "name_zh": "八大关风景区",
+    "tags": [
+      "산책",
+      "거리",
+      "필수"
+    ],
+    "short_desc": "유럽풍 저택과 가로수가 아름다운 산책 지구",
+    "long_desc": "유럽풍 건축과 조용한 거리 분위기가 매력적인 산책 지구로, 계절별로 가로수 풍경이 좋아 ‘칭다오 감성’ 코스로 많이 추천됨",
+    "amap_search_keyword": "八大关风景区",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
     "id": "qd-0016",
-    "slug": "little-qingdao-island-park",
+    "slug": "yingbin-guesthouse",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "샤오칭다오(작은 칭다오)",
-    "name_zh": "小青岛公园",
+    "name_ko": "영빈관",
+    "name_zh": "迎宾馆",
+    "tags": [
+      "유럽풍",
+      "정원",
+      "사진"
+    ],
+    "short_desc": "독일식 저택 분위기의 정원형 명소",
+    "long_desc": "팔대관 일대에서 함께 둘러보기 좋은 유럽풍 저택 명소로, 건물 외관과 정원 산책이 매력적인 코스",
+    "amap_search_keyword": "迎宾馆 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0017",
+    "slug": "second-bathing-beach",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "제2해수욕장",
+    "name_zh": "第二海水浴场",
     "tags": [
       "바다",
+      "휴식",
       "산책"
     ],
-    "amap_poiid": "",
-    "amap_search_keyword": "小青岛公园",
+    "short_desc": "도심 가까운 조용한 해변",
+    "long_desc": "팔대관 인근에서 접근하기 좋은 해변으로, 비교적 차분한 분위기에서 바다 산책과 휴식을 즐기기 좋은 스팟",
+    "amap_search_keyword": "第二海水浴场 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0018",
+    "slug": "third-bathing-beach",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "제3해수욕장",
+    "name_zh": "第三海水浴场",
+    "tags": [
+      "바다",
+      "산책",
+      "사진"
+    ],
+    "short_desc": "해안 산책로와 함께 즐기는 도심 해변",
+    "long_desc": "바다를 가까이서 즐길 수 있는 도심 해변 중 하나로, 해안 산책과 사진 촬영 코스로 일정에 넣기 좋은 장소",
+    "amap_search_keyword": "第三海水浴场 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0019",
+    "slug": "mingyue-shan-haijian-night-city",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "명월산해간 불야성",
+    "name_zh": "明月山海间不夜城",
+    "tags": [
+      "야경",
+      "야시장",
+      "핫플"
+    ],
+    "short_desc": "야경과 먹거리 중심의 야간 테마 거리",
+    "long_desc": "밤에 즐기기 좋은 테마형 야간 거리로, 조명 연출과 포토존 분위기가 강하며 먹거리·구경 요소가 많은 ‘불야성’ 콘셉트 명소",
+    "amap_search_keyword": "明月山海间不夜城",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
     "id": "qd-0101",
-    "slug": "chuange-yu-shuijiao-minjiang",
+    "slug": "luyu",
     "region": "qingdao",
     "category": "food",
-    "name_ko": "촨거(선거) · 생선만두",
-    "name_zh": "船歌鱼水饺(闽江二路店)",
+    "name_ko": "루위",
+    "name_zh": "炉鱼",
     "tags": [
-      "만두",
-      "현지",
-      "핫플"
+      "카오위",
+      "체인",
+      "저녁"
     ],
-    "amap_poiid": "",
-    "amap_search_keyword": "船歌鱼水饺 闽江二路",
+    "short_desc": "중국식 매운 생선찜을 판매하는 식당",
+    "long_desc": "중국식 매운 생선찜을 판매하는 식당",
+    "amap_search_keyword": "炉鱼 青岛 万象城",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
     "id": "qd-0102",
-    "slug": "kaihai-seafood-dumplings",
+    "slug": "bantianyao-kaoyu",
     "region": "qingdao",
     "category": "food",
-    "name_ko": "카이하이 · 해산물/만두",
-    "name_zh": "开海·红岛海鲜虾水饺",
+    "name_ko": "반티앤카오위",
+    "name_zh": "半天妖烤鱼",
     "tags": [
-      "해산물",
-      "현지",
+      "카오위",
+      "체인",
       "저녁"
     ],
-    "amap_poiid": "",
-    "amap_search_keyword": "开海 红岛 海鲜 虾水饺",
+    "short_desc": "중국식 생선구이 카오위를 판매하는 식당",
+    "long_desc": "중국식 생선구이 카오위를 판매하는 식당",
+    "amap_search_keyword": "半天妖烤鱼 青岛",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
     "id": "qd-0103",
-    "slug": "tsingtao-beer-1903",
+    "slug": "xijiade",
     "region": "qingdao",
     "category": "food",
-    "name_ko": "칭다오 맥주 1903(분위기)",
-    "name_zh": "青岛啤酒1903",
+    "name_ko": "XiJiaDe",
+    "name_zh": "喜家德",
     "tags": [
-      "맥주",
-      "분위기",
-      "저녁"
+      "만두",
+      "체인",
+      "식사"
     ],
-    "amap_poiid": "",
-    "amap_search_keyword": "青岛啤酒1903",
+    "short_desc": "중국식 물만두를 판매하는 식당",
+    "long_desc": "중국식 물만두를 판매하는 식당",
+    "amap_search_keyword": "喜家德 青岛",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
     "id": "qd-0104",
-    "slug": "chagee-qingdao",
+    "slug": "waipojia",
     "region": "qingdao",
     "category": "food",
-    "name_ko": "차히티(패왕차희) · 밀크티",
-    "name_zh": "霸王茶姬",
+    "name_ko": "와이포지아",
+    "name_zh": "外婆家",
     "tags": [
-      "밀크티",
+      "가정식",
       "체인",
-      "핫플"
+      "식사"
     ],
-    "amap_poiid": "",
-    "amap_search_keyword": "霸王茶姬",
+    "short_desc": "중국식 가정식을 판매하는 식당",
+    "long_desc": "중국식 가정식을 판매하는 식당",
+    "amap_search_keyword": "外婆家 青岛 MixC",
     "amap_search_city": "370200",
     "status": "published"
   },
   {
     "id": "qd-0105",
-    "slug": "rt-mart-qingdao",
+    "slug": "meidaer",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "메이다얼",
+    "name_zh": "美代尔",
+    "tags": [
+      "로컬",
+      "식사",
+      "맛집"
+    ],
+    "short_desc": "중국식 로컬 음식을 판매하는 식당",
+    "long_desc": "중국식 로컬 음식을 판매하는 식당",
+    "amap_search_keyword": "美代尔 青岛 中山路",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0106",
+    "slug": "chunhe-lou",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "춘화루",
+    "name_zh": "春和楼",
+    "tags": [
+      "로컬",
+      "식사",
+      "맛집"
+    ],
+    "short_desc": "중국식 로컬 음식을 판매하는 식당",
+    "long_desc": "중국식 로컬 음식을 판매하는 식당",
+    "amap_search_keyword": "春和楼 青岛 中山路",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0107",
+    "slug": "youxiangju",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "유향거",
+    "name_zh": "幽香居",
+    "tags": [
+      "로컬",
+      "식사",
+      "면류"
+    ],
+    "short_desc": "중국식 면 요리를 판매하는 식당",
+    "long_desc": "중국식 면 요리를 판매하는 식당",
+    "amap_search_keyword": "幽香居 劈柴院 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0108",
+    "slug": "xiangyige",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "샹이거",
+    "name_zh": "上逸阁老北京焖炉烤鸭",
+    "tags": [
+      "베이징오리",
+      "식사",
+      "맛집"
+    ],
+    "short_desc": "베이징 오리를 판매하는 식당",
+    "long_desc": "베이징 오리를 판매하는 식당",
+    "amap_search_keyword": "上逸阁老北京焖炉烤鸭 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0109",
+    "slug": "muye-sile-ge",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "무예슬거",
+    "name_zh": "",
+    "tags": [
+      "꼬치",
+      "양꼬치",
+      "저녁"
+    ],
+    "short_desc": "양꼬치 등을 판매하는 식당",
+    "long_desc": "양꼬치 등을 판매하는 식당",
+    "amap_search_keyword": "羊肉串 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0110",
+    "slug": "chef-barbecue",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "Chef Barbecue",
+    "name_zh": "",
+    "tags": [
+      "바베큐",
+      "그릴",
+      "식사"
+    ],
+    "short_desc": "바베큐 그릴 음식을 판매하는 식당",
+    "long_desc": "바베큐 그릴 음식을 판매하는 식당",
+    "amap_search_keyword": "Chef Barbecue 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0111",
+    "slug": "dahafu-yangkkochi",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "다하푸 양꼬치",
+    "name_zh": "",
+    "tags": [
+      "양꼬치",
+      "고기",
+      "저녁"
+    ],
+    "short_desc": "양꼬치를 판매하는 식당",
+    "long_desc": "양꼬치를 판매하는 식당",
+    "amap_search_keyword": "大哈福 羊肉串 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0112",
+    "slug": "jinghui",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "경혜",
+    "name_zh": "景惠",
+    "tags": [
+      "로컬",
+      "식사",
+      "중식"
+    ],
+    "short_desc": "중국식 로컬 음식을 판매하는 식당",
+    "long_desc": "중국식 로컬 음식을 판매하는 식당",
+    "amap_search_keyword": "景惠 青岛 中山路",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0113",
+    "slug": "shier-yuemei",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "십이월미",
+    "name_zh": "十二月美",
+    "tags": [
+      "디저트",
+      "카페",
+      "핫플"
+    ],
+    "short_desc": "디저트와 음료를 판매하는 카페",
+    "long_desc": "디저트와 음료를 판매하는 카페",
+    "amap_search_keyword": "十二月美 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0114",
+    "slug": "mingjia-dimsum",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "명가딤섬",
+    "name_zh": "铭家点心",
+    "tags": [
+      "딤섬",
+      "맛집",
+      "식사"
+    ],
+    "short_desc": "딤섬을 판매하는 식당",
+    "long_desc": "딤섬을 판매하는 식당",
+    "amap_search_keyword": "铭家点心 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0201",
+    "slug": "rt-mart",
     "region": "qingdao",
     "category": "mart",
-    "name_ko": "따룬파(대윤발) 마트",
+    "name_ko": "따룬파",
     "name_zh": "大润发",
     "tags": [
       "대형마트",
       "쇼핑",
       "기념품"
     ],
-    "amap_poiid": "",
-    "amap_search_keyword": "大润发",
+    "short_desc": "대형마트",
+    "long_desc": "대형마트",
+    "amap_search_keyword": "大润发 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0202",
+    "slug": "mixc-mall",
+    "region": "qingdao",
+    "category": "mart",
+    "name_ko": "믹스몰",
+    "name_zh": "万象汇",
+    "tags": [
+      "쇼핑몰",
+      "브랜드",
+      "식당가"
+    ],
+    "short_desc": "대형 쇼핑몰",
+    "long_desc": "대형 쇼핑몰",
+    "amap_search_keyword": "万象汇 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0203",
+    "slug": "aeon-mall",
+    "region": "qingdao",
+    "category": "mart",
+    "name_ko": "이온몰",
+    "name_zh": "永旺梦乐城",
+    "tags": [
+      "쇼핑몰",
+      "패밀리",
+      "식당가"
+    ],
+    "short_desc": "일본계 대형 쇼핑몰",
+    "long_desc": "일본계 대형 쇼핑몰",
+    "amap_search_keyword": "永旺梦乐城 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0204",
+    "slug": "wanxiangcheng",
+    "region": "qingdao",
+    "category": "mart",
+    "name_ko": "완샹청",
+    "name_zh": "万象城",
+    "tags": [
+      "쇼핑몰",
+      "브랜드",
+      "도심"
+    ],
+    "short_desc": "도심 대형 쇼핑몰",
+    "long_desc": "도심 대형 쇼핑몰",
+    "amap_search_keyword": "万象城 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0205",
+    "slug": "liqun-jinting-plaza",
+    "region": "qingdao",
+    "category": "mart",
+    "name_ko": "리군진팅광장",
+    "name_zh": "利群金鼎广场",
+    "tags": [
+      "쇼핑몰",
+      "도심",
+      "식당가"
+    ],
+    "short_desc": "현지 쇼핑몰",
+    "long_desc": "현지 쇼핑몰",
+    "amap_search_keyword": "利群金鼎广场 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0206",
+    "slug": "hema-fresh",
+    "region": "qingdao",
+    "category": "mart",
+    "name_ko": "하마선생",
+    "name_zh": "盒马鲜生",
+    "tags": [
+      "신선식품",
+      "마트",
+      "먹거리"
+    ],
+    "short_desc": "신선식품 마트",
+    "long_desc": "신선식품 마트",
+    "amap_search_keyword": "盒马鲜生 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0207",
+    "slug": "miniso",
+    "region": "qingdao",
+    "category": "mart",
+    "name_ko": "MINISO",
+    "name_zh": "名创优品",
+    "tags": [
+      "생활용품",
+      "굿즈",
+      "쇼핑"
+    ],
+    "short_desc": "생활용품 캐릭터 굿즈 매장",
+    "long_desc": "생활용품 캐릭터 굿즈 매장",
+    "amap_search_keyword": "名创优品 青岛",
+    "amap_search_city": "370200",
+    "status": "published"
+  },
+  {
+    "id": "qd-0208",
+    "slug": "pop-mart",
+    "region": "qingdao",
+    "category": "mart",
+    "name_ko": "POP MART",
+    "name_zh": "泡泡玛特",
+    "tags": [
+      "피규어",
+      "굿즈",
+      "쇼핑"
+    ],
+    "short_desc": "피규어 굿즈 전문 매장",
+    "long_desc": "피규어 굿즈 전문 매장",
+    "amap_search_keyword": "泡泡玛特 青岛",
     "amap_search_city": "370200",
     "status": "published"
   }

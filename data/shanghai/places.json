@@ -12,7 +12,9 @@
       "필수"
     ],
     "amap_poiid": "B00155FXB3",
-    "status": "published"
+    "status": "published",
+    "short_desc": "황푸강 서안에 자리한 오래된 금융거리 명소.",
+    "long_desc": "황푸강 서안에 자리한 오래된 금융거리로 서양풍 건축과 야경이 빼어난 명소."
   },
   {
     "id": "sh-0003",
@@ -27,7 +29,9 @@
       "필수"
     ],
     "amap_poiid": "B00155MF55",
-    "status": "published"
+    "status": "published",
+    "short_desc": "명나라 시대 판윤단이 부모를 위해 만든 고전 정원으 명소.",
+    "long_desc": "명나라 시대 판윤단이 부모를 위해 만든 고전 정원으로 정자와 연못, 암석 정원이 아름답다."
   },
   {
     "id": "sh-0004",
@@ -41,7 +45,9 @@
       "먹거리"
     ],
     "amap_poiid": "B00155LWIC",
-    "status": "published"
+    "status": "published",
+    "short_desc": "명나라 때부터 모신 도심 수호신 사당과 주변 시장 거리에서 다양한 먹거리를 즐길 수 있는 곳.",
+    "long_desc": "명나라 때부터 모신 도심 수호신 사당과 주변 시장 거리에서 다양한 먹거리를 즐길 수 있는 곳."
   },
   {
     "id": "sh-0005",
@@ -55,7 +61,9 @@
       "랜드마크"
     ],
     "amap_poiid": "B00150F6D6",
-    "status": "published"
+    "status": "published",
+    "short_desc": "푸둥 황푸강변에 서 있는 468 m 높이의 구형이 연속된 TV탑으 명소.",
+    "long_desc": "푸둥 황푸강변에 서 있는 468 m 높이의 구형이 연속된 TV탑으로 전망대와 회전식당이 있다."
   },
   {
     "id": "sh-0007",
@@ -68,7 +76,9 @@
       "전망"
     ],
     "amap_poiid": "B00155IR0X",
-    "status": "published"
+    "status": "published",
+    "short_desc": "492 m 높이의 오프너 모양 초고층 빌딩으 명소.",
+    "long_desc": "492 m 높이의 오프너 모양 초고층 빌딩으로 전망대와 파크 하얏트 호텔이 있다."
   },
   {
     "id": "sh-0008",
@@ -81,7 +91,9 @@
       "전망"
     ],
     "amap_poiid": "B00155L3V8",
-    "status": "published"
+    "status": "published",
+    "short_desc": "88층, 420 m 높이의 건물 명소.",
+    "long_desc": "88층, 420 m 높이의 건물로 전통 중식 건축과 현대 기술이 조화를 이루며 사무실과 호텔, 전망대가 있다."
   },
   {
     "id": "sh-0009",
@@ -96,7 +108,9 @@
       "야경"
     ],
     "amap_poiid": "B00155KUM0",
-    "status": "published"
+    "status": "published",
+    "short_desc": "옛 시커먼 주택을 개조해 만든 보행자 거리 명소.",
+    "long_desc": "옛 시커먼 주택을 개조해 만든 보행자 거리로 1920년대 상하이 분위기와 현대적 카페, 레스토랑이 공존한다."
   },
   {
     "id": "sh-0010",
@@ -111,7 +125,9 @@
       "카페"
     ],
     "amap_poiid": "B00155HO6Y",
-    "status": "published"
+    "status": "published",
+    "short_desc": "공장과 주택을 예술지구 명소.",
+    "long_desc": "공장과 주택을 예술지구로 바꾼 골목길로 카페, 공방, 갤러리 등 아기자기한 상점이 밀집한 지역."
   },
   {
     "id": "sh-0014",
@@ -125,7 +141,9 @@
       "산책"
     ],
     "amap_poiid": "BV10024678",
-    "status": "published"
+    "status": "published",
+    "short_desc": "상하이 중심의 광장으 명소.",
+    "long_desc": "상하이 중심의 광장으로 과거 경마장에서 변신해 시정부, 박물관, 극장을 품고 도심의 휴식처가 된다."
   },
   {
     "id": "sh-0016",
@@ -139,7 +157,9 @@
       "하루코스"
     ],
     "amap_poiid": "B00157AW8O",
-    "status": "published"
+    "status": "published",
+    "short_desc": "푸둥 추안사 지역에 위치한 중국 본토 첫 디즈니랜드 명소.",
+    "long_desc": "푸둥 추안사 지역에 위치한 중국 본토 첫 디즈니랜드로 세계에서 가장 높은 성과 정원형 구역, 해적 테마를 갖춘 테마파크."
   },
   {
     "id": "sh-0036",
@@ -153,7 +173,9 @@
       "필수"
     ],
     "amap_poiid": "B001535BBC",
-    "status": "published"
+    "status": "published",
+    "short_desc": "인민광장에 자리한 원통형 건물의 국보급 박물관으 명소.",
+    "long_desc": "인민광장에 자리한 원통형 건물의 국보급 박물관으로 1백만 점 이상의 유물을 소장하며 중국 5천년 역사를 전시한다."
   },
   {
     "id": "sh-0039",
@@ -167,7 +189,9 @@
       "가족"
     ],
     "amap_poiid": "B00150C4B6",
-    "status": "published"
+    "status": "published",
+    "short_desc": "세기공원 인근에 위치한 과학관으 명소.",
+    "long_desc": "세기공원 인근에 위치한 과학관으로 자연·인류·기술 테마 전시와 체험 전시가 있는 인기 명소."
   },
   {
     "id": "sh-0042",
@@ -181,7 +205,9 @@
       "도심"
     ],
     "amap_poiid": "B00155I3I9",
-    "status": "published"
+    "status": "published",
+    "short_desc": "서부 난징루에 자리한 금빛 지붕의 불교 사찰 명소.",
+    "long_desc": "서부 난징루에 자리한 금빛 지붕의 불교 사찰로 도심에서 향을 피우며 고즈넉한 분위기를 느낄 수 있다."
   },
   {
     "id": "sh-0043",
@@ -195,21 +221,9 @@
       "전통"
     ],
     "amap_poiid": "B00153BFA8",
-    "status": "published"
-  },
-  {
-    "id": "sh-0044",
-    "slug": "shanghai-longhua-temple",
-    "region": "shanghai",
-    "category": "travel",
-    "name_ko": "용화사",
-    "name_zh": "龙华寺",
-    "tags": [
-      "사찰",
-      "전통"
-    ],
-    "amap_poiid": "B00155MVJQ",
-    "status": "published"
+    "status": "published",
+    "short_desc": "버마에서 들여온 두 점의 백옥 부처상을 봉안한 1882년 건립 사찰 명소.",
+    "long_desc": "버마에서 들여온 두 점의 백옥 부처상을 봉안한 1882년 건립 사찰로 소박한 고전 건축과 불경, 예술품이 보존돼 있다."
   },
   {
     "id": "sh-0045",
@@ -223,7 +237,144 @@
       "야간"
     ],
     "amap_poiid": "B00157HTQ5",
-    "status": "published"
+    "status": "published",
+    "short_desc": "1999년에 세워진 대형 실내 서커스 공연장으 명소.",
+    "long_desc": "1999년에 세워진 대형 실내 서커스 공연장으로 아크로바틱쇼 '시간의 교차로'를 통해 중국 역사와 현대를 영상·음악과 함께 선보인다."
+  },
+  {
+    "id": "sh-0046",
+    "slug": "shanghai-wuzhen-water-town",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "우전 수향마을",
+    "name_zh": "乌镇",
+    "tags": [
+      "수향",
+      "역사",
+      "전통"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "7세기부터 이어온 수향마을 명소.",
+    "long_desc": "7세기부터 이어온 수향마을로 운하와 돌다리, 목조 가옥이 어우러진 고풍스러운 풍경을 즐길 수 있다."
+  },
+  {
+    "id": "sh-0047",
+    "slug": "shanghai-kpg-memorial-hall",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "대한민국 임시정부 기념관",
+    "name_zh": "韩国临时政府旧址纪念馆",
+    "tags": [
+      "역사",
+      "박물관"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "1919년 상하이에서 수립된 대한민국 임시정부의 청사를 복원한 기념관으 명소.",
+    "long_desc": "1919년 상하이에서 수립된 대한민국 임시정부의 청사를 복원한 기념관으로 역사 전시와 당시 집무실을 재현했다."
+  },
+  {
+    "id": "sh-0048",
+    "slug": "shanghai-nanjing-west-road",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "난징시루",
+    "name_zh": "南京西路",
+    "tags": [
+      "쇼핑",
+      "도심",
+      "거리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "인민광장에서 징안사까지 이어지는 5.5 km 난징루의 서쪽 구간으 명소.",
+    "long_desc": "인민광장에서 징안사까지 이어지는 5.5 km 난징루의 서쪽 구간으로 명품 쇼핑몰과 호텔이 들어서 현대적 분위기를 자랑한다."
+  },
+  {
+    "id": "sh-0049",
+    "slug": "shanghai-nanjing-east-road",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "난징동루",
+    "name_zh": "南京东路",
+    "tags": [
+      "쇼핑",
+      "야경",
+      "거리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "와이탄부터 인민광장까지 이어지는 보행자 거리 명소.",
+    "long_desc": "와이탄부터 인민광장까지 이어지는 보행자 거리로 전통 백화점과 현대적 쇼핑센터가 어우러진 상하이의 심장."
+  },
+  {
+    "id": "sh-0050",
+    "slug": "shanghai-panlong-tiandi",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "판롱티엔디",
+    "name_zh": "盘龙天地",
+    "tags": [
+      "전통",
+      "문화",
+      "쇼핑"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "700년 역사의 물의 마을 판롱을 재생해 수로와 정원이 어우러진 복합 문화·상업 지구 명소.",
+    "long_desc": "700년 역사의 물의 마을 판롱을 재생해 수로와 정원이 어우러진 복합 문화·상업 지구로 '공원 속 신천지'라 불린다."
+  },
+  {
+    "id": "sh-0051",
+    "slug": "shanghai-museum-of-art-pudong",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "푸동미술관",
+    "name_zh": "浦东美术馆",
+    "tags": [
+      "미술관",
+      "현대",
+      "전망"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "황푸강 변에 2021년 개관한 현대미술관으 명소.",
+    "long_desc": "황푸강 변에 2021년 개관한 현대미술관으로 장 누벨이 설계하고 5층 13개 전시실에서 회전 전시와 강변 전망을 제공한다."
+  },
+  {
+    "id": "sh-0052",
+    "slug": "shanghai-former-french-concession",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "프랑스 조계지",
+    "name_zh": "法租界",
+    "tags": [
+      "역사",
+      "산책",
+      "거리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "1849년 프랑스 조계지 명소.",
+    "long_desc": "1849년 프랑스 조계지로 형성돼 오늘날까지 유럽풍 빌라와 가로수가 어우러진 한적한 산책 거리."
+  },
+  {
+    "id": "sh-0053",
+    "slug": "shanghai-wukang-mansion",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "우캉멘션",
+    "name_zh": "武康大楼",
+    "tags": [
+      "건축",
+      "역사",
+      "포토"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "1924년 헝가리 건축가 후데크가 설계한 쐐기 모양 8층 아파트 명소.",
+    "long_desc": "1924년 헝가리 건축가 후데크가 설계한 쐐기 모양 8층 아파트로 노르망디 아파트로 불리다 1953년 우캉멘션으로 개명해 오늘날 사진 명소가 됐다."
   },
   {
     "id": "sh-0101",
@@ -240,15 +391,17 @@
     "amap_poiid": "B0FFMC0SOK",
     "amap_search_keyword": "很久以前羊肉串",
     "amap_search_city": "310000",
-    "status": "published"
+    "status": "published",
+    "short_desc": "양꼬치를 판매하는 식당.",
+    "long_desc": "양꼬치를 판매하는 식당."
   },
   {
     "id": "sh-0102",
     "slug": "shanghai-chagee-zhengda-square",
     "region": "shanghai",
     "category": "food",
-    "name_ko": "차히티(패왕차희)",
-    "name_zh": "CHAGEE霸王茶姬(正大广场店)",
+    "name_ko": "패황차히티",
+    "name_zh": "霸王茶姬(正大广场店)",
     "tags": [
       "밀크티",
       "핫플",
@@ -257,14 +410,16 @@
     "amap_poiid": "B0K6GP1XLZ",
     "amap_search_keyword": "霸王茶姬",
     "amap_search_city": "310000",
-    "status": "published"
+    "status": "published",
+    "short_desc": "대표 메뉴를 판매하는 식당.",
+    "long_desc": "대표 메뉴를 판매하는 식당."
   },
   {
     "id": "sh-0103",
     "slug": "shanghai-heytea-shanghai-raffles-city",
     "region": "shanghai",
     "category": "food",
-    "name_ko": "헤이티(희차)",
+    "name_ko": "헤이티",
     "name_zh": "喜茶(上海来福士广场店)",
     "tags": [
       "치즈티",
@@ -274,7 +429,9 @@
     "amap_poiid": "B0FFI1D28R",
     "amap_search_keyword": "喜茶",
     "amap_search_city": "310000",
-    "status": "published"
+    "status": "published",
+    "short_desc": "대표 메뉴를 판매하는 식당.",
+    "long_desc": "대표 메뉴를 판매하는 식당."
   },
   {
     "id": "sh-0104",
@@ -291,23 +448,388 @@
     "amap_poiid": "B0IB7MTZDZ",
     "amap_search_keyword": "夜上海",
     "amap_search_city": "310000",
-    "status": "published"
+    "status": "published",
+    "short_desc": "대표 메뉴를 판매하는 식당.",
+    "long_desc": "대표 메뉴를 판매하는 식당."
   },
   {
-    "id": "sh-0105",
-    "slug": "shanghai-rt-mart-pingxingguan",
+    "id": "sh-0106",
+    "slug": "shanghai-waipojia",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "와이포지아",
+    "name_zh": "外婆家",
+    "tags": [
+      "가정식",
+      "체인",
+      "현지"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "外婆家",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "대표 메뉴를 판매하는 식당.",
+    "long_desc": "대표 메뉴를 판매하는 식당."
+  },
+  {
+    "id": "sh-0107",
+    "slug": "shanghai-laowang-hotpot",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "라오왕 훠궈",
+    "name_zh": "捞王锅物料理",
+    "tags": [
+      "훠궈",
+      "체인",
+      "편안"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "捞王锅物料理",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "훠궈를 판매하는 식당.",
+    "long_desc": "훠궈를 판매하는 식당."
+  },
+  {
+    "id": "sh-0108",
+    "slug": "shanghai-wei-xiang-zhai",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "웨이샹자이(마장면)",
+    "name_zh": "味香斋",
+    "tags": [
+      "면",
+      "전통",
+      "로컬"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "味香斋",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "마장면을 판매하는 식당.",
+    "long_desc": "마장면을 판매하는 식당."
+  },
+  {
+    "id": "sh-0109",
+    "slug": "shanghai-lao-lao",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "라오라오",
+    "name_zh": "上海姥姥",
+    "tags": [
+      "상하이요리",
+      "분위기",
+      "가족"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "上海姥姥",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "대표 메뉴를 판매하는 식당.",
+    "long_desc": "대표 메뉴를 판매하는 식당."
+  },
+  {
+    "id": "sh-0110",
+    "slug": "shanghai-haidilao-hotpot",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "하이디라오 훠궈",
+    "name_zh": "海底捞火锅",
+    "tags": [
+      "훠궈",
+      "체인",
+      "가족"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "海底捞火锅",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "훠궈를 판매하는 식당.",
+    "long_desc": "훠궈를 판매하는 식당."
+  },
+  {
+    "id": "sh-0111",
+    "slug": "shanghai-yangs-dumpling",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "양스 덤플링",
+    "name_zh": "小杨生煎",
+    "tags": [
+      "셩젠바오",
+      "간식",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "小杨生煎",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "대표 메뉴를 판매하는 식당.",
+    "long_desc": "대표 메뉴를 판매하는 식당."
+  },
+  {
+    "id": "sh-0112",
+    "slug": "shanghai-xijiade-dumplings",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "XiJiaDe(희가덕)",
+    "name_zh": "喜家德",
+    "tags": [
+      "만두",
+      "체인",
+      "로컬"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "喜家德",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "대표 메뉴를 판매하는 식당.",
+    "long_desc": "대표 메뉴를 판매하는 식당."
+  },
+  {
+    "id": "sh-0113",
+    "slug": "shanghai-lillian-bakery",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "릴리안 베이커리",
+    "name_zh": "莉莲蛋挞",
+    "tags": [
+      "디저트",
+      "간식",
+      "현지"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "莉莲蛋挞",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "디저트를 판매하는 식당.",
+    "long_desc": "디저트를 판매하는 식당."
+  },
+  {
+    "id": "sh-0114",
+    "slug": "shanghai-xinq-kaoba",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "신Q烤吧",
+    "name_zh": "新Q烤吧",
+    "tags": [
+      "양꼬치",
+      "현지",
+      "핫플"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "新Q烤吧",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "대표 메뉴를 판매하는 식당.",
+    "long_desc": "대표 메뉴를 판매하는 식당."
+  },
+  {
+    "id": "sh-0115",
+    "slug": "shanghai-mixue",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "MiXue",
+    "name_zh": "蜜雪冰城",
+    "tags": [
+      "아이스크림",
+      "밀크티",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "蜜雪冰城",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "대표 메뉴를 판매하는 식당.",
+    "long_desc": "대표 메뉴를 판매하는 식당."
+  },
+  {
+    "id": "sh-0116",
+    "slug": "shanghai-lai-lai-xiaolongbao",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "라이라이 샤오롱바오",
+    "name_zh": "乔爱来来小笼",
+    "tags": [
+      "샤오롱바오",
+      "로컬",
+      "간식"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "乔爱来来小笼",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "샤오롱바오를 판매하는 식당.",
+    "long_desc": "샤오롱바오를 판매하는 식당."
+  },
+  {
+    "id": "sh-0117",
+    "slug": "shanghai-jia-jia-tangbao",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "지아지아 탕바오",
+    "name_zh": "佳家汤包",
+    "tags": [
+      "샤오롱바오",
+      "노포",
+      "현지"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "佳家汤包",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "대표 메뉴를 판매하는 식당.",
+    "long_desc": "대표 메뉴를 판매하는 식당."
+  },
+  {
+    "id": "sh-0118",
+    "slug": "shanghai-dian-dou-de",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "점도덕",
+    "name_zh": "点都德",
+    "tags": [
+      "딤섬",
+      "전통",
+      "티하우스"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "点都德",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "딤섬을 판매하는 식당.",
+    "long_desc": "딤섬을 판매하는 식당."
+  },
+  {
+    "id": "sh-0119",
+    "slug": "shanghai-nanxiang-mantou",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "남상만두 예원점",
+    "name_zh": "南翔馒头店",
+    "tags": [
+      "샤오롱바오",
+      "노포",
+      "전통"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "南翔馒头店",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "대표 메뉴를 판매하는 식당.",
+    "long_desc": "대표 메뉴를 판매하는 식당."
+  },
+  {
+    "id": "sh-0201",
+    "slug": "shanghai-mm-flagship-store",
     "region": "shanghai",
     "category": "mart",
-    "name_ko": "따룬파(대윤발) 마트",
-    "name_zh": "大润发(平型关店)",
+    "name_ko": "난징동루 M&M's 플래그십",
+    "name_zh": "M&M’s 上海旗舰店",
+    "tags": [
+      "기념품",
+      "체험",
+      "가족"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "M&M's 上海旗舰店",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "쇼핑할 수 있는 마트.",
+    "long_desc": "쇼핑할 수 있는 마트."
+  },
+  {
+    "id": "sh-0202",
+    "slug": "shanghai-miniso-land",
+    "region": "shanghai",
+    "category": "mart",
+    "name_ko": "MINISO 플래그십",
+    "name_zh": "名创优品旗舰店",
+    "tags": [
+      "쇼핑",
+      "체험",
+      "인형"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "名创优品",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "미니소 지점.",
+    "long_desc": "미니소 지점."
+  },
+  {
+    "id": "sh-0203",
+    "slug": "shanghai-lianhua-supermarket",
+    "region": "shanghai",
+    "category": "mart",
+    "name_ko": "연화마트(福州路店)",
+    "name_zh": "联华超市(福州路店)",
     "tags": [
       "대형마트",
       "쇼핑",
       "기념품"
     ],
-    "amap_poiid": "B00155MQ8D",
-    "amap_search_keyword": "大润发",
+    "amap_poiid": "",
+    "amap_search_keyword": "联华超市 福州路",
     "amap_search_city": "310000",
-    "status": "published"
+    "status": "published",
+    "short_desc": "쇼핑할 수 있는 마트.",
+    "long_desc": "쇼핑할 수 있는 마트."
+  },
+  {
+    "id": "sh-0204",
+    "slug": "shanghai-new-world-daimaru",
+    "region": "shanghai",
+    "category": "mart",
+    "name_ko": "상하이 신세계 백화점",
+    "name_zh": "新世界大丸百货",
+    "tags": [
+      "백화점",
+      "쇼핑",
+      "문화"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "新世界大丸百货",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "쇼핑할 수 있는 마트.",
+    "long_desc": "쇼핑할 수 있는 마트."
+  },
+  {
+    "id": "sh-0205",
+    "slug": "shanghai-ifc-mall",
+    "region": "shanghai",
+    "category": "mart",
+    "name_ko": "상하이 IFC 몰",
+    "name_zh": "国金中心商场",
+    "tags": [
+      "쇼핑",
+      "럭셔리",
+      "식당"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "国金中心商场",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "쇼핑할 수 있는 마트.",
+    "long_desc": "쇼핑할 수 있는 마트."
+  },
+  {
+    "id": "sh-0206",
+    "slug": "shanghai-disneytown",
+    "region": "shanghai",
+    "category": "mart",
+    "name_ko": "상하이 디즈니몰",
+    "name_zh": "迪士尼小镇",
+    "tags": [
+      "쇼핑",
+      "테마파크",
+      "가족"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "迪士尼小镇",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "쇼핑할 수 있는 마트.",
+    "long_desc": "쇼핑할 수 있는 마트."
   }
 ]

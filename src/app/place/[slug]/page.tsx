@@ -52,6 +52,11 @@ export default async function PlaceDetailPage({
               {place.name_ko}
             </h1>
             <p className="text-lg text-[color:var(--muted)]">{place.name_zh}</p>
+            {place.long_desc && (
+              <p className="text-sm text-[color:var(--muted)] md:text-base">
+                {place.long_desc}
+              </p>
+            )}
           </div>
           <div className="flex flex-wrap gap-2">
             {place.tags.map((tag) => (
