@@ -41,7 +41,16 @@ export default async function PlaceDetailPage({
 
   const brand = place.brand_id ? getBrandById(place.brand_id) : undefined;
   const sources = getSourcesByIds(place.source_ids);
-  const poiUrl = buildAmapPoiDetailUrl(place.amap_poiid);
+  const hasPoiid = Boolean(place.amap_poiid?.trim());
+  const searchKeyword =
+    place.amap_search_keyword?.trim() || place.name_zh?.trim() || "";
+  const hasSearchFallback = Boolean(searchKeyword);
+  const searchFallbackUrl = hasSearchFallback
+    ? buildAmapSearchUrl(searchKeyword, place.amap_search_city ?? "")
+    : undefined;
+  const poiUrl = hasPoiid
+    ? buildAmapPoiDetailUrl(place.amap_poiid)
+    : searchFallbackUrl ?? "";
   const regionLabel =
     REGION_LABELS[region] ??
     REGIONS.find((item) => item.id === region)?.label_ko ??
