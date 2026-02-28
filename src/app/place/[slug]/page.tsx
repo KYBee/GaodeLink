@@ -3,7 +3,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import AmapOpenButton from "@/components/AmapOpenButton";
 import CopyButton from "@/components/CopyButton";
 import ButtonGroup from "@/components/ButtonGroup";
-import { buildAmapWebUrl } from "@/lib/amap";
+import { buildAmapLink } from "@/lib/amap";
 import { isLikelyChainPlace } from "@/lib/chain";
 import { CATEGORY_LABELS } from "@/lib/constants";
 import { getPlaceById, publishedPlaces, resolvePlaceBySlugInput } from "@/lib/data";
@@ -41,7 +41,7 @@ export default async function PlaceDetailPage({
   const mapPlace = isChainPlace
     ? { ...place, amap_search_keyword: place.name_zh }
     : place;
-  const mapCopyUrl = buildAmapWebUrl(mapPlace);
+  const mapCopyUrl = buildAmapLink(mapPlace, "web");
 
   return (
     <main className="grid-overlay">

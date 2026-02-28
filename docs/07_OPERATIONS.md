@@ -15,6 +15,10 @@
 - region/city 동기화:
   - `node scripts/sync_region_code.mjs --dry-run`
   - `node scripts/sync_region_code.mjs --write`
+- 링크/카테고리 마이그레이션:
+  - `node scripts/migrate_places_links.mjs --dry-run`
+  - `node scripts/migrate_places_links.mjs --write`
+  - travel `amap_uri`를 poidetail로 정리할 때: `--rewrite-amap-uri-for-travel`
 - city 매핑 전수 점검:
   - `node scripts/audit_city_mapping.mjs --json audit-report.json`
 - city 필드 자동 교정:

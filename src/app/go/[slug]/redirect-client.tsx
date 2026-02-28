@@ -4,11 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import CopyButton from "@/components/CopyButton";
 import ActionButton from "@/components/ActionButton";
 import ButtonGroup from "@/components/ButtonGroup";
-import {
-  buildAmapMobileUrl,
-  buildAmapWebUrl,
-  isMobileUserAgent,
-} from "@/lib/amap";
+import { buildAmapLink, isMobileUserAgent } from "@/lib/amap";
 import { isLikelyChainPlace } from "@/lib/chain";
 import type { Place } from "@/lib/types";
 
@@ -24,8 +20,8 @@ export default function RedirectClient({
     () => (isChainPlace ? { ...place, amap_search_keyword: place.name_zh } : place),
     [isChainPlace, place]
   );
-  const mobileUrl = useMemo(() => buildAmapMobileUrl(mapPlace), [mapPlace]);
-  const webUrl = useMemo(() => buildAmapWebUrl(mapPlace), [mapPlace]);
+  const mobileUrl = useMemo(() => buildAmapLink(mapPlace, "mobile"), [mapPlace]);
+  const webUrl = useMemo(() => buildAmapLink(mapPlace, "web"), [mapPlace]);
 
   useEffect(() => {
     const userAgent = navigator.userAgent ?? "";
