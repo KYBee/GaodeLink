@@ -7,6 +7,7 @@ export interface Place {
   id: string;
   slug: string;
   region: RegionId;
+  region_code?: string;
   category: CategoryId;
   name_ko: string;
   name_zh: string;
@@ -18,6 +19,8 @@ export interface Place {
   status: PlaceStatus;
   amap_search_keyword?: string;
   amap_search_city?: string;
+  amap_search_hint?: string;
+  is_chain?: boolean;
   brand_id?: string;
   source_ids?: string[];
 }

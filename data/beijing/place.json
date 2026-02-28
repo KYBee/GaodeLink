@@ -14,7 +14,10 @@
     "amap_poiid": "B000A8UIN8",
     "long_desc": "자금성은 명·청 시대의 황궁으로, 약 4km에 달하는 성벽과 수백 채의 건물이 잘 보존된 세계 최대 규모의 궁궐 단지입니다. 현재는 고궁박물원으로 개방되어 유네스코 세계문화유산으로 등재되어 있으며, 9,999칸 이상의 전각과 방대한 황실 유물들을 관람할 수 있습니다.",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B000A8UIN8&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%95%85%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "故宫博物院",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0002",
@@ -32,7 +35,10 @@
     "status": "published",
     "short_desc": "황제가 풍년을 기원한 원형 전당과 공원",
     "long_desc": "천단공원은 원형의 기년전과 제단, 울창한 고목숲으로 이루어진 제사 공간으로 황제가 하늘에 제를 올려 풍년을 기원하던 곳. 공원의 면적은 자금성의 네 배이며, 3,000여 그루의 고목과 태극권을 즐기는 주민들이 있어 산책과 휴식을 겸할 수 있다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B000A843UD&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%A5%88%E5%B9%B4%E6%AE%BF&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "祈年殿",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0003",
@@ -50,7 +56,10 @@
     "status": "published",
     "short_desc": "쿠밍호와 만수산을 품은 최대의 왕실 정원",
     "long_desc": "이화원은 쿠밍호와 만수산을 중심으로 290헥타르에 조성된 청나라 황실의 여름 별궁으로 중국에서 가장 크고 잘 보존된 궁정 정원이다. 1750년 건축을 시작해 1764년에 완공된 이 정원은 항저우 서호를 본떠 설계되었으며, 전체 면적의 3/4이 호수로 이루어져 1998년 세계문화유산에 등재됐다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B000A85V4D&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%A2%90%E5%92%8C%E5%9B%AD%28%E5%8C%97%E5%AE%AB%E9%97%A8%29&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "颐和园(北宫门)",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0004",
@@ -68,7 +77,10 @@
     "status": "published",
     "short_desc": "울창한 숲으로 둘러싸인 한적한 무톈위 장성",
     "long_desc": "무톈위 만리장성은 명나라 시대에 재건된 구간으로 벽돌 성벽과 망루가 잘 보존되어 있으며 주변에 숲과 계곡이 펼쳐진다. 팔달령보다 덜 붐벼 여유롭게 산책과 사진 촬영을 즐길 수 있는 것이 특징이다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B0FFGO6V8O&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%85%95%E7%94%B0%E5%B3%AA%E9%95%BF%E5%9F%8E%28%E6%AD%A3%E5%85%B3%E5%8F%A3%29&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "慕田峪长城(正关口)",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0005",
@@ -86,7 +98,10 @@
     "status": "published",
     "short_desc": "자금성 북문 맞은편에 있는 인공언덕과 전망대",
     "long_desc": "징산공원은 북경 중앙축선에 위치한 인공 언덕으로, 황궁을 바라보는 전망대에서 자금성 전체와 베이징 도심을 한눈에 감상할 수 있다. 명 말 마지막 황제 숭정제가 목숨을 끊었던 역사적 장소이자, 완춘팅 등 전통 정자가 산재한 황실정원이다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B000A7I1OL&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%99%AF%E5%B1%B1%E5%85%AC%E5%9B%AD&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "景山公园",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0006",
@@ -104,7 +119,10 @@
     "status": "published",
     "short_desc": "수도 한가운데 호수와 섬이 있는 고궁의 별궁",
     "long_desc": "베이하이공원은 중국에서 가장 오래되고 잘 보존된 황실정원 중 하나로 68.2헥타르 규모이며 이 중 38.9헥타르가 호수다. 경화도(瓊华岛)를 비롯한 동·북부 관광구역으로 이루어져 있으며, 호수 위 흰탑과 전각이 어우러진 풍경이 아름답다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B0FFG732R9&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8C%97%E6%B5%B7%E5%85%AC%E5%9B%AD%28%E5%8C%97%E9%97%A8%29&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "北海公园(北门)",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0007",
@@ -122,7 +140,10 @@
     "status": "published",
     "short_desc": "한·티베트식 건축이 어우러진 중국 최대 라마사원",
     "long_desc": "1694년 강희제 때 황태자 거처로 지어진 용허궁은 1744년 티베트 불교 사원으로 전환돼 중국에서 가장 크고 잘 보존된 라마교 사원으로 알려져 있다. 한족과 티베트 양식이 조화된 전각과 불상, 법륜당 등이 있어 불교의 장엄함과 예술성을 동시에 느낄 수 있다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B000A8WATR&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9B%8D%E5%92%8C%E5%AE%AB%28%E4%B8%9C%E9%97%A8%29&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "雍和宫(东门)",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0008",
@@ -140,7 +161,10 @@
     "status": "published",
     "short_desc": "600년 역사를 지닌 베이징의 중심 상업가",
     "long_desc": "전문대가는 천안문 광장 남쪽 중앙축선에 자리한 600년 역사의 상업거리로, 과거에는 황제가 천단으로 제사를 지내러 갈 때 지나던 길이었다. 명청 시대부터 선어구와 주시구 등 시장이 들어서 번성했으며, 현재는 명청풍 건물로 단장돼 당당차(레트로 전차)가 다니고 대책란·선어구 등 전통거리와 연결된다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B000A8UR3U&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%89%8D%E9%97%A8%E5%A4%A7%E8%A1%97&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "前门大街",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0009",
@@ -158,7 +182,10 @@
     "status": "published",
     "short_desc": "100여 개 상점이 늘어선 1km 보행 쇼핑 거리",
     "long_desc": "왕푸징은 1km 길이의 보행자 전용 쇼핑가로 백화점과 호텔 등 약 100개 상점이 밀집해 있으며, 명나라 때 궁궐 우물에서 유래해 100여 년 역사를 지닌 상업거리이다. 각종 간식과 기념품을 파는 노점이 많아 밤이 되면 더욱 활기를 띤다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B000A48169&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%8E%8B%E5%BA%9C%E4%BA%95%E6%AD%A5%E8%A1%8C%E8%A1%97&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "王府井步行街",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0010",
@@ -176,7 +203,10 @@
     "status": "published",
     "short_desc": "세련된 쇼핑몰과 바거리 어우러진 젊음의 거리",
     "long_desc": "싼리툰은 도심에서 약 1.5km 떨어진 차오양구에 위치한 베이징의 대표적 유흥·쇼핑 거리로 태구리 쇼핑몰과 바 스트리트, SOHO 등이 모여 있다. 패션 트렌드를 선도하는 세계 유명 브랜드와 다양한 레스토랑·클럽을 갖춰 낮에는 쇼핑과 식사를, 밤에는 화려한 야경과 바 문화를 즐길 수 있다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B0FFFT5A1C&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%89%E9%87%8C%E5%B1%AF%E5%A4%AA%E5%8F%A4%E9%87%8C&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "三里屯太古里",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0011",
@@ -194,7 +224,10 @@
     "status": "published",
     "short_desc": "2008·2022올림픽 경기장과 숲이 있는 광활한 공원",
     "long_desc": "베이징 올림픽공원은 2008년 하계올림픽을 위해 조성된 11.59제곱킬로미터 규모의 공원으로 북쪽은 숲 공원, 남쪽은 올림픽 스포츠센터 지구로 구성된다. 2022년 동계올림픽에도 활용된 경기장과 넓은 광장 덕분에 산책과 레저를 즐기는 시민들이 많이 찾는다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B0I13APEW5&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8C%97%E4%BA%AC%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E5%85%AC%E5%9B%AD&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "北京奥林匹克公园",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0012",
@@ -211,7 +244,10 @@
     "status": "published",
     "short_desc": "2021년 개장한 세계 최대 규모의 유니버설 스튜디오",
     "long_desc": "베이징 유니버설 스튜디오는 2021년 9월 문을 연 아시아 세 번째, 세계 최대 규모의 유니버설 테마파크로 해리포터, 미니언즈, 쿵푸팬더, 트랜스포머 등 7개 테마존으로 구성돼 있다. 지하철 1·7호선의 전용역에서 접근할 수 있으며, 쿵푸팬더 랜드와 트랜스포머 메트로베이스처럼 베이징만의 독특한 구역을 경험할 수 있다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B0J6Y54SEO&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8C%97%E4%BA%AC%E7%8E%AF%E7%90%83%E5%BA%A6%E5%81%87%E5%8C%BA&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "北京环球度假区",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0013",
@@ -228,7 +264,10 @@
     "status": "published",
     "short_desc": "청나라 왕공의 사합원과 정원이 남아 있는 관저",
     "long_desc": "시차하이 호숫가 북서쪽에 위치한 공왕부는 1777년 명신 하신의 사저로 지어진 뒤 말기청대 권신 공친왕이 살았던 궁궐형 저택으로, 잘 보존된 사합원 건물과 2만8천㎡ 규모의 정원이 있다. 정원에는 태호석 인공산과 복(福)자를 새긴 석비, 서양식 문 등이 있어 청대 귀족의 생활과 미적 감각을 엿볼 수 있다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B000A645D9&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%81%AD%E7%8E%8B%E5%BA%9C%E5%8D%9A%E7%89%A9%E9%A6%86&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "恭王府博物馆",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0014",
@@ -246,7 +285,10 @@
     "status": "published",
     "short_desc": "거대한 타원형 돔과 인공호수가 인상적인 공연 예술의 전당",
     "long_desc": "프랑스 건축가 폴 안드루가 설계한 국가대극원은 티타늄과 유리로 된 타원형 외관 때문에 ‘거대한 알’로 불리며, 주변의 인공호수와 녹지와 함께 조화를 이루는 현대 건축물이다. 오페라하우스·극장·콘서트홀 등 세 개의 공연장과 18,000여 개의 티타늄 패널과 1,000장의 초백색 유리로 이루어진 돔 안에서 다양한 공연을 즐길 수 있다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B0FFG96W7P&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%9B%BD%E5%AE%B6%E5%A4%A7%E5%89%A7%E9%99%A2%28%E5%94%AE%E7%A5%A8%E5%A4%84%29&city=110000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "国家大剧院(售票处)",
+    "amap_search_city": "110000",
+    "region_code": "110000"
   },
   {
     "id": "bj-0015",
@@ -265,7 +307,8 @@
     "status": "published",
     "short_desc": "베이징의 역사와 유물을 담은 현대식 박물관",
     "long_desc": "1953년 준비를 시작해 1981년 대중에 개방된 수도박물관은 베이징의 역사·문화·예술을 집대성한 공간으로, 2006년 현대적 시설을 갖춘 신관을 개관해 고대 유물과 최근 발굴품을 전시한다. 전시를 통해 베이징 문화의 웅장함과 발전 과정을 한눈에 볼 수 있다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E9%A6%96%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%A6%96%E9%83%BD%E5%8D%9A%E7%89%A9%E9%A6%86&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0016",
@@ -284,7 +327,8 @@
     "status": "published",
     "short_desc": "자금성 앞에 솟은 중국 권위의 상징",
     "long_desc": "천안문 성루는 명대 황궁의 정문으로 붉은 성벽과 황금 지붕이 인상적이며, 현재는 베이징의 상징적인 관문 역할을 한다. 이 성루 위에서는 국가 행사와 퍼레이드가 열리는 천안문 광장을 바라볼 수 있어 역사와 정치적 의미가 깊다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%9F%8E%E6%A5%BC&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%9F%8E%E6%A5%BC&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0017",
@@ -304,7 +348,8 @@
     "status": "published",
     "short_desc": "관광객이 가장 많이 찾는 만리장성 팔달령 구간",
     "long_desc": "팔달령은 명나라 때인 1505년 건설된 만리장성 구간으로 성벽과 망루가 잘 보존돼 가장 유명하고 방문객이 많은 구간이다. 케이블카와 박물관, 상점 등이 갖춰져 있어 노약자도 쉽게 오를 수 있으며, 북경에서 당일로 다녀오기 좋다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%AB%E8%BE%BE%E5%B2%AD%E9%95%BF%E5%9F%8E&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%AB%E8%BE%BE%E5%B2%AD%E9%95%BF%E5%9F%8E&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0018",
@@ -324,7 +369,8 @@
     "status": "published",
     "short_desc": "세계 최대 규모의 광장과 상징적 정문",
     "long_desc": "천안문 광장은 자금성과 마오 주석 기념당 사이에 위치한 약 44만㎡ 규모의 거대한 광장으로, 황제 즉위식부터 국가 행사와 군사 퍼레이드까지 다양한 역사적 이벤트의 무대가 되어 왔다. 북쪽 끝의 붉은 성루는 명대 황궁의 정문으로 ‘천안문’이라 불리며 중국 권위의 상징으로 여겨진다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0019",
@@ -344,7 +390,8 @@
     "status": "published",
     "short_desc": "골목길로 이어진 베이징의 전통 서민 주거지",
     "long_desc": "후퉁은 원나라 때 형성된 좁은 골목길이자 베이징 주민들의 생활공간으로, 북경 시내에 6,000여 개가 있으며 북‑남 방향 골목은 마차가 다닐 만큼 넓고 동‑서 골목은 사람이 겨우 지나갈 정도로 좁다. 관광지라기보다 실제 주민들이 살며 청나라식 사합원(시허위안)이 남아 있어 산책하며 현지 생활을 엿볼 수 있다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E8%83%A1%E5%90%8C&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%83%A1%E5%90%8C&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0101",
@@ -364,7 +411,8 @@
     "status": "published",
     "short_desc": "전통 북경오리 전문점",
     "long_desc": "전통 북경오리 전문점",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%A8%E8%81%9A%E5%BE%B7+%E5%89%8D%E9%97%A8%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%A8%E8%81%9A%E5%BE%B7+%E5%89%8D%E9%97%A8%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0102",
@@ -384,7 +432,8 @@
     "status": "published",
     "short_desc": "현지 인기 북경오리",
     "long_desc": "현지 인기 북경오리",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%83%A4%E9%B8%AD%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%83%A4%E9%B8%AD%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0103",
@@ -404,7 +453,8 @@
     "status": "published",
     "short_desc": "훠궈 체인",
     "long_desc": "훠궈 체인",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%81%AB%E9%94%85&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%81%AB%E9%94%85&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0104",
@@ -424,7 +474,8 @@
     "status": "published",
     "short_desc": "장원영이 선택한 밀크티 브랜드",
     "long_desc": "장원영이 선택한 밀크티 브랜드",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0105",
@@ -444,7 +495,8 @@
     "status": "published",
     "short_desc": "신선식품 마트",
     "long_desc": "신선식품 마트",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0106",
@@ -464,7 +516,8 @@
     "status": "published",
     "short_desc": "길거리 간식",
     "long_desc": "길거리 간식",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%B0%8F%E5%90%83%E8%A1%97&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%B0%8F%E5%90%83%E8%A1%97&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0107",
@@ -484,7 +537,8 @@
     "status": "published",
     "short_desc": "새우 물만두 체인",
     "long_desc": "새우 물만두 체인",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E5%AE%B6%E5%BE%B7%E8%99%BE%E4%BB%81%E6%B0%B4%E9%A5%BA&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E5%AE%B6%E5%BE%B7%E8%99%BE%E4%BB%81%E6%B0%B4%E9%A5%BA&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0108",
@@ -504,7 +558,8 @@
     "status": "published",
     "short_desc": "매운 생선구이",
     "long_desc": "매운 생선구이",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%8A%E5%A4%A9%E7%83%A4%E9%B1%BC&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%8A%E5%A4%A9%E7%83%A4%E9%B1%BC&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0109",
@@ -524,7 +579,8 @@
     "status": "published",
     "short_desc": "양꼬치 전문점",
     "long_desc": "양꼬치 전문점",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BE%88%E4%B9%85%E4%BB%A5%E5%89%8D%E7%BE%8A%E8%82%89%E4%B8%B2&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BE%88%E4%B9%85%E4%BB%A5%E5%89%8D%E7%BE%8A%E8%82%89%E4%B8%B2&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0110",
@@ -544,7 +600,8 @@
     "status": "published",
     "short_desc": "중국식 가정식",
     "long_desc": "중국식 가정식",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0111",
@@ -564,7 +621,8 @@
     "status": "published",
     "short_desc": "광둥식 딤섬",
     "long_desc": "광둥식 딤섬",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E9%87%91%E9%BC%8E%E8%BD%A9&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%87%91%E9%BC%8E%E8%BD%A9&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0112",
@@ -584,7 +642,8 @@
     "status": "published",
     "short_desc": "전통 자장면",
     "long_desc": "전통 자장면",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B9%E7%A0%96%E5%8E%8269%E5%8F%B7%E7%82%B8%E9%85%B1%E9%9D%A2&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B9%E7%A0%96%E5%8E%8269%E5%8F%B7%E7%82%B8%E9%85%B1%E9%9D%A2&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0113",
@@ -604,7 +663,8 @@
     "status": "published",
     "short_desc": "저렴한 중국 커피 체인",
     "long_desc": "저렴한 중국 커피 체인",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%91%9E%E5%B9%B8%E5%92%96%E5%95%A1&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0114",
@@ -624,7 +684,8 @@
     "status": "published",
     "short_desc": "치즈폼 과일차",
     "long_desc": "치즈폼 과일차",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0115",
@@ -644,7 +705,8 @@
     "status": "published",
     "short_desc": "트렌디 쇼핑 거리",
     "long_desc": "트렌디 쇼핑 거리",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%89%E9%87%8C%E5%B1%AF&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%89%E9%87%8C%E5%B1%AF&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0116",
@@ -664,7 +726,8 @@
     "status": "published",
     "short_desc": "백화점 체인",
     "long_desc": "백화점 체인",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%8E%E8%81%94%E5%95%86%E5%8E%A6&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%8E%E8%81%94%E5%95%86%E5%8E%A6&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0117",
@@ -684,7 +747,8 @@
     "status": "published",
     "short_desc": "지역 할인마트",
     "long_desc": "지역 할인마트",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%89%A9%E7%BE%8E%E8%B6%85%E5%B8%82&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%89%A9%E7%BE%8E%E8%B6%85%E5%B8%82&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0118",
@@ -704,7 +768,8 @@
     "status": "published",
     "short_desc": "글로벌 대형마트",
     "long_desc": "글로벌 대형마트",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B2%83%E5%B0%94%E7%8E%9B&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B2%83%E5%B0%94%E7%8E%9B&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0119",
@@ -724,7 +789,8 @@
     "status": "published",
     "short_desc": "신선식품 마트",
     "long_desc": "신선식품 마트",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0120",
@@ -744,7 +810,8 @@
     "status": "published",
     "short_desc": "대형 할인마트",
     "long_desc": "대형 할인마트",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%B6%A6%E5%8F%91&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%B6%A6%E5%8F%91&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0121",
@@ -764,7 +831,8 @@
     "status": "published",
     "short_desc": "생활용품 편집샵",
     "long_desc": "생활용품 편집샵",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   },
   {
     "id": "bj-0122",
@@ -784,6 +852,7 @@
     "status": "published",
     "short_desc": "캐릭터 굿즈 매장",
     "long_desc": "캐릭터 굿즈 매장",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000"
   }
 ]
