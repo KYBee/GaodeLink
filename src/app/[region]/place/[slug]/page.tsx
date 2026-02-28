@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import AmapOpenButton from "@/components/AmapOpenButton";
 import CopyButton from "@/components/CopyButton";
-import { buildAmapWebUrl } from "@/lib/amap";
+import { buildAmapLink } from "@/lib/amap";
 import { isLikelyChainPlace } from "@/lib/chain";
 import { CATEGORY_LABELS, REGION_LABELS, REGIONS } from "@/lib/constants";
 import {
@@ -46,7 +46,7 @@ export default async function PlaceDetailPage({
   const mapPlace = isChainPlace
     ? { ...place, amap_search_keyword: place.name_zh }
     : place;
-  const mapCopyUrl = buildAmapWebUrl(mapPlace);
+  const mapCopyUrl = buildAmapLink(mapPlace, "web");
   const regionLabel =
     REGION_LABELS[region] ??
     REGIONS.find((item) => item.id === region)?.label_ko ??
