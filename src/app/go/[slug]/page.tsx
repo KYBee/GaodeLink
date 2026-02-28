@@ -1,9 +1,14 @@
 import { permanentRedirect } from "next/navigation";
-import { publishedPlaces, resolvePlaceBySlugInput } from "@/lib/data";
+import { getPlaceById, publishedPlaces, resolvePlaceBySlugInput } from "@/lib/data";
 import RedirectClient from "./redirect-client";
 
 export function generateStaticParams() {
-  return publishedPlaces.map((place) => ({ slug: place.slug }));
+  const keys = new Set<string>();
+  for (const place of publishedPlaces) {
+    keys.add(place.id);
+    keys.add(place.slug);
+  }
+  return Array.from(keys).map((slug) => ({ slug }));
 }
 
 export default async function GoPage({
@@ -12,7 +17,10 @@ export default async function GoPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const { place, canonicalSlug, wasLegacySlug } = resolvePlaceBySlugInput(slug);
+  const placeById = getPlaceById(slug);
+  const { place, canonicalSlug, wasLegacySlug } = placeById
+    ? { place: placeById, canonicalSlug: slug, wasLegacySlug: false }
+    : resolvePlaceBySlugInput(slug);
 
   if (wasLegacySlug) {
     permanentRedirect(`/go/${canonicalSlug}`);
@@ -36,13 +44,7 @@ export default async function GoPage({
   return (
     <main className="grid-overlay">
       <section className="container flex min-h-screen items-center justify-center py-20">
-        <RedirectClient
-          poiid={place.amap_poiid}
-          amapUri={place.amap_uri}
-          nameZh={place.name_zh}
-          searchKeyword={place.amap_search_keyword ?? place.name_zh}
-          searchCity={place.amap_search_city ?? ""}
-        />
+        <RedirectClient place={place} />
       </section>
     </main>
   );

@@ -124,6 +124,10 @@ export function getBrandById(id: string): Brand | undefined {
   return brands.find((brand) => brand.id === id);
 }
 
+export function getPlaceById(id: string): Place | undefined {
+  return places.find((place) => place.id === id);
+}
+
 export function getSourcesByIds(ids?: string[]): Source[] {
   if (!ids || ids.length === 0) return [];
   const set = new Set(ids);

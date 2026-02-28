@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
+import AmapOpenButton from "@/components/AmapOpenButton";
 import CopyButton from "@/components/CopyButton";
-import { buildAmapPoiDetailUrl, buildAmapSearchUrl } from "@/lib/amap";
+import { buildAmapWebUrl } from "@/lib/amap";
+import { isLikelyChainPlace } from "@/lib/chain";
 import { CATEGORY_LABELS, REGION_LABELS, REGIONS } from "@/lib/constants";
 import {
   getBrandById,
   getPlaceBySlug,
-  getSourcesByIds,
   normalizeSlugForRegion,
   publishedPlaces,
 } from "@/lib/data";
@@ -40,27 +41,26 @@ export default async function PlaceDetailPage({
   }
 
   const brand = place.brand_id ? getBrandById(place.brand_id) : undefined;
-  const sources = getSourcesByIds(place.source_ids);
-  const hasPoiid = Boolean(place.amap_poiid?.trim());
-  const amapUri = place.amap_uri?.trim() || "";
-  const searchKeyword =
-    place.amap_search_keyword?.trim() || place.name_zh?.trim() || "";
-  const hasSearchFallback = Boolean(searchKeyword);
-  const searchFallbackUrl = hasSearchFallback
-    ? buildAmapSearchUrl(searchKeyword, place.amap_search_city ?? "")
-    : undefined;
-  const poiUrl = amapUri || (hasPoiid
-    ? buildAmapPoiDetailUrl(place.amap_poiid)
-    : searchFallbackUrl ?? "");
+  const isChainPlace = isLikelyChainPlace(place);
+  const mapButtonLabel = isChainPlace ? "지점 목록 보기" : "지도 열기";
+  const mapPlace = isChainPlace
+    ? { ...place, amap_search_keyword: place.name_zh }
+    : place;
+  const mapCopyUrl = buildAmapWebUrl(mapPlace);
   const regionLabel =
     REGION_LABELS[region] ??
     REGIONS.find((item) => item.id === region)?.label_ko ??
     region;
-  const searchUrl = brand
-    ? buildAmapSearchUrl({
-        keyword: brand.amap_search_keyword,
-        city: brand.amap_city,
-      })
+  const brandSearchPlace = brand
+    ? {
+        region: place.region,
+        region_code: place.region_code,
+        name_ko: brand.name_ko,
+        name_zh: brand.name_zh,
+        amap_search_keyword: brand.name_zh,
+        amap_search_city: place.amap_search_city,
+        amap_search_hint: place.amap_search_hint,
+      }
     : undefined;
 
   return (
@@ -101,56 +101,34 @@ export default async function PlaceDetailPage({
             <div>
               <h2 className="text-lg font-semibold">원클릭 이동</h2>
               <p className="text-sm text-[color:var(--muted)]">
-                대표 지점 POI 상세로 바로 열립니다.
+                고덕지도 검색 결과를 바로 엽니다.
               </p>
+              {isChainPlace && (
+                <p className="mt-1 text-xs text-[color:var(--muted)]">
+                  체인 매장은 검색 결과에서 가까운 지점을 선택하세요.
+                </p>
+              )}
             </div>
-            <a
-              href={poiUrl}
-              target="_blank"
-              rel="noreferrer"
+            <AmapOpenButton
+              place={mapPlace}
               className="rounded-full bg-[color:var(--point)] px-5 py-2 text-sm font-semibold text-white"
             >
-              고덕지도에서 열기
-            </a>
+              {mapButtonLabel}
+            </AmapOpenButton>
           </div>
 
           <div className="flex flex-wrap gap-2">
             <CopyButton label="중국어명 복사" value={place.name_zh} />
-            <CopyButton label="고덕링크 복사" value={poiUrl} />
-            {searchUrl && brand && (
-              <a
-                href={searchUrl}
-                target="_blank"
-                rel="noreferrer"
+            <CopyButton label="고덕링크 복사" value={mapCopyUrl} />
+            {brandSearchPlace && brand && (
+              <AmapOpenButton
+                place={brandSearchPlace}
                 className="rounded-full border border-[color:var(--ring)]/20 px-4 py-2 text-sm font-semibold"
               >
                 더보기: {brand.name_ko} {regionLabel} 지점
-              </a>
+              </AmapOpenButton>
             )}
           </div>
-        </div>
-
-        <div className="surface space-y-4 p-6">
-          <h3 className="text-lg font-semibold">출처</h3>
-          <ul className="space-y-3">
-            {sources.map((source) => (
-              <li key={source.id} className="text-sm">
-                <a
-                  href={source.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="flex flex-col gap-1"
-                >
-                  <span className="font-semibold">{source.title}</span>
-                  <span className="text-xs text-[color:var(--muted)]">
-                    {source.author ? `${source.author} · ` : ""}
-                    {source.type}
-                    {source.published_at ? ` · ${source.published_at}` : ""}
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
     </main>
