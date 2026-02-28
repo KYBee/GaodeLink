@@ -2,8 +2,7 @@
 
 import type { ReactNode } from "react";
 import {
-  buildAmapMobileUrl,
-  buildAmapWebUrl,
+  buildAmapLink,
   isMobileUserAgent,
   type AmapSearchPlaceInput,
 } from "@/lib/amap";
@@ -21,9 +20,8 @@ export default function AmapOpenButton({
 }: AmapOpenButtonProps) {
   const handleClick = () => {
     const userAgent = navigator.userAgent ?? "";
-    const targetUrl = isMobileUserAgent(userAgent)
-      ? buildAmapMobileUrl(place)
-      : buildAmapWebUrl(place);
+    const device = isMobileUserAgent(userAgent) ? "mobile" : "web";
+    const targetUrl = buildAmapLink(place, device);
     window.open(targetUrl, "_blank", "noopener,noreferrer");
   };
 

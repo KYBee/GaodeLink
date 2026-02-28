@@ -28,12 +28,13 @@
 - `status`: `draft | published`
 
 Amap 관련 필드:
-- `amap_search_keyword`: string (권장, 사실상 필수 / 링크 생성 원재료)
+- `amap_poiid`: string (travel에서 권장, food/mart에서는 선택)
+- `amap_search_keyword`: string (food/mart에서 권장, 사실상 필수)
+- `region_code`: string (권장, 사실상 필수 / city 파라미터 source of truth)
 - `amap_search_city`: string (레거시 fallback 필드)
 - `amap_search_hint?`: string (선택 / 체인 매장 지점 힌트. 예: `南京西路818广场店`)
 - `is_chain?`: boolean (선택 / 체인 여부)
-- `amap_poiid`: string (선택, 보관용)
-- `amap_uri`: string (저장 필드, search 포맷으로 정규화)
+- `amap_uri`: string (저장되어 있을 수 있으나 UI는 `buildAmapLink`로 생성한 URL을 사용)
 
 예시:
 ```json
@@ -55,25 +56,31 @@ Amap 관련 필드:
 ```
 
 ## 3) Amap 링크 정책
-- `poidetail` 링크는 금지한다.
-- 링크 생성 시 도시코드 source of truth는 `place.region_code`이다.
+- 링크는 `buildAmapLink(place, device)`로 생성한다. (`device`: `web | mobile`)
+- 정책은 POI 직행 + 검색 혼합 전략이다.
+  - `travel` + `amap_poiid` 존재:
+    - Mobile: `https://uri.amap.com/poidetail?poiid=<POIID>&callnative=1&src=gaodelink`
+    - Web: `https://ditu.amap.com/detail/<POIID>`
+  - `travel` + `amap_poiid` 없음: 검색 fallback
+  - `food` / `mart` / 레거시 `shopping`: 검색 링크
 - city 우선순위:
   1. `place.region_code`
   2. `place.amap_search_city` (legacy)
-  3. 없으면 city 생략 + 경고 로그
+  3. region 매핑 fallback (`shanghai/beijing/qingdao/yantai/dalian/xian/nanjing/harbin`)
+  4. 없으면 city 생략 + 경고 로그
 - base keyword/query 우선순위:
   1. `amap_search_keyword`
   2. `name_zh`
   3. `name_ko`
 - `amap_search_hint`가 있으면 최종 텍스트는 `<base> <hint>`로 결합한다.
 - 도시명(예: `青岛`, `大连`)을 keyword/query에 자동 덧붙이는 로직은 금지한다.
-- `amap_poiid`는 저장 가능하지만 링크 생성에는 사용하지 않는다.
-- UI에서는 저장된 `amap_uri`를 직접 신뢰하지 않고 유틸로 URL을 생성한다.
+- UI에서는 저장된 `amap_uri`를 직접 신뢰하지 않는다.
 - Web(PC):
-  - `https://ditu.amap.com/search?query=<ENCODED>&city=<CITY>&src=gaodelink`
+  - 검색 fallback/food/mart: `https://ditu.amap.com/search?query=<ENCODED>&city=<CITY>#search`
   - `callnative`, `innersrc`, `view` 파라미터 금지
 - Mobile:
-  - `https://uri.amap.com/search?keyword=<ENCODED>&city=<CITY>&view=list&callnative=1&src=gaodelink`
+  - 검색: `https://uri.amap.com/search?keyword=<ENCODED>&city=<CITY>&view=list&callnative=1&src=gaodelink`
+  - POI 직행: `https://uri.amap.com/poidetail?poiid=<POIID>&callnative=1&src=gaodelink`
 
 ## 4) Category 표준
 - 허용 enum: `travel | food | mart`
@@ -86,6 +93,10 @@ Amap 관련 필드:
 - 데이터 변경 후 region/city 동기화 스크립트를 실행한다.
   - 점검: `node scripts/sync_region_code.mjs --dry-run`
   - 반영: `node scripts/sync_region_code.mjs --write`
+- 필요 시 링크 마이그레이션 스크립트를 실행한다.
+  - 점검: `node scripts/migrate_places_links.mjs --dry-run`
+  - 반영: `node scripts/migrate_places_links.mjs --write`
+  - travel `amap_uri`를 poidetail로 재작성하려면: `--rewrite-amap-uri-for-travel`
 - `sync_region_code`는 다음을 수행한다.
   - `data/*/region.json` 생성/갱신
   - `data/*/place.json`의 `region_code` 추가/동기화
