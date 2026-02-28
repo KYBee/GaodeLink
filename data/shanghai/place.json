@@ -15,7 +15,10 @@
     "status": "published",
     "short_desc": "황푸강 서안에 자리한 오래된 금융거리 명소.",
     "long_desc": "황푸강 서안에 자리한 오래된 금융거리로 서양풍 건축과 야경이 빼어난 명소.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B00155FXB3&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E6%BB%A9&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "外滩",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0003",
@@ -33,7 +36,10 @@
     "status": "published",
     "short_desc": "명나라 시대 판윤단이 부모를 위해 만든 고전 정원으 명소.",
     "long_desc": "명나라 시대 판윤단이 부모를 위해 만든 고전 정원으로 정자와 연못, 암석 정원이 아름답다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B00155MF55&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%B1%AB%E5%9B%AD&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "豫园",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0004",
@@ -50,7 +56,10 @@
     "status": "published",
     "short_desc": "명나라 때부터 모신 도심 수호신 사당과 주변 시장 거리에서 다양한 먹거리를 즐길 수 있는 곳.",
     "long_desc": "명나라 때부터 모신 도심 수호신 사당과 주변 시장 거리에서 다양한 먹거리를 즐길 수 있는 곳.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B00155LWIC&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%9F%8E%E9%9A%8D%E5%BA%99&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "城隍庙",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0005",
@@ -67,7 +76,10 @@
     "status": "published",
     "short_desc": "푸둥 황푸강변에 서 있는 468 m 높이의 구형이 연속된 TV탑으 명소.",
     "long_desc": "푸둥 황푸강변에 서 있는 468 m 높이의 구형이 연속된 TV탑으로 전망대와 회전식당이 있다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B00150F6D6&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%9C%E6%96%B9%E6%98%8E%E7%8F%A0%E5%A1%94&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "东方明珠塔",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0007",
@@ -83,7 +95,10 @@
     "status": "published",
     "short_desc": "492 m 높이의 오프너 모양 초고층 빌딩으 명소.",
     "long_desc": "492 m 높이의 오프너 모양 초고층 빌딩으로 전망대와 파크 하얏트 호텔이 있다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B00155IR0X&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E7%8E%AF%E7%90%83%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%83&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "上海环球金融中心",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0008",
@@ -99,7 +114,10 @@
     "status": "published",
     "short_desc": "88층, 420 m 높이의 건물 명소.",
     "long_desc": "88층, 420 m 높이의 건물로 전통 중식 건축과 현대 기술이 조화를 이루며 사무실과 호텔, 전망대가 있다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B00155L3V8&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%87%91%E8%8C%82%E5%A4%A7%E5%8E%A6&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "金茂大厦",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0009",
@@ -117,7 +135,10 @@
     "status": "published",
     "short_desc": "옛 시커먼 주택을 개조해 만든 보행자 거리 명소.",
     "long_desc": "옛 시커먼 주택을 개조해 만든 보행자 거리로 1920년대 상하이 분위기와 현대적 카페, 레스토랑이 공존한다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B00155KUM0&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B0%E5%A4%A9%E5%9C%B0&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "新天地",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0010",
@@ -135,7 +156,10 @@
     "status": "published",
     "short_desc": "공장과 주택을 예술지구 명소.",
     "long_desc": "공장과 주택을 예술지구로 바꾼 골목길로 카페, 공방, 갤러리 등 아기자기한 상점이 밀집한 지역.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B00155HO6Y&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%94%B0%E5%AD%90%E5%9D%8A&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "田子坊",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0014",
@@ -152,7 +176,10 @@
     "status": "published",
     "short_desc": "상하이 중심의 광장으 명소.",
     "long_desc": "상하이 중심의 광장으로 과거 경마장에서 변신해 시정부, 박물관, 극장을 품고 도심의 휴식처가 된다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=BV10024678&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%BA%BA%E6%B0%91%E5%B9%BF%E5%9C%BA&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "人民广场",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0016",
@@ -169,7 +196,10 @@
     "status": "published",
     "short_desc": "푸둥 추안사 지역에 위치한 중국 본토 첫 디즈니랜드 명소.",
     "long_desc": "푸둥 추안사 지역에 위치한 중국 본토 첫 디즈니랜드로 세계에서 가장 높은 성과 정원형 구역, 해적 테마를 갖춘 테마파크.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B00157AW8O&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E8%BF%AA%E5%A3%AB%E5%B0%BC%E4%B9%90%E5%9B%AD&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "上海迪士尼乐园",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0036",
@@ -186,7 +216,10 @@
     "status": "published",
     "short_desc": "인민광장에 자리한 원통형 건물의 국보급 박물관으 명소.",
     "long_desc": "인민광장에 자리한 원통형 건물의 국보급 박물관으로 1백만 점 이상의 유물을 소장하며 중국 5천년 역사를 전시한다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B001535BBC&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E5%8D%9A%E7%89%A9%E9%A6%86&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "上海博物馆",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0039",
@@ -203,7 +236,10 @@
     "status": "published",
     "short_desc": "세기공원 인근에 위치한 과학관으 명소.",
     "long_desc": "세기공원 인근에 위치한 과학관으로 자연·인류·기술 테마 전시와 체험 전시가 있는 인기 명소.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B00150C4B6&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E7%A7%91%E6%8A%80%E9%A6%86&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "上海科技馆",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0042",
@@ -220,7 +256,10 @@
     "status": "published",
     "short_desc": "서부 난징루에 자리한 금빛 지붕의 불교 사찰 명소.",
     "long_desc": "서부 난징루에 자리한 금빛 지붕의 불교 사찰로 도심에서 향을 피우며 고즈넉한 분위기를 느낄 수 있다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B00155I3I9&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%99%E5%AE%89%E5%AF%BA&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "静安寺",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0043",
@@ -237,7 +276,10 @@
     "status": "published",
     "short_desc": "버마에서 들여온 두 점의 백옥 부처상을 봉안한 1882년 건립 사찰 명소.",
     "long_desc": "버마에서 들여온 두 점의 백옥 부처상을 봉안한 1882년 건립 사찰로 소박한 고전 건축과 불경, 예술품이 보존돼 있다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B00153BFA8&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%8E%89%E4%BD%9B%E7%A6%85%E5%AF%BA&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "玉佛禅寺",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0045",
@@ -254,7 +296,10 @@
     "status": "published",
     "short_desc": "1999년에 세워진 대형 실내 서커스 공연장으 명소.",
     "long_desc": "1999년에 세워진 대형 실내 서커스 공연장으로 아크로바틱쇼 '시간의 교차로'를 통해 중국 역사와 현대를 영상·음악과 함께 선보인다.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B00157HTQ5&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E9%A9%AC%E6%88%8F%E5%9F%8E&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "上海马戏城",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0046",
@@ -272,7 +317,10 @@
     "status": "published",
     "short_desc": "7세기부터 이어온 수향마을 명소.",
     "long_desc": "7세기부터 이어온 수향마을로 운하와 돌다리, 목조 가옥이 어우러진 고풍스러운 풍경을 즐길 수 있다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B9%8C%E9%95%87&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B9%8C%E9%95%87&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "乌镇",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0047",
@@ -289,7 +337,10 @@
     "status": "published",
     "short_desc": "1919년 상하이에서 수립된 대한민국 임시정부의 청사를 복원한 기념관으 명소.",
     "long_desc": "1919년 상하이에서 수립된 대한민국 임시정부의 청사를 복원한 기념관으로 역사 전시와 당시 집무실을 재현했다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9F%A9%E5%9B%BD%E4%B8%B4%E6%97%B6%E6%94%BF%E5%BA%9C%E6%97%A7%E5%9D%80%E7%BA%AA%E5%BF%B5%E9%A6%86&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9F%A9%E5%9B%BD%E4%B8%B4%E6%97%B6%E6%94%BF%E5%BA%9C%E6%97%A7%E5%9D%80%E7%BA%AA%E5%BF%B5%E9%A6%86&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "韩国临时政府旧址纪念馆",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0048",
@@ -307,7 +358,10 @@
     "status": "published",
     "short_desc": "인민광장에서 징안사까지 이어지는 5.5 km 난징루의 서쪽 구간으 명소.",
     "long_desc": "인민광장에서 징안사까지 이어지는 5.5 km 난징루의 서쪽 구간으로 명품 쇼핑몰과 호텔이 들어서 현대적 분위기를 자랑한다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "南京西路",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0049",
@@ -325,7 +379,10 @@
     "status": "published",
     "short_desc": "와이탄부터 인민광장까지 이어지는 보행자 거리 명소.",
     "long_desc": "와이탄부터 인민광장까지 이어지는 보행자 거리로 전통 백화점과 현대적 쇼핑센터가 어우러진 상하이의 심장.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%E4%B8%9C%E8%B7%AF&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%E4%B8%9C%E8%B7%AF&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "南京东路",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0050",
@@ -343,7 +400,10 @@
     "status": "published",
     "short_desc": "700년 역사의 물의 마을 판롱을 재생해 수로와 정원이 어우러진 복합 문화·상업 지구 명소.",
     "long_desc": "700년 역사의 물의 마을 판롱을 재생해 수로와 정원이 어우러진 복합 문화·상업 지구로 '공원 속 신천지'라 불린다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%98%E9%BE%99%E5%A4%A9%E5%9C%B0&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%98%E9%BE%99%E5%A4%A9%E5%9C%B0&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "盘龙天地",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0051",
@@ -361,7 +421,10 @@
     "status": "published",
     "short_desc": "황푸강 변에 2021년 개관한 현대미술관으 명소.",
     "long_desc": "황푸강 변에 2021년 개관한 현대미술관으로 장 누벨이 설계하고 5층 13개 전시실에서 회전 전시와 강변 전망을 제공한다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%A6%E4%B8%9C%E7%BE%8E%E6%9C%AF%E9%A6%86&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%A6%E4%B8%9C%E7%BE%8E%E6%9C%AF%E9%A6%86&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "浦东美术馆",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0052",
@@ -379,7 +442,10 @@
     "status": "published",
     "short_desc": "1849년 프랑스 조계지 명소.",
     "long_desc": "1849년 프랑스 조계지로 형성돼 오늘날까지 유럽풍 빌라와 가로수가 어우러진 한적한 산책 거리.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%95%E7%A7%9F%E7%95%8C&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%95%E7%A7%9F%E7%95%8C&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "法租界",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0053",
@@ -397,7 +463,10 @@
     "status": "published",
     "short_desc": "1924년 헝가리 건축가 후데크가 설계한 쐐기 모양 8층 아파트 명소.",
     "long_desc": "1924년 헝가리 건축가 후데크가 설계한 쐐기 모양 8층 아파트로 노르망디 아파트로 불리다 1953년 우캉멘션으로 개명해 오늘날 사진 명소가 됐다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%AD%A6%E5%BA%B7%E5%A4%A7%E6%A5%BC&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%AD%A6%E5%BA%B7%E5%A4%A7%E6%A5%BC&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "武康大楼",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   },
   {
     "id": "sh-0101",
@@ -417,7 +486,8 @@
     "status": "published",
     "short_desc": "양꼬치를 판매하는 식당.",
     "long_desc": "양꼬치를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B0FFMC0SOK&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BE%88%E4%B9%85%E4%BB%A5%E5%89%8D%E7%BE%8A%E8%82%89%E4%B8%B2&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0102",
@@ -437,7 +507,8 @@
     "status": "published",
     "short_desc": "장원영이 선택한 밀크티 브랜드",
     "long_desc": "장원영이 선택한 밀크티 브랜드",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B0K6GP1XLZ&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0103",
@@ -457,7 +528,8 @@
     "status": "published",
     "short_desc": "대표 메뉴를 판매하는 식당.",
     "long_desc": "대표 메뉴를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B0FFI1D28R&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0104",
@@ -477,7 +549,8 @@
     "status": "published",
     "short_desc": "대표 메뉴를 판매하는 식당.",
     "long_desc": "대표 메뉴를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/poidetail?poiid=B0IB7MTZDZ&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%9C%E4%B8%8A%E6%B5%B7&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0106",
@@ -497,7 +570,8 @@
     "status": "published",
     "short_desc": "대표 메뉴를 판매하는 식당.",
     "long_desc": "대표 메뉴를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0107",
@@ -517,7 +591,8 @@
     "status": "published",
     "short_desc": "훠궈를 판매하는 식당.",
     "long_desc": "훠궈를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%8D%9E%E7%8E%8B%E9%94%85%E7%89%A9%E6%96%99%E7%90%86&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%8D%9E%E7%8E%8B%E9%94%85%E7%89%A9%E6%96%99%E7%90%86&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0108",
@@ -537,7 +612,8 @@
     "status": "published",
     "short_desc": "마장면을 판매하는 식당.",
     "long_desc": "마장면을 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%91%B3%E9%A6%99%E6%96%8B&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%91%B3%E9%A6%99%E6%96%8B&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0109",
@@ -557,7 +633,8 @@
     "status": "published",
     "short_desc": "대표 메뉴를 판매하는 식당.",
     "long_desc": "대표 메뉴를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E5%A7%A5%E5%A7%A5&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E5%A7%A5%E5%A7%A5&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0110",
@@ -577,7 +654,8 @@
     "status": "published",
     "short_desc": "훠궈를 판매하는 식당.",
     "long_desc": "훠궈를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%81%AB%E9%94%85&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%81%AB%E9%94%85&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0111",
@@ -597,7 +675,8 @@
     "status": "published",
     "short_desc": "대표 메뉴를 판매하는 식당.",
     "long_desc": "대표 메뉴를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B0%8F%E6%9D%A8%E7%94%9F%E7%85%8E&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B0%8F%E6%9D%A8%E7%94%9F%E7%85%8E&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0112",
@@ -617,7 +696,8 @@
     "status": "published",
     "short_desc": "대표 메뉴를 판매하는 식당.",
     "long_desc": "대표 메뉴를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E5%AE%B6%E5%BE%B7&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E5%AE%B6%E5%BE%B7&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0113",
@@ -637,7 +717,8 @@
     "status": "published",
     "short_desc": "디저트를 판매하는 식당.",
     "long_desc": "디저트를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8E%89%E8%8E%B2%E8%9B%8B%E6%8C%9E&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8E%89%E8%8E%B2%E8%9B%8B%E6%8C%9E&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0114",
@@ -657,7 +738,8 @@
     "status": "published",
     "short_desc": "대표 메뉴를 판매하는 식당.",
     "long_desc": "대표 메뉴를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B0Q%E7%83%A4%E5%90%A7&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B0Q%E7%83%A4%E5%90%A7&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0115",
@@ -677,7 +759,8 @@
     "status": "published",
     "short_desc": "대표 메뉴를 판매하는 식당.",
     "long_desc": "대표 메뉴를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0116",
@@ -697,7 +780,8 @@
     "status": "published",
     "short_desc": "샤오롱바오를 판매하는 식당.",
     "long_desc": "샤오롱바오를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B9%94%E7%88%B1%E6%9D%A5%E6%9D%A5%E5%B0%8F%E7%AC%BC&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B9%94%E7%88%B1%E6%9D%A5%E6%9D%A5%E5%B0%8F%E7%AC%BC&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0117",
@@ -717,7 +801,8 @@
     "status": "published",
     "short_desc": "대표 메뉴를 판매하는 식당.",
     "long_desc": "대표 메뉴를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E4%BD%B3%E5%AE%B6%E6%B1%A4%E5%8C%85&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%BD%B3%E5%AE%B6%E6%B1%A4%E5%8C%85&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0118",
@@ -737,7 +822,8 @@
     "status": "published",
     "short_desc": "딤섬을 판매하는 식당.",
     "long_desc": "딤섬을 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%82%B9%E9%83%BD%E5%BE%B7&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%82%B9%E9%83%BD%E5%BE%B7&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0119",
@@ -757,7 +843,8 @@
     "status": "published",
     "short_desc": "대표 메뉴를 판매하는 식당.",
     "long_desc": "대표 메뉴를 판매하는 식당.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E7%BF%94%E9%A6%92%E5%A4%B4%E5%BA%97&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E7%BF%94%E9%A6%92%E5%A4%B4%E5%BA%97&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0201",
@@ -777,7 +864,8 @@
     "status": "published",
     "short_desc": "쇼핑할 수 있는 마트.",
     "long_desc": "쇼핑할 수 있는 마트.",
-    "amap_uri": "https://uri.amap.com/search?keyword=M%26M%27s+%E4%B8%8A%E6%B5%B7%E6%97%97%E8%88%B0%E5%BA%97&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=M%26M%27s+%E4%B8%8A%E6%B5%B7%E6%97%97%E8%88%B0%E5%BA%97&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0202",
@@ -797,7 +885,8 @@
     "status": "published",
     "short_desc": "미니소 지점.",
     "long_desc": "미니소 지점.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0203",
@@ -817,7 +906,8 @@
     "status": "published",
     "short_desc": "쇼핑할 수 있는 마트.",
     "long_desc": "쇼핑할 수 있는 마트.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E8%81%94%E5%8D%8E%E8%B6%85%E5%B8%82+%E7%A6%8F%E5%B7%9E%E8%B7%AF&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%81%94%E5%8D%8E%E8%B6%85%E5%B8%82+%E7%A6%8F%E5%B7%9E%E8%B7%AF&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0204",
@@ -837,7 +927,8 @@
     "status": "published",
     "short_desc": "쇼핑할 수 있는 마트.",
     "long_desc": "쇼핑할 수 있는 마트.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B0%E4%B8%96%E7%95%8C%E5%A4%A7%E4%B8%B8%E7%99%BE%E8%B4%A7&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B0%E4%B8%96%E7%95%8C%E5%A4%A7%E4%B8%B8%E7%99%BE%E8%B4%A7&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0205",
@@ -857,7 +948,8 @@
     "status": "published",
     "short_desc": "쇼핑할 수 있는 마트.",
     "long_desc": "쇼핑할 수 있는 마트.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%9B%BD%E9%87%91%E4%B8%AD%E5%BF%83%E5%95%86%E5%9C%BA&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%9B%BD%E9%87%91%E4%B8%AD%E5%BF%83%E5%95%86%E5%9C%BA&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   },
   {
     "id": "sh-0206",
@@ -877,6 +969,7 @@
     "status": "published",
     "short_desc": "쇼핑할 수 있는 마트.",
     "long_desc": "쇼핑할 수 있는 마트.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E8%BF%AA%E5%A3%AB%E5%B0%BC%E5%B0%8F%E9%95%87&city=310000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%BF%AA%E5%A3%AB%E5%B0%BC%E5%B0%8F%E9%95%87&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   }
 ]
