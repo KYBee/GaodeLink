@@ -17,7 +17,8 @@ export function buildAmapSearchUrl(
     typeof keywordOrParams === "string"
       ? city
       : keywordOrParams.city ?? city;
+  const normalizedCity = resolvedCity.trim() || "310000";
   const q = encodeURIComponent(keyword.trim());
-  const c = encodeURIComponent(resolvedCity.trim());
+  const c = encodeURIComponent(normalizedCity);
   return `https://uri.amap.com/search?keyword=${q}&city=${c}&view=list&callnative=1&src=gaodelink`;
 }
