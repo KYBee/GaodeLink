@@ -3,7 +3,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import CopyButton from "@/components/CopyButton";
 import ActionButton from "@/components/ActionButton";
 import ButtonGroup from "@/components/ButtonGroup";
-import { buildAmapPoiDetailUrl, buildAmapSearchUrl } from "@/lib/amap";
+import { resolveAmapPlaceUrl } from "@/lib/amap";
 import { CATEGORY_LABELS } from "@/lib/constants";
 import { publishedPlaces, resolvePlaceBySlugInput } from "@/lib/data";
 
@@ -28,15 +28,16 @@ export default async function PlaceDetailPage({
   }
 
   const hasPoiid = Boolean(place.amap_poiid?.trim());
-  const amapUri = place.amap_uri?.trim() || "";
   const searchKeyword =
     place.amap_search_keyword?.trim() || place.name_zh?.trim() || "";
   const hasSearchFallback = Boolean(searchKeyword);
-  const searchUrl = hasSearchFallback
-    ? buildAmapSearchUrl(searchKeyword, place.amap_search_city ?? "")
-    : null;
-  const poiUrl = hasPoiid ? buildAmapPoiDetailUrl(place.amap_poiid) : null;
-  const primaryUrl = amapUri || poiUrl || searchUrl || "";
+  const primaryUrl = resolveAmapPlaceUrl({
+    poiid: place.amap_poiid,
+    amapUri: place.amap_uri,
+    searchKeyword: place.amap_search_keyword,
+    searchCity: place.amap_search_city,
+    fallbackKeyword: place.name_zh,
+  });
 
   return (
     <main className="grid-overlay">

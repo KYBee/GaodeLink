@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import CopyButton from "@/components/CopyButton";
-import { buildAmapPoiDetailUrl, buildAmapSearchUrl } from "@/lib/amap";
+import { buildAmapSearchUrl, resolveAmapPlaceUrl } from "@/lib/amap";
 import { CATEGORY_LABELS, REGION_LABELS, REGIONS } from "@/lib/constants";
 import {
   getBrandById,
@@ -41,17 +41,14 @@ export default async function PlaceDetailPage({
 
   const brand = place.brand_id ? getBrandById(place.brand_id) : undefined;
   const sources = getSourcesByIds(place.source_ids);
-  const hasPoiid = Boolean(place.amap_poiid?.trim());
-  const amapUri = place.amap_uri?.trim() || "";
   const searchKeyword =
     place.amap_search_keyword?.trim() || place.name_zh?.trim() || "";
-  const hasSearchFallback = Boolean(searchKeyword);
-  const searchFallbackUrl = hasSearchFallback
-    ? buildAmapSearchUrl(searchKeyword, place.amap_search_city ?? "")
-    : undefined;
-  const poiUrl = amapUri || (hasPoiid
-    ? buildAmapPoiDetailUrl(place.amap_poiid)
-    : searchFallbackUrl ?? "");
+  const primaryUrl = resolveAmapPlaceUrl({
+    poiid: place.amap_poiid,
+    amapUri: place.amap_uri,
+    searchKeyword,
+    searchCity: place.amap_search_city,
+  });
   const regionLabel =
     REGION_LABELS[region] ??
     REGIONS.find((item) => item.id === region)?.label_ko ??
@@ -105,7 +102,7 @@ export default async function PlaceDetailPage({
               </p>
             </div>
             <a
-              href={poiUrl}
+              href={primaryUrl}
               target="_blank"
               rel="noreferrer"
               className="rounded-full bg-[color:var(--point)] px-5 py-2 text-sm font-semibold text-white"
@@ -116,7 +113,7 @@ export default async function PlaceDetailPage({
 
           <div className="flex flex-wrap gap-2">
             <CopyButton label="중국어명 복사" value={place.name_zh} />
-            <CopyButton label="고덕링크 복사" value={poiUrl} />
+            <CopyButton label="고덕링크 복사" value={primaryUrl} />
             {searchUrl && brand && (
               <a
                 href={searchUrl}

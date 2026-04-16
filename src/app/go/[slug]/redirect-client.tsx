@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import CopyButton from "@/components/CopyButton";
 import ActionButton from "@/components/ActionButton";
 import ButtonGroup from "@/components/ButtonGroup";
-import { buildAmapPoiDetailUrl, buildAmapSearchUrl } from "@/lib/amap";
+import { resolveAmapPlaceUrl } from "@/lib/amap";
 
 export default function RedirectClient({
   poiid,
@@ -21,42 +21,30 @@ export default function RedirectClient({
 }) {
   const [target, setTarget] = useState<string | null>(null);
   const hasPoiid = Boolean(poiid?.trim());
-  const hasAmapUri = Boolean(amapUri?.trim());
   const hasSearchFallback = Boolean(searchKeyword?.trim());
 
-  const urls = useMemo(() => {
-    if (hasAmapUri) {
-      const uri = amapUri?.trim() ?? "";
-      return { target: uri, mobileUrl: uri, desktopUrl: uri };
-    }
-    if (hasPoiid) {
-      const poiUrl = buildAmapPoiDetailUrl(poiid);
-      return { target: poiUrl, mobileUrl: poiUrl, desktopUrl: poiUrl };
-    }
-    if (hasSearchFallback) {
-      const searchUrl = buildAmapSearchUrl(
-        searchKeyword ?? "",
-        searchCity ?? "310000"
-      );
-      return { target: searchUrl, mobileUrl: searchUrl, desktopUrl: searchUrl };
-    }
-    return null;
-  }, [hasAmapUri, amapUri, hasPoiid, hasSearchFallback, poiid, searchKeyword, searchCity]);
+  const targetUrl = useMemo(
+    () =>
+      resolveAmapPlaceUrl({
+        poiid,
+        amapUri,
+        searchKeyword,
+        searchCity,
+        fallbackKeyword: nameZh,
+      }),
+    [amapUri, nameZh, poiid, searchCity, searchKeyword]
+  );
 
   useEffect(() => {
-    if (!urls) return;
-    setTarget(urls.target);
+    if (!targetUrl) return;
+    setTarget(targetUrl);
     const timer = window.setTimeout(() => {
-      window.open(urls.target, "_blank");
+      window.open(targetUrl, "_blank");
     }, 700);
     return () => window.clearTimeout(timer);
-  }, [urls]);
+  }, [targetUrl]);
 
-  const defaultCopyUrl = hasAmapUri
-    ? amapUri?.trim() ?? ""
-    : hasPoiid
-    ? buildAmapPoiDetailUrl(poiid)
-    : buildAmapSearchUrl(searchKeyword ?? "", searchCity ?? "310000");
+  const defaultCopyUrl = targetUrl;
 
   return (
     <div className="surface mx-auto flex w-full max-w-xl flex-col gap-5 p-5 sm:p-8 text-left">
