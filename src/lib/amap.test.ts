@@ -1,42 +1,171 @@
-import test from "node:test";
-import assert from "node:assert/strict";
-import { buildAmapSearchUrl, resolveAmapPlaceUrl } from "./amap";
+import { expect, test, vi } from "vitest";
+import { buildAmapLink } from "./amap";
 
-test("buildAmapSearchUrl falls back to default city when string city is blank", () => {
-  const url = buildAmapSearchUrl("外滩", "");
+function readParams(url: string): URLSearchParams {
+  return new URL(url).searchParams;
+}
 
-  assert.equal(
-    url,
-    "https://uri.amap.com/search?keyword=%E5%A4%96%E6%BB%A9&city=310000&view=list&callnative=1&src=gaodelink"
-  );
+test("travel + poiid uses direct detail links for web/mobile", () => {
+  const place = {
+    category: "travel",
+    region: "dalian",
+    region_code: "210200",
+    amap_poiid: "B0FFTEST01",
+    name_zh: "星海广场",
+  };
+
+  const webUrl = buildAmapLink(place, "web");
+  const mobileUrl = buildAmapLink(place, "mobile");
+
+  expect(webUrl).toBe("https://ditu.amap.com/detail/B0FFTEST01");
+  expect(mobileUrl.startsWith("https://uri.amap.com/poidetail?")).toBe(true);
+  expect(readParams(mobileUrl).get("poiid")).toBe("B0FFTEST01");
+  expect(readParams(mobileUrl).get("callnative")).toBe("1");
+  expect(readParams(mobileUrl).get("src")).toBe("gaodelink");
 });
 
-test("buildAmapSearchUrl falls back to default city when object city is blank", () => {
-  const url = buildAmapSearchUrl({ keyword: "外滩", city: "   " });
+test("travel without poiid falls back to search links", () => {
+  const place = {
+    category: "travel",
+    region: "dalian",
+    region_code: "210200",
+    name_zh: "老虎滩海洋公园",
+  };
 
-  assert.equal(
-    url,
-    "https://uri.amap.com/search?keyword=%E5%A4%96%E6%BB%A9&city=310000&view=list&callnative=1&src=gaodelink"
-  );
+  const webUrl = buildAmapLink(place, "web");
+  const mobileUrl = buildAmapLink(place, "mobile");
+
+  expect(webUrl.startsWith("https://ditu.amap.com/search?")).toBe(true);
+  expect(webUrl.endsWith("#search")).toBe(true);
+  expect(readParams(webUrl).get("query")).toBe("老虎滩海洋公园");
+  expect(readParams(webUrl).get("city")).toBe("210200");
+
+  expect(mobileUrl.startsWith("https://uri.amap.com/search?")).toBe(true);
+  expect(readParams(mobileUrl).get("keyword")).toBe("老虎滩海洋公园");
+  expect(readParams(mobileUrl).get("city")).toBe("210200");
 });
 
-test("resolveAmapPlaceUrl prefers runtime search url over stored amap uri", () => {
-  const url = resolveAmapPlaceUrl({
-    amapUri: "https://uri.amap.com/search?keyword=old&city=310000",
-    searchKeyword: "南京路",
-    searchCity: "310000",
-  });
+test("food/mart and legacy shopping always use search links", () => {
+  const food = {
+    category: "food",
+    region: "qingdao",
+    region_code: "370200",
+    name_zh: "春和楼",
+  };
+  const shopping = {
+    category: "shopping",
+    region: "dalian",
+    region_code: "210200",
+    name_zh: "名创优品",
+  };
 
-  assert.equal(
-    url,
-    "https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%E8%B7%AF&city=310000&view=list&callnative=1&src=gaodelink"
-  );
+  const foodWeb = buildAmapLink(food, "web");
+  const foodMobile = buildAmapLink(food, "mobile");
+  const shoppingWeb = buildAmapLink(shopping, "web");
+
+  expect(foodWeb.startsWith("https://ditu.amap.com/search?")).toBe(true);
+  expect(foodWeb.endsWith("#search")).toBe(true);
+  expect(foodMobile.startsWith("https://uri.amap.com/search?")).toBe(true);
+  expect(shoppingWeb.startsWith("https://ditu.amap.com/search?")).toBe(true);
 });
 
-test("resolveAmapPlaceUrl falls back to stored amap uri when no runtime search input exists", () => {
-  const url = resolveAmapPlaceUrl({
-    amapUri: "https://uri.amap.com/search?keyword=old&city=310000",
-  });
+test("city priority uses region_code first, then legacy, then region fallback", () => {
+  const regionCodeFirst = buildAmapLink(
+    {
+      category: "mart",
+      region: "dalian",
+      region_code: "210200",
+      amap_search_city: "370200",
+      name_zh: "名创优品",
+    },
+    "web"
+  );
+  expect(readParams(regionCodeFirst).get("city")).toBe("210200");
 
-  assert.equal(url, "https://uri.amap.com/search?keyword=old&city=310000");
+  const legacySecond = buildAmapLink(
+    {
+      category: "mart",
+      region: "dalian",
+      amap_search_city: "210200",
+      name_zh: "名创优品",
+    },
+    "web"
+  );
+  expect(readParams(legacySecond).get("city")).toBe("210200");
+
+  const regionFallback = buildAmapLink(
+    {
+      category: "mart",
+      region: "qingdao",
+      name_zh: "名创优品",
+    },
+    "web"
+  );
+  expect(readParams(regionFallback).get("city")).toBe("370200");
+});
+
+test("runtime search data overrides stored amap uri", () => {
+  const webUrl = buildAmapLink(
+    {
+      category: "mart",
+      region: "shanghai",
+      amap_uri: "https://uri.amap.com/search?keyword=old&city=310000",
+      amap_search_keyword: "南京路",
+    },
+    "web"
+  );
+
+  expect(webUrl.startsWith("https://ditu.amap.com/search?")).toBe(true);
+  expect(readParams(webUrl).get("query")).toBe("南京路");
+});
+
+test("falls back to stored amap uri when no search text exists", () => {
+  const rawUri = "https://uri.amap.com/search?keyword=old&city=310000";
+  const webUrl = buildAmapLink(
+    {
+      category: "mart",
+      amap_uri: rawUri,
+    },
+    "web"
+  );
+
+  expect(webUrl).toBe(rawUri);
+});
+
+test("keyword/query encoding and hint concatenation are correct", () => {
+  const place = {
+    category: "mart",
+    region: "dalian",
+    region_code: "210200",
+    amap_search_keyword: "名创优品",
+    amap_search_hint: "高新万达店",
+  };
+
+  const webUrl = buildAmapLink(place, "web");
+  const mobileUrl = buildAmapLink(place, "mobile");
+
+  expect(readParams(webUrl).get("query")).toBe("名创优品 高新万达店");
+  expect(readParams(mobileUrl).get("keyword")).toBe("名创优品 高新万达店");
+  expect(readParams(webUrl).get("query")).not.toContain("青岛");
+  expect(readParams(webUrl).get("query")).not.toContain("大连");
+  expect(readParams(mobileUrl).get("keyword")).not.toContain("青岛");
+  expect(readParams(mobileUrl).get("keyword")).not.toContain("大连");
+});
+
+test("omits city and warns when no city source exists", () => {
+  const warnSpy = vi.spyOn(console, "warn").mockImplementation(() => {});
+
+  const webUrl = buildAmapLink(
+    {
+      category: "mart",
+      region: "unknown-region",
+      name_zh: "测试门店",
+    },
+    "web"
+  );
+
+  expect(readParams(webUrl).has("city")).toBe(false);
+  expect(warnSpy).toHaveBeenCalledTimes(1);
+  expect(warnSpy.mock.calls[0]?.[0]).toContain("Missing city code");
+  warnSpy.mockRestore();
 });

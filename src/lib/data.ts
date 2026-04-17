@@ -4,6 +4,8 @@ import path from "node:path";
 import { REGIONS } from "./constants";
 import type { Brand, CategoryId, Place, RegionId, Source } from "./types";
 
+type RawPlace = Omit<Place, "category"> & { category: CategoryId | "shopping" };
+
 function readJsonArray<T>(filePath: string): T[] {
   try {
     if (!fs.existsSync(filePath)) return [];
@@ -20,9 +22,9 @@ function readRegionPlaces(region: RegionId): Place[] {
   const pluralPath = path.join(baseDir, "places.json");
   const singularPath = path.join(baseDir, "place.json");
 
-  const pluralList = readJsonArray<Place>(pluralPath);
+  const pluralList = readJsonArray<RawPlace>(pluralPath);
   const list =
-    pluralList.length > 0 ? pluralList : readJsonArray<Place>(singularPath);
+    pluralList.length > 0 ? pluralList : readJsonArray<RawPlace>(singularPath);
 
   return list
     .filter((place) => place.region === region)
@@ -120,6 +122,10 @@ export function getPlacesByCategory(category: CategoryId): Place[] {
 
 export function getBrandById(id: string): Brand | undefined {
   return brands.find((brand) => brand.id === id);
+}
+
+export function getPlaceById(id: string): Place | undefined {
+  return places.find((place) => place.id === id);
 }
 
 export function getSourcesByIds(ids?: string[]): Source[] {

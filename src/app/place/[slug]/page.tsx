@@ -1,14 +1,20 @@
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
+import AmapOpenButton from "@/components/AmapOpenButton";
 import CopyButton from "@/components/CopyButton";
-import ActionButton from "@/components/ActionButton";
 import ButtonGroup from "@/components/ButtonGroup";
-import { resolveAmapPlaceUrl } from "@/lib/amap";
+import { buildAmapLink } from "@/lib/amap";
+import { isLikelyChainPlace } from "@/lib/chain";
 import { CATEGORY_LABELS } from "@/lib/constants";
-import { publishedPlaces, resolvePlaceBySlugInput } from "@/lib/data";
+import { getPlaceById, publishedPlaces, resolvePlaceBySlugInput } from "@/lib/data";
 
 export function generateStaticParams() {
-  return publishedPlaces.map((place) => ({ slug: place.slug }));
+  const keys = new Set<string>();
+  for (const place of publishedPlaces) {
+    keys.add(place.id);
+    keys.add(place.slug);
+  }
+  return Array.from(keys).map((slug) => ({ slug }));
 }
 
 export default async function PlaceDetailPage({
@@ -17,7 +23,10 @@ export default async function PlaceDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const { place, canonicalSlug, wasLegacySlug } = resolvePlaceBySlugInput(slug);
+  const placeById = getPlaceById(slug);
+  const { place, canonicalSlug, wasLegacySlug } = placeById
+    ? { place: placeById, canonicalSlug: slug, wasLegacySlug: false }
+    : resolvePlaceBySlugInput(slug);
 
   if (wasLegacySlug) {
     permanentRedirect(`/place/${canonicalSlug}`);
@@ -27,17 +36,12 @@ export default async function PlaceDetailPage({
     notFound();
   }
 
-  const hasPoiid = Boolean(place.amap_poiid?.trim());
-  const searchKeyword =
-    place.amap_search_keyword?.trim() || place.name_zh?.trim() || "";
-  const hasSearchFallback = Boolean(searchKeyword);
-  const primaryUrl = resolveAmapPlaceUrl({
-    poiid: place.amap_poiid,
-    amapUri: place.amap_uri,
-    searchKeyword: place.amap_search_keyword,
-    searchCity: place.amap_search_city,
-    fallbackKeyword: place.name_zh,
-  });
+  const isChainPlace = isLikelyChainPlace(place);
+  const mapButtonLabel = isChainPlace ? "지도에서 지점 선택" : "지도 열기";
+  const mapPlace = isChainPlace
+    ? { ...place, amap_search_keyword: place.name_zh }
+    : place;
+  const mapCopyUrl = buildAmapLink(mapPlace, "web");
 
   return (
     <main className="grid-overlay">
@@ -82,19 +86,22 @@ export default async function PlaceDetailPage({
               안 열리면 아래 ‘중국어명/링크’를 복사해서 고덕지도 검색창에
               붙여넣어 주세요.
             </p>
-            {!hasPoiid && hasSearchFallback && (
+            {isChainPlace && (
               <p className="text-xs text-[color:var(--muted)]">
-                여러 지점이 있어, 전체 지점 목록을 보여드려요.
+                체인 매장은 검색 결과에서 가까운 지점을 선택하세요.
               </p>
             )}
           </div>
 
           <ButtonGroup>
-            <ActionButton as="a" href={`/go/${place.slug}`} variant="primary">
-              고덕지도에서 열기
-            </ActionButton>
+            <AmapOpenButton
+              place={mapPlace}
+              className="w-full sm:w-auto rounded-full bg-[color:var(--point)] px-5 py-3 text-center text-sm font-semibold text-white transition hover:opacity-90"
+            >
+              {mapButtonLabel}
+            </AmapOpenButton>
             <CopyButton label="중국어명 복사" value={place.name_zh} />
-            <CopyButton label="링크 복사" value={primaryUrl} />
+            <CopyButton label="링크 복사" value={mapCopyUrl} />
           </ButtonGroup>
 
           <div className="space-y-1 text-xs leading-relaxed text-[color:var(--muted)]">

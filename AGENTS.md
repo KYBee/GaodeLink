@@ -17,3 +17,5 @@ These rules apply to all automated changes in this repository.
 
 ## UI Stability
 - Do not change UI/UX unless the user explicitly asks for a UI change.
+- Never infer UI/UX changes from context; if UI change is not explicitly requested, keep existing UI exactly as-is.
+- Prioritize data/model/link logic fixes without touching layout, copy, style, or component structure.

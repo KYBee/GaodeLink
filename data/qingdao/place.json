@@ -16,7 +16,8 @@
     "amap_search_keyword": "栈桥 Qingdao Pier",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%A0%88%E6%A1%A5+Qingdao+Pier&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%A0%88%E6%A1%A5+Qingdao+Pier&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0002",
@@ -35,7 +36,8 @@
     "amap_search_keyword": "五四广场 五月的风",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E4%BA%94%E5%9B%9B%E5%B9%BF%E5%9C%BA+%E4%BA%94%E6%9C%88%E7%9A%84%E9%A3%8E&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%BA%94%E5%9B%9B%E5%B9%BF%E5%9C%BA+%E4%BA%94%E6%9C%88%E7%9A%84%E9%A3%8E&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0003",
@@ -54,7 +56,8 @@
     "amap_search_keyword": "青岛 奥帆中心",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B2%9B+%E5%A5%A5%E5%B8%86%E4%B8%AD%E5%BF%83&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B2%9B+%E5%A5%A5%E5%B8%86%E4%B8%AD%E5%BF%83&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0004",
@@ -73,7 +76,8 @@
     "amap_search_keyword": "青岛啤酒博물馆",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%EB%AC%BC%E9%A6%86&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%EB%AC%BC%E9%A6%86&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0005",
@@ -92,7 +96,8 @@
     "amap_search_keyword": "崂山风景区",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B4%82%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B4%82%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0006",
@@ -111,7 +116,8 @@
     "amap_search_keyword": "小鱼山公园",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B0%8F%E9%B1%BC%E5%B1%B1%E5%85%AC%E5%9B%AD&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B0%8F%E9%B1%BC%E5%B1%B1%E5%85%AC%E5%9B%AD&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0007",
@@ -130,7 +136,8 @@
     "amap_search_keyword": "信号山公园",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E4%BF%A1%E5%8F%B7%E5%B1%B1%E5%85%AC%E5%9B%AD&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%BF%A1%E5%8F%B7%E5%B1%B1%E5%85%AC%E5%9B%AD&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0008",
@@ -149,7 +156,8 @@
     "amap_search_keyword": "圣弥厄尔教堂",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%9C%A3%E5%BC%A5%E5%8E%84%E5%B0%94%E6%95%99%E5%A0%82&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%9C%A3%E5%BC%A5%E5%8E%84%E5%B0%94%E6%95%99%E5%A0%82&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0009",
@@ -168,7 +176,8 @@
     "amap_search_keyword": "劈柴院",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8A%88%E6%9F%B4%E9%99%A2&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8A%88%E6%9F%B4%E9%99%A2&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0010",
@@ -187,7 +196,8 @@
     "amap_search_keyword": "台东步行街",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8F%B0%E4%B8%9C%E6%AD%A5%E8%A1%8C%E8%A1%97&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8F%B0%E4%B8%9C%E6%AD%A5%E8%A1%8C%E8%A1%97&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0011",
@@ -206,7 +216,8 @@
     "amap_search_keyword": "青岛海底世界",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B2%9B%E6%B5%B7%E5%BA%95%E4%B8%96%E7%95%8C&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B2%9B%E6%B5%B7%E5%BA%95%E4%B8%96%E7%95%8C&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0012",
@@ -225,7 +236,8 @@
     "amap_search_keyword": "中山公园 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9B%AD+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9B%AD+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0013",
@@ -244,7 +256,8 @@
     "amap_search_keyword": "小青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B0%8F%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B0%8F%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0014",
@@ -263,7 +276,8 @@
     "amap_search_keyword": "青岛电视塔",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B2%9B%E7%94%B5%E8%A7%86%E5%A1%94&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B2%9B%E7%94%B5%E8%A7%86%E5%A1%94&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0015",
@@ -282,7 +296,8 @@
     "amap_search_keyword": "八大关风景区",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%AB%E5%A4%A7%E5%85%B3%E9%A3%8E%E6%99%AF%E5%8C%BA&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%AB%E5%A4%A7%E5%85%B3%E9%A3%8E%E6%99%AF%E5%8C%BA&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0016",
@@ -301,7 +316,8 @@
     "amap_search_keyword": "迎宾馆 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E8%BF%8E%E5%AE%BE%E9%A6%86+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%BF%8E%E5%AE%BE%E9%A6%86+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0017",
@@ -320,7 +336,8 @@
     "amap_search_keyword": "第二海水浴场 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%AC%AC%E4%BA%8C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%9C%BA+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%AC%AC%E4%BA%8C%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%9C%BA+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0018",
@@ -339,7 +356,8 @@
     "amap_search_keyword": "第三海水浴场 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%AC%AC%E4%B8%89%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%9C%BA+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%AC%AC%E4%B8%89%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%9C%BA+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0019",
@@ -358,7 +376,8 @@
     "amap_search_keyword": "明月山海间不夜城",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%98%8E%E6%9C%88%E5%B1%B1%E6%B5%B7%E9%97%B4%E4%B8%8D%E5%A4%9C%E5%9F%8E&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%98%8E%E6%9C%88%E5%B1%B1%E6%B5%B7%E9%97%B4%E4%B8%8D%E5%A4%9C%E5%9F%8E&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0101",
@@ -377,7 +396,8 @@
     "amap_search_keyword": "炉鱼 青岛 万象城",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%82%89%E9%B1%BC+%E9%9D%92%E5%B2%9B+%E4%B8%87%E8%B1%A1%E5%9F%8E&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%82%89%E9%B1%BC+%E9%9D%92%E5%B2%9B+%E4%B8%87%E8%B1%A1%E5%9F%8E&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0102",
@@ -396,7 +416,8 @@
     "amap_search_keyword": "半天妖烤鱼 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%8A%E5%A4%A9%E5%A6%96%E7%83%A4%E9%B1%BC+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%8A%E5%A4%A9%E5%A6%96%E7%83%A4%E9%B1%BC+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0103",
@@ -415,7 +436,8 @@
     "amap_search_keyword": "喜家德 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E5%AE%B6%E5%BE%B7+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E5%AE%B6%E5%BE%B7+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0104",
@@ -434,7 +456,8 @@
     "amap_search_keyword": "外婆家 青岛 MixC",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6+%E9%9D%92%E5%B2%9B+MixC&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6+%E9%9D%92%E5%B2%9B+MixC&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0105",
@@ -453,7 +476,8 @@
     "amap_search_keyword": "美代尔 青岛 中山路",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%BE%8E%E4%BB%A3%E5%B0%94+%E9%9D%92%E5%B2%9B+%E4%B8%AD%E5%B1%B1%E8%B7%AF&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%BE%8E%E4%BB%A3%E5%B0%94+%E9%9D%92%E5%B2%9B+%E4%B8%AD%E5%B1%B1%E8%B7%AF&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0106",
@@ -472,7 +496,8 @@
     "amap_search_keyword": "春和楼 青岛 中山路",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%98%A5%E5%92%8C%E6%A5%BC+%E9%9D%92%E5%B2%9B+%E4%B8%AD%E5%B1%B1%E8%B7%AF&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%98%A5%E5%92%8C%E6%A5%BC+%E9%9D%92%E5%B2%9B+%E4%B8%AD%E5%B1%B1%E8%B7%AF&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0107",
@@ -491,7 +516,8 @@
     "amap_search_keyword": "幽香居 劈柴院 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B9%BD%E9%A6%99%E5%B1%85+%E5%8A%88%E6%9F%B4%E9%99%A2+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B9%BD%E9%A6%99%E5%B1%85+%E5%8A%88%E6%9F%B4%E9%99%A2+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0108",
@@ -510,7 +536,8 @@
     "amap_search_keyword": "上逸阁老北京焖炉烤鸭 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%8A%E9%80%B8%E9%98%81%E8%80%81%E5%8C%97%E4%BA%AC%E7%84%96%E7%82%89%E7%83%A4%E9%B8%AD+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%8A%E9%80%B8%E9%98%81%E8%80%81%E5%8C%97%E4%BA%AC%E7%84%96%E7%82%89%E7%83%A4%E9%B8%AD+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0109",
@@ -529,7 +556,8 @@
     "amap_search_keyword": "羊肉串 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%BE%8A%E8%82%89%E4%B8%B2+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%BE%8A%E8%82%89%E4%B8%B2+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0110",
@@ -548,7 +576,8 @@
     "amap_search_keyword": "Chef Barbecue 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=Chef+Barbecue+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=Chef+Barbecue+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0111",
@@ -567,7 +596,8 @@
     "amap_search_keyword": "大哈福 羊肉串 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E5%93%88%E7%A6%8F+%E7%BE%8A%E8%82%89%E4%B8%B2+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E5%93%88%E7%A6%8F+%E7%BE%8A%E8%82%89%E4%B8%B2+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0112",
@@ -586,7 +616,8 @@
     "amap_search_keyword": "景惠 青岛 中山路",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%99%AF%E6%83%A0+%E9%9D%92%E5%B2%9B+%E4%B8%AD%E5%B1%B1%E8%B7%AF&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%99%AF%E6%83%A0+%E9%9D%92%E5%B2%9B+%E4%B8%AD%E5%B1%B1%E8%B7%AF&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0113",
@@ -605,7 +636,8 @@
     "amap_search_keyword": "十二月美 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%81%E4%BA%8C%E6%9C%88%E7%BE%8E+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%81%E4%BA%8C%E6%9C%88%E7%BE%8E+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0114",
@@ -624,7 +656,8 @@
     "amap_search_keyword": "铭家点心 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E9%93%AD%E5%AE%B6%E7%82%B9%E5%BF%83+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%93%AD%E5%AE%B6%E7%82%B9%E5%BF%83+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0201",
@@ -643,7 +676,8 @@
     "amap_search_keyword": "大润发 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%B6%A6%E5%8F%91+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%B6%A6%E5%8F%91+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0202",
@@ -662,7 +696,8 @@
     "amap_search_keyword": "万象汇 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%87%E8%B1%A1%E6%B1%87+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%87%E8%B1%A1%E6%B1%87+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0203",
@@ -681,7 +716,8 @@
     "amap_search_keyword": "永旺梦乐城 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B0%B8%E6%97%BA%E6%A2%A6%E4%B9%90%E5%9F%8E+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B0%B8%E6%97%BA%E6%A2%A6%E4%B9%90%E5%9F%8E+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0204",
@@ -700,7 +736,8 @@
     "amap_search_keyword": "万象城 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%87%E8%B1%A1%E5%9F%8E+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%87%E8%B1%A1%E5%9F%8E+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0205",
@@ -719,7 +756,8 @@
     "amap_search_keyword": "利群金鼎广场 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%88%A9%E7%BE%A4%E9%87%91%E9%BC%8E%E5%B9%BF%E5%9C%BA+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%88%A9%E7%BE%A4%E9%87%91%E9%BC%8E%E5%B9%BF%E5%9C%BA+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0206",
@@ -738,7 +776,8 @@
     "amap_search_keyword": "盒马鲜生 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0207",
@@ -757,7 +796,8 @@
     "amap_search_keyword": "名创优品 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   },
   {
     "id": "qd-0208",
@@ -776,6 +816,7 @@
     "amap_search_keyword": "泡泡玛特 青岛",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200"
   }
 ]
