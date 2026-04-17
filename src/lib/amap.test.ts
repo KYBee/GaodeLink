@@ -104,6 +104,34 @@ test("city priority uses region_code first, then legacy, then region fallback", 
   expect(readParams(regionFallback).get("city")).toBe("370200");
 });
 
+test("runtime search data overrides stored amap uri", () => {
+  const webUrl = buildAmapLink(
+    {
+      category: "mart",
+      region: "shanghai",
+      amap_uri: "https://uri.amap.com/search?keyword=old&city=310000",
+      amap_search_keyword: "南京路",
+    },
+    "web"
+  );
+
+  expect(webUrl.startsWith("https://ditu.amap.com/search?")).toBe(true);
+  expect(readParams(webUrl).get("query")).toBe("南京路");
+});
+
+test("falls back to stored amap uri when no search text exists", () => {
+  const rawUri = "https://uri.amap.com/search?keyword=old&city=310000";
+  const webUrl = buildAmapLink(
+    {
+      category: "mart",
+      amap_uri: rawUri,
+    },
+    "web"
+  );
+
+  expect(webUrl).toBe(rawUri);
+});
+
 test("keyword/query encoding and hint concatenation are correct", () => {
   const place = {
     category: "mart",

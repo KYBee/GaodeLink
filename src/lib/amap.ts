@@ -16,6 +16,7 @@ export interface AmapSearchPlaceInput {
   region_code?: string;
   category?: string;
   amap_poiid?: string;
+  amap_uri?: string;
   name_ko?: string;
   name_zh?: string;
   amap_search_keyword?: string;
@@ -113,6 +114,15 @@ export function buildAmapLink(
       ? buildAmapMobilePoiDetailUrl(poiid)
       : buildAmapWebPoiDetailUrl(poiid);
   }
+
+  if (resolveSearchText(place)) {
+    return device === "mobile"
+      ? buildAmapMobileSearchUrl(place)
+      : buildAmapWebSearchUrl(place);
+  }
+
+  const storedUri = toText(place.amap_uri);
+  if (storedUri) return storedUri;
 
   return device === "mobile"
     ? buildAmapMobileSearchUrl(place)
