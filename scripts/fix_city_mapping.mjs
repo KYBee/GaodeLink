@@ -14,7 +14,7 @@ const REGION_TO_CITY = {
   harbin: "230100",
 };
 
-const SEARCH_HOSTS = new Set(["uri.amap.com", "ditu.amap.com"]);
+const SEARCH_HOSTS = new Set(["uri.amap.com"]);
 const MAX_PREVIEW_ITEMS = 30;
 
 function toText(value) {

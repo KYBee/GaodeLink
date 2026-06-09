@@ -30,6 +30,15 @@ function toText(value: unknown): string {
   return String(value).trim();
 }
 
+function normalizeSearchText(value: string): string {
+  return value
+    .replace(/[\u0000-\u001F\u007F]/g, " ")
+    .replace(/&/g, "＆")
+    .replace(/'/g, "’")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 function resolveBaseKeyword(place: AmapSearchPlaceInput): string {
   return (
     toText(place.amap_search_keyword) ||
@@ -63,10 +72,18 @@ function resolveCategory(place: AmapSearchPlaceInput): string {
 function resolveSearchText(place: AmapSearchPlaceInput): string {
   const baseKeyword = resolveBaseKeyword(place);
   const hint = toText(place.amap_search_hint);
-  return hint ? `${baseKeyword} ${hint}` : baseKeyword;
+  return normalizeSearchText(hint ? `${baseKeyword} ${hint}` : baseKeyword);
 }
 
-function buildAmapMobileSearchUrl(place: AmapSearchPlaceInput): string {
+function setDeviceParams(params: URLSearchParams, device: AmapDevice): void {
+  params.set("callnative", device === "mobile" ? "1" : "0");
+  params.set("src", "gaodelink");
+}
+
+function buildAmapSearchUrl(
+  place: AmapSearchPlaceInput,
+  device: AmapDevice
+): string {
   const keyword = resolveSearchText(place);
   const city = resolveCity(place);
 
@@ -74,32 +91,38 @@ function buildAmapMobileSearchUrl(place: AmapSearchPlaceInput): string {
   params.set("keyword", keyword);
   if (city) params.set("city", city);
   params.set("view", "list");
-  params.set("callnative", "1");
-  params.set("src", "gaodelink");
+  setDeviceParams(params, device);
 
   return `https://uri.amap.com/search?${params.toString()}`;
 }
 
-function buildAmapWebSearchUrl(place: AmapSearchPlaceInput): string {
-  const query = resolveSearchText(place);
-  const city = resolveCity(place);
-
-  const params = new URLSearchParams();
-  params.set("query", query);
-  if (city) params.set("city", city);
-  return `https://ditu.amap.com/search?${params.toString()}#search`;
-}
-
-function buildAmapMobilePoiDetailUrl(poiid: string): string {
+function buildAmapPoiDetailUrl(poiid: string, device: AmapDevice): string {
   const params = new URLSearchParams();
   params.set("poiid", poiid);
-  params.set("callnative", "1");
-  params.set("src", "gaodelink");
+  setDeviceParams(params, device);
   return `https://uri.amap.com/poidetail?${params.toString()}`;
 }
 
-function buildAmapWebPoiDetailUrl(poiid: string): string {
-  return `https://ditu.amap.com/detail/${encodeURIComponent(poiid)}`;
+function normalizeStoredAmapUri(
+  uri: string,
+  device: AmapDevice
+): string | undefined {
+  try {
+    const url = new URL(uri);
+    const isOfficialUri =
+      url.protocol === "https:" &&
+      url.hostname === "uri.amap.com" &&
+      (url.pathname === "/search" || url.pathname === "/poidetail");
+    if (!isOfficialUri) return undefined;
+
+    setDeviceParams(url.searchParams, device);
+    if (url.pathname === "/search" && !url.searchParams.has("view")) {
+      url.searchParams.set("view", "list");
+    }
+    return url.toString();
+  } catch {
+    return undefined;
+  }
 }
 
 export function buildAmapLink(
@@ -110,23 +133,18 @@ export function buildAmapLink(
   const poiid = toText(place.amap_poiid);
 
   if (category === "travel" && poiid) {
-    return device === "mobile"
-      ? buildAmapMobilePoiDetailUrl(poiid)
-      : buildAmapWebPoiDetailUrl(poiid);
+    return buildAmapPoiDetailUrl(poiid, device);
   }
 
   if (resolveSearchText(place)) {
-    return device === "mobile"
-      ? buildAmapMobileSearchUrl(place)
-      : buildAmapWebSearchUrl(place);
+    return buildAmapSearchUrl(place, device);
   }
 
   const storedUri = toText(place.amap_uri);
-  if (storedUri) return storedUri;
+  const officialStoredUri = normalizeStoredAmapUri(storedUri, device);
+  if (officialStoredUri) return officialStoredUri;
 
-  return device === "mobile"
-    ? buildAmapMobileSearchUrl(place)
-    : buildAmapWebSearchUrl(place);
+  return buildAmapSearchUrl(place, device);
 }
 
 export function buildAmapMobileUrl(place: AmapSearchPlaceInput): string {

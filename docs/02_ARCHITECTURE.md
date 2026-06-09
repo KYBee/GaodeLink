@@ -24,9 +24,9 @@ Cloudflare CDN
 
 ## 4. 리다이렉트 전략
 - /go/[slug]에서 환경 판단
-  - 모바일/터치: `uri.amap.com/search`
-  - 데스크탑: `ditu.amap.com/search`
-- 모든 케이스는 검색 링크 기반(POI detail 링크 미사용)
+  - 모바일: `uri.amap.com` + `callnative=1`
+  - 데스크탑: `uri.amap.com` + `callnative=0`
+- 공식 URI API를 사용하며, `travel` + POI ID가 있으면 `poidetail`, 그 외는 검색 링크를 사용한다.
 
 ## 5. 라우팅 규칙 (MVP16)
 - / (홈)
