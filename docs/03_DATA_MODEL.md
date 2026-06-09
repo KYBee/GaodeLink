@@ -60,7 +60,7 @@ Amap 관련 필드:
 - 정책은 POI 직행 + 검색 혼합 전략이다.
   - `travel` + `amap_poiid` 존재:
     - Mobile: `https://uri.amap.com/poidetail?poiid=<POIID>&callnative=1&src=gaodelink`
-    - Web: `https://ditu.amap.com/detail/<POIID>`
+    - Web: `https://uri.amap.com/poidetail?poiid=<POIID>&callnative=0&src=gaodelink`
   - `travel` + `amap_poiid` 없음: 검색 fallback
   - `food` / `mart` / 레거시 `shopping`: 검색 링크
 - city 우선순위:
@@ -68,16 +68,17 @@ Amap 관련 필드:
   2. `place.amap_search_city` (legacy)
   3. region 매핑 fallback (`shanghai/beijing/qingdao/yantai/dalian/xian/nanjing/harbin`)
   4. 없으면 city 생략 + 경고 로그
-- base keyword/query 우선순위:
+- base keyword 우선순위:
   1. `amap_search_keyword`
   2. `name_zh`
   3. `name_ko`
 - `amap_search_hint`가 있으면 최종 텍스트는 `<base> <hint>`로 결합한다.
-- 도시명(예: `青岛`, `大连`)을 keyword/query에 자동 덧붙이는 로직은 금지한다.
-- UI에서는 저장된 `amap_uri`를 직접 신뢰하지 않는다.
+- ASCII ampersand(`&`)는 fullwidth ampersand(`＆`)로, ASCII apostrophe(`'`)는 typographic apostrophe(`’`)로 정규화한다.
+- 도시명(예: `青岛`, `大连`)을 keyword에 자동 덧붙이는 로직은 금지한다.
+- UI에서는 저장된 `amap_uri`를 직접 신뢰하지 않고, fallback으로 사용할 때도 `https://uri.amap.com/search|poidetail`만 허용한다.
 - Web(PC):
-  - 검색 fallback/food/mart: `https://ditu.amap.com/search?query=<ENCODED>&city=<CITY>#search`
-  - `callnative`, `innersrc`, `view` 파라미터 금지
+  - 검색 fallback/food/mart: `https://uri.amap.com/search?keyword=<ENCODED>&city=<CITY>&view=list&callnative=0&src=gaodelink`
+  - 비공식 `ditu.amap.com` 직접 링크 금지
 - Mobile:
   - 검색: `https://uri.amap.com/search?keyword=<ENCODED>&city=<CITY>&view=list&callnative=1&src=gaodelink`
   - POI 직행: `https://uri.amap.com/poidetail?poiid=<POIID>&callnative=1&src=gaodelink`

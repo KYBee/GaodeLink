@@ -17,7 +17,11 @@ test("travel + poiid uses direct detail links for web/mobile", () => {
   const webUrl = buildAmapLink(place, "web");
   const mobileUrl = buildAmapLink(place, "mobile");
 
-  expect(webUrl).toBe("https://ditu.amap.com/detail/B0FFTEST01");
+  expect(webUrl.startsWith("https://uri.amap.com/poidetail?")).toBe(true);
+  expect(readParams(webUrl).get("poiid")).toBe("B0FFTEST01");
+  expect(readParams(webUrl).get("callnative")).toBe("0");
+  expect(readParams(webUrl).get("src")).toBe("gaodelink");
+
   expect(mobileUrl.startsWith("https://uri.amap.com/poidetail?")).toBe(true);
   expect(readParams(mobileUrl).get("poiid")).toBe("B0FFTEST01");
   expect(readParams(mobileUrl).get("callnative")).toBe("1");
@@ -35,10 +39,12 @@ test("travel without poiid falls back to search links", () => {
   const webUrl = buildAmapLink(place, "web");
   const mobileUrl = buildAmapLink(place, "mobile");
 
-  expect(webUrl.startsWith("https://ditu.amap.com/search?")).toBe(true);
-  expect(webUrl.endsWith("#search")).toBe(true);
-  expect(readParams(webUrl).get("query")).toBe("老虎滩海洋公园");
+  expect(webUrl.startsWith("https://uri.amap.com/search?")).toBe(true);
+  expect(webUrl.endsWith("#search")).toBe(false);
+  expect(readParams(webUrl).get("keyword")).toBe("老虎滩海洋公园");
   expect(readParams(webUrl).get("city")).toBe("210200");
+  expect(readParams(webUrl).get("view")).toBe("list");
+  expect(readParams(webUrl).get("callnative")).toBe("0");
 
   expect(mobileUrl.startsWith("https://uri.amap.com/search?")).toBe(true);
   expect(readParams(mobileUrl).get("keyword")).toBe("老虎滩海洋公园");
@@ -63,10 +69,10 @@ test("food/mart and legacy shopping always use search links", () => {
   const foodMobile = buildAmapLink(food, "mobile");
   const shoppingWeb = buildAmapLink(shopping, "web");
 
-  expect(foodWeb.startsWith("https://ditu.amap.com/search?")).toBe(true);
-  expect(foodWeb.endsWith("#search")).toBe(true);
+  expect(foodWeb.startsWith("https://uri.amap.com/search?")).toBe(true);
+  expect(foodWeb.endsWith("#search")).toBe(false);
   expect(foodMobile.startsWith("https://uri.amap.com/search?")).toBe(true);
-  expect(shoppingWeb.startsWith("https://ditu.amap.com/search?")).toBe(true);
+  expect(shoppingWeb.startsWith("https://uri.amap.com/search?")).toBe(true);
 });
 
 test("city priority uses region_code first, then legacy, then region fallback", () => {
@@ -115,12 +121,13 @@ test("runtime search data overrides stored amap uri", () => {
     "web"
   );
 
-  expect(webUrl.startsWith("https://ditu.amap.com/search?")).toBe(true);
-  expect(readParams(webUrl).get("query")).toBe("南京路");
+  expect(webUrl.startsWith("https://uri.amap.com/search?")).toBe(true);
+  expect(readParams(webUrl).get("keyword")).toBe("南京路");
 });
 
-test("falls back to stored amap uri when no search text exists", () => {
-  const rawUri = "https://uri.amap.com/search?keyword=old&city=310000";
+test("falls back to official stored amap uri with device-safe callnative", () => {
+  const rawUri =
+    "https://uri.amap.com/search?keyword=old&city=310000&callnative=1";
   const webUrl = buildAmapLink(
     {
       category: "mart",
@@ -129,7 +136,24 @@ test("falls back to stored amap uri when no search text exists", () => {
     "web"
   );
 
-  expect(webUrl).toBe(rawUri);
+  expect(webUrl.startsWith("https://uri.amap.com/search?")).toBe(true);
+  expect(readParams(webUrl).get("keyword")).toBe("old");
+  expect(readParams(webUrl).get("city")).toBe("310000");
+  expect(readParams(webUrl).get("callnative")).toBe("0");
+});
+
+test("web links do not return non-official stored map URLs", () => {
+  const webUrl = buildAmapLink(
+    {
+      category: "mart",
+      region_code: "310000",
+      amap_uri: "https://example.com/search?keyword=old",
+    },
+    "web"
+  );
+
+  expect(webUrl.startsWith("https://uri.amap.com/search?")).toBe(true);
+  expect(readParams(webUrl).get("callnative")).toBe("0");
 });
 
 test("keyword/query encoding and hint concatenation are correct", () => {
@@ -144,12 +168,26 @@ test("keyword/query encoding and hint concatenation are correct", () => {
   const webUrl = buildAmapLink(place, "web");
   const mobileUrl = buildAmapLink(place, "mobile");
 
-  expect(readParams(webUrl).get("query")).toBe("名创优品 高新万达店");
+  expect(readParams(webUrl).get("keyword")).toBe("名创优品 高新万达店");
   expect(readParams(mobileUrl).get("keyword")).toBe("名创优品 高新万达店");
-  expect(readParams(webUrl).get("query")).not.toContain("青岛");
-  expect(readParams(webUrl).get("query")).not.toContain("大连");
+  expect(readParams(webUrl).get("keyword")).not.toContain("青岛");
+  expect(readParams(webUrl).get("keyword")).not.toContain("大连");
   expect(readParams(mobileUrl).get("keyword")).not.toContain("青岛");
   expect(readParams(mobileUrl).get("keyword")).not.toContain("大连");
+});
+
+test("search text normalizes ascii punctuation that can trip external filters", () => {
+  const webUrl = buildAmapLink(
+    {
+      category: "mart",
+      region: "shanghai",
+      region_code: "310000",
+      amap_search_keyword: "M&M's 上海旗舰店",
+    },
+    "web"
+  );
+
+  expect(readParams(webUrl).get("keyword")).toBe("M＆M’s 上海旗舰店");
 });
 
 test("omits city and warns when no city source exists", () => {

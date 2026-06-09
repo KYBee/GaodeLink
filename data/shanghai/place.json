@@ -852,19 +852,19 @@
     "region": "shanghai",
     "category": "mart",
     "name_ko": "난징동루 M&M's 플래그십",
-    "name_zh": "M&M’s 上海旗舰店",
+    "name_zh": "M＆M’s 上海旗舰店",
     "tags": [
       "기념품",
       "체험",
       "가족"
     ],
     "amap_poiid": "",
-    "amap_search_keyword": "M&M's 上海旗舰店",
+    "amap_search_keyword": "M＆M’s 上海旗舰店",
     "amap_search_city": "310000",
     "status": "published",
     "short_desc": "쇼핑할 수 있는 마트.",
     "long_desc": "쇼핑할 수 있는 마트.",
-    "amap_uri": "https://uri.amap.com/search?keyword=M%26M%27s+%E4%B8%8A%E6%B5%B7%E6%97%97%E8%88%B0%E5%BA%97&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_uri": "https://uri.amap.com/search?keyword=M%EF%BC%86M%E2%80%99s+%E4%B8%8A%E6%B5%B7%E6%97%97%E8%88%B0%E5%BA%97&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000"
   },
   {
