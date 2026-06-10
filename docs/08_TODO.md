@@ -11,6 +11,7 @@
 - [x] city 매핑 점검/동기화 스크립트 추가 (`sync_region_code`, `audit_city_mapping`, `fix_city_mapping`)
 - [x] 기본 UI 적용 및 카테고리/상세 화면 구성
 - [x] 체인 검색 링크(/go 분기) 반영
+- [x] AMap 링크 정책 search-only 정리
 
 ## Next
 - [ ] 추가 지역 확장 (region.json + place.json 동기화 포함)

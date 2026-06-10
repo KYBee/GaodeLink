@@ -1,6 +1,6 @@
 # 고덕링크(GaodeLink)
 
-고덕지도(AMap) POI 상세 원클릭 웹 서비스. 상하이 POI를 고덕지도로 빠르게 열 수 있습니다.
+고덕지도(AMap) 검색 원클릭 웹 서비스. 중국 지역별 대표 장소를 고덕지도 검색 결과로 빠르게 열 수 있습니다.
 
 ## 로컬 실행
 
@@ -21,16 +21,18 @@ npm run preview
 
 ## 데이터 구조
 
-- `data/shanghai/places.json`
-- `data/shanghai/brands.json` (현재는 빈 배열 사용)
+- `data/{region}/region.json`
+- `data/{region}/place.json`
 
 ### 대표지점 추가 방법
 
-1. AMap에서 정확한 지점 선택
-2. POI ID 확보
-3. `data/shanghai/places.json`에 `draft`로 추가
-4. `npm run validate`
+1. 대상 지역의 `data/{region}/place.json`에 `draft`로 추가
+2. `amap_search_keyword`와 `region_code`를 확인
+3. `npm run validate`
+4. `npm run test:unit`
 5. `published`로 변경 후 PR
+
+AMap 링크는 `buildAmapLink()`가 런타임에 생성합니다. 보안 체크 회피를 위해 `poidetail` 직행은 사용하지 않고 `/search` URI만 사용합니다.
 
 ## 검증 / 빌드
 
@@ -53,8 +55,8 @@ npm run build
 - `/` : 홈 정상
 - `/shanghai` : 진입 정상
 - `/shanghai/travel` : 리스트 정상
-- `/place/the-bund` : 상세 정상
-- `/go/the-bund` : 환경 판단 후 이동 시도 정상(PC는 ditu / 모바일은 uri)
+- `/place/sh-0001` 또는 `/place/shanghai-the-bund` : 상세 정상
+- `/go/sh-0001` 또는 `/go/shanghai-the-bund` : 환경 판단 후 검색 링크 이동 정상
 - `/asdf` : 커스텀 404 노출
 
 ## 주요 라우트

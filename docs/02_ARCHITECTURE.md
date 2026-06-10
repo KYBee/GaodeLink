@@ -26,7 +26,9 @@ Cloudflare CDN
 - /go/[slug]에서 환경 판단
   - 모바일: `uri.amap.com` + `callnative=1`
   - 데스크탑: `uri.amap.com` + `callnative=0`
-- 공식 URI API를 사용하며, `travel` + POI ID가 있으면 `poidetail`, 그 외는 검색 링크를 사용한다.
+- 공식 URI API의 `/search`만 생성한다.
+- `poidetail`은 AMap 서버의 `ditu.amap.com/detail` 리다이렉트 후 보안 체크가 재현되어 사용하지 않는다.
+- AMap 서버가 `/search` 요청을 내부적으로 `ditu.amap.com/search`로 리다이렉트할 수 있지만, 애플리케이션은 `ditu.amap.com` 직접 링크를 생성하지 않는다.
 
 ## 5. 라우팅 규칙 (MVP16)
 - / (홈)

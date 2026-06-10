@@ -8,7 +8,6 @@ from typing import Any
 from urllib.parse import urlencode
 
 SEARCH_BASE = "https://uri.amap.com/search"
-POI_BASE = "https://uri.amap.com/poidetail"
 COMMON_QUERY = {"callnative": "1", "src": "gaodelink"}
 
 # Expand this mapping as new regions are added.
@@ -32,7 +31,22 @@ def _to_str(value: Any) -> str:
     return str(value)
 
 
+def _normalize_search_text(value: str) -> str:
+    return " ".join(
+        value.replace("&", "＆")
+        .replace("'", "’")
+        .replace("\n", " ")
+        .replace("\r", " ")
+        .replace("\t", " ")
+        .split()
+    )
+
+
 def _resolve_city(item: dict[str, Any]) -> str:
+    city = _to_str(item.get("region_code")).strip()
+    if city:
+        return city
+
     city = _to_str(item.get("amap_search_city")).strip()
     if city:
         return city
@@ -48,19 +62,11 @@ def _resolve_city(item: dict[str, Any]) -> str:
 
 
 def _build_amap_uri(item: dict[str, Any]) -> str:
-    poiid = _to_str(item.get("amap_poiid")).strip()
-    if poiid:
-        query = urlencode(
-            {
-                "poiid": poiid,
-                **COMMON_QUERY,
-            }
-        )
-        return f"{POI_BASE}?{query}"
-
     keyword = _to_str(item.get("amap_search_keyword")).strip()
     if not keyword:
         keyword = _to_str(item.get("name_zh")).strip()
+    if not keyword:
+        keyword = _to_str(item.get("name_ko")).strip()
     if not keyword:
         raise ValueError(
             f"missing keyword: id={item.get('id')!r}, slug={item.get('slug')!r}"
@@ -69,7 +75,7 @@ def _build_amap_uri(item: dict[str, Any]) -> str:
     city = _resolve_city(item)
     query = urlencode(
         {
-            "keyword": keyword,
+            "keyword": _normalize_search_text(keyword),
             "city": city,
             "view": "list",
             **COMMON_QUERY,
@@ -112,18 +118,6 @@ def verify_file(path: Path) -> None:
         if not amap_uri:
             raise ValueError(f"{path}: missing amap_uri for slug={item.get('slug')!r}")
 
-        poiid = _to_str(item.get("amap_poiid")).strip()
-        if poiid:
-            if not amap_uri.startswith(POI_BASE):
-                raise ValueError(
-                    f"{path}: poiid entry must use poidetail for slug={item.get('slug')!r}"
-                )
-            if "callnative=1" not in amap_uri or "src=gaodelink" not in amap_uri:
-                raise ValueError(
-                    f"{path}: poidetail query missing defaults for slug={item.get('slug')!r}"
-                )
-            continue
-
         if not amap_uri.startswith(SEARCH_BASE):
             raise ValueError(
                 f"{path}: search entry must use /search for slug={item.get('slug')!r}"
@@ -153,8 +147,8 @@ def main() -> None:
     )
     parser.add_argument(
         "--sample",
-        default="data/qingdao/places.json",
-        help="Sample file to verify after patch (default: data/qingdao/places.json)",
+        default="data/qingdao/place.json",
+        help="Sample file to verify after patch (default: data/qingdao/place.json)",
     )
     parser.add_argument(
         "--verify-only",
@@ -164,10 +158,10 @@ def main() -> None:
     args = parser.parse_args()
 
     data_dir = Path(args.data_dir)
-    files = sorted(data_dir.glob("*/places.json"))
+    files = sorted(data_dir.glob("*/place.json"))
 
     if not files:
-        raise SystemExit(f"No places.json files found under: {data_dir}")
+        raise SystemExit(f"No place.json files found under: {data_dir}")
 
     if not args.verify_only:
         total_rows = 0

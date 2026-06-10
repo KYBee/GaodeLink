@@ -15,7 +15,6 @@ const REGION_TO_CITY: Record<string, string> = {
 const VALID_CATEGORIES = new Set(["travel", "food", "mart"]);
 const VALID_STATUSES = new Set(["draft", "published"]);
 const OFFICIAL_AMAP_HOST = "uri.amap.com";
-const OFFICIAL_AMAP_PATHS = new Set(["/search", "/poidetail"]);
 
 interface PlaceLike {
   id?: unknown;
@@ -70,17 +69,11 @@ function validateAmapUri(uri: string): string | undefined {
     if (parsed.hostname !== OFFICIAL_AMAP_HOST) {
       return `amap_uri host must be ${OFFICIAL_AMAP_HOST}`;
     }
-    if (!OFFICIAL_AMAP_PATHS.has(pathname)) {
-      return "amap_uri path must be /search or /poidetail";
+    if (pathname !== "/search") {
+      return "amap_uri path must be /search";
     }
-    if (pathname === "/search" && !toText(parsed.searchParams.get("keyword"))) {
+    if (!toText(parsed.searchParams.get("keyword"))) {
       return "search amap_uri must include keyword";
-    }
-    if (
-      pathname === "/poidetail" &&
-      !toText(parsed.searchParams.get("poiid"))
-    ) {
-      return "poidetail amap_uri must include poiid";
     }
     return undefined;
   } catch {
@@ -129,7 +122,7 @@ function validatePlace(
     errors.push(`${prefix}: unsupported status '${status}'`);
   }
 
-  for (const key of ["amap_search_keyword", "name_zh", "amap_search_hint"] as const) {
+  for (const key of ["amap_search_keyword", "amap_search_hint"] as const) {
     const value = toText(place[key]);
     if (value && hasUnsafeSearchText(value)) {
       errors.push(`${prefix}: ${key} contains unsafe search characters`);
