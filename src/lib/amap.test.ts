@@ -5,7 +5,7 @@ function readParams(url: string): URLSearchParams {
   return new URL(url).searchParams;
 }
 
-test("travel + poiid uses direct detail links for web/mobile", () => {
+test("travel + poiid still uses search links for web/mobile", () => {
   const place = {
     category: "travel",
     region: "dalian",
@@ -17,15 +17,21 @@ test("travel + poiid uses direct detail links for web/mobile", () => {
   const webUrl = buildAmapLink(place, "web");
   const mobileUrl = buildAmapLink(place, "mobile");
 
-  expect(webUrl.startsWith("https://uri.amap.com/poidetail?")).toBe(true);
-  expect(readParams(webUrl).get("poiid")).toBe("B0FFTEST01");
+  expect(webUrl.startsWith("https://uri.amap.com/search?")).toBe(true);
+  expect(readParams(webUrl).get("keyword")).toBe("星海广场");
+  expect(readParams(webUrl).get("city")).toBe("210200");
+  expect(readParams(webUrl).get("view")).toBe("list");
   expect(readParams(webUrl).get("callnative")).toBe("0");
   expect(readParams(webUrl).get("src")).toBe("gaodelink");
+  expect(readParams(webUrl).has("poiid")).toBe(false);
 
-  expect(mobileUrl.startsWith("https://uri.amap.com/poidetail?")).toBe(true);
-  expect(readParams(mobileUrl).get("poiid")).toBe("B0FFTEST01");
+  expect(mobileUrl.startsWith("https://uri.amap.com/search?")).toBe(true);
+  expect(readParams(mobileUrl).get("keyword")).toBe("星海广场");
+  expect(readParams(mobileUrl).get("city")).toBe("210200");
+  expect(readParams(mobileUrl).get("view")).toBe("list");
   expect(readParams(mobileUrl).get("callnative")).toBe("1");
   expect(readParams(mobileUrl).get("src")).toBe("gaodelink");
+  expect(readParams(mobileUrl).has("poiid")).toBe(false);
 });
 
 test("travel without poiid falls back to search links", () => {
@@ -140,6 +146,37 @@ test("falls back to official stored amap uri with device-safe callnative", () =>
   expect(readParams(webUrl).get("keyword")).toBe("old");
   expect(readParams(webUrl).get("city")).toBe("310000");
   expect(readParams(webUrl).get("callnative")).toBe("0");
+});
+
+test("does not fall back to stored poidetail amap uri", () => {
+  const withSearchText = buildAmapLink(
+    {
+      category: "travel",
+      region: "dalian",
+      region_code: "210200",
+      name_zh: "星海广场",
+      amap_uri: "https://uri.amap.com/poidetail?poiid=B0FFTEST01&callnative=1",
+    },
+    "web"
+  );
+
+  expect(withSearchText.startsWith("https://uri.amap.com/search?")).toBe(true);
+  expect(readParams(withSearchText).get("keyword")).toBe("星海广场");
+  expect(readParams(withSearchText).has("poiid")).toBe(false);
+
+  const withoutSearchText = buildAmapLink(
+    {
+      category: "travel",
+      region_code: "210200",
+      amap_uri: "https://uri.amap.com/poidetail?poiid=B0FFTEST01&callnative=1",
+    },
+    "web"
+  );
+
+  expect(withoutSearchText.startsWith("https://uri.amap.com/search?")).toBe(
+    true
+  );
+  expect(readParams(withoutSearchText).has("poiid")).toBe(false);
 });
 
 test("web links do not return non-official stored map URLs", () => {

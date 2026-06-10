@@ -63,12 +63,6 @@ function resolveCity(place: AmapSearchPlaceInput): string {
   return "";
 }
 
-function resolveCategory(place: AmapSearchPlaceInput): string {
-  const category = toText(place.category).toLowerCase();
-  if (category === "shopping") return "mart";
-  return category;
-}
-
 function resolveSearchText(place: AmapSearchPlaceInput): string {
   const baseKeyword = resolveBaseKeyword(place);
   const hint = toText(place.amap_search_hint);
@@ -96,13 +90,6 @@ function buildAmapSearchUrl(
   return `https://uri.amap.com/search?${params.toString()}`;
 }
 
-function buildAmapPoiDetailUrl(poiid: string, device: AmapDevice): string {
-  const params = new URLSearchParams();
-  params.set("poiid", poiid);
-  setDeviceParams(params, device);
-  return `https://uri.amap.com/poidetail?${params.toString()}`;
-}
-
 function normalizeStoredAmapUri(
   uri: string,
   device: AmapDevice
@@ -112,11 +99,11 @@ function normalizeStoredAmapUri(
     const isOfficialUri =
       url.protocol === "https:" &&
       url.hostname === "uri.amap.com" &&
-      (url.pathname === "/search" || url.pathname === "/poidetail");
+      url.pathname === "/search";
     if (!isOfficialUri) return undefined;
 
     setDeviceParams(url.searchParams, device);
-    if (url.pathname === "/search" && !url.searchParams.has("view")) {
+    if (!url.searchParams.has("view")) {
       url.searchParams.set("view", "list");
     }
     return url.toString();
@@ -129,13 +116,6 @@ export function buildAmapLink(
   place: AmapSearchPlaceInput,
   device: AmapDevice
 ): string {
-  const category = resolveCategory(place);
-  const poiid = toText(place.amap_poiid);
-
-  if (category === "travel" && poiid) {
-    return buildAmapPoiDetailUrl(poiid, device);
-  }
-
   if (resolveSearchText(place)) {
     return buildAmapSearchUrl(place, device);
   }
