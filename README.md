@@ -72,6 +72,7 @@ npm run patch:amap-links -- --verify-only
 
 - Build command: `npx next build`
 - Output directory: `out`
+- Node.js version: `.node-version`의 `22.16.0`
 
 배포 흐름:
 - GitHub에 push
