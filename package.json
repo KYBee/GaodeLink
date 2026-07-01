@@ -10,6 +10,11 @@
     "test:unit": "vitest run",
     "lint": "eslint",
     "validate": "tsx scripts/validate-data.ts",
+    "sync:region-code": "node scripts/sync_region_code.mjs",
+    "migrate:places": "node scripts/migrate_places_links.mjs",
+    "normalize:places": "node scripts/normalize_places.mjs",
+    "audit:city-mapping": "node scripts/audit_city_mapping.mjs",
+    "fix:city-mapping": "node scripts/fix_city_mapping.mjs",
     "patch:amap-links": "python3 scripts/patch_amap_links.py"
   },
   "dependencies": {

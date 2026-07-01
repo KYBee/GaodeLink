@@ -132,6 +132,7 @@ test("runtime search data overrides stored amap uri", () => {
 });
 
 test("falls back to official stored amap uri with device-safe callnative", () => {
+  const warnSpy = vi.spyOn(console, "warn").mockImplementation(() => {});
   const rawUri =
     "https://uri.amap.com/search?keyword=old&city=310000&callnative=1";
   const webUrl = buildAmapLink(
@@ -146,6 +147,37 @@ test("falls back to official stored amap uri with device-safe callnative", () =>
   expect(readParams(webUrl).get("keyword")).toBe("old");
   expect(readParams(webUrl).get("city")).toBe("310000");
   expect(readParams(webUrl).get("callnative")).toBe("0");
+  expect(warnSpy).not.toHaveBeenCalled();
+  warnSpy.mockRestore();
+});
+
+test("stored amap uri fallback uses current city priority", () => {
+  const webUrl = buildAmapLink(
+    {
+      region: "dalian",
+      region_code: "210200",
+      amap_search_city: "310000",
+      amap_uri: "https://uri.amap.com/search?keyword=old&city=999999",
+    },
+    "web"
+  );
+
+  expect(readParams(webUrl).get("keyword")).toBe("old");
+  expect(readParams(webUrl).get("city")).toBe("210200");
+});
+
+test("does not fall back to stored search uri without keyword", () => {
+  const webUrl = buildAmapLink(
+    {
+      region: "dalian",
+      region_code: "210200",
+      amap_uri: "https://uri.amap.com/search?city=999999",
+    },
+    "web"
+  );
+
+  expect(readParams(webUrl).get("keyword")).toBe("");
+  expect(readParams(webUrl).get("city")).toBe("210200");
 });
 
 test("does not fall back to stored poidetail amap uri", () => {
