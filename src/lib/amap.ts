@@ -47,7 +47,11 @@ function resolveBaseKeyword(place: AmapSearchPlaceInput): string {
   );
 }
 
-function resolveCity(place: AmapSearchPlaceInput): string {
+function resolveCity(
+  place: AmapSearchPlaceInput,
+  options: { warnOnMissing?: boolean } = {}
+): string {
+  const { warnOnMissing = true } = options;
   const regionCode = toText(place.region_code);
   if (regionCode) return regionCode;
 
@@ -57,9 +61,11 @@ function resolveCity(place: AmapSearchPlaceInput): string {
   const mappedCity = REGION_CITY_FALLBACK[toText(place.region)] ?? "";
   if (mappedCity) return mappedCity;
 
-  console.warn(
-    `[amap] Missing city code for region='${toText(place.region)}'; omitting city param`
-  );
+  if (warnOnMissing) {
+    console.warn(
+      `[amap] Missing city code for region='${toText(place.region)}'; omitting city param`
+    );
+  }
   return "";
 }
 
@@ -91,6 +97,7 @@ function buildAmapSearchUrl(
 }
 
 function normalizeStoredAmapUri(
+  place: AmapSearchPlaceInput,
   uri: string,
   device: AmapDevice
 ): string | undefined {
@@ -102,6 +109,19 @@ function normalizeStoredAmapUri(
       url.pathname === "/search";
     if (!isOfficialUri) return undefined;
 
+    const storedKeyword = normalizeSearchText(
+      toText(url.searchParams.get("keyword"))
+    );
+    if (!storedKeyword) return undefined;
+
+    const storedCity = toText(url.searchParams.get("city"));
+    const city = resolveCity(place, { warnOnMissing: !storedCity });
+    url.searchParams.set("keyword", storedKeyword);
+    if (city) {
+      url.searchParams.set("city", city);
+    } else if (storedCity) {
+      url.searchParams.set("city", storedCity);
+    }
     setDeviceParams(url.searchParams, device);
     if (!url.searchParams.has("view")) {
       url.searchParams.set("view", "list");
@@ -121,7 +141,7 @@ export function buildAmapLink(
   }
 
   const storedUri = toText(place.amap_uri);
-  const officialStoredUri = normalizeStoredAmapUri(storedUri, device);
+  const officialStoredUri = normalizeStoredAmapUri(place, storedUri, device);
   if (officialStoredUri) return officialStoredUri;
 
   return buildAmapSearchUrl(place, device);
