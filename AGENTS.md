@@ -19,3 +19,9 @@ These rules apply to all automated changes in this repository.
 - Do not change UI/UX unless the user explicitly asks for a UI change.
 - Never infer UI/UX changes from context; if UI change is not explicitly requested, keep existing UI exactly as-is.
 - Prioritize data/model/link logic fixes without touching layout, copy, style, or component structure.
+
+## AMap Links
+- Generate map buttons, share-page navigation, and copied map URLs through `buildAmapLink()`. The only app-generated destination is `https://uri.amap.com/search`, including when a place has a POI ID or a legacy stored URL.
+- Keep POI IDs as metadata. Do not reintroduce `/poidetail` or direct `ditu.amap.com` links. The old detail link triggered an AMap security challenge in production, including responses with HTTP 200.
+- Keep the city's search code in the URL. Verify changes with `npm run validate`, `npm run test:unit`, and `npm run test:e2e` before merging. Browser tests check the app's outgoing URL independently of AMap's response.
+- For a production release of link changes, verify the deployed URL on `gaodelink.pages.dev` after the `main` → `release` merge. Check that a POI-backed place and its share page start at the official search endpoint.
