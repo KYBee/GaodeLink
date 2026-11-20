@@ -20,18 +20,22 @@ function toText(value) {
   return String(value).trim();
 }
 
+function normalizeSearchText(value) {
+  return value
+    .replace(/[\u0000-\u001F\u007F]/g, " ")
+    .replace(/&/g, "＆")
+    .replace(/'/g, "’")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 function parseArgs(argv) {
   const args = new Set(argv.slice(2));
   const hasDryRun = args.has("--dry-run");
   const hasWrite = args.has("--write");
-  const rewriteTravelUri = args.has("--rewrite-amap-uri-for-travel");
 
   for (const arg of args) {
-    if (
-      arg !== "--dry-run" &&
-      arg !== "--write" &&
-      arg !== "--rewrite-amap-uri-for-travel"
-    ) {
+    if (arg !== "--dry-run" && arg !== "--write") {
       throw new Error(`Unknown argument: ${arg}`);
     }
   }
@@ -42,7 +46,6 @@ function parseArgs(argv) {
 
   return {
     mode: hasWrite ? "write" : "dry-run",
-    rewriteTravelUri,
   };
 }
 
@@ -62,16 +65,8 @@ function normalizedCategory(rawCategory) {
   return category;
 }
 
-function buildPoidetailUrl(poiid) {
-  const params = new URLSearchParams();
-  params.set("poiid", poiid);
-  params.set("callnative", "1");
-  params.set("src", "gaodelink");
-  return `https://uri.amap.com/poidetail?${params.toString()}`;
-}
-
 async function main() {
-  const { mode, rewriteTravelUri } = parseArgs(process.argv);
+  const { mode } = parseArgs(process.argv);
   const shouldWrite = mode === "write";
   const rootDir = process.cwd();
   const files = await listPlaceFiles(rootDir);
@@ -84,7 +79,6 @@ async function main() {
     categoryShoppingToMart: 0,
     searchKeywordFilled: 0,
     searchCityFilled: 0,
-    travelPoidetailRewritten: 0,
   };
 
   for (const filePath of files) {
@@ -132,26 +126,19 @@ async function main() {
 
       const category = normalizedCategory(place.category);
       const regionCode = toText(place.region_code);
-      const poiid = toText(place.amap_poiid);
 
-      if (category === "travel") {
-        if (rewriteTravelUri && poiid) {
-          const nextUri = buildPoidetailUrl(poiid);
-          if (toText(place.amap_uri) !== nextUri) {
-            place.amap_uri = nextUri;
-            summary.travelPoidetailRewritten += 1;
+      if (category === "travel" || category === "food" || category === "mart") {
+        const currentKeyword = toText(place.amap_search_keyword);
+        if (currentKeyword) {
+          const nextKeyword = normalizeSearchText(currentKeyword);
+          if (nextKeyword !== currentKeyword) {
+            place.amap_search_keyword = nextKeyword;
             changed = true;
           }
-        }
-        continue;
-      }
-
-      if (category === "food" || category === "mart") {
-        const currentKeyword = toText(place.amap_search_keyword);
-        if (!currentKeyword) {
+        } else {
           const fallbackKeyword = toText(place.name_zh) || toText(place.name_ko);
           if (fallbackKeyword) {
-            place.amap_search_keyword = fallbackKeyword;
+            place.amap_search_keyword = normalizeSearchText(fallbackKeyword);
             summary.searchKeywordFilled += 1;
             changed = true;
           }
@@ -189,12 +176,6 @@ async function main() {
     `[migrate_places_links] search_keyword_filled=${summary.searchKeywordFilled}`
   );
   console.log(`[migrate_places_links] search_city_filled=${summary.searchCityFilled}`);
-  console.log(
-    `[migrate_places_links] travel_poidetail_rewritten=${summary.travelPoidetailRewritten}`
-  );
-  console.log(
-    `[migrate_places_links] rewrite_travel_uri_option=${rewriteTravelUri ? "on" : "off"}`
-  );
 }
 
 main().catch((error) => {

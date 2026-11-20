@@ -24,9 +24,11 @@ Cloudflare CDN
 
 ## 4. 리다이렉트 전략
 - /go/[slug]에서 환경 판단
-  - 모바일/터치: `uri.amap.com/search`
-  - 데스크탑: `ditu.amap.com/search`
-- 모든 케이스는 검색 링크 기반(POI detail 링크 미사용)
+  - 모바일: `uri.amap.com` + `callnative=1`
+  - 데스크탑: `uri.amap.com` + `callnative=0`
+- 공식 URI API의 `/search`만 생성한다.
+- `poidetail`은 AMap 서버의 `ditu.amap.com/detail` 리다이렉트 후 보안 체크가 재현되어 사용하지 않는다.
+- AMap 서버가 `/search` 요청을 내부적으로 `ditu.amap.com/search`로 리다이렉트할 수 있지만, 애플리케이션은 `ditu.amap.com` 직접 링크를 생성하지 않는다.
 
 ## 5. 라우팅 규칙 (MVP16)
 - / (홈)

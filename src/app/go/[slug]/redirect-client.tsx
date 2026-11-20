@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo } from "react";
 import CopyButton from "@/components/CopyButton";
 import ActionButton from "@/components/ActionButton";
 import ButtonGroup from "@/components/ButtonGroup";
@@ -13,7 +13,6 @@ export default function RedirectClient({
 }: {
   place: Place;
 }) {
-  const [target, setTarget] = useState<string | null>(null);
   const isChainPlace = isLikelyChainPlace(place);
   const mapButtonLabel = isChainPlace ? "지점 목록 보기" : "지도 열기";
   const mapPlace = useMemo(
@@ -22,16 +21,18 @@ export default function RedirectClient({
   );
   const mobileUrl = useMemo(() => buildAmapLink(mapPlace, "mobile"), [mapPlace]);
   const webUrl = useMemo(() => buildAmapLink(mapPlace, "web"), [mapPlace]);
+  const target = useMemo(() => {
+    if (typeof navigator === "undefined") return webUrl;
+    const userAgent = navigator.userAgent ?? "";
+    return isMobileUserAgent(userAgent) ? mobileUrl : webUrl;
+  }, [mobileUrl, webUrl]);
 
   useEffect(() => {
-    const userAgent = navigator.userAgent ?? "";
-    const resolvedTarget = isMobileUserAgent(userAgent) ? mobileUrl : webUrl;
-    setTarget(resolvedTarget);
     const timer = window.setTimeout(() => {
-      window.open(resolvedTarget, "_blank", "noopener,noreferrer");
+      window.open(target, "_blank", "noopener,noreferrer");
     }, 700);
     return () => window.clearTimeout(timer);
-  }, [mobileUrl, webUrl]);
+  }, [target]);
 
   const defaultCopyUrl = webUrl;
 
@@ -53,11 +54,9 @@ export default function RedirectClient({
       </div>
 
       <ButtonGroup>
-        {target && (
-          <ActionButton as="a" href={target} variant="primary">
-            {mapButtonLabel}
-          </ActionButton>
-        )}
+        <ActionButton as="a" href={target} variant="primary">
+          {mapButtonLabel}
+        </ActionButton>
         <CopyButton label="중국어명 복사" value={place.name_zh} />
         <CopyButton label="링크 복사" value={defaultCopyUrl} />
       </ButtonGroup>

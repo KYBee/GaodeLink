@@ -26,9 +26,18 @@ function toText(value) {
   return String(value).trim();
 }
 
+function normalizeSearchText(value) {
+  return value
+    .replace(/[\u0000-\u001F\u007F]/g, " ")
+    .replace(/&/g, "＆")
+    .replace(/'/g, "’")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 function buildSearchUri(keyword, city) {
   const params = new URLSearchParams();
-  params.set("keyword", keyword);
+  params.set("keyword", normalizeSearchText(keyword));
   if (city) params.set("city", city);
   params.set("view", "list");
   params.set("callnative", "1");
@@ -88,8 +97,13 @@ function processItem(item, index, filePath, stats, runtime) {
 
   const existingKeyword = toText(item.amap_search_keyword);
   const derivedKeyword = existingKeyword || toText(item.name_zh) || toText(item.name_ko);
-  if (!isNonEmptyString(item.amap_search_keyword) && derivedKeyword) {
-    item.amap_search_keyword = derivedKeyword;
+  if (existingKeyword) {
+    const normalizedKeyword = normalizeSearchText(existingKeyword);
+    if (normalizedKeyword !== existingKeyword) {
+      item.amap_search_keyword = normalizedKeyword;
+    }
+  } else if (derivedKeyword) {
+    item.amap_search_keyword = normalizeSearchText(derivedKeyword);
     stats.addedSearchKeyword += 1;
   }
 

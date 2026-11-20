@@ -15,7 +15,7 @@ const REGION_TO_CITY = {
 };
 
 const DEFAULT_JSON_PATH = "audit-report.json";
-const SEARCH_HOSTS = new Set(["uri.amap.com", "ditu.amap.com"]);
+const SEARCH_HOSTS = new Set(["uri.amap.com"]);
 
 function toText(value) {
   if (typeof value === "string") return value.trim();

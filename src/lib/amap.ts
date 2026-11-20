@@ -16,6 +16,7 @@ export interface AmapSearchPlaceInput {
   region_code?: string;
   category?: string;
   amap_poiid?: string;
+  amap_uri?: string;
   name_ko?: string;
   name_zh?: string;
   amap_search_keyword?: string;
@@ -29,6 +30,15 @@ function toText(value: unknown): string {
   return String(value).trim();
 }
 
+function normalizeSearchText(value: string): string {
+  return value
+    .replace(/[\u0000-\u001F\u007F]/g, " ")
+    .replace(/&/g, "＆")
+    .replace(/'/g, "’")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 function resolveBaseKeyword(place: AmapSearchPlaceInput): string {
   return (
     toText(place.amap_search_keyword) ||
@@ -37,7 +47,11 @@ function resolveBaseKeyword(place: AmapSearchPlaceInput): string {
   );
 }
 
-function resolveCity(place: AmapSearchPlaceInput): string {
+function resolveCity(
+  place: AmapSearchPlaceInput,
+  options: { warnOnMissing?: boolean } = {}
+): string {
+  const { warnOnMissing = true } = options;
   const regionCode = toText(place.region_code);
   if (regionCode) return regionCode;
 
@@ -47,25 +61,29 @@ function resolveCity(place: AmapSearchPlaceInput): string {
   const mappedCity = REGION_CITY_FALLBACK[toText(place.region)] ?? "";
   if (mappedCity) return mappedCity;
 
-  console.warn(
-    `[amap] Missing city code for region='${toText(place.region)}'; omitting city param`
-  );
+  if (warnOnMissing) {
+    console.warn(
+      `[amap] Missing city code for region='${toText(place.region)}'; omitting city param`
+    );
+  }
   return "";
-}
-
-function resolveCategory(place: AmapSearchPlaceInput): string {
-  const category = toText(place.category).toLowerCase();
-  if (category === "shopping") return "mart";
-  return category;
 }
 
 function resolveSearchText(place: AmapSearchPlaceInput): string {
   const baseKeyword = resolveBaseKeyword(place);
   const hint = toText(place.amap_search_hint);
-  return hint ? `${baseKeyword} ${hint}` : baseKeyword;
+  return normalizeSearchText(hint ? `${baseKeyword} ${hint}` : baseKeyword);
 }
 
-function buildAmapMobileSearchUrl(place: AmapSearchPlaceInput): string {
+function setDeviceParams(params: URLSearchParams, device: AmapDevice): void {
+  params.set("callnative", device === "mobile" ? "1" : "0");
+  params.set("src", "gaodelink");
+}
+
+function buildAmapSearchUrl(
+  place: AmapSearchPlaceInput,
+  device: AmapDevice
+): string {
   const keyword = resolveSearchText(place);
   const city = resolveCity(place);
 
@@ -73,50 +91,60 @@ function buildAmapMobileSearchUrl(place: AmapSearchPlaceInput): string {
   params.set("keyword", keyword);
   if (city) params.set("city", city);
   params.set("view", "list");
-  params.set("callnative", "1");
-  params.set("src", "gaodelink");
+  setDeviceParams(params, device);
 
   return `https://uri.amap.com/search?${params.toString()}`;
 }
 
-function buildAmapWebSearchUrl(place: AmapSearchPlaceInput): string {
-  const query = resolveSearchText(place);
-  const city = resolveCity(place);
+function normalizeStoredAmapUri(
+  place: AmapSearchPlaceInput,
+  uri: string,
+  device: AmapDevice
+): string | undefined {
+  try {
+    const url = new URL(uri);
+    const isOfficialUri =
+      url.protocol === "https:" &&
+      url.hostname === "uri.amap.com" &&
+      url.pathname === "/search";
+    if (!isOfficialUri) return undefined;
 
-  const params = new URLSearchParams();
-  params.set("query", query);
-  if (city) params.set("city", city);
-  return `https://ditu.amap.com/search?${params.toString()}#search`;
-}
+    const storedKeyword = normalizeSearchText(
+      toText(url.searchParams.get("keyword"))
+    );
+    if (!storedKeyword) return undefined;
 
-function buildAmapMobilePoiDetailUrl(poiid: string): string {
-  const params = new URLSearchParams();
-  params.set("poiid", poiid);
-  params.set("callnative", "1");
-  params.set("src", "gaodelink");
-  return `https://uri.amap.com/poidetail?${params.toString()}`;
-}
-
-function buildAmapWebPoiDetailUrl(poiid: string): string {
-  return `https://ditu.amap.com/detail/${encodeURIComponent(poiid)}`;
+    const storedCity = toText(url.searchParams.get("city"));
+    const city = resolveCity(place, { warnOnMissing: !storedCity });
+    url.searchParams.set("keyword", storedKeyword);
+    if (city) {
+      url.searchParams.set("city", city);
+    } else if (storedCity) {
+      url.searchParams.set("city", storedCity);
+    }
+    setDeviceParams(url.searchParams, device);
+    if (!url.searchParams.has("view")) {
+      url.searchParams.set("view", "list");
+    }
+    return url.toString();
+  } catch {
+    return undefined;
+  }
 }
 
 export function buildAmapLink(
   place: AmapSearchPlaceInput,
   device: AmapDevice
 ): string {
-  const category = resolveCategory(place);
-  const poiid = toText(place.amap_poiid);
-
-  if (category === "travel" && poiid) {
-    return device === "mobile"
-      ? buildAmapMobilePoiDetailUrl(poiid)
-      : buildAmapWebPoiDetailUrl(poiid);
+  if (resolveSearchText(place)) {
+    return buildAmapSearchUrl(place, device);
   }
 
-  return device === "mobile"
-    ? buildAmapMobileSearchUrl(place)
-    : buildAmapWebSearchUrl(place);
+  const storedUri = toText(place.amap_uri);
+  const officialStoredUri = normalizeStoredAmapUri(place, storedUri, device);
+  if (officialStoredUri) return officialStoredUri;
+
+  return buildAmapSearchUrl(place, device);
 }
 
 export function buildAmapMobileUrl(place: AmapSearchPlaceInput): string {
