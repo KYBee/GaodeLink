@@ -55,8 +55,11 @@ npm run preview
 ```bash
 npm run validate
 npm run test:unit
-npm run build
+npx playwright install chromium
+npm run test:e2e
 ```
+
+Playwright는 정적 운영 빌드에서 PC와 모바일의 상세 버튼, 공유 페이지 수동 버튼, 링크 복사를 확인합니다. 고덕지도에 보내기 직전의 요청 주소를 검사합니다.
 
 선택 점검:
 
@@ -74,9 +77,8 @@ npm run patch:amap-links -- --verify-only
 - Output directory: `out`
 - Node.js version: `.node-version`의 `22.16.0`
 
-배포 흐름:
-- GitHub에 push
-- Cloudflare Pages가 빌드 및 배포 자동 실행
+- `main`에 반영한 변경은 Cloudflare Pages 미리보기에서 확인합니다.
+- 운영 배포는 `main`에서 `release`로 여는 PR을 병합하면 시작됩니다.
 
 ## 배포 후 체크리스트
 
@@ -85,6 +87,7 @@ npm run patch:amap-links -- --verify-only
 - `/shanghai/travel` : 리스트 정상
 - `/place/sh-0001` 또는 `/place/shanghai-the-bund` : 상세 정상
 - `/go/sh-0001` 또는 `/go/shanghai-the-bund` : 환경 판단 후 검색 링크 이동 정상
+- 운영에서 와이탄 상세와 공유 페이지의 지도 버튼을 눌러 첫 요청이 `https://uri.amap.com/search`인지 확인
 - `/asdf` : 커스텀 404 노출
 
 ## 주요 라우트

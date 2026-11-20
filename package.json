@@ -5,9 +5,10 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "preview": "npx serve out",
+    "preview": "serve out",
     "start": "next start",
     "test:unit": "vitest run",
+    "test:e2e": "playwright test",
     "lint": "eslint",
     "validate": "tsx scripts/validate-data.ts",
     "sync:region-code": "node scripts/sync_region_code.mjs",
@@ -23,12 +24,14 @@
     "react-dom": "19.2.3"
   },
   "devDependencies": {
+    "@playwright/test": "1.65.1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.1.6",
+    "serve": "14.2.8",
     "tailwindcss": "^4",
     "tsx": "^4.20.5",
     "typescript": "^5",
