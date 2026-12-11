@@ -1,9 +1,29 @@
-import Link from "next/link";
+import HomeExplorer from "@/components/HomeExplorer";
 import Logo from "@/components/Logo";
-import { getRegionDirectoryCards } from "@/lib/data";
+import { CATEGORY_LABELS, REGION_LABELS } from "@/lib/constants";
+import { getRegionDirectoryCards, publishedPlaces } from "@/lib/data";
+import { placeCanonicalPath } from "@/lib/seo";
+
+const STEPS = [
+  { title: "도시와 장소 고르기", body: "여행지·식당·마트에서 찾거나 바로 검색" },
+  { title: "‘지도 열기’ 누르기", body: "한자를 입력할 필요가 없어요" },
+  { title: "고덕지도에서 확인", body: "앱(없으면 웹)에서 검색 결과가 열려요" },
+];
 
 export default function Home() {
-  const regions = getRegionDirectoryCards();
+  const regions = getRegionDirectoryCards().map((region) => ({
+    ...region,
+    count: publishedPlaces.filter((place) => place.region === region.id).length,
+  }));
+
+  const items = publishedPlaces.map((place) => ({
+    id: place.id,
+    href: placeCanonicalPath(place),
+    name_ko: place.name_ko,
+    name_zh: place.name_zh,
+    tags: place.tags,
+    context: `${REGION_LABELS[place.region] ?? place.region} · ${CATEGORY_LABELS[place.category]}`,
+  }));
 
   return (
     <main className="grid-overlay">
@@ -20,30 +40,24 @@ export default function Home() {
           </p>
         </header>
 
-        <div className="grid gap-4 md:grid-cols-2">
-          {regions.map((region) => (
-            <Link
-              key={region.id}
-              href={`/${region.id}/travel`}
-              className="surface relative flex min-w-0 items-center justify-between gap-4 overflow-hidden px-5 py-5 transition-transform duration-200 hover:scale-[1.02] hover:shadow-[0_16px_32px_rgba(31,26,23,0.14)] hover:border-[color:var(--point)]/40 md:px-6 md:py-6"
-            >
-              <div className="min-w-0">
-                <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[color:var(--muted)]">
-                  {region.id}
-                </p>
-                <h2 className="mt-2 break-words text-xl font-semibold">
-                  {region.label_ko}
-                </h2>
-                <p className="text-sm text-[color:var(--muted)]">
-                  {region.tagline}
-                </p>
-              </div>
-              <span className="pointer-events-none absolute bottom-4 right-6 text-5xl font-semibold text-[color:var(--point)]/20">
-                {region.label_zh}
+        <ol className="surface grid gap-3 px-5 py-4 md:grid-cols-3 md:gap-6">
+          {STEPS.map((step, index) => (
+            <li key={step.title} className="flex items-baseline gap-3">
+              <span className="text-sm font-semibold text-[color:var(--point)]">
+                {index + 1}
               </span>
-            </Link>
+              <span className="min-w-0 text-sm">
+                <span className="font-semibold">{step.title}</span>
+                <span className="text-xs text-[color:var(--muted)]">
+                  {" · "}
+                  {step.body}
+                </span>
+              </span>
+            </li>
           ))}
-        </div>
+        </ol>
+
+        <HomeExplorer regions={regions} items={items} />
       </section>
     </main>
   );

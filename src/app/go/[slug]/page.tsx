@@ -1,6 +1,11 @@
+import type { Metadata } from "next";
 import { permanentRedirect } from "next/navigation";
 import { getPlaceById, publishedPlaces, resolvePlaceBySlugInput } from "@/lib/data";
 import RedirectClient from "./redirect-client";
+
+export const metadata: Metadata = {
+  robots: { index: false, follow: false },
+};
 
 export function generateStaticParams() {
   const keys = new Set<string>();

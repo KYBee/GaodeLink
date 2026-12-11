@@ -1,12 +1,37 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import SiteHeader from "@/components/SiteHeader";
 import { CATEGORIES, REGIONS } from "@/lib/constants";
 import { getPublishedPlacesByRegion, getPublishedRegions } from "@/lib/data";
+import {
+  buildPageMetadata,
+  regionDescription,
+  regionPath,
+  regionTitle,
+} from "@/lib/seo";
 
 export const dynamic = "force-static";
 
 export function generateStaticParams() {
   return getPublishedRegions().map((region) => ({ region }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ region: string }>;
+}): Promise<Metadata> {
+  const { region: regionParam } = await params;
+  const places = getPublishedPlacesByRegion(regionParam);
+  if (places.length === 0) return {};
+  const known = REGIONS.find((item) => item.id === regionParam);
+  const label = known?.label_ko ?? regionParam;
+  return buildPageMetadata({
+    title: regionTitle(label, known?.label_zh),
+    description: regionDescription(label, known?.tagline, places.length),
+    path: regionPath(regionParam),
+  });
 }
 
 export default async function RegionPage({
@@ -30,6 +55,7 @@ export default async function RegionPage({
 
   return (
     <main className="grid-overlay">
+      <SiteHeader />
       <section className="container space-y-10 py-16">
         <header className="space-y-4">
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[color:var(--muted)]">
@@ -40,7 +66,7 @@ export default async function RegionPage({
           </h1>
           <p className="max-w-2xl text-sm text-[color:var(--muted)] md:text-base">
             {region.tagline}. 카테고리에서 대표 지점을 고르면 고덕지도
-            POI 상세로 바로 이동합니다.
+            검색 결과로 바로 이동합니다.
           </p>
         </header>
 
