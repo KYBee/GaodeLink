@@ -160,3 +160,102 @@ export function isMobileUserAgent(userAgent: string): boolean {
     toText(userAgent)
   );
 }
+
+// ── 폰에서 앱 바로 열기 ─────────────────────────────────────────────
+// 고덕지도 모바일 웹(m.amap.com)은 검색 결과를 보여 주지 않고 앱으로 보낸다(2026-12 확인).
+// 안드로이드에서는 uri.amap.com 링크가 앱을 띄우지 못해서 앱 주소(androidamap://poi)를 직접 연다.
+
+export const AMAP_ANDROID_PACKAGE = "com.autonavi.minimap";
+export const AMAP_APP_HELP_PATH = "/amap-app";
+export const AMAP_IOS_APP_STORE_URL = "https://apps.apple.com/app/id461703208";
+
+export type AmapOpenTarget =
+  | { kind: "web"; url: string }
+  | { kind: "android-app"; url: string; fallbackUrl: string };
+
+export function isAndroidUserAgent(userAgent: string): boolean {
+  return /Android/i.test(toText(userAgent));
+}
+
+/** 링크에 실제로 들어가는 검색어. 웹 링크와 같은 규칙(체인점, 저장된 검색어)을 그대로 쓴다. */
+export function resolveAmapKeyword(place: AmapSearchPlaceInput): string {
+  try {
+    return toText(new URL(buildAmapLink(place, "mobile")).searchParams.get("keyword"));
+  } catch {
+    return toText(place.name_zh);
+  }
+}
+
+export function buildAmapAppHelpUrl(origin: string, keyword: string): string {
+  const url = new URL(AMAP_APP_HELP_PATH, origin);
+  if (keyword) url.searchParams.set("zh", keyword);
+  return url.toString();
+}
+
+/** 지도 범위: 왼쪽 위(lat1, lon1)와 오른쪽 아래(lat2, lon2). */
+export interface AmapBounds {
+  lat1: number;
+  lon1: number;
+  lat2: number;
+  lon2: number;
+}
+
+// 앱 주소에는 도시 코드를 넣을 자리가 없어서, 도시(시 전체) 범위로 검색을 묶는다.
+// 실기기 확인(2026-12-12): 범위 없이 "喜茶"는 베이징 지점이, 대련 범위를 주면 대련 지점이 나온다.
+// 검색어에 도시 이름을 띄어 붙이면("上海 豫园") 엉뚱한 결과가 나오므로 쓰지 않는다.
+export const AMAP_REGION_BOUNDS: Record<string, AmapBounds> = {
+  shanghai: { lat1: 31.88, lon1: 120.85, lat2: 30.67, lon2: 122.2 },
+  beijing: { lat1: 41.06, lon1: 115.42, lat2: 39.44, lon2: 117.51 },
+  qingdao: { lat1: 37.15, lon1: 119.5, lat2: 35.58, lon2: 121.0 },
+  harbin: { lat1: 46.2, lon1: 126.0, lat2: 45.2, lon2: 127.4 },
+  xian: { lat1: 34.75, lon1: 107.67, lat2: 33.7, lon2: 109.82 },
+  dalian: { lat1: 40.2, lon1: 120.97, lat2: 38.72, lon2: 123.52 },
+  yantai: { lat1: 38.4, lon1: 119.57, lat2: 36.27, lon2: 121.95 },
+  nanjing: { lat1: 32.62, lon1: 118.37, lat2: 31.23, lon2: 119.23 },
+};
+
+export function buildAndroidAppIntentUrl(
+  keyword: string,
+  fallbackUrl: string,
+  bounds?: AmapBounds
+): string {
+  const query = new URLSearchParams({
+    sourceApplication: "gaodelink",
+    keywords: keyword,
+    ...(bounds
+      ? {
+          lat1: String(bounds.lat1),
+          lon1: String(bounds.lon1),
+          lat2: String(bounds.lat2),
+          lon2: String(bounds.lon2),
+        }
+      : {}),
+    dev: "0",
+  });
+  return [
+    `intent://poi?${query.toString()}#Intent`,
+    "scheme=androidamap",
+    `package=${AMAP_ANDROID_PACKAGE}`,
+    `S.browser_fallback_url=${encodeURIComponent(fallbackUrl)}`,
+    "end",
+  ].join(";");
+}
+
+export function buildAmapOpenTarget(
+  place: AmapSearchPlaceInput,
+  userAgent: string,
+  origin: string
+): AmapOpenTarget {
+  if (!isAndroidUserAgent(userAgent)) {
+    const device: AmapDevice = isMobileUserAgent(userAgent) ? "mobile" : "web";
+    return { kind: "web", url: buildAmapLink(place, device) };
+  }
+  const keyword = resolveAmapKeyword(place);
+  const fallbackUrl = buildAmapAppHelpUrl(origin, keyword);
+  const bounds = AMAP_REGION_BOUNDS[toText(place.region)];
+  return {
+    kind: "android-app",
+    url: buildAndroidAppIntentUrl(keyword, fallbackUrl, bounds),
+    fallbackUrl,
+  };
+}

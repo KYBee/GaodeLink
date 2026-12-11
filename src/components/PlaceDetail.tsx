@@ -118,7 +118,7 @@ export default function PlaceDetail({ place, brand }: PlaceDetailProps) {
           {target.label}
         </AmapOpenButton>
         <p className="mt-2 text-center text-xs text-[color:var(--muted)]">
-          고덕지도 앱이 없으면 웹으로 열려요
+          고덕지도 앱에서 열려요. 앱이 없으면 설치 안내가 나와요
         </p>
       </div>
     </main>

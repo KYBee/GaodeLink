@@ -7,7 +7,7 @@ import { placeCanonicalPath } from "@/lib/seo";
 const STEPS = [
   { title: "도시와 장소 고르기", body: "여행지·식당·마트에서 찾거나 바로 검색" },
   { title: "‘지도 열기’ 누르기", body: "한자를 입력할 필요가 없어요" },
-  { title: "고덕지도에서 확인", body: "앱(없으면 웹)에서 검색 결과가 열려요" },
+  { title: "고덕지도에서 확인", body: "고덕지도 앱에서 검색 결과가 열려요" },
 ];
 
 export default function Home() {
