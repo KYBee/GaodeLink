@@ -90,10 +90,17 @@ npm run patch:amap-links -- --verify-only
 - 운영에서 와이탄 상세와 공유 페이지의 지도 버튼을 눌러 첫 요청이 `https://uri.amap.com/search`인지 확인
 - `/asdf` : 커스텀 404 노출
 
+## 검색 노출
+- 페이지 제목·설명은 `src/lib/seo.ts`, 사이트 주소는 `src/lib/site.ts`에서 관리합니다.
+- 빌드하면 `out/sitemap.xml`, `out/robots.txt`가 생성됩니다.
+- 자체 도메인을 붙이면 Cloudflare Pages 환경 변수 `NEXT_PUBLIC_SITE_URL`에 그 주소를 넣습니다.
+
 ## 주요 라우트
 
 - `/` (홈)
 - `/shanghai`
 - `/shanghai/[category]`
-- `/place/[slug]`
+- `/[region]/place/[slug]` (장소 상세 정식 주소)
+- `/place/[slug]` (이전 공유 링크 호환)
+- `/sitemap.xml`, `/robots.txt`
 - `/go/[slug]` (모바일/데스크탑 분기 리다이렉트)
