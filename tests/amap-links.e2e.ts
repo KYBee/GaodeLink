@@ -23,7 +23,8 @@ const details = [
 ];
 
 for (const { path, label, keyword, city } of details) {
-  test(`${path} opens an official search link for this device`, async ({ page, isMobile }) => {
+  test(`${path} opens an official search link on desktop`, async ({ page, isMobile }) => {
+    test.skip(isMobile, "Android phones open the app instead; see the next test");
     await page.goto(path);
     const [popup] = await Promise.all([
       page.waitForEvent("popup"),
@@ -32,7 +33,17 @@ for (const { path, label, keyword, city } of details) {
     await popup.waitForLoadState("domcontentloaded");
 
     const params = expectSearchUrl(popup.url(), keyword, city);
-    expect(params.get("callnative")).toBe(isMobile ? "1" : "0");
+    expect(params.get("callnative")).toBe("0");
+  });
+
+  test(`${path} on an Android phone without the app lands on the install help with the name to copy`, async ({ page, isMobile }) => {
+    test.skip(!isMobile, "desktop opens the web link");
+    await page.goto(path);
+    await page.getByRole("button", { name: label, exact: true }).click();
+    await expect(page).toHaveURL(/\/amap-app\?zh=/, { timeout: 8000 });
+    expect(new URL(page.url()).searchParams.get("zh")).toBe(keyword);
+    await expect(page.getByRole("heading", { name: "고덕지도 앱이 필요해요" })).toBeVisible();
+    await expect(page.getByText(keyword, { exact: true })).toBeVisible();
   });
 }
 

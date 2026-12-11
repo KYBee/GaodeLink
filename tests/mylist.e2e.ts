@@ -14,7 +14,8 @@ test("a place saved from the list shows up in my list and survives a reload", as
   await expect(page.getByRole("link", { name: /喜鼎.*시딩/ })).toBeVisible();
 });
 
-test("the map opens straight from a list card without visiting the detail page", async ({ page, context, baseURL }) => {
+test("the map opens straight from a list card without visiting the detail page", async ({ page, context, baseURL, isMobile }) => {
+  test.skip(isMobile, "Android phones hand off to the app; covered in amap-links");
   // Stop the external request at the browser boundary while keeping the outgoing URL.
   await context.route((url) => url.origin !== baseURL, (route) =>
     route.fulfill({ contentType: "text/html", body: "<title>Map destination</title>" })

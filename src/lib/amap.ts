@@ -160,3 +160,69 @@ export function isMobileUserAgent(userAgent: string): boolean {
     toText(userAgent)
   );
 }
+
+// ── 폰에서 앱 바로 열기 ─────────────────────────────────────────────
+// 고덕지도 모바일 웹(m.amap.com)은 검색 결과를 보여 주지 않고 앱으로 보낸다(2026-12 확인).
+// 안드로이드에서는 uri.amap.com 링크가 앱을 띄우지 못해서 앱 주소(androidamap://poi)를 직접 연다.
+
+export const AMAP_ANDROID_PACKAGE = "com.autonavi.minimap";
+export const AMAP_APP_HELP_PATH = "/amap-app";
+
+export type AmapOpenTarget =
+  | { kind: "web"; url: string }
+  | { kind: "android-app"; url: string; fallbackUrl: string };
+
+export function isAndroidUserAgent(userAgent: string): boolean {
+  return /Android/i.test(toText(userAgent));
+}
+
+/** 링크에 실제로 들어가는 검색어. 웹 링크와 같은 규칙(체인점, 저장된 검색어)을 그대로 쓴다. */
+export function resolveAmapKeyword(place: AmapSearchPlaceInput): string {
+  try {
+    return toText(new URL(buildAmapLink(place, "mobile")).searchParams.get("keyword"));
+  } catch {
+    return toText(place.name_zh);
+  }
+}
+
+export function buildAmapAppHelpUrl(origin: string, keyword: string): string {
+  const url = new URL(AMAP_APP_HELP_PATH, origin);
+  if (keyword) url.searchParams.set("zh", keyword);
+  return url.toString();
+}
+
+export function buildAndroidAppIntentUrl(keyword: string, fallbackUrl: string): string {
+  const query = new URLSearchParams({
+    sourceApplication: "gaodelink",
+    keywords: keyword,
+    dev: "0",
+  });
+  return [
+    `intent://poi?${query.toString()}#Intent`,
+    "scheme=androidamap",
+    `package=${AMAP_ANDROID_PACKAGE}`,
+    `S.browser_fallback_url=${encodeURIComponent(fallbackUrl)}`,
+    "end",
+  ].join(";");
+}
+
+export function buildAmapOpenTarget(
+  place: AmapSearchPlaceInput,
+  userAgent: string,
+  origin: string,
+  cityZh?: string
+): AmapOpenTarget {
+  if (!isAndroidUserAgent(userAgent)) {
+    const device: AmapDevice = isMobileUserAgent(userAgent) ? "mobile" : "web";
+    return { kind: "web", url: buildAmapLink(place, device) };
+  }
+  const keyword = resolveAmapKeyword(place);
+  const fallbackUrl = buildAmapAppHelpUrl(origin, keyword);
+  // 앱 주소에는 도시 코드를 넣을 자리가 없어서 도시 이름을 검색어 앞에 붙인다.
+  const appKeyword = cityZh && !keyword.includes(cityZh) ? `${cityZh} ${keyword}` : keyword;
+  return {
+    kind: "android-app",
+    url: buildAndroidAppIntentUrl(appKeyword, fallbackUrl),
+    fallbackUrl,
+  };
+}
