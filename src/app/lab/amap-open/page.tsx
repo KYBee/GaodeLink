@@ -18,6 +18,9 @@ const VARIANTS: Array<{ id: string; label: string; href: string; newTab?: boolea
   { id: "3", label: "주소에서 view=list 빼기", href: `https://uri.amap.com/search?keyword=${q}&city=${CITY}&callnative=1&src=gaodelink` },
   { id: "4", label: "안드로이드 앱 주소 직접", href: `androidamap://poi?sourceApplication=gaodelink&keywords=${q}&dev=0` },
   { id: "5", label: "안드로이드 intent 방식", href: `intent://poi?sourceApplication=gaodelink&keywords=${q}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;end` },
+  { id: "8", label: "5번 + 도시 붙이기: 上海 豫园", href: `intent://poi?sourceApplication=gaodelink&keywords=${encodeURIComponent("上海 豫园")}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;end` },
+  { id: "9", label: "5번으로 체인점: 喜茶", href: `intent://poi?sourceApplication=gaodelink&keywords=${encodeURIComponent("喜茶")}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;end` },
+  { id: "10", label: "5번 + 도시: 大连 喜茶", href: `intent://poi?sourceApplication=gaodelink&keywords=${encodeURIComponent("大连 喜茶")}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;end` },
   { id: "6", label: "아이폰 앱 주소 (name)", href: `iosamap://poi?sourceApplication=gaodelink&name=${q}&dev=0` },
   { id: "7", label: "아이폰 앱 주소 (keywords)", href: `iosamap://poi?sourceApplication=gaodelink&keywords=${q}&dev=0` },
 ];
