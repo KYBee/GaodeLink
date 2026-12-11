@@ -33,9 +33,24 @@ describe("opening a place from an Android phone", () => {
     expect(target.url).toContain(`S.browser_fallback_url=${encodeURIComponent(target.fallbackUrl)}`);
   });
 
-  it("searches by the name alone, because a city prefix makes the app find nothing", () => {
-    const target = buildAmapOpenTarget({ ...yuyuan, region: "dalian", name_zh: "喜鼎", amap_search_keyword: "喜鼎" }, ANDROID, ORIGIN);
-    expect(intentParts(target.url).query.get("keywords")).toBe("喜鼎");
+  it("keeps the name clean and scopes a chain to its city with map bounds", () => {
+    const heytea = { region: "dalian", region_code: "210200", name_ko: "헤이티", name_zh: "喜茶", amap_search_keyword: "喜茶", amap_search_city: "210200" };
+    const { query } = intentParts(buildAmapOpenTarget(heytea, ANDROID, ORIGIN).url);
+    expect(query.get("keywords")).toBe("喜茶");
+    const [lat1, lon1, lat2, lon2] = ["lat1", "lon1", "lat2", "lon2"].map((key) => Number(query.get(key)));
+    // 대련 시내(38.91, 121.61)와 뤼순(38.82, 121.26)이 모두 범위 안에 있어야 한다.
+    for (const [lat, lon] of [[38.91, 121.61], [38.82, 121.26]]) {
+      expect(lat).toBeLessThan(lat1);
+      expect(lat).toBeGreaterThan(lat2);
+      expect(lon).toBeGreaterThan(lon1);
+      expect(lon).toBeLessThan(lon2);
+    }
+  });
+
+  it("falls back to the name alone for a region without known bounds", () => {
+    const { query } = intentParts(buildAmapOpenTarget({ ...yuyuan, region: "somewhere-new" }, ANDROID, ORIGIN).url);
+    expect(query.get("keywords")).toBe("豫园");
+    expect(query.has("lat1")).toBe(false);
   });
 });
 
