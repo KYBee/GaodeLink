@@ -22,8 +22,9 @@ export default function AmapAppHelp() {
           고덕지도 앱이 필요해요
         </h1>
         <p className="text-[15px] leading-relaxed text-[color:var(--muted)]">
-          고덕지도는 폰 브라우저에서 검색 결과를 보여 주지 않아요. 앱을 설치한 뒤
-          이전 화면에서 다시 ‘지도 열기’를 눌러 주세요.
+          고덕지도는 폰 브라우저에서 검색 결과를 보여 주지 않아요. 갤럭시와
+          아이폰 모두 고덕지도 앱을 설치한 뒤, 이전 화면에서 다시 ‘지도 열기’를
+          눌러 주세요. 앱 언어는 한국어로 바꿀 수 있어요.
         </p>
       </div>
 
@@ -34,10 +35,10 @@ export default function AmapAppHelp() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          구글 플레이에서 설치
+          갤럭시: 구글 플레이
         </a>
         <a className={STORE_LINK} href={AMAP_IOS_APP_STORE_URL} target="_blank" rel="noopener noreferrer">
-          앱스토어에서 설치
+          아이폰: 앱스토어
         </a>
         <button type="button" className={STORE_LINK} onClick={() => window.history.back()}>
           이전 화면으로

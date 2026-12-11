@@ -10,6 +10,44 @@
   --point-strong: #c2410c;
   --card: #fffaf3;
   --ring: #1f1a17;
+  --accent-text: #9a3412;
+  --tag-bg: rgba(31, 26, 23, 0.06);
+  --page-glow-1: #fff7ed;
+  --page-glow-2: #ffe9d6;
+  --grid-line: rgba(31, 26, 23, 0.04);
+  color-scheme: light;
+}
+
+/* 야간 모드: 폰 설정을 따라가고, 상단 버튼으로 고르면 그 값이 우선한다. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17130f;
+    --bg-2: #120f0c;
+    --ink: #f3ece2;
+    --muted: #b3a798;
+    --card: #221c17;
+    --ring: #f3ece2;
+    --accent-text: #ff9a62;
+    --tag-bg: rgba(243, 236, 226, 0.1);
+    --page-glow-1: #2a1f17;
+    --page-glow-2: #1d1712;
+    --grid-line: rgba(243, 236, 226, 0.04);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #17130f;
+  --bg-2: #120f0c;
+  --ink: #f3ece2;
+  --muted: #b3a798;
+  --card: #221c17;
+  --ring: #f3ece2;
+  --accent-text: #ff9a62;
+  --tag-bg: rgba(243, 236, 226, 0.1);
+  --page-glow-1: #2a1f17;
+  --page-glow-2: #1d1712;
+  --grid-line: rgba(243, 236, 226, 0.04);
+  color-scheme: dark;
 }
 
 * {
@@ -24,8 +62,8 @@ body {
 body {
   color: var(--ink);
   background:
-    radial-gradient(1200px 600px at 10% -10%, #fff7ed 0%, transparent 60%),
-    radial-gradient(900px 500px at 90% 10%, #ffe9d6 0%, transparent 55%),
+    radial-gradient(1200px 600px at 10% -10%, var(--page-glow-1) 0%, transparent 60%),
+    radial-gradient(900px 500px at 90% 10%, var(--page-glow-2) 0%, transparent 55%),
     linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
   background-attachment: fixed;
 }
@@ -59,12 +97,12 @@ a {
 .grid-overlay {
   background-image: linear-gradient(
       90deg,
-      rgba(31, 26, 23, 0.04) 1px,
+      var(--grid-line) 1px,
       transparent 1px
     ),
     linear-gradient(
       180deg,
-      rgba(31, 26, 23, 0.04) 1px,
+      var(--grid-line) 1px,
       transparent 1px
     );
   background-size: 36px 36px;

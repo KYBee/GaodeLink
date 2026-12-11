@@ -55,15 +55,23 @@ describe("opening a place from an Android phone", () => {
 });
 
 describe("opening a place elsewhere", () => {
-  it("keeps the official web link on iPhone and desktop", () => {
-    for (const [ua, callnative] of [[IPHONE, "1"], [DESKTOP, "0"]] as const) {
-      const target = buildAmapOpenTarget(yuyuan, ua, ORIGIN);
-      expect(target.kind).toBe("web");
-      const url = new URL(target.url);
-      expect(url.origin).toBe("https://uri.amap.com");
-      expect(url.searchParams.get("keyword")).toBe("豫园");
-      expect(url.searchParams.get("city")).toBe("310000");
-      expect(url.searchParams.get("callnative")).toBe(callnative);
-    }
+  it("keeps the official web link on desktop, where the web map still works", () => {
+    const target = buildAmapOpenTarget(yuyuan, DESKTOP, ORIGIN);
+    expect(target.kind).toBe("web");
+    const url = new URL(target.url);
+    expect(url.origin).toBe("https://uri.amap.com");
+    expect(url.searchParams.get("keyword")).toBe("豫园");
+    expect(url.searchParams.get("city")).toBe("310000");
+    expect(url.searchParams.get("callnative")).toBe("0");
+  });
+
+  it("opens the Amap app on iPhone too, with the install help as the way out", () => {
+    const target = buildAmapOpenTarget(yuyuan, IPHONE, ORIGIN);
+    if (target.kind !== "ios-app") throw new Error("expected ios-app");
+    const url = new URL(target.url.replace("iosamap://", "https://x/"));
+    expect(target.url.startsWith("iosamap://poi?")).toBe(true);
+    expect(url.searchParams.get("name")).toBe("豫园");
+    expect(Number(url.searchParams.get("lat1"))).toBeGreaterThan(31.23);
+    expect(new URL(target.fallbackUrl).pathname).toBe("/amap-app");
   });
 });

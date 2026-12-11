@@ -32,13 +32,19 @@ export const metadata: Metadata = {
   },
 };
 
+const THEME_BOOT = `try{var t=localStorage.getItem("gaodelink:theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}`;
+
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="ko">
+    <html lang="ko" suppressHydrationWarning>
+      <head>
+        {/* 저장해 둔 화면 모드를 첫 그리기 전에 적용해 깜빡임을 막는다. */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} />
+      </head>
       <body className="antialiased">{children}</body>
     </html>
   );

@@ -15,6 +15,7 @@ const REDIRECT_ONLY_REGIONS = new Set(["shanghai"]);
 export default function sitemap(): MetadataRoute.Sitemap {
   const home: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/`, changeFrequency: "weekly", priority: 1 },
+    { url: `${SITE_URL}/guide`, changeFrequency: "monthly", priority: 0.7 },
   ];
 
   const regions: MetadataRoute.Sitemap = getPublishedRegions()

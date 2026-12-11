@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
 import MyListLink from "@/components/MyListLink";
+import ThemeToggle from "@/components/ThemeToggle";
 
 export default function SiteHeader() {
   return (
@@ -15,10 +16,11 @@ export default function SiteHeader() {
       <div className="flex items-center gap-2">
         <Link
           href="/#regions"
-          className="inline-flex min-h-11 items-center rounded-full px-3 text-sm font-bold text-[color:var(--muted)] transition hover:text-[color:var(--ink)]"
+          className="hidden min-h-11 items-center rounded-full px-3 text-sm font-bold text-[color:var(--muted)] transition hover:text-[color:var(--ink)] sm:inline-flex"
         >
           도시 선택
         </Link>
+        <ThemeToggle />
         <MyListLink />
       </div>
     </nav>
