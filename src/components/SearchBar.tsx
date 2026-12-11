@@ -12,7 +12,7 @@ export default function SearchBar({
   placeholder = "장소 이름/태그로 검색",
 }: SearchBarProps) {
   return (
-    <div className="flex items-center gap-3 rounded-2xl border border-[color:var(--ring)]/15 bg-white/70 px-4 py-3 shadow-sm">
+    <div className="flex items-center gap-3 rounded-2xl border border-[color:var(--ring)]/15 bg-[color:var(--card)] px-4 py-3 shadow-sm">
       <span className="shrink-0 whitespace-nowrap text-sm font-semibold text-[color:var(--muted)]">
         검색
       </span>

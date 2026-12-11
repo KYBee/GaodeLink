@@ -64,3 +64,37 @@ test("on a phone the open-map button stays pinned to the bottom of the place pag
   await page.mouse.wheel(0, 2000);
   await expect(button).toBeInViewport();
 });
+
+test("the guide explains which Amap button to press, with the Chinese label next to its meaning", async ({ page, request }) => {
+  await page.goto("/guide");
+  await expect(page.getByRole("heading", { level: 1, name: /고덕지도 사용법/ })).toBeVisible();
+  const row = page.getByRole("row", { name: /^路线/ });
+  await expect(row).toContainText("길찾기");
+  const sources = await page.locator("article img").evaluateAll((els) => els.map((el) => el.getAttribute("src") ?? ""));
+  expect(sources.length).toBe(5);
+  for (const src of sources) {
+    expect((await request.get(src)).ok(), src).toBeTruthy();
+  }
+});
+
+test("the show screen puts the Chinese name up large on a white card, whatever the theme", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.goto("/dalian/place/heytea");
+  await page.getByRole("link", { name: "보여주기" }).click();
+  await expect(page).toHaveURL(/\/show\?zh=/);
+  const name = page.getByText("喜茶", { exact: true });
+  await expect(name).toBeVisible();
+  expect(await page.locator("main").evaluate((el) => getComputedStyle(el).backgroundColor)).toBe("rgb(255, 255, 255)");
+});
+
+test("night mode follows the phone setting and the header button overrides and remembers it", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.goto("/dalian/food");
+  const ink = () => page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue("--ink").trim());
+  expect(await ink()).toBe("#f3ece2");
+  await page.getByRole("button", { name: "밝은 화면으로 바꾸기" }).click();
+  expect(await ink()).toBe("#1f1a17");
+  await page.reload();
+  expect(await ink()).toBe("#1f1a17");
+  await expect(page.getByRole("button", { name: "야간 모드로 바꾸기" })).toBeVisible();
+});
