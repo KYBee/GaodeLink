@@ -1,0 +1,184 @@
+"use client";
+
+import Link from "next/link";
+import { useMemo, useState, useSyncExternalStore } from "react";
+import AmapOpenButton from "@/components/AmapOpenButton";
+import { useMyList } from "@/components/useMyList";
+import { copyToClipboard } from "@/lib/clipboard";
+import { getMapTarget, type MapTargetPlace } from "@/lib/mapTarget";
+import { SHARE_PARAM, buildShareUrl, decodeShare } from "@/lib/mylist";
+
+export interface MyListPlace extends MapTargetPlace {
+  key: string;
+  slug: string;
+}
+
+interface RegionLabel {
+  id: string;
+  label_ko: string;
+  label_zh: string;
+}
+
+const subscribeNothing = () => () => {};
+const readSearch = () => window.location.search;
+const readSearchOnServer = () => "";
+
+export default function MyListClient({
+  places,
+  regions,
+}: {
+  places: MyListPlace[];
+  regions: RegionLabel[];
+}) {
+  const { keys, toggle, addMany } = useMyList();
+  const [copied, setCopied] = useState(false);
+  const [dismissed, setDismissed] = useState(false);
+
+  // 공유 링크(/list?p=...)로 들어오면 받은 목록을 먼저 보여 준다.
+  const search = useSyncExternalStore(subscribeNothing, readSearch, readSearchOnServer);
+  const sharedKeys = useMemo(
+    () => (dismissed ? [] : decodeShare(new URLSearchParams(search).get(SHARE_PARAM))),
+    [dismissed, search]
+  );
+
+  const byKey = useMemo(() => new Map(places.map((place) => [place.key, place])), [places]);
+  const isShared = sharedKeys.length > 0;
+  const shownKeys = isShared ? sharedKeys : keys;
+  const shown = shownKeys
+    .map((key) => byKey.get(key))
+    .filter((place): place is MyListPlace => Boolean(place));
+  const groups = regions
+    .map((region) => ({
+      region,
+      items: shown.filter((place) => place.region === region.id),
+    }))
+    .filter((group) => group.items.length > 0);
+  const notSavedYet = shown.filter((place) => !keys.includes(place.key));
+
+  const handleShare = async () => {
+    const ok = await copyToClipboard(buildShareUrl(window.location.origin, shown.map((p) => p.key)));
+    if (ok) {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1600);
+    }
+  };
+
+  return (
+    <div className="space-y-6">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <h1 className="text-[28px] font-black tracking-tight md:text-4xl">
+          {isShared ? "공유받은 리스트" : "내 리스트"}{" "}
+          <span className="text-base text-[color:var(--muted)]">{shown.length}곳</span>
+        </h1>
+        {shown.length > 0 &&
+          (isShared ? (
+            <button
+              type="button"
+              disabled={notSavedYet.length === 0}
+              onClick={() => addMany(shown.map((place) => place.key))}
+              className="min-h-11 rounded-full border-[1.5px] border-[color:var(--ink)] bg-[color:var(--ink)] px-4 text-sm font-bold text-[color:var(--card)] disabled:opacity-60"
+            >
+              {notSavedYet.length === 0 ? "모두 담았어요" : "내 리스트에 모두 담기"}
+            </button>
+          ) : (
+            <button
+              type="button"
+              onClick={handleShare}
+              className="min-h-11 rounded-full border-[1.5px] border-[color:var(--ink)] bg-[color:var(--ink)] px-4 text-sm font-bold text-[color:var(--card)]"
+            >
+              {copied ? "링크 복사됨" : "링크로 공유"}
+            </button>
+          ))}
+      </div>
+
+      {shown.length === 0 && (
+        <div className="rounded-[20px] border border-dashed border-[color:var(--ring)]/30 p-8 text-center">
+          <p className="text-base font-bold">아직 담은 장소가 없어요</p>
+          <p className="mt-2 text-sm text-[color:var(--muted)]">
+            장소 카드의 ‘담기’를 누르면 여기에 모여요.
+          </p>
+          <Link
+            href="/#regions"
+            className="mt-4 inline-flex min-h-11 items-center rounded-full border-[1.5px] border-[color:var(--ring)]/30 px-4 text-sm font-bold"
+          >
+            도시 고르러 가기
+          </Link>
+        </div>
+      )}
+
+      {groups.map(({ region, items }) => (
+        <section
+          key={region.id}
+          aria-label={region.label_ko}
+          className="rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] px-4 pb-1 pt-4"
+        >
+          <div className="flex items-baseline gap-2 pb-2">
+            <h2 className="text-lg font-black">{region.label_ko}</h2>
+            <span lang="zh-CN" className="zh text-base font-bold text-[color:var(--muted)]">
+              {region.label_zh}
+            </span>
+            <span className="text-[13px] text-[color:var(--muted)]">{items.length}곳</span>
+          </div>
+          <ul>
+            {items.map((place) => {
+              const target = getMapTarget(place);
+              return (
+                <li
+                  key={place.key}
+                  className="flex items-center gap-2 border-t border-[color:var(--ring)]/12 py-2.5"
+                >
+                  <Link
+                    href={`/${place.region}/place/${place.slug}`}
+                    className="flex min-w-0 flex-1 flex-col"
+                  >
+                    <span lang="zh-CN" className="zh break-words text-2xl font-black leading-tight">
+                      {place.name_zh}
+                    </span>
+                    <span className="break-words text-[15px] font-bold">{place.name_ko}</span>
+                  </Link>
+                  <AmapOpenButton
+                    place={target.place}
+                    className="min-h-11 shrink-0 rounded-xl bg-[color:var(--point-strong)] px-4 text-[15px] font-bold text-white"
+                  >
+                    {target.label}
+                  </AmapOpenButton>
+                  {!isShared && (
+                    <button
+                      type="button"
+                      aria-label={`${place.name_ko} 내 리스트에서 빼기`}
+                      onClick={() => toggle(place.key)}
+                      className="flex size-11 shrink-0 items-center justify-center rounded-xl border-[1.5px] border-[color:var(--ring)]/30"
+                    >
+                      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round">
+                        <path d="M6 6l12 12M18 6L6 18" />
+                      </svg>
+                    </button>
+                  )}
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+      ))}
+
+      {isShared ? (
+        <button
+          type="button"
+          onClick={() => {
+            window.history.replaceState(null, "", "/list");
+            setDismissed(true);
+          }}
+          className="inline-flex min-h-11 items-center text-sm font-bold underline underline-offset-4"
+        >
+          내 리스트 보기
+        </button>
+      ) : (
+        shown.length > 0 && (
+          <p className="text-[13px] leading-relaxed text-[color:var(--muted)]">
+            이 기기에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요.
+          </p>
+        )
+      )}
+    </div>
+  );
+}

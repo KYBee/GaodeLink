@@ -1,22 +1,26 @@
 import Link from "next/link";
 import Logo from "@/components/Logo";
+import MyListLink from "@/components/MyListLink";
 
 export default function SiteHeader() {
   return (
     <nav
       aria-label="사이트 이동"
-      className="container flex items-center justify-between pt-6"
+      className="container flex items-center justify-between gap-3 pt-6"
     >
-      <Link href="/" className="flex items-center gap-2 text-sm font-semibold">
+      <Link href="/" className="flex min-h-11 items-center gap-2 text-base font-black">
         <Logo className="h-6 w-6 shrink-0" />
         고덕링크
       </Link>
-      <Link
-        href="/#regions"
-        className="rounded-full border border-[color:var(--ring)]/20 px-3 py-1.5 text-xs font-semibold text-[color:var(--muted)] transition hover:border-[color:var(--ring)]/40"
-      >
-        도시 선택
-      </Link>
+      <div className="flex items-center gap-2">
+        <Link
+          href="/#regions"
+          className="inline-flex min-h-11 items-center rounded-full px-3 text-sm font-bold text-[color:var(--muted)] transition hover:text-[color:var(--ink)]"
+        >
+          도시 선택
+        </Link>
+        <MyListLink />
+      </div>
     </nav>
   );
 }
