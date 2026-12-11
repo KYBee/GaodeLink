@@ -1,38 +1,43 @@
 import Link from "next/link";
+import AmapOpenButton from "@/components/AmapOpenButton";
+import SaveButton from "@/components/SaveButton";
+import { getMapTarget } from "@/lib/mapTarget";
+import { placeKey } from "@/lib/mylist";
 import type { Place } from "@/lib/types";
 
 interface PlaceCardProps {
   place: Place;
 }
 
+// 목록에서 상세로 들어가지 않고 바로 지도를 열거나 내 리스트에 담을 수 있다.
 export default function PlaceCard({ place }: PlaceCardProps) {
+  const target = getMapTarget(place);
+
   return (
-    <Link
-      href={`/${place.region}/place/${place.slug}`}
-      className="group block rounded-3xl border border-[color:var(--ring)]/10 bg-[color:var(--card)] p-6 shadow-[0_10px_24px_rgba(31,26,23,0.08)] transition hover:-translate-y-1 hover:border-[color:var(--ring)]/30"
-    >
-      <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[color:var(--muted)]">
-        {place.category}
-      </p>
-      <h3 className="mt-3 text-xl font-semibold leading-tight">
-        {place.name_ko}
-      </h3>
-      <p className="text-sm text-[color:var(--muted)]">{place.name_zh}</p>
-      {place.short_desc && (
-        <p className="mt-2 text-sm text-[color:var(--muted)]">
-          {place.short_desc}
-        </p>
-      )}
-      <div className="mt-4 flex flex-wrap gap-2">
-        {place.tags.map((tag) => (
-          <span
-            key={tag}
-            className="rounded-full bg-black/5 px-3 py-1 text-xs font-medium"
-          >
-            #{tag}
+    <article className="flex flex-col justify-between gap-3 rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-4">
+      <Link
+        href={`/${place.region}/place/${place.slug}`}
+        className="flex min-w-0 flex-col gap-0.5"
+      >
+        <span lang="zh-CN" className="zh break-words text-[30px] font-black leading-tight">
+          {place.name_zh}
+        </span>
+        <h3 className="break-words text-[17px] font-bold">{place.name_ko}</h3>
+        {place.short_desc && (
+          <span className="text-[13px] leading-normal text-[color:var(--muted)]">
+            {place.short_desc}
           </span>
-        ))}
+        )}
+      </Link>
+      <div className="flex gap-2">
+        <AmapOpenButton
+          place={target.place}
+          className="min-h-12 flex-1 rounded-[14px] bg-[color:var(--point-strong)] px-4 text-base font-bold text-white transition hover:opacity-90"
+        >
+          {target.label}
+        </AmapOpenButton>
+        <SaveButton placeKey={placeKey(place)} placeName={place.name_ko} />
       </div>
-    </Link>
+    </article>
   );
 }

@@ -1,0 +1,104 @@
+// 내 리스트: 지금은 이 기기(localStorage)에만 저장한다.
+// 저장·불러오기는 이 파일만 거치게 해서, 나중에 로그인/서버 저장으로 바꿀 때 화면을 건드리지 않게 한다.
+
+export const MY_LIST_STORAGE_KEY = "gaodelink:mylist:v1";
+export const MY_LIST_EVENT = "gaodelink:mylist";
+export const MY_LIST_MAX = 100;
+export const SHARE_PARAM = "p";
+
+const KEY_PATTERN = /^[a-z0-9-]+\/[a-z0-9-]+$/;
+
+export function placeKey(place: { region: string; slug: string }): string {
+  return `${place.region}/${place.slug}`;
+}
+
+export function isPlaceKey(value: unknown): value is string {
+  return typeof value === "string" && KEY_PATTERN.test(value);
+}
+
+/** 순서를 지키면서 형식이 틀린 값과 중복을 버린다. */
+export function normalizeKeys(values: unknown): string[] {
+  if (!Array.isArray(values)) return [];
+  const seen = new Set<string>();
+  const result: string[] = [];
+  for (const value of values) {
+    if (!isPlaceKey(value) || seen.has(value)) continue;
+    seen.add(value);
+    result.push(value);
+    if (result.length >= MY_LIST_MAX) break;
+  }
+  return result;
+}
+
+export function parseStoredList(raw: string | null | undefined): string[] {
+  if (!raw) return [];
+  try {
+    return normalizeKeys(JSON.parse(raw));
+  } catch {
+    return [];
+  }
+}
+
+export function toggleKey(keys: string[], key: string): string[] {
+  if (!isPlaceKey(key)) return keys;
+  return keys.includes(key)
+    ? keys.filter((item) => item !== key)
+    : normalizeKeys([...keys, key]);
+}
+
+export function addKeys(keys: string[], extra: string[]): string[] {
+  return normalizeKeys([...keys, ...extra]);
+}
+
+/** 공유 링크에 담는 값. 예: "dalian/xi-ding,shanghai/shanghai-the-bund" */
+export function encodeShare(keys: string[]): string {
+  return normalizeKeys(keys).join(",");
+}
+
+export function decodeShare(param: string | null | undefined): string[] {
+  if (!param) return [];
+  return normalizeKeys(param.split(","));
+}
+
+export function buildShareUrl(origin: string, keys: string[]): string {
+  const url = new URL("/list", origin);
+  url.searchParams.set(SHARE_PARAM, encodeShare(keys));
+  return url.toString();
+}
+
+function storage(): Storage | null {
+  try {
+    return typeof window === "undefined" ? null : window.localStorage;
+  } catch {
+    return null;
+  }
+}
+
+export function readRawList(): string {
+  try {
+    return storage()?.getItem(MY_LIST_STORAGE_KEY) ?? "";
+  } catch {
+    return "";
+  }
+}
+
+export function writeList(keys: string[]): void {
+  try {
+    storage()?.setItem(MY_LIST_STORAGE_KEY, JSON.stringify(normalizeKeys(keys)));
+  } catch {
+    // 저장이 막힌 브라우저(사생활 보호 모드 등)에서는 조용히 넘어간다.
+  }
+  if (typeof window !== "undefined") {
+    window.dispatchEvent(new Event(MY_LIST_EVENT));
+  }
+}
+
+export function subscribeMyList(onChange: () => void): () => void {
+  if (typeof window === "undefined") return () => {};
+  window.addEventListener(MY_LIST_EVENT, onChange);
+  window.addEventListener("storage", onChange);
+  return () => {
+    window.removeEventListener(MY_LIST_EVENT, onChange);
+    window.removeEventListener("storage", onChange);
+  };
+}
