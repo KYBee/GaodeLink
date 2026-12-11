@@ -4,6 +4,9 @@ import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  verification: {
+    google: "q7rfcXkBGoHiQjtSA2fpMQKzudvl4_s1XgzUjYkbWLw",
+  },
   title: {
     default: SITE_TITLE,
     template: `%s | ${SITE_NAME}`,
