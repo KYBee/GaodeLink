@@ -21,6 +21,10 @@ const VARIANTS: Array<{ id: string; label: string; href: string; newTab?: boolea
   { id: "8", label: "5번 + 도시 붙이기: 上海 豫园", href: `intent://poi?sourceApplication=gaodelink&keywords=${encodeURIComponent("上海 豫园")}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;end` },
   { id: "9", label: "5번으로 체인점: 喜茶", href: `intent://poi?sourceApplication=gaodelink&keywords=${encodeURIComponent("喜茶")}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;end` },
   { id: "10", label: "5번 + 도시: 大连 喜茶", href: `intent://poi?sourceApplication=gaodelink&keywords=${encodeURIComponent("大连 喜茶")}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;end` },
+  { id: "11", label: "붙여 쓰기: 大连喜茶", href: `intent://poi?sourceApplication=gaodelink&keywords=${encodeURIComponent("大连喜茶")}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;end` },
+  { id: "12", label: "喜茶 + 대련 지도 범위 지정", href: `intent://poi?sourceApplication=gaodelink&keywords=${encodeURIComponent("喜茶")}&lat1=39.10&lon1=121.40&lat2=38.80&lon2=121.80&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;end` },
+  { id: "13", label: "붙여 쓰기: 大连喜鼎", href: `intent://poi?sourceApplication=gaodelink&keywords=${encodeURIComponent("大连喜鼎")}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;end` },
+  { id: "14", label: "이름만: 喜鼎", href: `intent://poi?sourceApplication=gaodelink&keywords=${encodeURIComponent("喜鼎")}&dev=0#Intent;scheme=androidamap;package=com.autonavi.minimap;end` },
   { id: "6", label: "아이폰 앱 주소 (name)", href: `iosamap://poi?sourceApplication=gaodelink&name=${q}&dev=0` },
   { id: "7", label: "아이폰 앱 주소 (keywords)", href: `iosamap://poi?sourceApplication=gaodelink&keywords=${q}&dev=0` },
 ];
