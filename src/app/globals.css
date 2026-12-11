@@ -6,6 +6,8 @@
   --ink: #1f1a17;
   --muted: #6b6158;
   --point: #f05d23;
+  /* 흰 글자가 4.5:1 이상으로 읽히는 버튼용 주황 */
+  --point-strong: #c2410c;
   --card: #fffaf3;
   --ring: #1f1a17;
 }
@@ -66,4 +68,10 @@ a {
       transparent 1px
     );
   background-size: 36px 36px;
+}
+
+/* 간체자는 한글 글꼴로 찍으면 일부 글자가 한국식 모양으로 나온다. lang="zh-CN"과 함께 쓴다. */
+.zh {
+  font-family: "PingFang SC", "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei",
+    "Source Han Sans SC", sans-serif;
 }

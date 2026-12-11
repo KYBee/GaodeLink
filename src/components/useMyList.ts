@@ -1,0 +1,29 @@
+"use client";
+
+import { useCallback, useMemo, useSyncExternalStore } from "react";
+import {
+  addKeys,
+  parseStoredList,
+  readRawList,
+  subscribeMyList,
+  toggleKey,
+  writeList,
+} from "@/lib/mylist";
+
+const getServerSnapshot = () => "";
+
+export function useMyList() {
+  // 문자열 스냅숏을 쓰면 값이 같을 때 리렌더가 일어나지 않는다.
+  const raw = useSyncExternalStore(subscribeMyList, readRawList, getServerSnapshot);
+  const keys = useMemo(() => parseStoredList(raw), [raw]);
+
+  const toggle = useCallback((key: string) => {
+    writeList(toggleKey(parseStoredList(readRawList()), key));
+  }, []);
+  const addMany = useCallback((extra: string[]) => {
+    writeList(addKeys(parseStoredList(readRawList()), extra));
+  }, []);
+  const has = useCallback((key: string) => keys.includes(key), [keys]);
+
+  return { keys, has, toggle, addMany };
+}
