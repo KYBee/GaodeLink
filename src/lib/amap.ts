@@ -171,7 +171,30 @@ export const AMAP_IOS_APP_STORE_URL = "https://apps.apple.com/app/id461703208";
 
 export type AmapOpenTarget =
   | { kind: "web"; url: string }
-  | { kind: "android-app"; url: string; fallbackUrl: string };
+  | { kind: "android-app"; url: string; fallbackUrl: string }
+  | { kind: "ios-app"; url: string; fallbackUrl: string };
+
+export function isIosUserAgent(userAgent: string): boolean {
+  return /iPhone|iPad|iPod/i.test(toText(userAgent));
+}
+
+/** 아이폰용 앱 주소. 고덕지도 iOS 문서 기준으로 검색어는 name 에 넣는다(실기기 확인 전). */
+export function buildIosAppUrl(keyword: string, bounds?: AmapBounds): string {
+  const query = new URLSearchParams({
+    sourceApplication: "gaodelink",
+    name: keyword,
+    ...(bounds
+      ? {
+          lat1: String(bounds.lat1),
+          lon1: String(bounds.lon1),
+          lat2: String(bounds.lat2),
+          lon2: String(bounds.lon2),
+        }
+      : {}),
+    dev: "0",
+  });
+  return `iosamap://poi?${query.toString()}`;
+}
 
 export function isAndroidUserAgent(userAgent: string): boolean {
   return /Android/i.test(toText(userAgent));
@@ -246,13 +269,17 @@ export function buildAmapOpenTarget(
   userAgent: string,
   origin: string
 ): AmapOpenTarget {
-  if (!isAndroidUserAgent(userAgent)) {
+  const isIos = isIosUserAgent(userAgent);
+  if (!isAndroidUserAgent(userAgent) && !isIos) {
     const device: AmapDevice = isMobileUserAgent(userAgent) ? "mobile" : "web";
     return { kind: "web", url: buildAmapLink(place, device) };
   }
   const keyword = resolveAmapKeyword(place);
   const fallbackUrl = buildAmapAppHelpUrl(origin, keyword);
   const bounds = AMAP_REGION_BOUNDS[toText(place.region)];
+  if (isIos) {
+    return { kind: "ios-app", url: buildIosAppUrl(keyword, bounds), fallbackUrl };
+  }
   return {
     kind: "android-app",
     url: buildAndroidAppIntentUrl(keyword, fallbackUrl, bounds),

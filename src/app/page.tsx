@@ -1,3 +1,4 @@
+import Link from "next/link";
 import HomeExplorer from "@/components/HomeExplorer";
 import Logo from "@/components/Logo";
 import { CATEGORY_LABELS, REGION_LABELS } from "@/lib/constants";
@@ -56,6 +57,12 @@ export default function Home() {
             </li>
           ))}
         </ol>
+
+        <p className="-mt-6 text-sm">
+          <Link href="/guide" className="font-bold underline underline-offset-4">
+            고덕지도가 처음이라면: 사용법 보기
+          </Link>
+        </p>
 
         <HomeExplorer regions={regions} items={items} />
       </section>

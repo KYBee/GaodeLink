@@ -72,7 +72,7 @@ export default function PlaceDetail({ place, brand }: PlaceDetailProps) {
             {place.tags.map((tag) => (
               <span
                 key={tag}
-                className="rounded-full bg-black/5 px-3 py-1 text-xs font-medium"
+                className="rounded-full bg-[color:var(--tag-bg)] px-3 py-1 text-xs font-medium"
               >
                 #{tag}
               </span>
@@ -88,6 +88,12 @@ export default function PlaceDetail({ place, brand }: PlaceDetailProps) {
             {target.label}
           </AmapOpenButton>
           <SaveButton placeKey={placeKey(place)} placeName={place.name_ko} />
+          <Link
+            href={`/show?zh=${encodeURIComponent(place.name_zh)}&ko=${encodeURIComponent(place.name_ko)}`}
+            className="w-full rounded-full border border-[color:var(--ring)]/30 px-5 py-3 text-center text-sm font-semibold transition hover:border-[color:var(--point)]/40 sm:w-auto"
+          >
+            보여주기
+          </Link>
           <CopyButton label="중국어명 복사" value={place.name_zh} />
           <CopyButton label="링크 복사" value={mapCopyUrl} />
           {brandSearchPlace && brand && (
@@ -106,6 +112,11 @@ export default function PlaceDetail({ place, brand }: PlaceDetailProps) {
             주세요.
           </p>
           <p>PC/일부 브라우저에서는 보안 페이지로 이동할 수 있어요.</p>
+          <p>
+            <Link href="/guide" className="font-bold text-[color:var(--ink)] underline underline-offset-4">
+              고덕지도 사용법: 지도를 연 다음 누를 버튼
+            </Link>
+          </p>
         </div>
       </section>
 
