@@ -19,7 +19,7 @@ test.beforeEach(async ({ context, baseURL }) => {
 
 const details = [
   { path: "/place/sh-0001", label: "지도 열기", keyword: "外滩", city: "310000" },
-  { path: "/dalian/place/heytea", label: "지점 목록 보기", keyword: "喜茶", city: "210200" },
+  { path: "/dalian/place/heytea", label: "지도에서 지점 선택", keyword: "喜茶", city: "210200" },
 ];
 
 for (const { path, label, keyword, city } of details) {
@@ -49,7 +49,7 @@ test("the share page opens an official search link when clicked", async ({ page 
 
 const copyCases = [
   { path: "/place/sh-0001", label: "링크 복사", keyword: "外滩", city: "310000" },
-  { path: "/dalian/place/heytea", label: "고덕링크 복사", keyword: "喜茶", city: "210200" },
+  { path: "/dalian/place/heytea", label: "링크 복사", keyword: "喜茶", city: "210200" },
   { path: "/go/sh-0001", label: "링크 복사", keyword: "外滩", city: "310000" },
 ];
 

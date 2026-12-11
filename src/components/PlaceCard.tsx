@@ -8,7 +8,7 @@ interface PlaceCardProps {
 export default function PlaceCard({ place }: PlaceCardProps) {
   return (
     <Link
-      href={`/place/${place.id}`}
+      href={`/${place.region}/place/${place.slug}`}
       className="group block rounded-3xl border border-[color:var(--ring)]/10 bg-[color:var(--card)] p-6 shadow-[0_10px_24px_rgba(31,26,23,0.08)] transition hover:-translate-y-1 hover:border-[color:var(--ring)]/30"
     >
       <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[color:var(--muted)]">
