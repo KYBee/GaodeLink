@@ -1,0 +1,143 @@
+import type { Metadata } from "next";
+import { SITE_NAME } from "./site";
+import type { CategoryId, Place } from "./types";
+
+const DESCRIPTION_LIMIT = 155;
+
+const CATEGORY_SEO_LABELS: Record<CategoryId, string> = {
+  travel: "여행지",
+  food: "맛집",
+  mart: "마트",
+};
+
+function clamp(text: string, limit = DESCRIPTION_LIMIT): string {
+  const normalized = text.replace(/\s+/g, " ").trim();
+  if (normalized.length <= limit) return normalized;
+  return `${normalized.slice(0, limit - 1).trimEnd()}…`;
+}
+
+// slug 는 체인 매장처럼 지역 간에 겹칠 수 있어 지역을 포함한 주소를 정식 주소로 쓴다.
+export function placeCanonicalPath(
+  place: Pick<Place, "region" | "slug">
+): string {
+  return `/${place.region}/place/${place.slug}`;
+}
+
+export function regionPath(region: string): string {
+  return `/${region}`;
+}
+
+export function categoryPath(region: string, category: string): string {
+  return `/${region}/${category}`;
+}
+
+export function placeTitle(
+  place: Pick<Place, "name_ko" | "name_zh">,
+  regionLabel: string
+): string {
+  return `${place.name_ko}(${place.name_zh}) 고덕지도 링크 - ${regionLabel}`;
+}
+
+export function placeDescription(
+  place: Pick<Place, "name_ko" | "name_zh" | "short_desc" | "long_desc">,
+  regionLabel: string
+): string {
+  const intro = (place.long_desc ?? place.short_desc ?? "").trim();
+  const sentence = intro && !/[.!?。]$/.test(intro) ? `${intro}.` : intro;
+  const guide = `한자 입력 없이 고덕지도에서 ${regionLabel} ${place.name_ko}(${place.name_zh}) 바로 열기.`;
+  return clamp(sentence ? `${guide} ${sentence}` : guide);
+}
+
+export function regionTitle(regionLabel: string, regionZh?: string): string {
+  const zh = regionZh ? `(${regionZh})` : "";
+  return `${regionLabel}${zh} 고덕지도 장소 모음`;
+}
+
+export function regionDescription(
+  regionLabel: string,
+  tagline: string | undefined,
+  placeCount: number
+): string {
+  const lead = tagline ? `${tagline}. ` : "";
+  return clamp(
+    `${lead}${regionLabel} 여행지·맛집·마트 ${placeCount}곳을 한자 입력 없이 고덕지도에서 원클릭으로 엽니다.`
+  );
+}
+
+export function categoryTitle(regionLabel: string, category: CategoryId): string {
+  return `${regionLabel} ${CATEGORY_SEO_LABELS[category] ?? category} 고덕지도 링크 모음`;
+}
+
+export function categoryDescription(
+  regionLabel: string,
+  category: CategoryId,
+  placeNames: string[]
+): string {
+  const label = CATEGORY_SEO_LABELS[category] ?? category;
+  const sample = placeNames.slice(0, 4).join(", ");
+  const lead = sample ? `${sample} 등 ` : "";
+  return clamp(
+    `${lead}${regionLabel} ${label} ${placeNames.length}곳을 고덕지도에서 바로 여는 링크 모음. 한자 검색 없이 원클릭.`
+  );
+}
+
+export function buildPageMetadata(input: {
+  title: string;
+  description: string;
+  path: string;
+}): Metadata {
+  return {
+    title: input.title,
+    description: input.description,
+    alternates: { canonical: input.path },
+    openGraph: {
+      type: "website",
+      locale: "ko_KR",
+      siteName: SITE_NAME,
+      title: input.title,
+      description: input.description,
+      url: input.path,
+    },
+    twitter: {
+      card: "summary",
+      title: input.title,
+      description: input.description,
+    },
+  };
+}
+
+export function placeJsonLd(
+  place: Pick<
+    Place,
+    | "name_ko"
+    | "name_zh"
+    | "region"
+    | "slug"
+    | "category"
+    | "short_desc"
+    | "long_desc"
+  >,
+  regionLabel: string,
+  siteUrl: string
+): Record<string, unknown> {
+  const type =
+    place.category === "food"
+      ? "Restaurant"
+      : place.category === "mart"
+        ? "Store"
+        : "TouristAttraction";
+  const description = place.long_desc ?? place.short_desc;
+  return {
+    "@context": "https://schema.org",
+    "@type": type,
+    name: place.name_ko,
+    alternateName: place.name_zh,
+    ...(description ? { description } : {}),
+    url: `${siteUrl}${placeCanonicalPath(place)}`,
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: regionLabel,
+      addressCountry: "CN",
+    },
+  };
+}

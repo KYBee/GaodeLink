@@ -15,7 +15,27 @@ These rules apply to all automated changes in this repository.
 ## Communication
 - Summarize changes and list files touched before requesting review/merge.
 
-## UI Stability
-- Do not change UI/UX unless the user explicitly asks for a UI change.
-- Never infer UI/UX changes from context; if UI change is not explicitly requested, keep existing UI exactly as-is.
-- Prioritize data/model/link logic fixes without touching layout, copy, style, or component structure.
+## UI Changes
+- Change UI/UX only for the screens the user asked about. Keep every other screen's layout, copy, and style as it is.
+- One PR changes one screen or one shared component. Put before/after screenshots (mobile and desktop) in the PR description.
+- Data, link logic, and search-exposure work (metadata, sitemap) must not change what a visitor sees.
+- Place detail has a single implementation: `src/components/PlaceDetail.tsx`. Both `/place/[slug]` and `/[region]/place/[slug]` render it; do not fork the screen per route.
+
+## URLs and Search Exposure
+- The canonical place URL is `/{region}/place/{slug}`. Slugs repeat across regions for chain stores, so internal links, the sitemap, and canonical tags all use the region-scoped URL through `placeCanonicalPath()`.
+- `/place/{id}` and `/place/{slug}` stay as compatibility routes for links already shared. `/go/*` is excluded from indexing.
+- Page titles and descriptions come from `src/lib/seo.ts`. New page types add a helper there and a line in `src/app/sitemap.ts`.
+- The public site address is `SITE_URL` in `src/lib/site.ts` (override with `NEXT_PUBLIC_SITE_URL` when a custom domain is attached).
+
+## Automated Content PRs
+- Scheduled content work (blog posts, place data additions) opens a PR and never merges it. The user approves and merges.
+- One PR per post or per data batch. The PR description lists the topic, the places linked, and every image with its source.
+- Images: the user's own photos, or photos under a license that allows reuse (record the source URL and license in the PR). No scraped images.
+- Text is written fresh. Do not paste from blogs or videos; link the source instead (`docs/05_CONTENT_POLICY.md`).
+- Do not publish photos showing identifiable faces unless the user approved that photo.
+
+## AMap Links
+- Generate map buttons, share-page navigation, and copied map URLs through `buildAmapLink()`. The only app-generated destination is `https://uri.amap.com/search`, including when a place has a POI ID or a legacy stored URL.
+- Keep POI IDs as metadata. Do not reintroduce `/poidetail` or direct `ditu.amap.com` links. The old detail link triggered an AMap security challenge in production, including responses with HTTP 200.
+- Keep the city's search code in the URL. Verify changes with `npm run validate`, `npm run test:unit`, and `npm run test:e2e` before merging. Browser tests check the app's outgoing URL independently of AMap's response.
+- For a production release of link changes, verify the deployed URL on `gaodelink.pages.dev` after the `main` → `release` merge. Check that a POI-backed place and its share page start at the official search endpoint.

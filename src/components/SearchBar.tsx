@@ -13,8 +13,8 @@ export default function SearchBar({
 }: SearchBarProps) {
   return (
     <div className="flex items-center gap-3 rounded-2xl border border-[color:var(--ring)]/15 bg-white/70 px-4 py-3 shadow-sm">
-      <span className="text-sm font-semibold text-[color:var(--muted)]">
-        Search
+      <span className="shrink-0 whitespace-nowrap text-sm font-semibold text-[color:var(--muted)]">
+        검색
       </span>
       <input
         type="text"

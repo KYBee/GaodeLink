@@ -1,4 +1,6 @@
+import type { Metadata } from "next";
 import RegionCategoryPage, {
+  generateMetadata as generateRegionMetadata,
   generateStaticParams as generateRegionStaticParams,
 } from "../../[region]/[category]/page";
 
@@ -8,6 +10,17 @@ export function generateStaticParams() {
   return generateRegionStaticParams()
     .filter((item) => item.region === "shanghai")
     .map((item) => ({ category: item.category }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ category: string }>;
+}): Promise<Metadata> {
+  const { category } = await params;
+  return generateRegionMetadata({
+    params: Promise.resolve({ region: "shanghai", category }),
+  });
 }
 
 export default async function ShanghaiCategoryPage({
