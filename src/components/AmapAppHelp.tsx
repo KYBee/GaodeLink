@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import CopyButton from "@/components/CopyButton";
-import { AMAP_ANDROID_PACKAGE } from "@/lib/amap";
+import { AMAP_ANDROID_PACKAGE, AMAP_IOS_APP_STORE_URL } from "@/lib/amap";
 
 const subscribeNothing = () => () => {};
 const readSearch = () => window.location.search;
@@ -35,6 +35,9 @@ export default function AmapAppHelp() {
           rel="noopener noreferrer"
         >
           구글 플레이에서 설치
+        </a>
+        <a className={STORE_LINK} href={AMAP_IOS_APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+          앱스토어에서 설치
         </a>
         <button type="button" className={STORE_LINK} onClick={() => window.history.back()}>
           이전 화면으로

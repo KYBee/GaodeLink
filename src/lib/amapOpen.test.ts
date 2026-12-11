@@ -15,17 +15,17 @@ function intentParts(url: string) {
 
 describe("opening a place from an Android phone", () => {
   it("opens the Amap app directly, because the mobile site no longer shows results", () => {
-    const target = buildAmapOpenTarget(yuyuan, ANDROID, ORIGIN, "上海");
+    const target = buildAmapOpenTarget(yuyuan, ANDROID, ORIGIN);
     expect(target.kind).toBe("android-app");
     const { query, extras } = intentParts(target.url);
     expect(target.url.startsWith("intent://poi?")).toBe(true);
-    expect(query.get("keywords")).toBe("上海 豫园");
+    expect(query.get("keywords")).toBe("豫园");
     expect(extras).toContain("scheme=androidamap");
     expect(extras).toContain("package=com.autonavi.minimap");
   });
 
   it("sends people without the app to a help page that carries the Chinese name to copy", () => {
-    const target = buildAmapOpenTarget(yuyuan, ANDROID, ORIGIN, "上海");
+    const target = buildAmapOpenTarget(yuyuan, ANDROID, ORIGIN);
     if (target.kind !== "android-app") throw new Error("expected android-app");
     const fallback = new URL(target.fallbackUrl);
     expect(fallback.origin + fallback.pathname).toBe(`${ORIGIN}/amap-app`);
@@ -33,16 +33,16 @@ describe("opening a place from an Android phone", () => {
     expect(target.url).toContain(`S.browser_fallback_url=${encodeURIComponent(target.fallbackUrl)}`);
   });
 
-  it("does not repeat the city when the name already contains it", () => {
-    const target = buildAmapOpenTarget({ ...yuyuan, name_zh: "上海博物馆", amap_search_keyword: "上海博物馆" }, ANDROID, ORIGIN, "上海");
-    expect(intentParts(target.url).query.get("keywords")).toBe("上海博物馆");
+  it("searches by the name alone, because a city prefix makes the app find nothing", () => {
+    const target = buildAmapOpenTarget({ ...yuyuan, region: "dalian", name_zh: "喜鼎", amap_search_keyword: "喜鼎" }, ANDROID, ORIGIN);
+    expect(intentParts(target.url).query.get("keywords")).toBe("喜鼎");
   });
 });
 
 describe("opening a place elsewhere", () => {
   it("keeps the official web link on iPhone and desktop", () => {
     for (const [ua, callnative] of [[IPHONE, "1"], [DESKTOP, "0"]] as const) {
-      const target = buildAmapOpenTarget(yuyuan, ua, ORIGIN, "上海");
+      const target = buildAmapOpenTarget(yuyuan, ua, ORIGIN);
       expect(target.kind).toBe("web");
       const url = new URL(target.url);
       expect(url.origin).toBe("https://uri.amap.com");

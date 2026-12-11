@@ -167,6 +167,7 @@ export function isMobileUserAgent(userAgent: string): boolean {
 
 export const AMAP_ANDROID_PACKAGE = "com.autonavi.minimap";
 export const AMAP_APP_HELP_PATH = "/amap-app";
+export const AMAP_IOS_APP_STORE_URL = "https://apps.apple.com/app/id461703208";
 
 export type AmapOpenTarget =
   | { kind: "web"; url: string }
@@ -209,8 +210,7 @@ export function buildAndroidAppIntentUrl(keyword: string, fallbackUrl: string): 
 export function buildAmapOpenTarget(
   place: AmapSearchPlaceInput,
   userAgent: string,
-  origin: string,
-  cityZh?: string
+  origin: string
 ): AmapOpenTarget {
   if (!isAndroidUserAgent(userAgent)) {
     const device: AmapDevice = isMobileUserAgent(userAgent) ? "mobile" : "web";
@@ -218,11 +218,11 @@ export function buildAmapOpenTarget(
   }
   const keyword = resolveAmapKeyword(place);
   const fallbackUrl = buildAmapAppHelpUrl(origin, keyword);
-  // 앱 주소에는 도시 코드를 넣을 자리가 없어서 도시 이름을 검색어 앞에 붙인다.
-  const appKeyword = cityZh && !keyword.includes(cityZh) ? `${cityZh} ${keyword}` : keyword;
+  // 검색어에 도시 이름을 붙이면 앱이 결과를 찾지 못한다(실기기 확인: "大连 喜鼎" → 결과 없음).
+  // 앱은 현재 위치 주변에서 찾으므로 현지에서는 이름만으로 충분하다.
   return {
     kind: "android-app",
-    url: buildAndroidAppIntentUrl(appKeyword, fallbackUrl),
+    url: buildAndroidAppIntentUrl(keyword, fallbackUrl),
     fallbackUrl,
   };
 }

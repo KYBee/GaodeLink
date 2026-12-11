@@ -2,7 +2,6 @@
 
 import type { ReactNode } from "react";
 import { buildAmapOpenTarget, type AmapSearchPlaceInput } from "@/lib/amap";
-import { REGIONS } from "@/lib/constants";
 
 interface AmapOpenButtonProps {
   place: AmapSearchPlaceInput;
@@ -19,12 +18,10 @@ export default function AmapOpenButton({
   children,
 }: AmapOpenButtonProps) {
   const handleClick = () => {
-    const cityZh = REGIONS.find((region) => region.id === place.region)?.label_zh;
     const target = buildAmapOpenTarget(
       place,
       navigator.userAgent ?? "",
-      window.location.origin,
-      cityZh
+      window.location.origin
     );
 
     if (target.kind === "web") {
