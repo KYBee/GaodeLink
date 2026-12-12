@@ -81,6 +81,17 @@ export function categoryDescription(
   );
 }
 
+export function bundleTitle(title: string, regionLabel: string): string {
+  return `${title} - ${regionLabel} 고덕지도 묶음`;
+}
+
+export function bundleDescription(title: string, placeNames: string[]): string {
+  const names = placeNames.slice(0, 5).join(", ");
+  return clamp(
+    `${title}: ${names}. 한자 입력 없이 고덕지도에서 한 곳씩 바로 열고, 한 번에 내 리스트에 담을 수 있어요.`
+  );
+}
+
 export function buildPageMetadata(input: {
   title: string;
   description: string;

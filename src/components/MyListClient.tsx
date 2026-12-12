@@ -3,14 +3,18 @@
 import Link from "next/link";
 import { useMemo, useState, useSyncExternalStore } from "react";
 import AmapOpenButton from "@/components/AmapOpenButton";
+import PhoneQrButton from "@/components/PhoneQrButton";
 import { useMyList } from "@/components/useMyList";
 import { copyToClipboard } from "@/lib/clipboard";
+import { CATEGORY_LABELS } from "@/lib/constants";
 import { getMapTarget, type MapTargetPlace } from "@/lib/mapTarget";
 import { SHARE_PARAM, buildShareUrl, decodeShare } from "@/lib/mylist";
+import type { CategoryId } from "@/lib/types";
 
 export interface MyListPlace extends MapTargetPlace {
   key: string;
   slug: string;
+  category: CategoryId;
 }
 
 interface RegionLabel {
@@ -18,6 +22,11 @@ interface RegionLabel {
   label_ko: string;
   label_zh: string;
 }
+
+const MAP_BUTTON =
+  "min-h-12 shrink-0 whitespace-nowrap rounded-[14px] bg-[color:var(--point-strong)] px-5 text-[15px] font-bold text-white transition hover:opacity-90";
+const OUTLINE_PILL =
+  "min-h-12 rounded-full border-[1.5px] px-5 text-[15px] font-bold";
 
 const subscribeNothing = () => () => {};
 const readSearch = () => window.location.search;
@@ -55,8 +64,11 @@ export default function MyListClient({
     .filter((group) => group.items.length > 0);
   const notSavedYet = shown.filter((place) => !keys.includes(place.key));
 
+  const regionLabel = (id: string) => regions.find((region) => region.id === id)?.label_ko ?? id;
+  const shareUrl = () => buildShareUrl(window.location.origin, shown.map((p) => p.key));
+
   const handleShare = async () => {
-    const ok = await copyToClipboard(buildShareUrl(window.location.origin, shown.map((p) => p.key)));
+    const ok = await copyToClipboard(shareUrl());
     if (ok) {
       setCopied(true);
       setTimeout(() => setCopied(false), 1600);
@@ -66,9 +78,9 @@ export default function MyListClient({
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-[28px] font-black tracking-tight md:text-4xl">
+        <h1 className="text-[28px] font-black tracking-tight md:text-[40px]">
           {isShared ? "공유받은 리스트" : "내 리스트"}{" "}
-          <span className="text-base text-[color:var(--muted)]">{shown.length}곳</span>
+          <span className="text-base text-[color:var(--muted)] md:text-xl">{shown.length}곳</span>
         </h1>
         {shown.length > 0 &&
           (isShared ? (
@@ -81,13 +93,21 @@ export default function MyListClient({
               {notSavedYet.length === 0 ? "모두 담았어요" : "내 리스트에 모두 담기"}
             </button>
           ) : (
-            <button
-              type="button"
-              onClick={handleShare}
-              className="min-h-11 rounded-full border-[1.5px] border-[color:var(--ink)] bg-[color:var(--ink)] px-4 text-sm font-bold text-[color:var(--card)]"
-            >
-              {copied ? "링크 복사됨" : "링크로 공유"}
-            </button>
+            <div className="flex gap-2.5">
+              {/* PC에서 담은 목록을 폰으로 옮긴다. */}
+              <PhoneQrButton
+                getUrl={shareUrl}
+                description="폰 카메라로 찍으면 이 리스트가 폰에서 열려요. 폰에서 ‘내 리스트에 모두 담기’를 누르세요."
+                className={`hidden items-center border-[color:var(--ring)]/30 bg-transparent md:inline-flex ${OUTLINE_PILL}`}
+              />
+              <button
+                type="button"
+                onClick={handleShare}
+                className="min-h-11 rounded-full border-[1.5px] border-[color:var(--ink)] bg-[color:var(--ink)] px-4 text-sm font-bold text-[color:var(--card)] md:min-h-12 md:px-5 md:text-[15px]"
+              >
+                {copied ? "링크 복사됨" : "링크로 공유"}
+              </button>
+            </div>
           ))}
       </div>
 
@@ -106,11 +126,53 @@ export default function MyListClient({
         </div>
       )}
 
+      {/* PC: 도시 구분 없이 담은 순서대로 카드 3줄 */}
+      {shown.length > 0 && (
+        <ul className="hidden gap-4 md:grid md:grid-cols-2 lg:grid-cols-3">
+          {shown.map((place) => {
+            const target = getMapTarget(place);
+            return (
+              <li
+                key={place.key}
+                className="flex flex-wrap items-center justify-between gap-3 rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] px-5 py-[18px]"
+              >
+                <div className="flex min-w-0 flex-[1_1_6rem] flex-col gap-0.5">
+                  <span className="text-xs font-bold text-[color:var(--accent-text)]">
+                    {regionLabel(place.region)} · {CATEGORY_LABELS[place.category]}
+                  </span>
+                  <Link href={`/${place.region}/place/${place.slug}`} className="flex min-w-0 flex-col gap-0.5">
+                    <span lang="zh-CN" className="zh break-words text-[30px] font-black leading-[1.2]">
+                      {place.name_zh}
+                    </span>
+                    <span className="break-words text-base font-bold">{place.name_ko}</span>
+                  </Link>
+                </div>
+                <div className="flex shrink-0 gap-2">
+                  <AmapOpenButton place={target.place} className={MAP_BUTTON}>
+                    {target.label}
+                  </AmapOpenButton>
+                  {!isShared && (
+                    <button
+                      type="button"
+                      aria-label={`${place.name_ko} 내 리스트에서 빼기`}
+                      onClick={() => toggle(place.key)}
+                      className="min-h-12 rounded-[14px] border-[1.5px] border-[color:var(--ring)]/30 px-3.5 text-sm font-bold"
+                    >
+                      빼기
+                    </button>
+                  )}
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+
       {groups.map(({ region, items }) => (
         <section
           key={region.id}
           aria-label={region.label_ko}
-          className="rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] px-4 pb-1 pt-4"
+          className="rounded-[20px] md:hidden border border-[color:var(--ring)]/12 bg-[color:var(--card)] px-4 pb-1 pt-4"
         >
           <div className="flex items-baseline gap-2 pb-2">
             <h2 className="text-lg font-black">{region.label_ko}</h2>
@@ -174,9 +236,14 @@ export default function MyListClient({
         </button>
       ) : (
         shown.length > 0 && (
-          <p className="text-[13px] leading-relaxed text-[color:var(--muted)]">
-            이 기기에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요.
-          </p>
+          <>
+            <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:hidden">
+              이 기기에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요.
+            </p>
+            <p className="hidden text-sm leading-relaxed text-[color:var(--muted)] md:block">
+              이 브라우저에만 저장돼요. 여행 중에는 &quot;폰으로 보내기&quot;로 폰에 옮겨 두세요.
+            </p>
+          </>
         )
       )}
     </div>
