@@ -21,6 +21,7 @@ export default function MyListPage() {
     slug: place.slug,
     region: place.region,
     region_code: place.region_code,
+    category: place.category,
     name_ko: place.name_ko,
     name_zh: place.name_zh,
     tags: place.tags,
