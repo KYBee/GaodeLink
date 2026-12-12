@@ -23,12 +23,17 @@ const details = [
 ];
 
 for (const { path, label, keyword, city } of details) {
-  test(`${path} opens an official search link on desktop`, async ({ page, isMobile }) => {
+  test(`${path} offers the phone QR first and opens an official search link on desktop`, async ({ page, isMobile }) => {
     test.skip(isMobile, "Android phones open the app instead; see the next test");
     await page.goto(path);
+    const aside = page.getByRole("complementary", { name: "폰으로 열기" });
+    const qr = aside.getByRole("img", { name: "폰으로 열기 QR 코드" });
+    const phoneParams = expectSearchUrl((await qr.getAttribute("data-qr-url")) ?? "", keyword, city);
+    expect(phoneParams.get("callnative")).toBe("1");
+
     const [popup] = await Promise.all([
       page.waitForEvent("popup"),
-      page.getByRole("button", { name: label, exact: true }).click(),
+      aside.getByRole("button", { name: "이 PC에서 웹으로 열기", exact: true }).click(),
     ]);
     await popup.waitForLoadState("domcontentloaded");
 
