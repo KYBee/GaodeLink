@@ -24,12 +24,12 @@ test("the map opens straight from a list card without visiting the detail page",
   const card = page.locator("article").filter({ hasText: "시딩" });
   const [popup] = await Promise.all([
     page.waitForEvent("popup"),
-    card.getByRole("button", { name: "지도 열기", exact: true }).click(),
+    card.getByRole("button", { name: "지도에서 지점 선택", exact: true }).click(),
   ]);
   await popup.waitForLoadState("domcontentloaded");
   const url = new URL(popup.url());
   expect(url.origin).toBe("https://uri.amap.com");
-  expect(url.searchParams.get("keyword")).toBe("喜鼎");
+  expect(url.searchParams.get("keyword")).toBe("喜鼎海胆水饺");
   expect(url.searchParams.get("city")).toBe("210200");
   await expect(page).toHaveURL(/\/dalian\/food$/);
 });
