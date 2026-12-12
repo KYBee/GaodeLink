@@ -113,3 +113,11 @@ a {
   font-family: "PingFang SC", "Noto Sans SC", "Noto Sans CJK SC", "Microsoft YaHei",
     "Source Han Sans SC", sans-serif;
 }
+
+/* 블로그 본문 */
+.blog-prose { font-size: 17px; line-height: 1.85; }
+.blog-prose > * + * { margin-top: 1em; }
+.blog-prose h2 { margin-top: 1.6em; font-size: 22px; font-weight: 900; letter-spacing: -0.02em; line-height: 1.35; }
+.blog-prose ul { list-style: disc; padding-left: 1.3em; }
+.blog-prose li + li { margin-top: 0.4em; }
+.blog-prose a { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }

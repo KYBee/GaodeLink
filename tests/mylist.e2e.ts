@@ -98,3 +98,17 @@ test("night mode follows the phone setting and the header button overrides and r
   expect(await ink()).toBe("#1f1a17");
   await expect(page.getByRole("button", { name: "야간 모드로 바꾸기" })).toBeVisible();
 });
+
+test("a blog post lets the reader open the place on the map without leaving the article", async ({ page }) => {
+  await page.goto("/blog");
+  await page.getByRole("link", { name: /시딩 성게만두/ }).click();
+  await expect(page.getByRole("heading", { level: 1, name: /대련 첫날 저녁/ })).toBeVisible();
+  const card = page.locator("article article").filter({ hasText: "시딩" });
+  await expect(card.getByRole("button", { name: "지도에서 지점 선택", exact: true })).toBeVisible();
+  await card.getByRole("button", { name: "시딩 내 리스트에 담기" }).click();
+  await expect(page.getByRole("link", { name: /내 리스트\s*1/ })).toBeVisible();
+  const broken = await page.locator("article img").evaluateAll((imgs) =>
+    Promise.all(imgs.map((img) => fetch((img as HTMLImageElement).src).then((r) => (r.ok ? "" : (img as HTMLImageElement).src))))
+  );
+  expect(broken.filter(Boolean)).toEqual([]);
+});

@@ -20,6 +20,12 @@ export default function SiteHeader() {
         >
           도시 선택
         </Link>
+        <Link
+          href="/blog"
+          className="inline-flex min-h-11 items-center rounded-full px-3 text-sm font-bold text-[color:var(--muted)] transition hover:text-[color:var(--ink)]"
+        >
+          블로그
+        </Link>
         <ThemeToggle />
         <MyListLink />
       </div>

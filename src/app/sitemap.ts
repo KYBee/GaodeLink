@@ -1,3 +1,4 @@
+import { getAllPosts } from "@/lib/blog";
 import type { MetadataRoute } from "next";
 import {
   getPublishedRegionCategoryPairs,
@@ -16,6 +17,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const home: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/`, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE_URL}/guide`, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${SITE_URL}/blog`, changeFrequency: "weekly", priority: 0.8 },
+    ...getAllPosts().map((post) => ({
+      url: `${SITE_URL}/blog/${post.slug}`,
+      lastModified: post.date,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
   ];
 
   const regions: MetadataRoute.Sitemap = getPublishedRegions()
