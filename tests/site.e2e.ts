@@ -18,7 +18,11 @@ test("home search finds a place in any city and opens its detail page", async ({
   await expect(page).toHaveURL(/\/search\?q=/);
   await page.locator("main article").getByRole("link", { name: /와이탄/ }).first().click();
   await expect(page).toHaveURL(/\/shanghai\/place\/shanghai-the-bund$/);
-  await expect(page.getByRole("button", { name: "지도 열기", exact: true })).toBeVisible();
+  // 폰은 아래 고정 버튼, PC는 오른쪽 '폰으로 열기' 칸의 웹 버튼이 주 동작이다.
+  const main = isMobile
+    ? page.getByRole("button", { name: "지도 열기", exact: true })
+    : page.getByRole("button", { name: "이 PC에서 웹으로 열기", exact: true });
+  await expect(main).toBeVisible();
 });
 
 test("the sitemap lists canonical place pages and leaves out share redirects", async ({ request }) => {

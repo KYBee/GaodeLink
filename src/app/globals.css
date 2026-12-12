@@ -85,9 +85,12 @@ main {
   color: #fff;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+/* 레이어 밖에 두면 Tailwind의 글자색·밑줄 클래스를 이겨 버려서 base 레이어에 둔다. */
+@layer base {
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
 }
 
 .container {
