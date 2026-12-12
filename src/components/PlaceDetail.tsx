@@ -111,6 +111,9 @@ export default function PlaceDetail({ place, brand }: PlaceDetailProps) {
             안 열리면 ‘중국어명 복사’로 복사해서 고덕지도 검색창에 붙여넣어
             주세요.
           </p>
+          <p>
+            앱에서 휴대폰 번호 로그인 창이 뜨면 닫고, 여기로 돌아와 한 번 더 눌러 주세요.
+          </p>
           <p>PC/일부 브라우저에서는 보안 페이지로 이동할 수 있어요.</p>
           <p>
             <Link href="/guide" className="font-bold text-[color:var(--ink)] underline underline-offset-4">
