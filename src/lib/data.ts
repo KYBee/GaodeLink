@@ -205,9 +205,14 @@ export function getRegionDirectoryCards(): Array<{
 
 // ── 묶음 ──────────────────────────────────────────────
 
+// 화면 테스트(e2e)는 GAODELINK_BUNDLES_FILE로 연습용 묶음 파일을 넣어 빌드한다. 실제 사이트는 data/bundles.json만 읽는다.
+const bundlesFile = process.env.GAODELINK_BUNDLES_FILE
+  ? path.resolve(process.cwd(), process.env.GAODELINK_BUNDLES_FILE)
+  : path.join(process.cwd(), "data", "bundles.json");
+
 const rawBundles = (() => {
   try {
-    return JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "bundles.json"), "utf8"));
+    return JSON.parse(fs.readFileSync(bundlesFile, "utf8"));
   } catch {
     return [];
   }

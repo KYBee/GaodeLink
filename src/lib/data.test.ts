@@ -13,16 +13,8 @@ describe("bundles in data/bundles.json", () => {
     }
   });
 
-  it("the Dalian dinner bundle from the design lists its five places in order", () => {
-    const bundle = data.getBundle("dalian", "dalian-dinner-5");
-    expect(bundle?.title).toBe("대련 저녁 5곳");
-    expect(data.getBundlePlaces(bundle!).map((p) => p.name_zh)).toEqual([
-      "喜鼎海胆水饺",
-      "三清火锅",
-      "鸣记烤鱼",
-      "大地春饼",
-      "外婆家",
-    ]);
+  it("the live site ships no example bundle (KYBee fills bundles from places actually visited)", () => {
+    expect(data.bundles).toEqual([]);
   });
 });
 
