@@ -72,7 +72,7 @@ export const CATEGORIES: Array<{
   },
   {
     id: "food",
-    label_ko: "식당",
+    label_ko: "맛집",
     label_zh: "美食",
     blurb: "맛집, 스페셜티",
   },
@@ -80,7 +80,7 @@ export const CATEGORIES: Array<{
     id: "mart",
     label_ko: "마트",
     label_zh: "超市",
-    blurb: "장보기, 생활",
+    blurb: "장 보기와 기념품",
   },
 ];
 
@@ -91,7 +91,7 @@ export const CATEGORY_LABELS = CATEGORIES.reduce<Record<CategoryId, string>>(
   },
   {
     travel: "여행지",
-    food: "식당",
+    food: "맛집",
     mart: "마트",
   }
 );

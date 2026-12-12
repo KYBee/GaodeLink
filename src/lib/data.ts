@@ -1,7 +1,11 @@
 import "server-only";
 import fs from "node:fs";
 import path from "node:path";
-import { REGIONS } from "./constants";
+import { parseBundles, type Bundle } from "./bundles";
+import { CATEGORY_LABELS, REGION_LABELS, REGIONS } from "./constants";
+import { placeKey } from "./mylist";
+import type { SearchItem } from "./search";
+import { placeCanonicalPath } from "./seo";
 import type { Brand, CategoryId, Place, RegionId, Source } from "./types";
 
 type RawPlace = Omit<Place, "category"> & { category: CategoryId | "shopping" };
@@ -197,4 +201,69 @@ export function getRegionDirectoryCards(): Array<{
     }));
 
   return [...known, ...unknown];
+}
+
+// ── 묶음 ──────────────────────────────────────────────
+
+const rawBundles = (() => {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "bundles.json"), "utf8"));
+  } catch {
+    return [];
+  }
+})();
+
+export const bundles: Bundle[] = parseBundles(
+  rawBundles,
+  new Set(publishedPlaces.map((place) => placeKey(place)))
+);
+
+export function getBundlesByRegion(region: RegionId): Bundle[] {
+  return bundles.filter((bundle) => bundle.region === region);
+}
+
+export function getBundle(region: RegionId, id: string): Bundle | undefined {
+  return bundles.find((bundle) => bundle.region === region && bundle.id === id);
+}
+
+/** 묶음에 든 장소를 묶음 순서대로 돌려준다. */
+export function getBundlePlaces(bundle: Bundle): Place[] {
+  const byKey = new Map(publishedPlaces.map((place) => [placeKey(place), place]));
+  return bundle.places
+    .map((key) => byKey.get(key))
+    .filter((place): place is Place => Boolean(place));
+}
+
+// ── 검색 ──────────────────────────────────────────────
+
+/** 검색 화면에 넘길 가벼운 장소 목록 */
+export function getSearchItems(): SearchItem[] {
+  return publishedPlaces.map((place) => ({
+    key: placeKey(place),
+    href: placeCanonicalPath(place),
+    region: place.region,
+    region_code: place.region_code,
+    category: place.category,
+    name_ko: place.name_ko,
+    name_zh: place.name_zh,
+    short_desc: place.short_desc,
+    tags: place.tags,
+    is_chain: place.is_chain,
+    amap_search_keyword: place.amap_search_keyword,
+    amap_search_city: place.amap_search_city,
+    amap_search_hint: place.amap_search_hint,
+    context: `${REGION_LABELS[place.region] ?? place.region} · ${CATEGORY_LABELS[place.category]}`,
+  }));
+}
+
+// ── 블로그 ────────────────────────────────────────────
+
+/** 블로그 글이 하나라도 있으면 머리말에 '블로그' 메뉴를 보인다. (블로그 PR이 아직 안 들어왔을 때 빈 링크를 막는다) */
+export function hasBlogPosts(): boolean {
+  try {
+    const dir = path.join(process.cwd(), "content", "blog");
+    return fs.readdirSync(dir).some((name) => name.endsWith(".md"));
+  } catch {
+    return false;
+  }
 }

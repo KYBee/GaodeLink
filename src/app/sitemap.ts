@@ -1,6 +1,8 @@
 import { getAllPosts } from "@/lib/blog";
 import type { MetadataRoute } from "next";
+import { bundlePath } from "@/lib/bundles";
 import {
+  bundles,
   getPublishedRegionCategoryPairs,
   getPublishedRegions,
   publishedPlaces,
@@ -10,8 +12,6 @@ import { SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
 
-// /shanghai 는 /shanghai/travel 로 리다이렉트되므로 사이트맵에서 제외한다.
-const REDIRECT_ONLY_REGIONS = new Set(["shanghai"]);
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const home: MetadataRoute.Sitemap = [
@@ -26,9 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  const regions: MetadataRoute.Sitemap = getPublishedRegions()
-    .filter((region) => !REDIRECT_ONLY_REGIONS.has(region))
-    .map((region) => ({
+  const regions: MetadataRoute.Sitemap = getPublishedRegions().map((region) => ({
       url: `${SITE_URL}${regionPath(region)}`,
       changeFrequency: "weekly",
       priority: 0.8,
@@ -48,5 +46,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...home, ...regions, ...categories, ...places];
+  const bundlePages: MetadataRoute.Sitemap = bundles.map((bundle) => ({
+    url: `${SITE_URL}${bundlePath(bundle)}`,
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }));
+
+  return [...home, ...regions, ...categories, ...bundlePages, ...places];
 }

@@ -1,31 +1,58 @@
 "use client";
 
-import type { ReactNode } from "react";
-import { buildAmapOpenTarget, type AmapSearchPlaceInput } from "@/lib/amap";
+import { useState, type ReactNode } from "react";
+import QrDialog from "@/components/QrDialog";
+import {
+  buildAmapLink,
+  buildAmapOpenTarget,
+  isMobileUserAgent,
+  type AmapSearchPlaceInput,
+} from "@/lib/amap";
+import {
+  PC_WEB_BUTTON_LABEL,
+  PC_WEB_NOTE,
+  PHONE_OPEN_LEAD,
+  PHONE_OPEN_TITLE,
+} from "@/lib/phoneOpen";
 
 interface AmapOpenButtonProps {
   place: AmapSearchPlaceInput;
   className: string;
   children: ReactNode;
+  /** PC에서 동작: "qr"은 폰으로 넘기는 QR 창을 먼저 띄우고, "direct"는 바로 웹 지도를 연다. */
+  desktop?: "qr" | "direct";
 }
 
 // 앱이 열리면 이 페이지는 가려진다. 그대로 보이면 앱이 없거나 막힌 것으로 보고 안내로 보낸다.
 const APP_OPEN_WAIT_MS = 1800;
 
+const WEB_BUTTON =
+  "min-h-[52px] w-full rounded-2xl bg-[color:var(--point-strong)] px-6 text-base font-bold text-white transition hover:opacity-90";
+
+function openWeb(url: string) {
+  window.open(url, "_blank", "noopener,noreferrer");
+}
+
 export default function AmapOpenButton({
   place,
   className,
   children,
+  desktop = "qr",
 }: AmapOpenButtonProps) {
+  // PC에서 띄울 웹 지도 주소. 비어 있으면 QR 창이 닫힌 상태다.
+  const [webUrl, setWebUrl] = useState("");
+
   const handleClick = () => {
-    const target = buildAmapOpenTarget(
-      place,
-      navigator.userAgent ?? "",
-      window.location.origin
-    );
+    const userAgent = navigator.userAgent ?? "";
+    const target = buildAmapOpenTarget(place, userAgent, window.location.origin);
 
     if (target.kind === "web") {
-      window.open(target.url, "_blank", "noopener,noreferrer");
+      // PC 웹은 로그인 창이 뜰 수 있어서 폰으로 넘기는 QR을 먼저 보여 준다.
+      if (desktop === "qr" && !isMobileUserAgent(userAgent)) {
+        setWebUrl(target.url);
+        return;
+      }
+      openWeb(target.url);
       return;
     }
 
@@ -36,8 +63,30 @@ export default function AmapOpenButton({
   };
 
   return (
-    <button type="button" onClick={handleClick} className={className}>
-      {children}
-    </button>
+    <>
+      <button type="button" onClick={handleClick} className={className}>
+        {children}
+      </button>
+      {desktop === "qr" && (
+        <QrDialog
+          open={Boolean(webUrl)}
+          onClose={() => setWebUrl("")}
+          title={PHONE_OPEN_TITLE}
+          url={webUrl ? buildAmapLink(place, "mobile") : ""}
+          description={`${PHONE_OPEN_LEAD} 열려요. ${PC_WEB_NOTE}.`}
+        >
+          <button
+            type="button"
+            className={WEB_BUTTON}
+            onClick={() => {
+              openWeb(webUrl);
+              setWebUrl("");
+            }}
+          >
+            {PC_WEB_BUTTON_LABEL}
+          </button>
+        </QrDialog>
+      )}
+    </>
   );
 }

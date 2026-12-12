@@ -22,15 +22,24 @@ test("the map opens straight from a list card without visiting the detail page",
   );
   await page.goto("/dalian/food");
   const card = page.locator("article").filter({ hasText: "시딩" });
+  await card.getByRole("button", { name: "지도에서 지점 선택", exact: true }).click();
+  // PC에서는 폰으로 넘기는 QR 창이 먼저 뜬다.
+  const dialog = page.getByRole("dialog", { name: "폰으로 열기" });
+  await expect(dialog).toBeVisible();
+  const phoneUrl = new URL((await dialog.getByRole("img", { name: "폰으로 열기 QR 코드" }).getAttribute("data-qr-url")) ?? "");
+  expect(phoneUrl.origin + phoneUrl.pathname).toBe("https://uri.amap.com/search");
+  expect(phoneUrl.searchParams.get("callnative")).toBe("1");
+  expect(phoneUrl.searchParams.get("keyword")).toBe("喜鼎海胆水饺");
   const [popup] = await Promise.all([
     page.waitForEvent("popup"),
-    card.getByRole("button", { name: "지도에서 지점 선택", exact: true }).click(),
+    dialog.getByRole("button", { name: "이 PC에서 웹으로 열기", exact: true }).click(),
   ]);
   await popup.waitForLoadState("domcontentloaded");
   const url = new URL(popup.url());
   expect(url.origin).toBe("https://uri.amap.com");
   expect(url.searchParams.get("keyword")).toBe("喜鼎海胆水饺");
   expect(url.searchParams.get("city")).toBe("210200");
+  expect(url.searchParams.get("callnative")).toBe("0");
   await expect(page).toHaveURL(/\/dalian\/food$/);
 });
 

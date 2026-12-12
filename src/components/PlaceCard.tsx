@@ -14,17 +14,17 @@ export default function PlaceCard({ place }: PlaceCardProps) {
   const target = getMapTarget(place);
 
   return (
-    <article className="flex flex-col justify-between gap-3 rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-4">
+    <article className="flex flex-col justify-between gap-3 rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-4 md:gap-4 md:p-5">
       <Link
         href={`/${place.region}/place/${place.slug}`}
-        className="flex min-w-0 flex-col gap-0.5"
+        className="flex min-w-0 flex-col gap-0.5 md:gap-1"
       >
-        <span lang="zh-CN" className="zh break-words text-[30px] font-black leading-tight">
+        <span lang="zh-CN" className="zh break-words text-[30px] font-black leading-tight md:text-4xl">
           {place.name_zh}
         </span>
-        <h3 className="break-words text-[17px] font-bold">{place.name_ko}</h3>
+        <h3 className="break-words text-[17px] font-bold md:text-lg">{place.name_ko}</h3>
         {place.short_desc && (
-          <span className="text-[13px] leading-normal text-[color:var(--muted)]">
+          <span className="text-[13px] leading-normal text-[color:var(--muted)] md:text-sm md:leading-[1.55]">
             {place.short_desc}
           </span>
         )}
