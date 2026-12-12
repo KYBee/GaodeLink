@@ -45,6 +45,14 @@ export default function AmapAppHelp() {
         </button>
       </div>
 
+      <div className="space-y-2 rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-5 text-sm leading-relaxed">
+        <p className="font-bold">앱이 열렸는데 휴대폰 번호를 넣으라고 하면</p>
+        <p className="text-[color:var(--muted)]">
+          로그인 창을 닫고 고덕링크로 돌아와 ‘지도 열기’를 한 번 더 눌러 주세요. 로그인하지 않아도
+          검색과 길찾기는 돼요.
+        </p>
+      </div>
+
       {keyword && (
         <div className="space-y-3 rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-5">
           <p className="text-sm font-bold text-[color:var(--muted)]">
