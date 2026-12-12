@@ -152,7 +152,8 @@
     "region": "dalian",
     "category": "food",
     "name_ko": "시딩",
-    "name_zh": "喜鼎",
+    "name_zh": "喜鼎海胆水饺",
+    "is_chain": true,
     "tags": [
       "성게알만두",
       "해산물",
@@ -162,8 +163,8 @@
     "status": "published",
     "short_desc": "신선한 성게알을 넣은 만두로 유명한 해산물 식당",
     "long_desc": "신선한 성게알을 넣은 만두로 유명한 해산물 식당",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E9%BC%8E&city=210200&view=list&callnative=1&src=gaodelink",
-    "amap_search_keyword": "喜鼎",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E9%BC%8E%E6%B5%B7%E8%83%86%E6%B0%B4%E9%A5%BA&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "喜鼎海胆水饺",
     "amap_search_city": "210200",
     "region_code": "210200"
   },
