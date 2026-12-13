@@ -9,7 +9,9 @@ cover: /blog/shanghai-starbucks-roastery/cask.jpg
 places: []
 ---
 
-세계에서 제일 큰 스타벅스라길래 가 봤다. 2017년에 문 열 때 그렇게 소개됐던 곳이다.
+세계에서 제일 큰 스타벅스라길래 가 봤다. 2017년에 문 열 때 그렇게 소개됐던 곳이다. 지금은 2019년에 문 연 도쿄 로스터리(약 2,970㎡)와 시카고 로스터리(약 3,250㎡)가 더 크다. 상하이는 약 2,700㎡다.
+
+::photo /blog/shanghai-starbucks-roastery/exterior-wikimedia.jpg | 로스터리 외관. 사진: Codas, CC BY-SA 4.0, 위키미디어 공용
 
 중국어 이름은 **星巴克臻选上海烘焙工坊** (스타벅스 리저브 상하이 로스터리). 난징시루에 있는 쇼핑몰 싱예타이구후이(兴业太古汇) 안에 있다. 고덕지도에서는 '星巴克臻选烘焙工坊'으로 찾으면 된다.
 
@@ -18,6 +20,8 @@ places: []
 가운데에 커다란 구리색 통이 서 있다. 그 둘레로 커피 볶는 기계와 원두 포대가 놓여 있고, 천장 쪽으로 구리 관이 이어진다. 위층 난간에서 내려다보면 매장이 한눈에 보인다.
 
 ::photo /blog/shanghai-starbucks-roastery/cask.jpg | 위층에서 내려다본 매장. 왼쪽이 구리 통
+
+::photo /blog/shanghai-starbucks-roastery/roasting-wikimedia.jpg | 1층 로스팅 구역. 원두가 관을 타고 이동한다. 사진: Codas, CC BY-SA 4.0, 위키미디어 공용
 
 ## 커피 칵테일 咖啡特调鸡尾酒
 
@@ -54,3 +58,7 @@ places: []
 - **Nitro Coffee Martini 咖啡马天尼** (콜드브루 + 코냑 + 깔루아 + 아마레토)
 
 술을 안 마시면 그냥 커피를 시키면 된다.
+
+---
+
+외관·로스팅 구역 사진 출처: [Starbucks Reserve Roastery Shanghai 01](https://commons.wikimedia.org/wiki/File:Starbucks_Reserve_Roastery_Shanghai_01.jpg), [02](https://commons.wikimedia.org/wiki/File:Starbucks_Reserve_Roastery_Shanghai_02.jpg) (Codas, CC BY-SA 4.0). 외관 사진은 오른쪽 끝을 잘라 썼다.
