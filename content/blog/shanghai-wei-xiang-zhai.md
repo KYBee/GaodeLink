@@ -43,8 +43,6 @@ places: [shanghai/shanghai-wei-xiang-zhai]
 
 ::photo /blog/shanghai-wei-xiang-zhai/wontons.jpg | 깨장 소스 완탕
 
-맥주는 **하얼빈 哈尔滨啤酒** 캔.
-
 ## 추천 메뉴
 
 우리가 먹은 조합 그대로.
