@@ -16,7 +16,7 @@ describe("phrases", () => {
   });
 
   it("covers the situations travellers need", () => {
-    expect(PHRASE_GROUPS.map((group) => group.label)).toEqual(["기본", "택시", "식당", "쇼핑", "길 찾기", "결제", "화장실", "긴급"]);
+    expect(PHRASE_GROUPS.map((group) => group.label)).toEqual(["기본", "택시", "식당", "쇼핑", "길 찾기", "결제", "숙소", "화장실", "긴급"]);
     for (const group of PHRASE_GROUPS) expect(group.phrases.length, group.id).toBeGreaterThanOrEqual(3);
   });
 

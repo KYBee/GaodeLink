@@ -32,6 +32,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
       { id: "no-chinese", ko: "중국어를 못해요", zh: "我不会说中文", pinyin: "wǒ bú huì shuō Zhōngwén", read: "워 부후이 슈어 중원" },
       { id: "dont-understand", ko: "못 알아들었어요", zh: "我听不懂", pinyin: "wǒ tīng bu dǒng", read: "워 팅 부 동" },
       { id: "slowly", ko: "천천히 말해 주세요", zh: "请说慢一点", pinyin: "qǐng shuō màn yìdiǎn", read: "칭 슈어 만 이디엔" },
+      { id: "say-again", ko: "다시 한번 말해 주세요", zh: "请再说一遍", pinyin: "qǐng zài shuō yí biàn", read: "칭 짜이 슈어 이 비엔" },
       { id: "write-down", ko: "여기에 써 주세요", zh: "请写在这里", pinyin: "qǐng xiě zài zhèlǐ", read: "칭 시에 짜이 쩌리" },
       { id: "translate", ko: "번역 앱에 대고 말해 주세요", zh: "请用手机翻译一下", pinyin: "qǐng yòng shǒujī fānyì yíxià", read: "칭 융 서우지 판이 이샤" },
     ],
@@ -41,6 +42,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
     label: "택시",
     phrases: [
       { id: "take-me-here", ko: "여기로 가 주세요", zh: "请带我去这里", pinyin: "qǐng dài wǒ qù zhèlǐ", read: "칭 따이 워 취 쩌리", note: "주소나 가게 이름이 나온 화면을 같이 보여 주세요" },
+      { id: "airport", ko: "공항으로 가 주세요", zh: "师傅，去机场", pinyin: "shīfu, qù jīchǎng", read: "스푸, 취 지창" },
       { id: "across-street", ko: "길 건너편에 내려 주세요", zh: "请在马路对面停车", pinyin: "qǐng zài mǎlù duìmiàn tíngchē", read: "칭 짜이 마루 뚜이미엔 팅처" },
       { id: "stop-here", ko: "여기서 세워 주세요", zh: "师傅，请在这里停车", pinyin: "shīfu, qǐng zài zhèlǐ tíngchē", read: "스푸, 칭 짜이 쩌리 팅처", note: "师傅(스푸)는 기사님을 부르는 말이에요" },
       { id: "stop-ahead", ko: "조금 앞에서 세워 주세요", zh: "前面停一下", pinyin: "qiánmiàn tíng yíxià", read: "치엔미엔 팅 이샤" },
@@ -54,8 +56,12 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
     id: "food",
     label: "식당",
     phrases: [
+      { id: "party-size", ko: "두 명이에요", zh: "两位", pinyin: "liǎng wèi", read: "량 웨이", note: "점원이 몇 분이세요(几位?) 하고 물을 때 써요. 세 명이면 三位(싼 웨이)예요" },
       { id: "menu", ko: "메뉴판 주세요", zh: "请给我菜单", pinyin: "qǐng gěi wǒ càidān", read: "칭 게이 워 차이딴" },
       { id: "this-one", ko: "이거 주세요", zh: "我要这个", pinyin: "wǒ yào zhège", read: "워 야오 쩌거", note: "메뉴나 사진을 손가락으로 가리키면서 보여 주세요" },
+      { id: "what-is-this", ko: "이거 뭐예요?", zh: "这是什么？", pinyin: "zhè shì shénme?", read: "쩌 스 선머?" },
+      { id: "recommend", ko: "추천 메뉴가 뭐예요?", zh: "有什么推荐的？", pinyin: "yǒu shénme tuījiàn de?", read: "여우 선머 투이지엔 더?" },
+      { id: "is-spicy", ko: "이거 매워요?", zh: "这个辣吗？", pinyin: "zhège là ma?", read: "쩌거 라 마?" },
       { id: "not-spicy", ko: "안 맵게 해 주세요", zh: "不要辣", pinyin: "bú yào là", read: "부야오 라" },
       { id: "mild-spicy", ko: "조금만 맵게 해 주세요", zh: "微辣", pinyin: "wēi là", read: "웨이라", note: "쓰촨·후난 식당은 조금 맵게(微辣)도 꽤 매워요" },
       { id: "no-coriander", ko: "고수 빼 주세요", zh: "不要香菜", pinyin: "bú yào xiāngcài", read: "부야오 샹차이" },
@@ -64,6 +70,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
       { id: "peanut-allergy", ko: "땅콩 알레르기가 있어요", zh: "我对花生过敏", pinyin: "wǒ duì huāshēng guòmǐn", read: "워 뚜이 화성 궈민" },
       { id: "water", ko: "물 한 잔 주세요", zh: "请给我一杯水", pinyin: "qǐng gěi wǒ yì bēi shuǐ", read: "칭 게이 워 이 뻬이 수이" },
       { id: "less-ice-sugar", ko: "얼음 빼고 덜 달게 해 주세요", zh: "去冰，少糖", pinyin: "qù bīng, shǎo táng", read: "취 빙, 사오 탕", note: "밀크티나 음료를 시킬 때 써요" },
+      { id: "eat-here", ko: "여기서 먹을게요", zh: "在这里吃", pinyin: "zài zhèlǐ chī", read: "짜이 쩌리 츠" },
       { id: "takeaway", ko: "포장해 주세요", zh: "帮我打包一下", pinyin: "bāng wǒ dǎbāo yíxià", read: "빵 워 다빠오 이샤" },
       { id: "bill", ko: "계산할게요", zh: "买单", pinyin: "mǎidān", read: "마이딴" },
     ],
@@ -77,6 +84,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
       { id: "discount", ko: "좀 깎아 주세요", zh: "便宜一点吧", pinyin: "piányi yìdiǎn ba", read: "피엔이 이디엔 바" },
       { id: "just-looking", ko: "그냥 구경할게요", zh: "我先看看", pinyin: "wǒ xiān kànkan", read: "워 시엔 칸칸" },
       { id: "other-color", ko: "다른 색 있어요?", zh: "有别的颜色吗？", pinyin: "yǒu bié de yánsè ma?", read: "여우 비에더 옌써 마?" },
+      { id: "other-size", ko: "다른 사이즈 있어요?", zh: "有别的尺码吗？", pinyin: "yǒu bié de chǐmǎ ma?", read: "여우 비에더 츠마 마?" },
       { id: "this-it", ko: "이걸로 할게요", zh: "就要这个", pinyin: "jiù yào zhège", read: "지우 야오 쩌거" },
       { id: "bag", ko: "봉투 하나 주세요", zh: "给我一个袋子", pinyin: "gěi wǒ yí ge dàizi", read: "게이 워 이거 따이쯔", note: "중국에서는 봉투값을 따로 받는 가게가 많아요" },
     ],
@@ -104,6 +112,19 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
     ],
   },
   {
+    id: "hotel",
+    label: "숙소",
+    phrases: [
+      { id: "check-in", ko: "체크인할게요", zh: "我要办理入住", pinyin: "wǒ yào bànlǐ rùzhù", read: "워 야오 빤리 루주" },
+      { id: "have-booking", ko: "예약했어요", zh: "我有预订", pinyin: "wǒ yǒu yùdìng", read: "워 여우 위딩", note: "예약 내역 화면도 같이 보여 주세요" },
+      { id: "check-out", ko: "체크아웃할게요", zh: "我要退房", pinyin: "wǒ yào tuìfáng", read: "워 야오 투이팡" },
+      { id: "luggage", ko: "짐 좀 맡길 수 있어요?", zh: "可以寄存行李吗？", pinyin: "kěyǐ jìcún xíngli ma?", read: "커이 지춘 싱리 마?" },
+      { id: "wifi", ko: "와이파이 비밀번호가 뭐예요?", zh: "WiFi密码是多少？", pinyin: "WiFi mìmǎ shì duōshao?", read: "와이파이 미마 스 뚜어사오?" },
+      { id: "no-hot-water", ko: "뜨거운 물이 안 나와요", zh: "没有热水", pinyin: "méiyǒu rèshuǐ", read: "메이여우 러수이" },
+      { id: "lost-room-card", ko: "방 카드키를 잃어버렸어요", zh: "我的房卡丢了", pinyin: "wǒ de fángkǎ diū le", read: "워더 팡카 띠우 러" },
+    ],
+  },
+  {
     id: "toilet",
     label: "화장실",
     phrases: [
@@ -117,6 +138,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
     label: "긴급",
     phrases: [
       { id: "help", ko: "도와주세요!", zh: "请帮帮我！", pinyin: "qǐng bāngbang wǒ!", read: "칭 빵빵 워!" },
+      { id: "it-hurts", ko: "여기가 아파요", zh: "我这里疼", pinyin: "wǒ zhèlǐ téng", read: "워 쩌리 텅", note: "이 화면을 보여 주면서 아픈 곳을 손으로 가리키세요" },
       { id: "police", ko: "경찰 불러 주세요", zh: "请帮我报警", pinyin: "qǐng bāng wǒ bàojǐng", read: "칭 빵 워 빠오징", note: "경찰 110 · 구급차 120 · 화재 119" },
       { id: "ambulance", ko: "구급차 불러 주세요", zh: "请帮我叫救护车", pinyin: "qǐng bāng wǒ jiào jiùhùchē", read: "칭 빵 워 쟈오 지우후처" },
       { id: "hospital", ko: "병원에 데려가 주세요", zh: "请带我去医院", pinyin: "qǐng dài wǒ qù yīyuàn", read: "칭 따이 워 취 이위엔" },
