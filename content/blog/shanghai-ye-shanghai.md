@@ -23,10 +23,9 @@ places: [shanghai/shanghai-ye-shanghai]
 - 중국어: 上海市黄浦区湖滨路168号无限极荟307
 - 한글: 상하이시 황푸구 후빈루 168호 우셴지후이 307호
 - 고덕링크: [예상하이 지도 열기](/shanghai/place/shanghai-ye-shanghai)
+- 따종디엔핑: [예상하이 페이지](https://www.dianping.com/shop/k135H9w7fdjirj0Y)
 
 ::photo /blog/shanghai-ye-shanghai/sign.jpg | 입구 간판. 오른쪽 벽에 미쉐린 인증패가 줄줄이 붙어 있다
-
-[따종디엔핑 예상하이 페이지](https://www.dianping.com/shop/k135H9w7fdjirj0Y)
 
 ## 베이징 오리구이
 
