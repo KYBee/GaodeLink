@@ -31,10 +31,6 @@ places: []
 
 ::photo /blog/shanghai-hwlt-tea-house/lanterns.jpg | 처마 밑 등
 
-::photo /blog/shanghai-hwlt-tea-house/lanterns2.jpg | 등 너머로 보이는 예원 건물
-
-::photo /blog/shanghai-hwlt-tea-house/lions.jpg | 난간의 사자상
-
 실내는 이런 느낌.
 
 ::photo /blog/shanghai-hwlt-tea-house/inside.jpg | 실내 자리. 벽에 산수화와 글씨가 걸려 있다
@@ -63,8 +59,6 @@ places: []
 ::photo /blog/shanghai-hwlt-tea-house/tea-set.jpg | 보온병, 주전자, 찻잔
 
 ::photo /blog/shanghai-hwlt-tea-house/tea-set2.jpg | 청자색 주전자와 유리 숙우
-
-::photo /blog/shanghai-hwlt-tea-house/tea-set3.jpg | 다른 차를 시키면 주전자도 다르다
 
 ::photo /blog/shanghai-hwlt-tea-house/teapot.jpg | 갈색 자사호 주전자
 
