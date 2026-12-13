@@ -39,6 +39,18 @@ places: [shanghai/shanghai-xinq-kaoba]
 
 ::photo /blog/shanghai-xinq-kaoba/case-skewers.jpg | 손잡이 색 다른 꼬치가 한 칸 가득
 
+::photo /blog/shanghai-xinq-kaoba/case-hanging.jpg | 위 칸에는 낭컹러우, 아래 칸에는 양꼬치
+
+::photo /blog/shanghai-xinq-kaoba/case-shelves.jpg | 이름표는 파파이 法排 (프렌치 랙, 뼈 붙은 양갈비)
+
+::photo /blog/shanghai-xinq-kaoba/case-shelf2.jpg | 고기 꼬치 칸
+
+::photo /blog/shanghai-xinq-kaoba/case-shelf3.jpg | 얇게 썬 고기 꼬치
+
+::photo /blog/shanghai-xinq-kaoba/case-shelf4.jpg | 양념한 꼬치들
+
+::photo /blog/shanghai-xinq-kaoba/case-shelf5.jpg | 이것저것 꽂혀 있는 칸
+
 ## 메뉴판 가격 (2025년 6월)
 
 테이블마다 메뉴판이 깔려 있는데 한국어, 영어는 없다.
