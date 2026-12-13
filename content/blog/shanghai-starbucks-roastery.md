@@ -49,3 +49,10 @@ places: []
 ::photo /blog/shanghai-starbucks-roastery/lattes.jpg | 아이스 커피랑 따뜻한 커피
 
 【채워 주세요: 칵테일·커피 맛 한두 줄】
+
+## 이거 시켜 봐
+
+- 커피 칵테일 하나는 꼭. 여기서만 마실 수 있는 메뉴다.
+  - 크리미한 게 좋으면 **Java on the Clouds 云上海岛** (럼 + 콜드브루 + 파인애플 커피 크림). 메뉴판 설명도 'Tropical, Creamy'. 우리가 마신 것.
+  - 고소한 쪽이 좋으면 **Nitro Coffee Martini 咖啡马天尼** (콜드브루 + 코냑 + 깔루아 + 아마레토). 메뉴판 설명은 'Silky, Nutty'. 이것도 우리가 마신 것.
+- 술을 안 마시면 일반 커피도 된다. 우리도 커피 두 잔을 같이 시켰다.
