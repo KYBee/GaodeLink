@@ -31,7 +31,7 @@ function readKey(): string | null {
 function collectSpots(article: HTMLElement): Spot[] {
   const targets = Array.from(article.querySelectorAll<HTMLElement>(".blog-prose > *, figure"));
   return targets.map((target, index) => {
-    const text = (target.tagName === "FIGURE" ? target.querySelector("figcaption")?.textContent || target.querySelector("img")?.getAttribute("src") : target.textContent) ?? "";
+    const text = (target.tagName === "FIGURE" ? target.querySelector("figcaption")?.textContent || target.querySelector("img")?.getAttribute("src") : target.innerText) ?? "";
     const quote = text.replace(/\s+/g, " ").trim().slice(0, 120);
     const mount = document.createElement("div");
     mount.dataset.reviewMount = "";
