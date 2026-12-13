@@ -54,7 +54,7 @@ places: []
 
 ::photo /blog/shanghai-starbucks-roastery/lattes.jpg | 아이스 커피랑 따뜻한 커피
 
-【채워 주세요: 칵테일·커피 맛 한두 줄】
+칵테일도 커피도 무난했다.
 
 ## 추천 메뉴
 
