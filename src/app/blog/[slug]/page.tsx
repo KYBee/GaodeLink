@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import BlogReview from "@/components/BlogReview";
 import JsonLd from "@/components/JsonLd";
 import PlaceCard from "@/components/PlaceCard";
 import SiteHeader from "@/components/SiteHeader";
@@ -69,7 +68,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           }
           return <div key={index} className="blog-prose" dangerouslySetInnerHTML={{ __html: block.html }} />;
         })}
-        <BlogReview slug={post.slug} />
       </article>
     </main>
   );
