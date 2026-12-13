@@ -23,3 +23,6 @@ test-results/
 # misc
 .DS_Store
 .omx/
+
+# 입국신고서 글자 인식 파일 (빌드 때 node_modules 에서 복사)
+public/ocr/
