@@ -1,0 +1,86 @@
+---
+title: "상하이 예원 테라스 찻집 훙워란탕(泓沃澜堂), 예원 내려다보며 차 마시는 곳"
+description: "빠니보틀·캡틴따거 영상에 나온 예원 화바오러우 테라스 찻집 훙워란탕(泓沃澜堂, HWLT Tea House). 차 메뉴와 가격, 마시는 법."
+date: "2026-12-13"
+visited: "2025-06"
+city: shanghai
+type: "가 본 곳 후기"
+cover: /blog/shanghai-hwlt-tea-house/balcony.jpg
+places: []
+---
+
+빠니보틀 중국 편에서 캡틴따거랑 마지막에 차 마시던 찻집이 여기다. 영상에서는 [31분 25초](https://www.youtube.com/watch?v=98_vKEuLZ0I&t=1885s)쯤부터 나온다. 예원 상가 한가운데 건물 위층 테라스라서, 앉으면 예원 지붕이랑 광장이 바로 눈앞에 있다.
+
+가게 이름은 **훙워란탕 泓沃澜堂**, 영어로는 HWLT Tea House. 예원 상가의 **화바오러우 华宝楼** (예원 안 공예품 상가 건물) 안에 있다. 고덕지도에서는 '泓沃澜堂'이나 '豫园华宝楼'로 찾으면 된다.
+
+::photo /blog/shanghai-hwlt-tea-house/sign.jpg | 입구 간판. 泓沃澜堂, 豫园华宝楼, HWLT Tea House
+
+## 테라스 자리
+
+자리는 실내도 있고 바깥 테라스도 있다. 테라스 난간에 금색 사자상이 줄지어 있고, 그 너머로 예원 건물이 보인다.
+
+::photo /blog/shanghai-hwlt-tea-house/balcony-day.jpg | 테라스 자리
+
+::photo /blog/shanghai-hwlt-tea-house/view-day.jpg | 테라스에서 본 맞은편 건물
+
+::photo /blog/shanghai-hwlt-tea-house/cheers.jpg | 차 한 잔 들고 광장 쪽으로
+
+해가 지면 처마 밑 등에 불이 들어온다.
+
+::photo /blog/shanghai-hwlt-tea-house/balcony.jpg | 불 켜진 등과 테라스
+
+::photo /blog/shanghai-hwlt-tea-house/lanterns.jpg | 처마 밑 등
+
+::photo /blog/shanghai-hwlt-tea-house/lanterns2.jpg | 등 너머로 보이는 예원 건물
+
+::photo /blog/shanghai-hwlt-tea-house/lions.jpg | 난간의 사자상
+
+실내는 이런 느낌.
+
+::photo /blog/shanghai-hwlt-tea-house/inside.jpg | 실내 자리. 벽에 산수화와 글씨가 걸려 있다
+
+## 차 메뉴
+
+메뉴판은 종이를 실로 묶은 책 모양이다. 차 이름이 붓글씨로 써 있고 옆에 영어가 같이 있다. 가격 옆의 **位**는 '1인당'이라는 뜻이다. 사람 수대로 받는다.
+
+::photo /blog/shanghai-hwlt-tea-house/menu.jpg | 차 메뉴판
+
+메뉴판에서 보이는 것만 옮기면 이렇다(2025년 6월).
+
+| 차 | 한자 (뜻) | 가격 |
+|---|---|---|
+| 펑황단충 | 凤凰单枞 (광둥 펑황산 우롱차) | 1인 88위안 |
+| 바이무단 | 白牡丹 (흰 모란, 백차) | 1인 68위안 |
+| 위에광메이런 | 月光美人 (달빛 미인, 윈난 백차) | 1인 88위안 |
+| 톄뤄한 | 铁罗汉 (우이산 바위차) | 가격이 사진에 안 보임 |
+
+1인 88위안이면 한국 돈으로 1만 7천 원 정도다. (1위안 약 190원)
+
+## 차는 직접 우려 마신다
+
+차를 시키면 찻잎이 든 주전자, 찻잔, 숙우(우린 차를 옮겨 담는 유리 그릇), 뜨거운 물이 든 보온병이 쟁반째 나온다. 보온병 물을 부어 가면서 몇 번이고 우려 마시면 된다.
+
+::photo /blog/shanghai-hwlt-tea-house/tea-set.jpg | 보온병, 주전자, 찻잔
+
+::photo /blog/shanghai-hwlt-tea-house/tea-set2.jpg | 청자색 주전자와 유리 숙우
+
+::photo /blog/shanghai-hwlt-tea-house/tea-set3.jpg | 다른 차를 시키면 주전자도 다르다
+
+::photo /blog/shanghai-hwlt-tea-house/teapot.jpg | 갈색 자사호 주전자
+
+우리 테이블엔 차 말고도 리치랑 진피 맛 해바라기씨(陈皮瓜子)가 있었다.
+
+::photo /blog/shanghai-hwlt-tea-house/lychee.jpg | 리치
+
+::photo /blog/shanghai-hwlt-tea-house/melon-seeds.jpg | 진피 맛 해바라기씨
+
+입구 쪽에서는 찻잎도 판다.
+
+::photo /blog/shanghai-hwlt-tea-house/tea-tins.jpg | 입구에 놓인 찻잎 통
+
+【채워 주세요: 우리가 시킨 차 이름, 맛 한두 줄, 리치·해바라기씨는 따로 시킨 건지 나온 건지】
+
+## 이거 시켜 봐
+
+- 【채워 주세요: 우리가 마신 차】 먼저.
+- 처음이면 **펑황단충 凤凰单枞** (향이 진한 광둥 우롱차)이나 **바이무단 白牡丹** (가벼운 백차).
