@@ -35,3 +35,11 @@ test("the coriander card news links to its phrase screen", async ({ page }) => {
   await page.getByRole("link", { name: "점원에게 보여 줄 화면 열기" }).click();
   await expect(page.getByTestId("phrase-zh")).toHaveText("不要香菜");
 });
+
+test("the phrase screen says who to show it to and shows the Korean meaning under the Chinese", async ({ page }) => {
+  await page.goto("/phrases?p=across-street");
+  await expect(page.getByTestId("phrase-show-to")).toHaveText("기사님께 보여 주기");
+  await expect(page.getByTestId("phrase-ko")).toHaveText("길 건너편에 내려 주세요");
+  await page.goto("/phrases?p=discount");
+  await expect(page.getByTestId("phrase-show-to")).toHaveText("점원에게 보여 주기");
+});

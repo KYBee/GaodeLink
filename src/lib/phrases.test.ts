@@ -17,7 +17,11 @@ describe("phrases", () => {
 
   it("covers the situations travellers need", () => {
     expect(PHRASE_GROUPS.map((group) => group.label)).toEqual(["기본", "택시", "식당", "쇼핑", "길 찾기", "결제", "숙소", "화장실", "긴급"]);
-    for (const group of PHRASE_GROUPS) expect(group.phrases.length, group.id).toBeGreaterThanOrEqual(3);
+    for (const group of PHRASE_GROUPS) {
+      expect(group.phrases.length, group.id).toBeGreaterThanOrEqual(3);
+      expect(group.showTo, group.id).toMatch(/보여 주기$/);
+    }
+    expect(findPhrase("across-street")?.showTo).toBe("기사님께 보여 주기");
   });
 
   it("uses the same words as the coriander and spicy card news", () => {

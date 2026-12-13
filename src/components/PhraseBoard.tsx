@@ -43,7 +43,7 @@ function speak(phrase: Phrase) {
 }
 
 // 남에게 내미는 화면이라 /show 화면처럼 야간 모드와 상관없이 흰 바탕에 검은 글자로 둔다.
-function PhraseScreen({ phrase }: { phrase: Phrase }) {
+function PhraseScreen({ phrase }: { phrase: Phrase & { showTo: string } }) {
   useEffect(() => {
     const { overflow } = document.body.style;
     document.body.style.overflow = "hidden";
@@ -97,20 +97,24 @@ function PhraseScreen({ phrase }: { phrase: Phrase }) {
         </button>
       </div>
 
-      <div className="flex flex-col items-center gap-5 py-6 text-center">
+      <div className="flex flex-col items-center gap-4 py-6 text-center">
+        <p data-testid="phrase-show-to" className="rounded-full bg-black px-4 py-1.5 text-[15px] font-bold text-white">
+          {phrase.showTo}
+        </p>
         <p lang="zh-CN" data-testid="phrase-zh" className={`zh break-all font-black leading-[1.08] ${phraseHanziSize(phrase.zh)}`}>
           {phrase.zh}
         </p>
-        <div className="space-y-1 text-lg text-neutral-700 sm:text-xl">
+        <p data-testid="phrase-ko" className="text-[26px] font-black leading-snug sm:text-[32px]">
+          {phrase.ko}
+        </p>
+        <div className="space-y-0.5 text-base text-neutral-600 sm:text-lg">
           <p lang="zh-Latn-pinyin">{phrase.pinyin}</p>
-          <p>{phrase.read}</p>
+          <p>발음: {phrase.read}</p>
         </div>
       </div>
 
-      <div className="space-y-2 text-center">
-        <p className="text-[26px] font-black leading-snug sm:text-[32px]">{phrase.ko}</p>
+      <div className="text-center">
         {phrase.note && <p className="text-[15px] text-neutral-700">{phrase.note}</p>}
-        <p className="pt-2 text-sm text-neutral-500">화면을 밝게 하고 상대에게 보여 주세요</p>
       </div>
     </div>
   );

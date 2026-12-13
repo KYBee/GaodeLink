@@ -17,6 +17,8 @@ export interface Phrase {
 export interface PhraseGroup {
   id: string;
   label: string;
+  /** 보여 주는 화면 맨 위에 붙는 말. 예: "기사님께 보여 주기" */
+  showTo: string;
   phrases: Phrase[];
 }
 
@@ -24,6 +26,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
   {
     id: "basic",
     label: "기본",
+    showTo: "상대방에게 보여 주기",
     phrases: [
       { id: "hello", ko: "안녕하세요", zh: "你好", pinyin: "nǐ hǎo", read: "니하오" },
       { id: "thanks", ko: "감사합니다", zh: "谢谢", pinyin: "xièxie", read: "씨에시에" },
@@ -40,6 +43,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
   {
     id: "taxi",
     label: "택시",
+    showTo: "기사님께 보여 주기",
     phrases: [
       { id: "take-me-here", ko: "여기로 가 주세요", zh: "请带我去这里", pinyin: "qǐng dài wǒ qù zhèlǐ", read: "칭 따이 워 취 쩌리", note: "주소나 가게 이름이 나온 화면을 같이 보여 주세요" },
       { id: "airport", ko: "공항으로 가 주세요", zh: "师傅，去机场", pinyin: "shīfu, qù jīchǎng", read: "스푸, 취 지창" },
@@ -55,6 +59,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
   {
     id: "food",
     label: "식당",
+    showTo: "점원에게 보여 주기",
     phrases: [
       { id: "party-size", ko: "두 명이에요", zh: "两位", pinyin: "liǎng wèi", read: "량 웨이", note: "점원이 몇 분이세요(几位?) 하고 물을 때 써요. 세 명이면 三位(싼 웨이)예요" },
       { id: "menu", ko: "메뉴판 주세요", zh: "请给我菜单", pinyin: "qǐng gěi wǒ càidān", read: "칭 게이 워 차이딴" },
@@ -78,6 +83,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
   {
     id: "shopping",
     label: "쇼핑",
+    showTo: "점원에게 보여 주기",
     phrases: [
       { id: "how-much", ko: "이거 얼마예요?", zh: "这个多少钱？", pinyin: "zhège duōshao qián?", read: "쩌거 뚜어사오 치엔?" },
       { id: "too-expensive", ko: "너무 비싸요", zh: "太贵了", pinyin: "tài guì le", read: "타이 꾸이 러" },
@@ -92,6 +98,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
   {
     id: "directions",
     label: "길 찾기",
+    showTo: "지나가는 사람에게 보여 주기",
     phrases: [
       { id: "how-to-get", ko: "여기 어떻게 가요?", zh: "这里怎么走？", pinyin: "zhèlǐ zěnme zǒu?", read: "쩌리 쩐머 저우?", note: "지도나 주소가 나온 화면을 같이 보여 주세요" },
       { id: "subway", ko: "지하철역이 어디예요?", zh: "地铁站在哪里？", pinyin: "dìtiě zhàn zài nǎlǐ?", read: "띠티에짠 짜이 나리?" },
@@ -102,6 +109,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
   {
     id: "pay",
     label: "결제",
+    showTo: "점원에게 보여 주기",
     phrases: [
       { id: "alipay", ko: "알리페이 돼요?", zh: "可以用支付宝吗？", pinyin: "kěyǐ yòng Zhīfùbǎo ma?", read: "커이 융 즈푸바오 마?" },
       { id: "i-scan", ko: "제가 QR 찍을게요", zh: "我扫你", pinyin: "wǒ sǎo nǐ", read: "워 싸오 니", note: "가게 QR 코드를 제 폰으로 찍어서 결제할 때" },
@@ -114,6 +122,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
   {
     id: "hotel",
     label: "숙소",
+    showTo: "프런트 직원에게 보여 주기",
     phrases: [
       { id: "check-in", ko: "체크인할게요", zh: "我要办理入住", pinyin: "wǒ yào bànlǐ rùzhù", read: "워 야오 빤리 루주" },
       { id: "have-booking", ko: "예약했어요", zh: "我有预订", pinyin: "wǒ yǒu yùdìng", read: "워 여우 위딩", note: "예약 내역 화면도 같이 보여 주세요" },
@@ -127,6 +136,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
   {
     id: "toilet",
     label: "화장실",
+    showTo: "직원에게 보여 주기",
     phrases: [
       { id: "where-toilet", ko: "화장실이 어디예요?", zh: "洗手间在哪里？", pinyin: "xǐshǒujiān zài nǎlǐ?", read: "시서우지엔 짜이 나리?" },
       { id: "use-toilet", ko: "화장실 좀 써도 될까요?", zh: "可以借用一下洗手间吗？", pinyin: "kěyǐ jièyòng yíxià xǐshǒujiān ma?", read: "커이 지에융 이샤 시서우지엔 마?" },
@@ -136,6 +146,7 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
   {
     id: "emergency",
     label: "긴급",
+    showTo: "주변 사람에게 보여 주기",
     phrases: [
       { id: "help", ko: "도와주세요!", zh: "请帮帮我！", pinyin: "qǐng bāngbang wǒ!", read: "칭 빵빵 워!" },
       { id: "it-hurts", ko: "여기가 아파요", zh: "我这里疼", pinyin: "wǒ zhèlǐ téng", read: "워 쩌리 텅", note: "이 화면을 보여 주면서 아픈 곳을 손으로 가리키세요" },
@@ -151,9 +162,13 @@ export const PHRASE_GROUPS: PhraseGroup[] = [
 
 export const ALL_PHRASES: Phrase[] = PHRASE_GROUPS.flatMap((group) => group.phrases);
 
-export function findPhrase(id: string | null | undefined): Phrase | undefined {
+export function findPhrase(id: string | null | undefined): (Phrase & { showTo: string }) | undefined {
   if (!id) return undefined;
-  return ALL_PHRASES.find((phrase) => phrase.id === id);
+  for (const group of PHRASE_GROUPS) {
+    const phrase = group.phrases.find((item) => item.id === id);
+    if (phrase) return { ...phrase, showTo: group.showTo };
+  }
+  return undefined;
 }
 
 export function phrasePath(id?: string): string {
