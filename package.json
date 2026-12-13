@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/copy-ocr-assets.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/copy-ocr-assets.mjs",
     "build": "next build",
     "preview": "serve out",
     "start": "next start",
@@ -16,13 +18,18 @@
     "normalize:places": "node scripts/normalize_places.mjs",
     "audit:city-mapping": "node scripts/audit_city_mapping.mjs",
     "fix:city-mapping": "node scripts/fix_city_mapping.mjs",
-    "patch:amap-links": "python3 scripts/patch_amap_links.py"
+    "patch:amap-links": "python3 scripts/patch_amap_links.py",
+    "copy:ocr": "node scripts/copy-ocr-assets.mjs"
   },
   "dependencies": {
+    "@tesseract.js-data/chi_sim": "^1.0.0",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/kor": "^1.0.0",
     "next": "16.1.6",
     "qrcode": "^1.5.4",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "tesseract.js": "^7.0.0"
   },
   "devDependencies": {
     "@playwright/test": "1.65.1",

@@ -75,9 +75,12 @@ export default function Home() {
           ))}
         </div>
 
-        <p className="text-sm text-[color:var(--muted)]">
+        <p className="flex flex-wrap gap-x-5 text-sm text-[color:var(--muted)]">
           <Link href="/guide" className="inline-flex min-h-11 items-center underline underline-offset-4">
             고덕지도가 처음이라면: 사용법 보기
+          </Link>
+          <Link href="/arrival-card" className="inline-flex min-h-11 items-center underline underline-offset-4">
+            중국 입국신고서 작성 가이드
           </Link>
         </p>
       </section>
