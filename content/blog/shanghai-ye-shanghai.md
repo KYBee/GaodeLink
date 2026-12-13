@@ -13,19 +13,24 @@ places: [shanghai/shanghai-ye-shanghai]
 
 ::photo /blog/shanghai-ye-shanghai/xintiandi.jpg | 신천지 입구 표지석
 
-- 신천지 바로 옆 무한극회(无限极荟) 쇼핑몰 안에 있다. 307호.
+- 신천지 바로 옆 우셴지후이(无限极荟) 쇼핑몰 안에 있다.
 - 미쉐린 가이드에 2019년부터 2025년까지 매년 이름을 올렸다. 입구 벽에 인증패가 쭉 걸려 있다.
 - 고덕지도에서 夜上海만 치면 이름이 같은 다른 가게도 같이 나와서, '夜上海 新天地'로 찾는 게 편하다.
 
 ::place shanghai/shanghai-ye-shanghai
 
+주소
+- 중국어: 上海市黄浦区湖滨路168号无限极荟307
+- 한글: 상하이시 황푸구 후빈루 168호 우셴지후이 307호
+- 고덕링크: [예상하이 지도 열기](/shanghai/place/shanghai-ye-shanghai)
+
 ::photo /blog/shanghai-ye-shanghai/sign.jpg | 입구 간판. 오른쪽 벽에 미쉐린 인증패가 줄줄이 붙어 있다
 
 [따종디엔핑 예상하이 페이지](https://www.dianping.com/shop/k135H9w7fdjirj0Y)
 
-## 베이징 오리구이 北京烤鸭
+## 베이징 오리구이
 
-오리는 요리사가 테이블 옆 카트에서 바로 썰어 준다.
+北京烤鸭(베이징카오야), 베이징 오리구이. 오리는 요리사가 테이블 옆 카트에서 바로 썰어 준다.
 
 ::photo /blog/shanghai-ye-shanghai/duck-carving.jpg | 카트 위에서 오리를 써는 중
 
@@ -41,11 +46,11 @@ places: [shanghai/shanghai-ye-shanghai]
 
 ## 같이 먹은 것
 
-**샤오롱바오 小笼包** (작은 찐만두). 한 판에 네 개 나온다.
+小笼包(샤오롱바오), 작은 찐만두. 한 판에 네 개 나온다.
 
 ::photo /blog/shanghai-ye-shanghai/xiaolongbao.jpg | 샤오롱바오
 
-**짜오류위피엔 糟溜鱼片** (술지게미 소스에 볶은 생선살). 하얀 생선살에 목이버섯, 완두콩이 들어가고, 소스가 묽어서 수프처럼 떠먹는다. 상하이 전통 요리라고 한다.
+糟溜鱼片(짜오류위피엔), 술지게미 소스에 볶은 생선살. 하얀 생선살에 목이버섯, 완두콩이 들어가고, 소스가 묽어서 수프처럼 떠먹는다. 상하이 전통 요리라고 한다.
 
 ::photo /blog/shanghai-ye-shanghai/fish-soup.jpg | 짜오류위피엔
 
@@ -53,7 +58,7 @@ places: [shanghai/shanghai-ye-shanghai]
 
 ::photo /blog/shanghai-ye-shanghai/noodles.jpg | 빨간 국물 국수
 
-맥주는 **칭다오 青岛啤酒**. 작은 병이다.
+맥주는 青岛啤酒(칭다오피주), 칭다오 맥주 작은 병.
 
 ::photo /blog/shanghai-ye-shanghai/beer.jpg | 칭다오 작은 병
 
@@ -63,9 +68,10 @@ places: [shanghai/shanghai-ye-shanghai]
 
 위에서 먹은 것들 중에 하나씩 시켜 먹어 봐도 좋을 듯.
 
-- **베이징 오리구이 北京烤鸭**
-- **오리 껍질 캐비어**
-- **샤오롱바오 小笼包**, **짜오류위피엔 糟溜鱼片**
+- 北京烤鸭(베이징카오야), 베이징 오리구이
+- 오리 껍질 캐비어
+- 小笼包(샤오롱바오), 작은 찐만두
+- 糟溜鱼片(짜오류위피엔), 술지게미 소스 생선살
 
 ## 메뉴판
 
@@ -73,4 +79,4 @@ places: [shanghai/shanghai-ye-shanghai]
 
 ::photo /blog/shanghai-ye-shanghai/dianping-menu-winter.jpg | 따종디엔핑에 올라온 겨울 특선 메뉴판
 
-맨 아래 작게 적힌 **另加收10%服务费**는 계산할 때 봉사료 10%가 따로 붙는다는 뜻이다.
+맨 아래 작게 적힌 另加收10%服务费는 계산할 때 봉사료 10%가 따로 붙는다는 뜻이다.
