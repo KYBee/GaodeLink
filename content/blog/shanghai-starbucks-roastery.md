@@ -19,6 +19,8 @@ places: []
 
 ::photo /blog/shanghai-starbucks-roastery/cask.jpg | 위층에서 내려다본 매장. 왼쪽이 구리 통
 
+::photo /blog/shanghai-starbucks-roastery/cask2.jpg | 구리 통에 붙은 스타벅스 별 로고
+
 ## 커피 칵테일 咖啡特调鸡尾酒
 
 메뉴판 한 면이 통째로 커피 칵테일이다.
@@ -39,6 +41,8 @@ places: []
 우리는 칵테일 두 잔을 시켰다. 크림이 올라간 건 **Java on the Clouds**다. 다크 럼에 콜드브루, 라임, 시나몬 시럽을 넣고 파인애플 커피 크림을 얹는다고 메뉴판에 써 있다. 옆의 진한 갈색 잔은 **Nitro Coffee Martini**. 콜드브루에 코냑, 깔루아, 아마레토가 들어간다.
 
 ::photo /blog/shanghai-starbucks-roastery/cocktails.jpg | 왼쪽 Java on the Clouds, 오른쪽 Nitro Coffee Martini
+
+::photo /blog/shanghai-starbucks-roastery/cocktails2.jpg | 가까이서 본 두 잔
 
 칵테일 말고 커피도 두 잔 시켰다.
 
