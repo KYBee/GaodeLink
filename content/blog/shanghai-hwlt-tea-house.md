@@ -9,9 +9,9 @@ cover: /blog/shanghai-hwlt-tea-house/balcony.jpg
 places: []
 ---
 
-빠니보틀 중국 편에서 캡틴따거랑 마지막에 차 마시던 찻집이 여기다. 영상에서는 [31분 25초](https://www.youtube.com/watch?v=98_vKEuLZ0I&t=1885s)쯤부터 나온다. 예원 상가 한가운데 건물 위층 테라스라서, 앉으면 예원 지붕이랑 광장이 바로 눈앞에 있다.
+빠니보틀 중국 편에서 캡틴따거랑 마지막에 차 마시던 찻집이 여기다. 영상에서는 [31분 25초](https://www.youtube.com/watch?v=98_vKEuLZ0I&t=1885s)쯤부터 나온다. 예원 상가 한가운데 건물 위층 테라스에 있다.
 
-가게 이름은 **훙워란탕 泓沃澜堂**, 영어로는 HWLT Tea House. 예원 상가에 있는 **화바오러우 华宝楼** (공예품 상가 건물) 안에 있다. 고덕지도에서는 '泓沃澜堂'이나 '豫园华宝楼'로 찾으면 된다.
+가게 이름은 **훙워란탕 泓沃澜堂**, 영어로는 HWLT Tea House. 그 건물이 **화바오러우 华宝楼** (공예품 상가 건물)다. 고덕지도에서는 '泓沃澜堂'이나 '豫园华宝楼'로 찾으면 된다.
 
 ::photo /blog/shanghai-hwlt-tea-house/sign.jpg | 입구 간판. 泓沃澜堂, 豫园华宝楼, HWLT Tea House
 
