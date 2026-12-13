@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { bundlePath } from "@/lib/bundles";
+import { getAllCardNews } from "@/lib/cardnews";
 import {
   bundles,
   getPublishedRegionCategoryPairs,
@@ -44,5 +45,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...home, ...regions, ...categories, ...bundlePages, ...places];
+  const cardNews: MetadataRoute.Sitemap = getAllCardNews().map((item) => ({
+    url: `${SITE_URL}/cardnews/${item.slug}`,
+    lastModified: item.date,
+    changeFrequency: "monthly",
+    priority: 0.5,
+  }));
+  const cardNewsIndex: MetadataRoute.Sitemap = cardNews.length
+    ? [{ url: `${SITE_URL}/cardnews`, changeFrequency: "weekly", priority: 0.6 }]
+    : [];
+
+  return [...home, ...regions, ...categories, ...bundlePages, ...cardNewsIndex, ...cardNews, ...places];
 }
