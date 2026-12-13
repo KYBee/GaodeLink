@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import SiteHeader from "@/components/SiteHeader";
 import { getAllCardNews, getCardNews } from "@/lib/cardnews";
@@ -44,6 +45,14 @@ export default async function CardNewsPage({ params }: { params: Promise<{ slug:
             </li>
           ))}
         </ol>
+        {item.link && (
+          <Link
+            href={item.link.href}
+            className="flex min-h-12 items-center justify-center rounded-2xl bg-[color:var(--point-strong)] px-5 text-base font-bold text-white"
+          >
+            {item.link.label}
+          </Link>
+        )}
       </article>
     </main>
   );
