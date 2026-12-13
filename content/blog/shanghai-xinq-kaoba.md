@@ -11,7 +11,7 @@ places: [shanghai/shanghai-xinq-kaoba]
 
 상하이 가기 전에 육식맨 상하이 편을 봤는데, 거기 나온 양꼬치집이 있길래 직접 찾아가 봤다. 신장식 꼬치집 신큐 카오바(新Q烤吧). 영상에서는 [6분 41초](https://www.youtube.com/watch?v=rEhSfTXJN7k&t=401s)쯤부터 나온다.
 
-간 날은 2025년 6월 16일 월요일. 저녁 8시 조금 안 돼서 도착했는데 웨이팅 없이 바로 앉았고, 10시 다 돼서야 나왔다.
+웨이팅 없이 바로 앉았다.
 
 ::place shanghai/shanghai-xinq-kaoba
 
@@ -76,7 +76,7 @@ places: [shanghai/shanghai-xinq-kaoba]
 
 ::photo /blog/shanghai-xinq-kaoba/camel-beer.jpg | 낙타 그림 캔맥주
 
-::photo /blog/shanghai-xinq-kaoba/table.jpg | 9시 반쯤 테이블
+::photo /blog/shanghai-xinq-kaoba/table.jpg | 한창 먹던 중의 테이블
 
 골라 온 꼬치 중에 실패한 게 하나도 없었다. 전부 맛있었다. 상하이에서 양꼬치 먹을 데 찾는다면 여기 추천.
 
