@@ -54,9 +54,7 @@ places: []
 
 ::photo /blog/shanghai-starbucks-roastery/lattes.jpg | 아이스 커피랑 따뜻한 커피
 
-<div style="background:#fff3b0;border:1px solid #e0b800;border-radius:8px;padding:10px 12px;margin:14px 0;color:#222"><b>Q5.</b> Java on the Clouds(크림 올린 잔) 맛은?<br><span style="color:#555">보기: ① 좋았다 · ② 보통 · ③ 별로 · 모름</span></div>
-
-<div style="background:#fff3b0;border:1px solid #e0b800;border-radius:8px;padding:10px 12px;margin:14px 0;color:#222"><b>Q6.</b> Nitro Coffee Martini(진한 갈색 잔) 맛은?<br><span style="color:#555">보기: ① 좋았다 · ② 보통 · ③ 별로 · 모름</span></div>
+칵테일도 커피도 무난했다.
 
 ## 추천 메뉴
 

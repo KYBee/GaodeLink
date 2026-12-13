@@ -11,7 +11,7 @@ places: [shanghai/shanghai-wei-xiang-zhai]
 
 상하이에서 마장면으로 유명한 집이라길래 가 봤다. 웨이샹자이(味香斋).
 
-본점은 화이하이루 근처 雁荡路(옌당루)에 있고, 요즘은 지점도 여러 곳 생겼다고 한다. 미쉐린 빕구르망에는 2021년부터 2023년까지 올랐다. 트립닷컴 후기를 보면 1인 30위안대다.
+본점은 화이하이루 근처 雁荡路(옌당루)에 있고, 요즘은 지점도 여러 곳 생겼다. 우리가 간 곳은 본점이 아니라 예원 근처 대형마트 1층에 있는 지점이었다. 미쉐린 빕구르망에는 2021년부터 2023년까지 올랐다. 트립닷컴 후기를 보면 1인 30위안대다.
 
 ::place shanghai/shanghai-wei-xiang-zhai
 
@@ -20,7 +20,6 @@ places: [shanghai/shanghai-wei-xiang-zhai]
 - 한글: 상하이시 황푸구 옌당루 14호
 - 고덕링크: [웨이샹자이 지도 열기](/shanghai/place/shanghai-wei-xiang-zhai)
 
-<div style="background:#fff3b0;border:1px solid #e0b800;border-radius:8px;padding:10px 12px;margin:14px 0;color:#222"><b>Q7.</b> 우리가 간 곳이 옌당루(雁荡路) 본점이었어?<br><span style="color:#555">보기: 예 · 아니오 · 모름</span></div>
 
 ## 마장면 麻酱面
 
@@ -58,8 +57,4 @@ places: [shanghai/shanghai-wei-xiang-zhai]
 - **麻酱馄饨(마장훈툰)**, 깨장 소스 완탕
 - **煎蛋(지엔단)**, 달걀 프라이
 
-<div style="background:#fff3b0;border:1px solid #e0b800;border-radius:8px;padding:10px 12px;margin:14px 0;color:#222"><b>Q8.</b> 마장면 맛은?<br><span style="color:#555">보기: ① 좋았다 · ② 보통 · ③ 별로 · 모름</span></div>
-
-<div style="background:#fff3b0;border:1px solid #e0b800;border-radius:8px;padding:10px 12px;margin:14px 0;color:#222"><b>Q9.</b> 제일 좋았던 건? (여러 개 가능)<br><span style="color:#555">보기: ① 마장면 · ② 라러우 · ③ 소고기 국 · ④ 깨장 완탕 · ⑤ 달걀 프라이 · 모름</span></div>
-
-<div style="background:#fff3b0;border:1px solid #e0b800;border-radius:8px;padding:10px 12px;margin:14px 0;color:#222"><b>Q10.</b> 결제는 뭘로 했어?<br><span style="color:#555">보기: ① 알리페이 · ② 위챗페이 · ③ 현금 · 모름</span></div>
+마장면은 꾸덕하고 맛있었다. 이날 먹은 것 중에 마장면이 제일 좋았다. 결제는 알리페이로 했다.

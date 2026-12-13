@@ -6,7 +6,7 @@ visited: "2025-06"
 city: shanghai
 type: "가 본 곳 후기"
 cover: /blog/shanghai-hwlt-tea-house/balcony.jpg
-places: []
+places: [shanghai/shanghai-hwlt-tea-house]
 ---
 
 빠니보틀 중국 편에서 캡틴따거랑 마지막에 차 마시던 찻집이 여기다. 영상에서는 [31분 25초](https://www.youtube.com/watch?v=98_vKEuLZ0I&t=1885s)쯤부터 나온다. 예원 상가 한가운데 건물 위층 테라스에 있다.
@@ -16,8 +16,13 @@ places: []
 주소
 - 중국어: 上海市黄浦区方浜中路265号 豫园华宝楼
 - 한글: 상하이시 황푸구 팡빈중루 265호 예원 화바오러우
+- 고덕링크: [훙워란탕 지도 열기](/shanghai/place/shanghai-hwlt-tea-house)
 
 고덕지도에서는 '泓沃澜堂'이나 '豫园华宝楼'로 찾으면 된다.
+
+찻집은 화바오러우 2층에 있다. 건물에 들어가서 올라가다 보면 '이 건물이 맞나?' 싶은데, 그 건물이 맞다. 그대로 2층까지 올라가면 된다.
+
+::place shanghai/shanghai-hwlt-tea-house
 
 ::photo /blog/shanghai-hwlt-tea-house/sign.jpg | 입구 간판. 泓沃澜堂, 豫园华宝楼, HWLT Tea House
 

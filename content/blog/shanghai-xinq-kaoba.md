@@ -9,7 +9,7 @@ cover: /blog/shanghai-xinq-kaoba/skewers.jpg
 places: [shanghai/shanghai-xinq-kaoba]
 ---
 
-상하이 가기 전에 육식맨 상하이 편을 봤는데, 거기 나온 양꼬치집에 가 봤다. 신장식 꼬치집 신큐 카오바(新Q烤吧). 2025년, 2026년 영상에서는 [6분 41초](https://www.youtube.com/watch?v=rEhSfTXJN7k&t=401s)쯤부터 나온다. 따종디엔핑(大众点评) 필수맛집 목록에 올랐다는 기사도 있다.
+상하이 가기 전에 육식맨 상하이 편을 봤는데, 거기 나온 양꼬치집에 가 봤다. 신장식 꼬치집 신큐 카오바(新Q烤吧). 영상에서는 [6분 41초](https://www.youtube.com/watch?v=rEhSfTXJN7k&t=401s)쯤부터 나온다.
 
 웨이팅 없이 바로 앉았다.
 
