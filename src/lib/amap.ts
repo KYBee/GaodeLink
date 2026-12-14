@@ -8,6 +8,12 @@ const REGION_CITY_FALLBACK: Record<string, string> = {
   dalian: "210200",
   xian: "610100",
   nanjing: "320100",
+  chongqing: "500000",
+  zhangjiajie: "430800",
+  chengdu: "510100",
+  shenzhen: "440300",
+  guangzhou: "440100",
+  yanji: "222400",
   harbin: "230100",
 };
 
@@ -235,6 +241,12 @@ export const AMAP_REGION_BOUNDS: Record<string, AmapBounds> = {
   dalian: { lat1: 40.2, lon1: 120.97, lat2: 38.72, lon2: 123.52 },
   yantai: { lat1: 38.4, lon1: 119.57, lat2: 36.27, lon2: 121.95 },
   nanjing: { lat1: 32.62, lon1: 118.37, lat2: 31.23, lon2: 119.23 },
+  chongqing: { lat1: 32.21, lon1: 105.29, lat2: 28.16, lon2: 110.2 },
+  zhangjiajie: { lat1: 29.81, lon1: 109.68, lat2: 28.87, lon2: 111.33 },
+  chengdu: { lat1: 31.44, lon1: 102.99, lat2: 30.08, lon2: 104.9 },
+  shenzhen: { lat1: 22.87, lon1: 113.75, lat2: 22.44, lon2: 114.63 },
+  guangzhou: { lat1: 23.94, lon1: 112.95, lat2: 22.56, lon2: 114.06 },
+  yanji: { lat1: 44.51, lon1: 127.45, lat2: 41.6, lon2: 131.31 },
 };
 
 export function buildAndroidAppIntentUrl(

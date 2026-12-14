@@ -1,15 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import CategoryTabs from "@/components/CategoryTabs";
-import PlaceListClient from "@/components/PlaceListClient";
-import SiteHeader from "@/components/SiteHeader";
-import { CATEGORIES, REGION_LABELS, REGIONS } from "@/lib/constants";
-import { categoryTabs, countByCategory, resolveRegion } from "@/lib/cityOverview";
-import {
-  getPlacesByRegionCategory,
-  getPublishedPlacesByRegion,
-  getPublishedRegionCategoryPairs,
-} from "@/lib/data";
+import CityPlaceList from "@/components/CityPlaceList";
+import { REGION_LABELS, REGIONS } from "@/lib/constants";
+import { getPlacesByRegionCategory, getPublishedRegionCategoryPairs } from "@/lib/data";
 import {
   buildPageMetadata,
   categoryDescription,
@@ -52,7 +45,7 @@ export async function generateMetadata({
   });
 }
 
-// 장소 목록: 제목 + 분류 탭 + 카드. PC는 제목과 탭이 한 줄, 카드 세 칸.
+// 장소 목록: 도시 화면과 같은 화면에서 분류만 바꿔 보여 준다.
 export default async function CategoryPage({
   params,
 }: {
@@ -61,39 +54,8 @@ export default async function CategoryPage({
   const { region: rawRegion, category: rawCategory } = await params;
   const region = rawRegion as RegionId;
   const category = rawCategory as CategoryId;
-
-  const places = getPlacesByRegionCategory(region, category);
-  if (places.length === 0) {
+  if (getPlacesByRegionCategory(region, category).length === 0) {
     notFound();
   }
-
-  const current = CATEGORIES.find((item) => item.id === category);
-  const regionInfo = resolveRegion(region);
-  const regionLabel = REGION_LABELS[region] ?? regionInfo.label_ko;
-  const tabs = categoryTabs(countByCategory(getPublishedPlacesByRegion(region)));
-
-  return (
-    <main className="grid-overlay min-h-screen">
-      <SiteHeader back={{ href: `/${region}`, label: regionLabel }} />
-      <section className="container flex flex-col gap-3.5 pb-12 pt-3.5 md:gap-6 md:pb-14 md:pt-9">
-        <div className="flex flex-col gap-3.5 md:flex-row md:flex-wrap md:items-center md:justify-between md:gap-4">
-          <div className="flex items-baseline gap-2.5 md:gap-3.5">
-            <h1 className="text-[26px] font-black tracking-tight md:text-4xl">
-              {regionLabel} {current?.label_ko ?? category}
-            </h1>
-            <span lang="zh-CN" className="zh text-lg font-bold text-[color:var(--muted)] md:text-[26px]">
-              {regionInfo.label_zh}
-            </span>
-          </div>
-          <CategoryTabs region={region} tabs={tabs} active={category} />
-        </div>
-
-        <PlaceListClient places={places} />
-
-        <p className="hidden text-sm text-[color:var(--muted)] md:block">
-          PC에서 &quot;지도 열기&quot;를 누르면 폰으로 넘기는 QR이 떠요.
-        </p>
-      </section>
-    </main>
-  );
+  return <CityPlaceList region={region} category={category} />;
 }

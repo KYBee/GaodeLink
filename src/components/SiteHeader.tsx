@@ -24,18 +24,18 @@ export function BackChevron() {
 
 const NAV_LINK = "inline-flex min-h-11 items-center text-[15px] font-bold transition hover:text-[color:var(--accent-text)]";
 
-// 폰: 로고(또는 뒤로) + 야간 모드 + 내 리스트. PC: 위쪽 띠에 메뉴와 전체 검색까지.
+// 폰: 로고(또는 뒤로) + 중국어 + 화면 모드 + 내 리스트. PC: 위쪽 띠에 메뉴와 전체 검색까지.
 export default function SiteHeader({ back }: SiteHeaderProps) {
   const showBlog = hasBlogPosts();
   return (
     <header className="md:border-b md:border-[color:var(--ring)]/12 md:bg-[color:var(--card)]">
       <nav
         aria-label="사이트 이동"
-        className="container flex items-center justify-between gap-3 pt-4 md:flex-wrap md:gap-x-7 md:gap-y-3 md:py-3.5"
+        className="container flex items-center justify-between gap-2 pt-4 md:flex-wrap md:gap-x-7 md:gap-y-3 md:py-3.5"
       >
         {back ? (
           <>
-            <Link href={back.href} className="flex min-h-11 items-center gap-1.5 text-[15px] font-bold md:hidden">
+            <Link href={back.href} className="flex min-h-11 items-center gap-1.5 whitespace-nowrap text-[15px] font-bold md:hidden">
               <BackChevron />
               {back.label}
             </Link>
@@ -60,9 +60,22 @@ export default function SiteHeader({ back }: SiteHeaderProps) {
           <Link href="/guide" className={NAV_LINK}>
             고덕지도 안내
           </Link>
+          <Link href="/phrases" className={NAV_LINK}>
+            급할 때 중국어
+          </Link>
         </div>
-        <div className="flex items-center gap-2 md:flex-[1_1_240px] md:justify-end md:gap-2.5">
+        <div className="flex items-center gap-1.5 md:flex-[1_1_240px] md:justify-end md:gap-2.5">
           <HeaderSearch className="hidden max-w-80 flex-[1_1_200px] md:block" inputClassName="h-11 text-sm" />
+          {/* 폰에는 메뉴 줄이 없어서 급할 때 쓰는 중국어로 바로 가는 작은 버튼을 둔다. */}
+          <Link
+            href="/phrases"
+            aria-label="급할 때 쓰는 중국어"
+            className="flex size-11 shrink-0 items-center justify-center rounded-full border-[1.5px] border-[color:var(--ring)]/30 text-[17px] font-black transition hover:border-[color:var(--ring)]/60 md:hidden"
+          >
+            <span aria-hidden="true" lang="zh-CN" className="zh">
+              中
+            </span>
+          </Link>
           <ThemeToggle />
           <MyListLink />
         </div>

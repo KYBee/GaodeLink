@@ -40,3 +40,17 @@ test("a restaurant with a Dianping link shows a button that opens it", async ({ 
   await page.goto("/shanghai/place/shanghai-the-bund");
   await expect(page.getByText(/디엔핑/)).toHaveCount(0);
 });
+
+test("old shared addresses still land on the same place (public/_redirects)", async ({ page }) => {
+  // 예전 /place/{slug} 중 도시 접두어 없는 상하이 slug 는 상하이 장소로 간다.
+  await page.goto("/place/mixue");
+  await expect(page).toHaveURL(/\/shanghai\/place\/shanghai-mixue$/);
+  // 예전 /go/{slug} 는 한 페이지(/go?key=)가 장소를 찾아 연다.
+  await page.goto("/go/shanghai-the-bund");
+  await expect(page).toHaveURL(/\/go\?key=shanghai-the-bund$/);
+  await expect(page.getByRole("button", { name: "중국어명 복사", exact: true })).toBeVisible();
+  // 예전처럼 모르는 키는 404, 키가 틀린 /go?key= 는 안내 문구.
+  expect((await page.goto("/go/no-such-place"))?.status()).toBe(404);
+  await page.goto("/go?key=no-such-place");
+  await expect(page.getByRole("heading", { name: "장소를 찾을 수 없습니다" })).toBeVisible();
+});

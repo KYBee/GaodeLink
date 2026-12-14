@@ -82,6 +82,9 @@ export default function Home() {
           <Link href="/arrival-card" className="inline-flex min-h-11 items-center underline underline-offset-4">
             중국 입국신고서 작성 가이드
           </Link>
+          <Link href="/phrases" className="inline-flex min-h-11 items-center underline underline-offset-4">
+            급할 때 쓰는 중국어
+          </Link>
         </p>
       </section>
     </main>

@@ -1,0 +1,933 @@
+[
+  {
+    "id": "ckg-0001",
+    "slug": "hongyadong",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "홍야동",
+    "name_zh": "洪崖洞",
+    "tags": [
+      "야경",
+      "전통건축"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "강변 절벽에 지은 다층 전통식 건물 단지",
+    "long_desc": "자링강(嘉陵江) 변 절벽을 따라 조각루(吊脚楼) 양식으로 지은 상업·관광 단지다. 밤 조명이 켜진 모습이 충칭의 대표 야경으로 꼽힌다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B4%AA%E5%B4%96%E6%B4%9E&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "洪崖洞",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0002",
+    "slug": "jiefangbei",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "해방비",
+    "name_zh": "解放碑步行街",
+    "tags": [
+      "번화가",
+      "쇼핑"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "충칭 도심 한가운데의 기념비와 보행가",
+    "long_desc": "항일전쟁 승리를 기념하는 해방비를 중심으로 한 위중구(渝中区)의 중심 상권이다. 주변에 쇼핑몰과 음식점이 밀집해 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%A7%A3%E6%94%BE%E7%A2%91%E6%AD%A5%E8%A1%8C%E8%A1%97&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "解放碑步行街",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0003",
+    "slug": "liziba-station",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "리쯔바역",
+    "name_zh": "李子坝轻轨穿楼观景平台",
+    "tags": [
+      "경전철",
+      "포토스폿"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "경전철이 아파트 건물을 관통하는 역",
+    "long_desc": "충칭 경전철 2호선이 주거 건물 중간을 통과하는 리쯔바역이다. 역 아래 전망대에서 열차가 건물로 들어가는 모습을 볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%9D%8E%E5%AD%90%E5%9D%9D%E8%BD%BB%E8%BD%A8%E7%A9%BF%E6%A5%BC%E8%A7%82%E6%99%AF%E5%B9%B3%E5%8F%B0&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "李子坝轻轨穿楼观景平台",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0004",
+    "slug": "ciqikou",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "츠치커우 고진",
+    "name_zh": "磁器口古镇",
+    "tags": [
+      "옛거리",
+      "간식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "자링강 변의 오래된 상점가 마을",
+    "long_desc": "명·청대 부두 마을의 골목이 남아 있는 옛 거리다. 꽈배기 과자 마화(麻花) 등 간식 가게가 늘어서 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%A3%81%E5%99%A8%E5%8F%A3%E5%8F%A4%E9%95%87&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "磁器口古镇",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0005",
+    "slug": "yangtze-cableway",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "장강삭도",
+    "name_zh": "长江索道",
+    "tags": [
+      "케이블카",
+      "강풍경"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "양쯔강을 가로지르는 도심 케이블카",
+    "long_desc": "위중구와 남안구(南岸区)를 잇는 공중 케이블카다. 강과 양안의 고층 빌딩을 내려다볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%95%BF%E6%B1%9F%E7%B4%A2%E9%81%93&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "长江索道",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0006",
+    "slug": "wulong-karst",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "우룽 카르스트",
+    "name_zh": "武隆喀斯特旅游区",
+    "tags": [
+      "세계유산",
+      "근교"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "천연 돌다리와 협곡이 있는 카르스트 지형",
+    "long_desc": "충칭 시내에서 남동쪽으로 떨어진 우룽구의 유네스코 세계자연유산 지역이다. 천생삼교(天生三桥) 등 거대한 석회암 지형이 있으며 당일 투어로 많이 간다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%AD%A6%E9%9A%86%E5%96%80%E6%96%AF%E7%89%B9%E6%97%85%E6%B8%B8%E5%8C%BA&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "武隆喀斯特旅游区",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0007",
+    "slug": "korean-provisional-government",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "대한민국 임시정부 청사",
+    "name_zh": "大韩民国临时政府旧址",
+    "tags": [
+      "역사",
+      "한국"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "광복 직전까지 임시정부가 머문 청사 유적",
+    "long_desc": "1940년부터 1945년까지 대한민국 임시정부가 사용한 연화지(莲花池) 청사 건물이다. 전시실에 당시 자료가 남아 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E9%9F%A9%E6%B0%91%E5%9B%BD%E4%B8%B4%E6%97%B6%E6%94%BF%E5%BA%9C%E6%97%A7%E5%9D%80&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "大韩民国临时政府旧址",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0008",
+    "slug": "nanshan-one-tree",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "난산 일과수 전망대",
+    "name_zh": "南山一棵树观景台",
+    "tags": [
+      "야경",
+      "전망대"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "난산 위에서 도심을 내려다보는 전망대",
+    "long_desc": "남안구 난산(南山) 중턱의 전망대로, 양쯔강과 자링강이 만나는 위중 반도의 야경을 볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E5%B1%B1%E4%B8%80%E6%A3%B5%E6%A0%91%E8%A7%82%E6%99%AF%E5%8F%B0&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "南山一棵树观景台",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0009",
+    "slug": "eling-park",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "어링공원",
+    "name_zh": "鹅岭公园",
+    "tags": [
+      "공원",
+      "전망"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "위중 반도 고지대의 전망 공원",
+    "long_desc": "위중구 언덕 위의 공원으로 전망 누각에서 충칭 시내와 두 강을 조망할 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%B9%85%E5%B2%AD%E5%85%AC%E5%9B%AD&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "鹅岭公园",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0010",
+    "slug": "eling-no2-factory",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "어링 이창 문창원",
+    "name_zh": "鹅岭二厂文创公园",
+    "tags": [
+      "문화공간",
+      "포토스폿"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "옛 인쇄공장을 개조한 문화창의 단지",
+    "long_desc": "옛 공장 건물을 카페, 상점, 전시 공간으로 바꾼 복합 문화 단지다. 옥상에서 도심 풍경을 볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%B9%85%E5%B2%AD%E4%BA%8C%E5%8E%82%E6%96%87%E5%88%9B%E5%85%AC%E5%9B%AD&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "鹅岭二厂文创公园",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0011",
+    "slug": "shibati",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "십팔제",
+    "name_zh": "十八梯传统风貌区",
+    "tags": [
+      "옛거리",
+      "계단길"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "위중구 상하 시가지를 잇는 옛 계단 골목",
+    "long_desc": "해방비 일대와 강변 아래 동네를 잇던 계단길을 정비한 전통 거리 구역이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%81%E5%85%AB%E6%A2%AF%E4%BC%A0%E7%BB%9F%E9%A3%8E%E8%B2%8C%E5%8C%BA&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "十八梯传统风貌区",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0012",
+    "slug": "raffles-city-exploration-deck",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "래플스시티 탐색자 전망대",
+    "name_zh": "来福士探索者景观台",
+    "tags": [
+      "전망대",
+      "건축"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "고층 빌딩 위 수평 스카이브리지 전망대",
+    "long_desc": "차오톈먼(朝天门) 래플스시티 고층 빌딩 위에 가로로 놓인 '크리스털' 구조물의 전망 공간이다. 두 강의 합류 지점을 내려다볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%9D%A5%E7%A6%8F%E5%A3%AB%E6%8E%A2%E7%B4%A2%E8%80%85%E6%99%AF%E8%A7%82%E5%8F%B0&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "来福士探索者景观台",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0013",
+    "slug": "three-gorges-museum",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "삼협박물관",
+    "name_zh": "重庆中国三峡博物馆",
+    "tags": [
+      "박물관",
+      "역사"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "삼협과 충칭 역사를 다루는 대형 박물관",
+    "long_desc": "충칭 지역사와 싼샤(三峡) 지역 유물을 전시하는 국가급 박물관이다. 인민대례당 맞은편에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E4%B8%AD%E5%9B%BD%E4%B8%89%E5%B3%A1%E5%8D%9A%E7%89%A9%E9%A6%86&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "重庆中国三峡博物馆",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0014",
+    "slug": "peoples-auditorium",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "인민대례당",
+    "name_zh": "重庆市人民大礼堂",
+    "tags": [
+      "건축",
+      "랜드마크"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "전통 궁전 양식의 대형 회당 건물",
+    "long_desc": "1950년대에 지은 궁전식 지붕의 대형 회당으로 충칭의 대표 건축물이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E5%B8%82%E4%BA%BA%E6%B0%91%E5%A4%A7%E7%A4%BC%E5%A0%82&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "重庆市人民大礼堂",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0015",
+    "slug": "shancheng-trail",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "산성보도",
+    "name_zh": "山城步道",
+    "tags": [
+      "산책로",
+      "옛동네"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "절벽 지형을 따라 이어지는 도심 산책로",
+    "long_desc": "위중구 경사지를 따라 계단과 오솔길로 연결한 산책로다. 옛 주택가와 강 풍경을 함께 볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B1%B1%E5%9F%8E%E6%AD%A5%E9%81%93&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "山城步道",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0016",
+    "slug": "two-rivers-cruise",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "양강 유람선",
+    "name_zh": "两江游",
+    "tags": [
+      "야경",
+      "유람선"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "양쯔강과 자링강 합류부 야경 유람선",
+    "long_desc": "차오톈먼 일대에서 출발해 두 강을 돌며 홍야동과 강변 야경을 보는 유람선이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%A4%E6%B1%9F%E6%B8%B8&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "两江游",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0017",
+    "slug": "qiansimen-bridge",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "천사문대교",
+    "name_zh": "千厮门嘉陵江大桥",
+    "tags": [
+      "야경",
+      "다리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "홍야동 맞은편 야경을 보는 다리",
+    "long_desc": "자링강을 건너는 다리로, 다리 위와 건너편 강변에서 홍야동 야경을 정면으로 볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%83%E5%8E%AE%E9%97%A8%E5%98%89%E9%99%B5%E6%B1%9F%E5%A4%A7%E6%A1%A5&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "千厮门嘉陵江大桥",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0018",
+    "slug": "chongqing-grand-theater",
+    "region": "chongqing",
+    "category": "travel",
+    "name_ko": "충칭 대극원",
+    "name_zh": "重庆大剧院",
+    "tags": [
+      "건축",
+      "야경"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "자링강변 유리 외관 공연장",
+    "long_desc": "장베이쭈이 강변에 있는 대형 공연장이다. 유리 외관에 조명이 켜지는 야경으로 알려져 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E5%A4%A7%E5%89%A7%E9%99%A2&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "重庆大剧院",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0019",
+    "slug": "peijie-hotpot",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "페이제 훠궈",
+    "name_zh": "珮姐老火锅",
+    "tags": [
+      "훠궈",
+      "소기름"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "해방비 인근 소기름 충칭 훠궈집",
+    "long_desc": "소기름(牛油) 육수의 충칭식 훠궈를 내는 가게로 해방비 지점이 잘 알려져 있다. 오리 창자, 천엽(毛肚) 등 내장 재료가 대표 메뉴다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%8F%AE%E5%A7%90%E8%80%81%E7%81%AB%E9%94%85&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "珮姐老火锅",
+    "amap_search_city": "500000",
+    "region_code": "500000",
+    "is_chain": true
+  },
+  {
+    "id": "ckg-0020",
+    "slug": "haoyoulai-suanlafen",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "하오유라이 쏸라펀",
+    "name_zh": "好又来酸辣粉",
+    "tags": [
+      "쏸라펀",
+      "분식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "해방비 먹자골목의 쏸라펀 노포",
+    "long_desc": "고구마 전분 면을 새콤매운 국물에 말아 내는 쏸라펀(酸辣粉) 가게다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A5%BD%E5%8F%88%E6%9D%A5%E9%85%B8%E8%BE%A3%E7%B2%89&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "好又来酸辣粉",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0021",
+    "slug": "yangji-longfu",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "양지룽푸",
+    "name_zh": "杨记隆府",
+    "tags": [
+      "강호채",
+      "충칭요리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "충칭 강호채(江湖菜) 전문 레스토랑",
+    "long_desc": "매운 닭볶음 라즈지(辣子鸡), 마오쉐왕(毛血旺) 같은 충칭식 강호채를 내는 식당이다. 해방비 본점이 유명하다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%9D%A8%E8%AE%B0%E9%9A%86%E5%BA%9C&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "杨记隆府",
+    "amap_search_city": "500000",
+    "region_code": "500000",
+    "is_chain": true
+  },
+  {
+    "id": "ckg-0022",
+    "slug": "zhoushixiong-hotpot",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "저우스슝 훠궈",
+    "name_zh": "周师兄大刀腰片火锅",
+    "tags": [
+      "훠궈",
+      "돼지콩팥"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "얇게 저민 돼지 콩팥으로 유명한 훠궈",
+    "long_desc": "큰 칼로 얇게 저민 돼지 콩팥(腰片)을 대표 재료로 내는 충칭 훠궈 체인이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%91%A8%E5%B8%88%E5%85%84%E5%A4%A7%E5%88%80%E8%85%B0%E7%89%87%E7%81%AB%E9%94%85&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "周师兄大刀腰片火锅",
+    "amap_search_city": "500000",
+    "region_code": "500000",
+    "is_chain": true
+  },
+  {
+    "id": "ckg-0023",
+    "slug": "shancheng-laotangkou",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "산청라오탕커우",
+    "name_zh": "山城老堂口",
+    "tags": [
+      "충칭요리",
+      "홍야동"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "홍야동 근처의 옛 충칭 요리점",
+    "long_desc": "홍야동·해방비 근처에서 옛 충칭식 가정 요리를 내는 식당이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B1%B1%E5%9F%8E%E8%80%81%E5%A0%82%E5%8F%A3&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "山城老堂口",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0024",
+    "slug": "huashi-wanzamian",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "화스 완자몐",
+    "name_zh": "花市豌杂面",
+    "tags": [
+      "국수",
+      "완자몐"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "완두콩 고명 국수 완자몐 노포",
+    "long_desc": "삶은 완두콩과 다진 고기 양념을 얹은 국수 완자몐(豌杂面)으로 알려진 가게다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8A%B1%E5%B8%82%E8%B1%8C%E6%9D%82%E9%9D%A2&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "花市豌杂面",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0025",
+    "slug": "qinyun-dandanmian",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "친윈 라오타이포 탄탄면",
+    "name_zh": "秦云老太婆摊摊面",
+    "tags": [
+      "국수",
+      "탄탄면"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "충칭식 탄탄면 노포",
+    "long_desc": "매운 양념 비빔국수 탄탄면(摊摊面)을 내는 국숫집이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%A7%A6%E4%BA%91%E8%80%81%E5%A4%AA%E5%A9%86%E6%91%8A%E6%91%8A%E9%9D%A2&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "秦云老太婆摊摊面",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0026",
+    "slug": "liziba-liangshanji",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "리쯔바 량산지",
+    "name_zh": "李子坝梁山鸡",
+    "tags": [
+      "닭요리",
+      "리쯔바"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "리쯔바 일대의 매운 닭 전골",
+    "long_desc": "닭고기를 매운 양념에 끓여 내는 량산지(梁山鸡) 전문점으로 리쯔바역 근처에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%9D%8E%E5%AD%90%E5%9D%9D%E6%A2%81%E5%B1%B1%E9%B8%A1&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "李子坝梁山鸡",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0027",
+    "slug": "gaopangmei-noodles",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "가오팡메이 샤오몐",
+    "name_zh": "高胖妹面庄",
+    "tags": [
+      "샤오몐",
+      "량루커우"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "량루커우의 충칭 샤오몐 노포",
+    "long_desc": "충칭식 매운 국수 샤오몐(小面)을 내는 량루커우(两路口) 국숫집이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%AB%98%E8%83%96%E5%A6%B9%E9%9D%A2%E5%BA%84&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "高胖妹面庄",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0028",
+    "slug": "fan-niangniang-nuomituan",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "판냥냥 찹쌀주먹밥",
+    "name_zh": "范嬢嬢糯米团",
+    "tags": [
+      "아침식사",
+      "찹쌀"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "춘썬루의 찹쌀주먹밥 노점",
+    "long_desc": "찹쌀밥에 튀김, 절임 채소 등을 넣어 뭉친 눠미퇀(糯米团)을 파는 가게다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8C%83%E5%AC%A2%E5%AC%A2%E7%B3%AF%E7%B1%B3%E5%9B%A2&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "范嬢嬢糯米团",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0029",
+    "slug": "chunyang-tavern",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "춘양 라오주관",
+    "name_zh": "纯阳老酒馆",
+    "tags": [
+      "쓰촨요리",
+      "치싱강"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "치싱강의 옛 선술집 분위기 쓰촨요리점",
+    "long_desc": "치싱강(七星岗) 일대의 쓰촨·충칭 요리 식당으로 생강 토끼고기 등을 낸다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%BA%AF%E9%98%B3%E8%80%81%E9%85%92%E9%A6%86&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "纯阳老酒馆",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0030",
+    "slug": "dongting-hotpot",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "동팅 훠궈",
+    "name_zh": "洞亭火锅",
+    "tags": [
+      "훠궈",
+      "방공호"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "옛 방공호 안에 있는 훠궈집",
+    "long_desc": "전쟁 시기 방공호 동굴을 식당으로 쓰는 충칭 훠궈집이다. 위중구 중산싼루(中山三路)에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B4%9E%E4%BA%AD%E7%81%AB%E9%94%85&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "洞亭火锅",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0031",
+    "slug": "mafangwan-66",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "마팡완 66호",
+    "name_zh": "马房湾66号江湖菜",
+    "tags": [
+      "강호채",
+      "라즈지"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "충칭 강호채 전문 식당",
+    "long_desc": "라즈지(辣子鸡), 마오쉐왕(毛血旺) 등 충칭식 강호채를 내는 식당이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%A9%AC%E6%88%BF%E6%B9%BE66%E5%8F%B7%E6%B1%9F%E6%B9%96%E8%8F%9C&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "马房湾66号江湖菜",
+    "amap_search_city": "500000",
+    "region_code": "500000",
+    "is_chain": true
+  },
+  {
+    "id": "ckg-0032",
+    "slug": "ganpopo-tangyuan",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "간포포 라오자오 탕위안",
+    "name_zh": "甘婆婆醪糟汤圆",
+    "tags": [
+      "디저트",
+      "탕위안"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "단술 국물에 띄운 찹쌀경단",
+    "long_desc": "발효 찹쌀 단술 라오자오(醪糟)에 찹쌀경단 탕위안(汤圆)을 넣은 디저트 가게다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%94%98%E5%A9%86%E5%A9%86%E9%86%AA%E7%B3%9F%E6%B1%A4%E5%9C%86&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "甘婆婆醪糟汤圆",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0033",
+    "slug": "yanjing-lianggao",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "옌징 량가오",
+    "name_zh": "眼镜凉糕",
+    "tags": [
+      "디저트",
+      "량가오"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "흑설탕 시럽을 끼얹은 쌀묵 디저트",
+    "long_desc": "차가운 쌀묵 량가오(凉糕)에 흑설탕 시럽을 끼얹어 내는 디저트 가게다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9C%BC%E9%95%9C%E5%87%89%E7%B3%95&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "眼镜凉糕",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0034",
+    "slug": "pipayuan-hotpot",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "비파원 훠궈",
+    "name_zh": "枇杷园食为鲜火锅",
+    "tags": [
+      "훠궈",
+      "남산",
+      "야경"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "난산 산비탈의 초대형 훠궈집",
+    "long_desc": "난안구 난산 산비탈에 자리한 훠궈집으로, 좌석 수 기준 세계 최대 훠궈 식당으로 기네스에 올랐다. 시내 야경을 내려다보며 먹을 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%9E%87%E6%9D%B7%E5%9B%AD%E9%A3%9F%E4%B8%BA%E9%B2%9C%E7%81%AB%E9%94%85&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "枇杷园食为鲜火锅",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0035",
+    "slug": "ba-jiangjun-hotpot",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "바장군 훠궈",
+    "name_zh": "巴将军火锅",
+    "tags": [
+      "훠궈",
+      "무형문화유산"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "해방비의 무형문화유산 훠궈 브랜드",
+    "long_desc": "비법 육수가 충칭 무형문화유산으로 지정된 훠궈 브랜드다. 해방비 민취안루(民权路) 골목에 지점이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B7%B4%E5%B0%86%E5%86%9B%E7%81%AB%E9%94%85&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "巴将军火锅",
+    "amap_search_city": "500000",
+    "region_code": "500000",
+    "is_chain": true
+  },
+  {
+    "id": "ckg-0036",
+    "slug": "bayi-food-street",
+    "region": "chongqing",
+    "category": "food",
+    "name_ko": "바이 먹자거리",
+    "name_zh": "八一好吃街",
+    "tags": [
+      "먹자골목",
+      "해방비",
+      "샤오츠"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "해방비 옆 길거리 간식 골목",
+    "long_desc": "해방비 보행가 옆 바이루(八一路)에 있는 먹자골목이다. 쏸라펀(酸辣粉), 꼬치, 디저트 같은 충칭 샤오츠(小吃) 가게가 모여 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%AB%E4%B8%80%E5%A5%BD%E5%90%83%E8%A1%97&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "八一好吃街",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0037",
+    "slug": "guanyinqiao",
+    "region": "chongqing",
+    "category": "mart",
+    "name_ko": "관음교 보행가",
+    "name_zh": "观音桥步行街",
+    "tags": [
+      "쇼핑가",
+      "번화가"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "장베이구의 대형 쇼핑 상권",
+    "long_desc": "장베이구(江北区) 중심의 보행가로 대형 쇼핑몰과 음식점이 모여 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%A7%82%E9%9F%B3%E6%A1%A5%E6%AD%A5%E8%A1%8C%E8%A1%97&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "观音桥步行街",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0038",
+    "slug": "chenchangyin-mahua",
+    "region": "chongqing",
+    "category": "mart",
+    "name_ko": "천창인 마화",
+    "name_zh": "陈昌银麻花",
+    "tags": [
+      "기념품",
+      "마화"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "츠치커우의 꽈배기 과자 마화 가게",
+    "long_desc": "충칭 명물 과자 마화(麻花)를 파는 노포로 츠치커우 본점이 알려져 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%99%88%E6%98%8C%E9%93%B6%E9%BA%BB%E8%8A%B1&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "陈昌银麻花",
+    "amap_search_city": "500000",
+    "region_code": "500000",
+    "is_chain": true
+  },
+  {
+    "id": "ckg-0039",
+    "slug": "raffles-city-mall",
+    "region": "chongqing",
+    "category": "mart",
+    "name_ko": "래플스시티 충칭",
+    "name_zh": "重庆来福士购物中心",
+    "tags": [
+      "쇼핑몰",
+      "차오톈먼"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "차오톈먼의 대형 복합 쇼핑몰",
+    "long_desc": "차오톈먼 강변에 있는 래플스시티 복합단지의 쇼핑몰이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E6%9D%A5%E7%A6%8F%E5%A3%AB%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "重庆来福士购物中心",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0040",
+    "slug": "longhu-times-paradise-walk",
+    "region": "chongqing",
+    "category": "mart",
+    "name_ko": "룽후 스다이톈제",
+    "name_zh": "龙湖重庆时代天街",
+    "tags": [
+      "쇼핑몰"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다핑의 대형 쇼핑몰",
+    "long_desc": "위중구 다핑(大坪) 일대의 대형 쇼핑몰 단지다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%BE%99%E6%B9%96%E9%87%8D%E5%BA%86%E6%97%B6%E4%BB%A3%E5%A4%A9%E8%A1%97&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "龙湖重庆时代天街",
+    "amap_search_city": "500000",
+    "region_code": "500000",
+    "is_chain": true
+  },
+  {
+    "id": "ckg-0041",
+    "slug": "mixc-chongqing",
+    "region": "chongqing",
+    "category": "mart",
+    "name_ko": "충칭 완샹청",
+    "name_zh": "重庆万象城",
+    "tags": [
+      "쇼핑몰"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "주룽포구의 대형 쇼핑몰",
+    "long_desc": "주룽포구(九龙坡区)의 대형 쇼핑몰이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E4%B8%87%E8%B1%A1%E5%9F%8E&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "重庆万象城",
+    "amap_search_city": "500000",
+    "region_code": "500000",
+    "is_chain": true
+  },
+  {
+    "id": "ckg-0042",
+    "slug": "chongqing-times-square",
+    "region": "chongqing",
+    "category": "mart",
+    "name_ko": "충칭 타임스스퀘어",
+    "name_zh": "重庆时代广场",
+    "tags": [
+      "쇼핑몰",
+      "해방비",
+      "명품"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "해방비의 명품 백화점",
+    "long_desc": "해방비 쩌우룽루(邹容路)에 있는 쇼핑몰로, 명품 매장 위주다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%87%8D%E5%BA%86%E6%97%B6%E4%BB%A3%E5%B9%BF%E5%9C%BA&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "重庆时代广场",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0043",
+    "slug": "metropolitan-oriental-plaza",
+    "region": "chongqing",
+    "category": "mart",
+    "name_ko": "대도회 동방광장",
+    "name_zh": "大都会东方广场",
+    "tags": [
+      "쇼핑몰",
+      "해방비"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "해방비 중심의 대형 쇼핑몰",
+    "long_desc": "해방비 바이루와 쩌우룽루 사이의 복합 쇼핑몰이다. 같은 건물에 하얏트 호텔과 식당가가 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E9%83%BD%E4%BC%9A%E4%B8%9C%E6%96%B9%E5%B9%BF%E5%9C%BA&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "大都会东方广场",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0044",
+    "slug": "chongqing-department-store-jiefangbei",
+    "region": "chongqing",
+    "category": "mart",
+    "name_ko": "충칭백화점 본관",
+    "name_zh": "重百大楼",
+    "tags": [
+      "백화점",
+      "해방비",
+      "현지 브랜드"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "해방비의 충칭 토종 백화점",
+    "long_desc": "충칭 토종 유통기업 충바이(重百)의 해방비 본관 백화점이다. 민취안루(民权路)에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%87%8D%E7%99%BE%E5%A4%A7%E6%A5%BC&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "重百大楼",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0045",
+    "slug": "the-ring-mall",
+    "region": "chongqing",
+    "category": "mart",
+    "name_ko": "광환 쇼핑파크",
+    "name_zh": "光环购物公园",
+    "tags": [
+      "쇼핑몰",
+      "위베이",
+      "실내 식물원"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "위베이구의 신형 쇼핑몰",
+    "long_desc": "룽후 스다이톈제 옆 위베이구에 있는 쇼핑몰이다. 영어명은 The Ring이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%89%E7%8E%AF%E8%B4%AD%E7%89%A9%E5%85%AC%E5%9B%AD&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "光环购物公园",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  },
+  {
+    "id": "ckg-0046",
+    "slug": "beicheng-tianjie",
+    "region": "chongqing",
+    "category": "mart",
+    "name_ko": "베이청 톈제",
+    "name_zh": "龙湖北城天街",
+    "tags": [
+      "쇼핑몰",
+      "관인차오"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "관인차오 상권의 대형 쇼핑몰",
+    "long_desc": "관인차오 보행가 상권에 있는 룽후(龙湖) 계열 쇼핑몰이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%BE%99%E6%B9%96%E5%8C%97%E5%9F%8E%E5%A4%A9%E8%A1%97&city=500000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "龙湖北城天街",
+    "amap_search_city": "500000",
+    "region_code": "500000"
+  }
+]
