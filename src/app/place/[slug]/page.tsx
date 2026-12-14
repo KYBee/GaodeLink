@@ -5,6 +5,7 @@ import { REGION_LABELS } from "@/lib/constants";
 import {
   getBrandById,
   getPlaceById,
+  legacyPlaceRouteKeys,
   publishedPlaces,
   resolvePlaceBySlugInput,
 } from "@/lib/data";
@@ -18,12 +19,7 @@ import {
 // 예전에 공유된 /place/{id}, /place/{slug} 주소를 계속 열어 주는 호환 경로.
 // 검색엔진에는 /{region}/place/{slug} 를 정식 주소로 알린다.
 export function generateStaticParams() {
-  const keys = new Set<string>();
-  for (const place of publishedPlaces) {
-    keys.add(place.id);
-    keys.add(place.slug);
-  }
-  return Array.from(keys).map((slug) => ({ slug }));
+  return legacyPlaceRouteKeys(publishedPlaces).map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({
