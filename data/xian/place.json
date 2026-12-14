@@ -754,5 +754,211 @@
     "amap_search_keyword": "瑞幸咖啡",
     "amap_search_city": "610100",
     "region_code": "610100"
+  },
+  {
+    "id": "xan-0110",
+    "slug": "song-of-everlasting-sorrow",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "장한가 공연",
+    "name_zh": "长恨歌",
+    "tags": [
+      "공연",
+      "야간",
+      "화칭궁"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "화칭궁에서 하는 대형 야외 공연",
+    "long_desc": "당 현종과 양귀비 이야기를 화칭궁 야외 무대에서 펼치는 공연. 계절에 따라 공연 일정이 다르다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%95%BF%E6%81%A8%E6%AD%8C+%E5%8D%8E%E6%B8%85%E5%AE%AB&city=610100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "长恨歌 华清宫",
+    "amap_search_city": "610100",
+    "region_code": "610100"
+  },
+  {
+    "id": "xan-0111",
+    "slug": "beilin-museum",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "비림 박물관",
+    "name_zh": "碑林博物馆",
+    "tags": [
+      "박물관",
+      "서예",
+      "역사"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "옛 비석이 숲처럼 모인 박물관",
+    "long_desc": "역대 비석과 서예 작품이 모인 박물관으로 남문 근처에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97%E5%8D%9A%E7%89%A9%E9%A6%86&city=610100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "西安碑林博物馆",
+    "amap_search_city": "610100",
+    "region_code": "610100"
+  },
+  {
+    "id": "xan-0112",
+    "slug": "shuyuanmen",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "서원문 거리",
+    "name_zh": "书院门",
+    "tags": [
+      "거리",
+      "서예",
+      "기념품"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "붓과 서예 용품 가게가 모인 옛 거리",
+    "long_desc": "남문 안쪽에 붓, 먹, 서예 용품 가게가 모인 옛 거리.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B9%A6%E9%99%A2%E9%97%A8&city=610100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "书院门",
+    "amap_search_city": "610100",
+    "region_code": "610100"
+  },
+  {
+    "id": "xan-0113",
+    "slug": "daxingshan-temple",
+    "region": "xian",
+    "category": "travel",
+    "name_ko": "흥선사",
+    "name_zh": "大兴善寺",
+    "tags": [
+      "사찰",
+      "역사"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "수·당 시대부터 이어진 절",
+    "long_desc": "수·당 시대부터 이어진 밀교 사찰.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E5%85%B4%E5%96%84%E5%AF%BA&city=610100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "大兴善寺",
+    "amap_search_city": "610100",
+    "region_code": "610100"
+  },
+  {
+    "id": "xan-0114",
+    "slug": "weijia-liangpi",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "웨이자 량피",
+    "name_zh": "魏家凉皮",
+    "tags": [
+      "량피",
+      "체인",
+      "간식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "시안식 냉면 량피 체인",
+    "long_desc": "차가운 쌀면 량피(凉皮)와 러우자모를 파는 시안 체인.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%AD%8F%E5%AE%B6%E5%87%89%E7%9A%AE&city=610100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "魏家凉皮",
+    "amap_search_city": "610100",
+    "region_code": "610100",
+    "is_chain": true
+  },
+  {
+    "id": "xan-0115",
+    "slug": "fanji-roujiamo",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "판지 라즈러우",
+    "name_zh": "樊记腊汁肉夹馍",
+    "tags": [
+      "러우자모",
+      "노포"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "러우자모 노포",
+    "long_desc": "짭조름하게 조린 고기를 빵에 끼운 러우자모(肉夹馍) 노포.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%A8%8A%E8%AE%B0%E8%85%8A%E6%B1%81%E8%82%89%E5%A4%B9%E9%A6%8D+%E7%AB%B9%E7%AC%86%E5%B8%82&city=610100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "樊记腊汁肉夹馍 竹笆市",
+    "amap_search_city": "610100",
+    "region_code": "610100"
+  },
+  {
+    "id": "xan-0116",
+    "slug": "qinyu-roujiamo",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "친위 러우자모",
+    "name_zh": "秦豫肉夹馍",
+    "tags": [
+      "러우자모",
+      "현지인 맛집"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "줄 서는 러우자모 집",
+    "long_desc": "줄 서서 사 먹는 러우자모 가게.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%A7%A6%E8%B1%AB%E8%82%89%E5%A4%B9%E9%A6%8D+%E9%AA%A1%E9%A9%AC%E5%B8%82&city=610100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "秦豫肉夹馍 骡马市",
+    "amap_search_city": "610100",
+    "region_code": "610100"
+  },
+  {
+    "id": "xan-0117",
+    "slug": "chonghui-mutton-soup",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "충후이 수이펀양러우",
+    "name_zh": "崇辉澄城水盆羊肉",
+    "tags": [
+      "양고기",
+      "탕"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "맑은 양고기탕 수이펀양러우 집",
+    "long_desc": "맑은 양고기탕에 빵을 곁들이는 수이펀양러우(水盆羊肉) 가게.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B4%87%E8%BE%89%E6%BE%84%E5%9F%8E%E6%B0%B4%E7%9B%86%E7%BE%8A%E8%82%89&city=610100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "崇辉澄城水盆羊肉",
+    "amap_search_city": "610100",
+    "region_code": "610100"
+  },
+  {
+    "id": "xan-0118",
+    "slug": "laosunjia-paomo",
+    "region": "xian",
+    "category": "food",
+    "name_ko": "라오쑨자 파오모",
+    "name_zh": "老孙家",
+    "tags": [
+      "양고기",
+      "파오모",
+      "노포"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "양고기 파오모 노포",
+    "long_desc": "빵을 잘게 뜯어 양고기 국물에 말아 먹는 파오모(泡馍) 노포.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%80%81%E5%AD%99%E5%AE%B6%E7%BE%8A%E8%82%89%E6%B3%A1%E9%A6%8D&city=610100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "老孙家羊肉泡馍",
+    "amap_search_city": "610100",
+    "region_code": "610100"
+  },
+  {
+    "id": "xan-0119",
+    "slug": "xian-skp",
+    "region": "xian",
+    "category": "mart",
+    "name_ko": "시안 SKP",
+    "name_zh": "西安SKP",
+    "tags": [
+      "백화점",
+      "쇼핑"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "시안의 대형 백화점",
+    "long_desc": "시안 대표 대형 백화점.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89SKP&city=610100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "西安SKP",
+    "amap_search_city": "610100",
+    "region_code": "610100"
   }
 ]
