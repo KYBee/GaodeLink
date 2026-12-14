@@ -838,5 +838,274 @@
     "amap_search_keyword": "泡泡玛特",
     "amap_search_city": "320100",
     "region_code": "320100"
+  },
+  {
+    "id": "nkg-0041",
+    "slug": "qixia-mountain",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "치샤산",
+    "name_zh": "栖霞山",
+    "tags": [
+      "산",
+      "단풍",
+      "사찰"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "가을 단풍으로 유명한 산",
+    "long_desc": "난징 북동쪽의 산으로 가을 단풍과 치샤사 절로 유명하다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%A0%96%E9%9C%9E%E5%B1%B1&city=320100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "栖霞山",
+    "amap_search_city": "320100",
+    "region_code": "320100"
+  },
+  {
+    "id": "nkg-0042",
+    "slug": "niushou-mountain",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "뉴서우산",
+    "name_zh": "牛首山",
+    "tags": [
+      "불교",
+      "건축",
+      "근교"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "거대한 불정궁이 있는 불교 문화지구",
+    "long_desc": "부처 정골사리를 모신 불정궁이 있는 불교 문화 관광지.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%89%9B%E9%A6%96%E5%B1%B1%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8%E5%8C%BA&city=320100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "牛首山文化旅游区",
+    "amap_search_city": "320100",
+    "region_code": "320100"
+  },
+  {
+    "id": "nkg-0043",
+    "slug": "porcelain-tower-site",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "대보은사 유적",
+    "name_zh": "大报恩寺遗址",
+    "tags": [
+      "유적",
+      "박물관",
+      "야경"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "유리탑 유적 위에 지은 박물관",
+    "long_desc": "명나라 유리탑 대보은사 유적을 보존한 박물관형 관광지.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%8A%A5%E6%81%A9%E5%AF%BA%E9%81%97%E5%9D%80%E6%99%AF%E5%8C%BA&city=320100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "大报恩寺遗址景区",
+    "amap_search_city": "320100",
+    "region_code": "320100"
+  },
+  {
+    "id": "nkg-0044",
+    "slug": "hongshan-zoo",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "훙산 삼림동물원",
+    "name_zh": "红山森林动物园",
+    "tags": [
+      "동물원",
+      "아이와 함께"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "동물 복지로 알려진 시내 동물원",
+    "long_desc": "동물이 자연스럽게 지내도록 꾸민 시내 동물원.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%BA%A2%E5%B1%B1%E6%A3%AE%E6%9E%97%E5%8A%A8%E7%89%A9%E5%9B%AD&city=320100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "红山森林动物园",
+    "amap_search_city": "320100",
+    "region_code": "320100"
+  },
+  {
+    "id": "nkg-0045",
+    "slug": "librairie-avant-garde",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "셴펑 서점",
+    "name_zh": "先锋书店",
+    "tags": [
+      "서점",
+      "사진",
+      "실내"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "지하주차장을 고친 대형 서점",
+    "long_desc": "옛 지하주차장을 서점으로 바꾼 곳으로 사진 명소다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%88%E9%94%8B%E4%B9%A6%E5%BA%97+%E4%BA%94%E5%8F%B0%E5%B1%B1%E6%80%BB%E5%BA%97&city=320100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "先锋书店 五台山总店",
+    "amap_search_city": "320100",
+    "region_code": "320100"
+  },
+  {
+    "id": "nkg-0046",
+    "slug": "yihe-road",
+    "region": "nanjing",
+    "category": "travel",
+    "name_ko": "이허루",
+    "name_zh": "颐和路",
+    "tags": [
+      "거리",
+      "근대건축",
+      "산책"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "민국 시대 저택이 모인 거리",
+    "long_desc": "민국 시대 저택이 모인 조용한 거리로 산책 코스로 많이 걷는다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%A2%90%E5%92%8C%E8%B7%AF&city=320100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "颐和路",
+    "amap_search_city": "320100",
+    "region_code": "320100"
+  },
+  {
+    "id": "nkg-0047",
+    "slug": "lvliuju",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "뤼류쥐",
+    "name_zh": "绿柳居",
+    "tags": [
+      "채식",
+      "노포",
+      "난징요리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "100년 넘은 청진 채식 노포",
+    "long_desc": "청진 채식 요리와 난징 간식을 파는 노포.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8F%A4%E5%8D%97%E9%83%BD%E7%BB%BF%E6%9F%B3%E5%B1%85%E8%8F%9C%E9%A6%86&city=320100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "古南都绿柳居菜馆",
+    "amap_search_city": "320100",
+    "region_code": "320100"
+  },
+  {
+    "id": "nkg-0048",
+    "slug": "xiaochuniang",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "샤오추냥 화이양차이",
+    "name_zh": "小厨娘淮扬菜",
+    "tags": [
+      "화이양요리",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "화이양 요리 체인",
+    "long_desc": "달짝지근하고 담백한 화이양 요리를 파는 체인.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B0%8F%E5%8E%A8%E5%A8%98%E6%B7%AE%E6%89%AC%E8%8F%9C&city=320100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "小厨娘淮扬菜",
+    "amap_search_city": "320100",
+    "region_code": "320100",
+    "is_chain": true
+  },
+  {
+    "id": "nkg-0049",
+    "slug": "fangpo-cakes",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "팡포 가오퇀",
+    "name_zh": "芳婆糕团店",
+    "tags": [
+      "떡",
+      "간식",
+      "노포"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "난징 떡집",
+    "long_desc": "쌀떡과 단팥떡 등 난징 떡을 파는 가게.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8A%B3%E5%A9%86%E7%B3%95%E5%9B%A2%E5%BA%97&city=320100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "芳婆糕团店",
+    "amap_search_city": "320100",
+    "region_code": "320100"
+  },
+  {
+    "id": "nkg-0050",
+    "slug": "xiangji-noodles",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "샹지 면관",
+    "name_zh": "项记面馆",
+    "tags": [
+      "면",
+      "현지인 맛집"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "난징 국수집",
+    "long_desc": "현지인이 많이 찾는 난징식 국수집.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%A1%B9%E8%AE%B0%E9%9D%A2%E9%A6%86&city=320100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "项记面馆",
+    "amap_search_city": "320100",
+    "region_code": "320100"
+  },
+  {
+    "id": "nkg-0051",
+    "slug": "shiwangfu",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "스왕푸",
+    "name_zh": "狮王府",
+    "tags": [
+      "화이양요리",
+      "사자머리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "사자머리 고기완자로 알려진 화이양 요리집",
+    "long_desc": "큰 고기완자 사자머리(狮子头)가 대표 메뉴인 화이양 요리 식당.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%8B%AE%E7%8E%8B%E5%BA%9C&city=320100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "狮王府",
+    "amap_search_city": "320100",
+    "region_code": "320100"
+  },
+  {
+    "id": "nkg-0052",
+    "slug": "lianhu-cakes",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "롄후 가오퇀",
+    "name_zh": "莲湖糕团店",
+    "tags": [
+      "떡",
+      "간식",
+      "부자묘"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "부자묘 근처 떡·간식집",
+    "long_desc": "부자묘 근처에서 난징 떡과 간식을 파는 노포.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8E%B2%E6%B9%96%E7%B3%95%E5%9B%A2%E5%BA%97&city=320100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "莲湖糕团店",
+    "amap_search_city": "320100",
+    "region_code": "320100"
+  },
+  {
+    "id": "nkg-0053",
+    "slug": "hongda-crayfish",
+    "region": "nanjing",
+    "category": "food",
+    "name_ko": "훙다 룽샤",
+    "name_zh": "红大龙虾",
+    "tags": [
+      "민물가재",
+      "야식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "민물가재와 난징 뚝배기 요리집",
+    "long_desc": "민물가재와 난징식 뚝배기 요리를 파는 식당.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%BA%A2%E5%A4%A7%E9%BE%99%E8%99%BE&city=320100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "红大龙虾",
+    "amap_search_city": "320100",
+    "region_code": "320100"
   }
 ]
