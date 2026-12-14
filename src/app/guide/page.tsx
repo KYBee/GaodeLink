@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SiteHeader from "@/components/SiteHeader";
+import { AMAP_ANDROID_PACKAGE, AMAP_IOS_APP_STORE_URL } from "@/lib/amap";
 import { buildPageMetadata } from "@/lib/seo";
 
 export const dynamic = "force-static";
@@ -54,6 +55,9 @@ function Step({ n, title, children }: { n: number; title: string; children: Reac
 
 const ZH = "zh font-bold";
 
+const STORE_LINK =
+  "inline-flex min-h-12 items-center justify-center rounded-[14px] bg-[color:var(--point-strong)] px-5 text-[15px] font-bold text-white";
+
 export default function GuidePage() {
   return (
     <main className="grid-overlay">
@@ -75,8 +79,17 @@ export default function GuidePage() {
         <Step n={1} title="앱을 먼저 설치해요">
           <p>
             고덕지도는 폰 브라우저에서는 검색 결과를 보여 주지 않아요. 갤럭시는 구글 플레이, 아이폰은
-            앱스토어에서 ‘고덕지도’ 또는 ‘Amap’으로 검색해 설치해 주세요.
+            앱스토어에서 ‘고덕지도’ 또는 ‘Amap’으로 검색해 설치해 주세요. 아래 버튼을 누르면 바로 설치 화면으로
+            가요.
           </p>
+          <div className="flex flex-col gap-2 sm:flex-row">
+            <a className={STORE_LINK} href={`https://play.google.com/store/apps/details?id=${AMAP_ANDROID_PACKAGE}`} target="_blank" rel="noopener noreferrer">
+              안드로이드: 구글 플레이에서 받기
+            </a>
+            <a className={STORE_LINK} href={AMAP_IOS_APP_STORE_URL} target="_blank" rel="noopener noreferrer">
+              아이폰: 앱스토어에서 받기
+            </a>
+          </div>
           <p>
             앱을 처음 열면 휴대폰 번호로 로그인하라는 창이 뜰 수 있어요. 창을 닫고 고덕링크에서 ‘지도
             열기’를 한 번 더 누르면 검색 결과가 나와요. 로그인하지 않아도 검색과 길찾기는 돼요.
