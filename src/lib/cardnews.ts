@@ -14,6 +14,8 @@ export interface CardNews {
   description: string;
   date: string; // YYYY-MM-DD
   slides: CardNewsSlide[];
+  /** 카드뉴스 아래에 붙는 사이트 안 링크. 예: 같은 표현을 크게 보여 주는 /phrases 화면 */
+  link?: { href: string; label: string };
 }
 
 const CARDNEWS_DIR = path.join(process.cwd(), "content", "cardnews");
@@ -26,6 +28,7 @@ export function parseCardNews(slug: string, raw: string): CardNews {
     description: data.description ?? "",
     date: data.date ?? "",
     slides: Array.isArray(data.slides) ? data.slides.filter((slide) => slide && slide.src) : [],
+    link: data.link?.href?.startsWith("/") && data.link.label ? { href: data.link.href, label: data.link.label } : undefined,
   };
 }
 
