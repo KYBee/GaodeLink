@@ -56,6 +56,42 @@ export const REGIONS: Array<{
     label_zh: "南京",
     tagline: "역사 명소와 강남 감성",
   },
+  {
+    id: "chongqing",
+    label_ko: "충칭",
+    label_zh: "重庆",
+    tagline: "강변 야경과 훠궈의 산성",
+  },
+  {
+    id: "zhangjiajie",
+    label_ko: "장가계",
+    label_zh: "张家界",
+    tagline: "기암 봉우리와 협곡 절경",
+  },
+  {
+    id: "chengdu",
+    label_ko: "청두",
+    label_zh: "成都",
+    tagline: "판다와 쓰촨 요리",
+  },
+  {
+    id: "shenzhen",
+    label_ko: "선전",
+    label_zh: "深圳",
+    tagline: "테마파크와 전자상가",
+  },
+  {
+    id: "guangzhou",
+    label_ko: "광저우",
+    label_zh: "广州",
+    tagline: "딤섬과 주강 야경",
+  },
+  {
+    id: "yanji",
+    label_ko: "연길",
+    label_zh: "延吉",
+    tagline: "조선족 문화와 백두산 길목",
+  },
 ];
 
 export const CATEGORIES: Array<{
@@ -110,5 +146,11 @@ export const REGION_LABELS = REGIONS.reduce<Record<RegionId, string>>(
     dalian: "대련",
     yantai: "연태",
     nanjing: "난징",
+    chongqing: "충칭",
+    zhangjiajie: "장가계",
+    chengdu: "청두",
+    shenzhen: "선전",
+    guangzhou: "광저우",
+    yanji: "연길",
   }
 );

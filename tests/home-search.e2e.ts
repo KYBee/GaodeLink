@@ -36,7 +36,7 @@ test("home shows the headline, three steps and every city with its real place co
 
   const counts = publishedCounts();
   const cityLinks = page.locator("#regions a");
-  await expect(cityLinks).toHaveCount(8);
+  await expect(cityLinks).toHaveCount(Object.keys(counts).length);
   for (const [region, count] of Object.entries(counts)) {
     const card = page.locator(`#regions a[href="/${region}"]`);
     await expect(card).toHaveCount(1);
