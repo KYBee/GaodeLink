@@ -1,0 +1,689 @@
+[
+  {
+    "id": "szx-0001",
+    "slug": "window-of-the-world",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "세계지창",
+    "name_zh": "世界之窗",
+    "tags": [
+      "테마파크",
+      "미니어처"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "세계 명소 축소 모형을 모은 테마파크",
+    "long_desc": "세계 각국의 유명 건축물과 명소를 축소 모형으로 재현한 테마파크다. 화교성(华侨城) 지역에 있으며 에펠탑 모형이 상징이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%96%E7%95%8C%E4%B9%8B%E7%AA%97&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "世界之窗",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0002",
+    "slug": "happy-valley-shenzhen",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "선전 환러구",
+    "name_zh": "深圳欢乐谷",
+    "tags": [
+      "테마파크",
+      "놀이기구"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "화교성 지역의 대형 놀이공원",
+    "long_desc": "롤러코스터 등 놀이기구와 공연을 갖춘 대형 테마파크다. 세계지창, 금수중화 민속촌과 같은 화교성 관광권에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B7%B1%E5%9C%B3%E6%AC%A2%E4%B9%90%E8%B0%B7&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "深圳欢乐谷",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0003",
+    "slug": "splendid-china-folk-village",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "금수중화 민속촌",
+    "name_zh": "锦绣中华民俗村",
+    "tags": [
+      "민속촌",
+      "공연"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "중국 명소 축소판과 소수민족 마을",
+    "long_desc": "중국 각지 명소의 축소 모형과 소수민족 마을을 재현한 테마파크다. 저녁 대형 공연으로도 알려져 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%94%A6%E7%BB%A3%E4%B8%AD%E5%8D%8E%E6%B0%91%E4%BF%97%E6%9D%91&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "锦绣中华民俗村",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0004",
+    "slug": "ping-an-finance-centre",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "핑안 금융센터 전망대",
+    "name_zh": "深圳平安金融中心云际观光层",
+    "tags": [
+      "전망대",
+      "초고층"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "선전 최고층 빌딩의 고층 전망대",
+    "long_desc": "푸톈(福田) 중심업무지구에 있는 초고층 빌딩 핑안 금융센터의 전망층이다. 선전 시내와 홍콩 방향 경관을 내려다볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B7%B1%E5%9C%B3%E5%B9%B3%E5%AE%89%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%83%E4%BA%91%E9%99%85%E8%A7%82%E5%85%89%E5%B1%82&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "深圳平安金融中心云际观光层",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0005",
+    "slug": "shenzhen-safari-park",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "선전 야생동물원",
+    "name_zh": "深圳野生动物园",
+    "tags": [
+      "동물원",
+      "가족여행"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "사파리형 대형 야생동물원",
+    "long_desc": "차량이나 관람로를 따라 동물을 가까이 볼 수 있는 사파리형 동물원이다. 난산(南山)구 시리(西丽) 일대에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B7%B1%E5%9C%B3%E9%87%8E%E7%94%9F%E5%8A%A8%E7%89%A9%E5%9B%AD&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "深圳野生动物园",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0006",
+    "slug": "shenzhen-bay-park",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "선전만 공원",
+    "name_zh": "深圳湾公园",
+    "tags": [
+      "해안공원",
+      "산책"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "선전만을 따라 이어지는 해안 공원",
+    "long_desc": "선전만 해안을 따라 길게 조성된 공원으로 산책과 자전거를 즐기기 좋다. 바다 건너 홍콩 쪽 풍경이 보인다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B7%B1%E5%9C%B3%E6%B9%BE%E5%85%AC%E5%9B%AD&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "深圳湾公园",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0007",
+    "slug": "nantou-ancient-city",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "난터우 고성",
+    "name_zh": "南头古城",
+    "tags": [
+      "옛거리",
+      "문화"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "옛 성곽 마을을 살린 문화 거리",
+    "long_desc": "명청 시대 성곽 마을을 정비해 상점, 카페, 전시 공간이 들어선 거리다. 난산구에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "南头古城",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0008",
+    "slug": "gankeng-ancient-town",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "간컹 고진",
+    "name_zh": "甘坑古镇",
+    "tags": [
+      "객가마을",
+      "옛거리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "객가(客家) 전통 마을을 살린 고진",
+    "long_desc": "객가 전통 건축이 남은 마을을 관광지로 정비한 곳이다. 룽강(龙岗)구에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%94%98%E5%9D%91%E5%8F%A4%E9%95%87&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "甘坑古镇",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0009",
+    "slug": "sea-world-shekou",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "서커우 해상세계",
+    "name_zh": "海上世界",
+    "tags": [
+      "서커우",
+      "야경"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "옛 유람선을 중심으로 한 서커우 광장",
+    "long_desc": "옛 유람선 밍화룬(明华轮)을 중심으로 상점과 식당이 모인 서커우(蛇口) 지역 광장이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%B7%E4%B8%8A%E4%B8%96%E7%95%8C&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "海上世界",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0010",
+    "slug": "dongmen-pedestrian-street",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "동먼 보행가",
+    "name_zh": "东门老街",
+    "tags": [
+      "쇼핑거리",
+      "길거리음식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "뤄후의 오래된 상점가와 보행자 거리",
+    "long_desc": "뤄후(罗湖)구에 있는 오래된 상업 거리로 의류 상점과 길거리 음식이 많다. 뤄후 출입경 검문소에서 가깝다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%9C%E9%97%A8%E8%80%81%E8%A1%97&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "东门老街",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0011",
+    "slug": "dameisha-beach",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "다메이사 해변공원",
+    "name_zh": "大梅沙海滨公园",
+    "tags": [
+      "해변",
+      "바다"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "선전 동부의 대표 해수욕장",
+    "long_desc": "옌톈(盐田)구에 있는 해변 공원으로 선전 시민이 많이 찾는 해수욕장이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%A2%85%E6%B2%99%E6%B5%B7%E6%BB%A8%E5%85%AC%E5%9B%AD&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "大梅沙海滨公园",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0012",
+    "slug": "lianhuashan-park",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "롄화산 공원",
+    "name_zh": "莲花山公园",
+    "tags": [
+      "공원",
+      "전망"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "푸톈 중심부의 언덕 공원",
+    "long_desc": "푸톈 중심업무지구 북쪽의 공원으로 정상 광장에서 시민센터와 도심 스카이라인이 보인다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8E%B2%E8%8A%B1%E5%B1%B1%E5%85%AC%E5%9B%AD&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "莲花山公园",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0013",
+    "slug": "happy-harbour-bay-glory",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "환러강완(베이글로리 대관람차)",
+    "name_zh": "欢乐港湾",
+    "tags": [
+      "대관람차",
+      "야경"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "바오안 해변의 대관람차와 수변 공간",
+    "long_desc": "바오안(宝安)구 해변의 수변 상업·공원 지역으로 대관람차 완취즈광(湾区之光)이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%AC%A2%E4%B9%90%E6%B8%AF%E6%B9%BE&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "欢乐港湾",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0014",
+    "slug": "shuiwei-night-market",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "수이웨이 야시장",
+    "name_zh": "水围夜市",
+    "tags": [
+      "야시장",
+      "먹거리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "푸톈 출입경 근처의 먹자골목 야시장",
+    "long_desc": "푸톈구 수이웨이촌 일대의 야시장으로 노점과 식당이 모여 있다. 푸톈·황강 출입경에서 가깝다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B0%B4%E5%9B%B4%E5%A4%9C%E5%B8%82&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "水围夜市",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0015",
+    "slug": "fairy-lake-botanical-garden",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "셴후 식물원",
+    "name_zh": "仙湖植物园",
+    "tags": [
+      "식물원",
+      "사찰"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "우퉁산 자락의 대형 식물원",
+    "long_desc": "뤄후구 우퉁산 기슭의 식물원으로 경내에 사찰 훙파쓰(弘法寺)가 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%BB%99%E6%B9%96%E6%A4%8D%E7%89%A9%E5%9B%AD&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "仙湖植物园",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0016",
+    "slug": "xiaomeisha",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "샤오메이사",
+    "name_zh": "小梅沙",
+    "tags": [
+      "해변",
+      "해양관"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다메이사 옆의 해변 휴양지",
+    "long_desc": "다메이사 동쪽의 해변 휴양지로 해양 세계 시설이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B0%8F%E6%A2%85%E6%B2%99&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "小梅沙",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0017",
+    "slug": "wutong-mountain",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "우퉁산",
+    "name_zh": "梧桐山",
+    "tags": [
+      "등산",
+      "자연"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "선전에서 가장 높은 산",
+    "long_desc": "뤄후구와 옌톈구에 걸친 산으로 삼림공원 등산로가 조성되어 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%A2%A7%E6%A1%90%E5%B1%B1&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "梧桐山",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0018",
+    "slug": "oct-loft",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "화교성 창의문화원(OCT-LOFT)",
+    "name_zh": "华侨城创意文化园",
+    "tags": [
+      "예술",
+      "카페"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "옛 공장을 개조한 예술 단지",
+    "long_desc": "옛 공장 건물을 갤러리, 카페, 서점 등으로 바꾼 문화 단지다. 화교성 지역에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%8E%E4%BE%A8%E5%9F%8E%E5%88%9B%E6%84%8F%E6%96%87%E5%8C%96%E5%9B%AD&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "华侨城创意文化园",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0019",
+    "slug": "dafen-oil-painting-village",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "다펀 유화마을",
+    "name_zh": "大芬油画村",
+    "tags": [
+      "예술",
+      "그림"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "유화 공방과 화랑이 모인 마을",
+    "long_desc": "룽강구의 마을로 유화 공방과 화랑이 밀집해 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%94%BB%E6%9D%91&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "大芬油画村",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0020",
+    "slug": "happy-coast",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "환러하이안",
+    "name_zh": "欢乐海岸",
+    "tags": [
+      "수변",
+      "쇼핑"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "호수와 상업시설이 어우러진 수변 단지",
+    "long_desc": "화교성 지역의 수변 복합 단지로 상업시설과 해양 체험관이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%AC%A2%E4%B9%90%E6%B5%B7%E5%B2%B8&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "欢乐海岸",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0021",
+    "slug": "oct-east",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "둥부화교성",
+    "name_zh": "东部华侨城",
+    "tags": [
+      "리조트",
+      "테마파크"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다메이사 인근 산악 리조트·테마파크",
+    "long_desc": "옌톈구 산지에 조성된 리조트형 테마파크로 차시구(茶溪谷) 등 구역이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%9C%E9%83%A8%E5%8D%8E%E4%BE%A8%E5%9F%8E&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "东部华侨城",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0022",
+    "slug": "shenzhen-civic-center",
+    "region": "shenzhen",
+    "category": "travel",
+    "name_ko": "선전 시민센터",
+    "name_zh": "深圳市民中心",
+    "tags": [
+      "랜드마크",
+      "야경"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "푸톈 중심의 대형 지붕 건축물",
+    "long_desc": "푸톈 중심업무지구에 있는 시 정부 청사 겸 박물관 건물이다. 앞 광장에서 도심 야경을 본다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B7%B1%E5%9C%B3%E5%B8%82%E6%B0%91%E4%B8%AD%E5%BF%83&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "深圳市民中心",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0023",
+    "slug": "haidilao",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "하이디라오 훠궈",
+    "name_zh": "海底捞火锅",
+    "tags": [
+      "훠궈",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "서비스로 유명한 쓰촨식 훠궈 체인",
+    "long_desc": "쓰촨식 훠궈(火锅, 중국식 샤브샤브) 체인으로 선전 곳곳에 매장이 있다. 1인 손님도 이용하기 쉽다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%81%AB%E9%94%85&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "海底捞火锅",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0024",
+    "slug": "seasons-coconut-chicken",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "룬위안쓰지 코코넛닭 훠궈",
+    "name_zh": "润园四季椰子鸡",
+    "tags": [
+      "코코넛닭",
+      "선전명물"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "선전식 코코넛 닭 전골 대표 가게",
+    "long_desc": "코코넛 물에 닭을 넣어 끓이는 야쯔지(椰子鸡, 코코넛 닭 전골)로 알려진 선전의 체인이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B6%A6%E5%9B%AD%E5%9B%9B%E5%AD%A3%E6%A4%B0%E5%AD%90%E9%B8%A1&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "润园四季椰子鸡",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0025",
+    "slug": "chua-lam-dim-sum",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "차이란 홍콩식 딤섬",
+    "name_zh": "蔡澜港式点心",
+    "tags": [
+      "딤섬",
+      "홍콩식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "홍콩 미식가 차이란 이름의 딤섬 가게",
+    "long_desc": "홍콩 음식평론가 차이란(蔡澜)의 이름을 건 홍콩식 딤섬(点心) 전문점이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%94%A1%E6%BE%9C%E6%B8%AF%E5%BC%8F%E7%82%B9%E5%BF%83&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "蔡澜港式点心",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0026",
+    "slug": "baheli-beef-hotpot",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "바허리 소고기 훠궈",
+    "name_zh": "八合里牛肉火锅",
+    "tags": [
+      "차오산훠궈",
+      "소고기"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "차오산식 생소고기 훠궈 체인",
+    "long_desc": "부위별 생소고기를 맑은 육수에 데쳐 먹는 차오산(潮汕)식 소고기 훠궈 체인이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%AB%E5%90%88%E9%87%8C%E7%89%9B%E8%82%89%E7%81%AB%E9%94%85&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "八合里牛肉火锅",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0027",
+    "slug": "feidachu",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "페이다추 고추돼지볶음",
+    "name_zh": "费大厨辣椒炒肉",
+    "tags": [
+      "후난요리",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "고추돼지고기볶음으로 알려진 후난요리 체인",
+    "long_desc": "대표 메뉴 라자오차오러우(辣椒炒肉, 고추 돼지고기 볶음)로 알려진 후난요리 체인이다. 홍콩 손님에게도 인기로 보도됐다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%B4%B9%E5%A4%A7%E5%8E%A8%E8%BE%A3%E6%A4%92%E7%82%92%E8%82%89&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "费大厨辣椒炒肉",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0028",
+    "slug": "huaqiangbei",
+    "region": "shenzhen",
+    "category": "mart",
+    "name_ko": "화창베이",
+    "name_zh": "华强北步行街",
+    "tags": [
+      "전자상가",
+      "쇼핑"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "중국 최대급 전자상가 거리",
+    "long_desc": "휴대폰, 부품, 전자기기 상가가 밀집한 푸톈구의 상업 거리다. 홍콩발 여행자도 많이 찾는다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%8E%E5%BC%BA%E5%8C%97%E6%AD%A5%E8%A1%8C%E8%A1%97&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "华强北步行街",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0029",
+    "slug": "coco-park",
+    "region": "shenzhen",
+    "category": "mart",
+    "name_ko": "코코파크",
+    "name_zh": "星河COCO Park",
+    "tags": [
+      "쇼핑몰",
+      "푸톈"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "푸톈 중심가의 대형 쇼핑몰",
+    "long_desc": "푸톈구 거우우궁위안(购物公园)역 앞 쇼핑몰로 식당과 패션 매장이 많다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%98%9F%E6%B2%B3COCO%20Park&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "星河COCO Park",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0030",
+    "slug": "mixc-luohu",
+    "region": "shenzhen",
+    "category": "mart",
+    "name_ko": "완샹청(뤄후)",
+    "name_zh": "深圳万象城",
+    "tags": [
+      "쇼핑몰",
+      "마트"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "뤄후의 대형 복합 쇼핑몰",
+    "long_desc": "뤄후구 다쥐위안(大剧院)역 근처의 대형 쇼핑몰로 지하에 슈퍼마켓이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B7%B1%E5%9C%B3%E4%B8%87%E8%B1%A1%E5%9F%8E&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "深圳万象城",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0031",
+    "slug": "sams-club",
+    "region": "shenzhen",
+    "category": "mart",
+    "name_ko": "샘스클럽",
+    "name_zh": "山姆会员商店",
+    "tags": [
+      "창고형마트",
+      "홍콩인쇼핑"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "홍콩인 원정 쇼핑으로 알려진 창고형 마트",
+    "long_desc": "회원제 창고형 할인점으로 홍콩 주민들이 대량 구매하러 선전 매장을 찾는 것으로 보도됐다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B1%B1%E5%A7%86%E4%BC%9A%E5%91%98%E5%95%86%E5%BA%97&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "山姆会员商店",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0032",
+    "slug": "costco-shenzhen",
+    "region": "shenzhen",
+    "category": "mart",
+    "name_ko": "코스트코(선전)",
+    "name_zh": "开市客",
+    "tags": [
+      "창고형마트",
+      "홍콩인쇼핑"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "룽화구의 코스트코 매장",
+    "long_desc": "회원제 창고형 할인점 코스트코의 선전 매장이다. 개장 후 홍콩 쇼핑객이 몰린 것으로 보도됐다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BC%80%E5%B8%82%E5%AE%A2&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "开市客",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0033",
+    "slug": "mixc-world",
+    "region": "shenzhen",
+    "category": "mart",
+    "name_ko": "완샹톈디",
+    "name_zh": "万象天地",
+    "tags": [
+      "쇼핑몰",
+      "난산"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "난산의 개방형 쇼핑 단지",
+    "long_desc": "난산구 가오신위안(高新园) 일대의 개방형 상업 단지로 상점과 식당이 모여 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%87%E8%B1%A1%E5%A4%A9%E5%9C%B0&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "万象天地",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0034",
+    "slug": "holiday-plaza",
+    "region": "shenzhen",
+    "category": "mart",
+    "name_ko": "이톈 홀리데이 플라자",
+    "name_zh": "益田假日广场",
+    "tags": [
+      "쇼핑몰",
+      "화교성"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "세계지창 앞 쇼핑몰",
+    "long_desc": "화교성 세계지창역과 연결된 쇼핑몰이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%8A%E7%94%B0%E5%81%87%E6%97%A5%E5%B9%BF%E5%9C%BA&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "益田假日广场",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  }
+]

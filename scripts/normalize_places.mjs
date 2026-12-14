@@ -12,6 +12,12 @@ const REGION_CITY_MAP = {
   dalian: "210200",
   xian: "610100",
   nanjing: "320100",
+  chongqing: "500000",
+  zhangjiajie: "430800",
+  chengdu: "510100",
+  shenzhen: "440300",
+  guangzhou: "440100",
+  yanji: "222400",
   harbin: "230100",
 };
 const CATEGORY_ENUM = new Set(["travel", "food", "mart"]);

@@ -20,6 +20,12 @@ REGION_CITY_CODES: dict[str, str] = {
     "dalian": "210200",
     "yantai": "370600",
     "nanjing": "320100",
+    "chongqing": "500000",
+    "zhangjiajie": "430800",
+    "chengdu": "510100",
+    "shenzhen": "440300",
+    "guangzhou": "440100",
+    "yanji": "222400",
 }
 
 
