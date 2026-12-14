@@ -55,6 +55,23 @@ function readDataRegionIds(): RegionId[] {
   }
 }
 
+// 예전 주소(/place/{id|slug}, /go/{id|slug})를 열어 줄 장소 키 목록.
+// 새 도시를 넣기 전(2026-12-14) 공개돼 있던 장소만 담는다. 이후 추가한 장소는 이 주소가 공유된 적이 없다.
+// 모든 장소에 만들면 Cloudflare Pages 파일 수 한도(2만 개)를 넘는다.
+const LEGACY_PLACE_KEYS = new Set(
+  readJsonArray<string>(path.join(process.cwd(), "data", "legacy-place-keys.json"))
+);
+
+/** 예전 주소용 정적 페이지를 만들 키(id와 slug). 위 목록에 있는 것만 돌려준다. */
+export function legacyPlaceRouteKeys(list: Place[]): string[] {
+  const keys = new Set<string>();
+  for (const place of list) {
+    if (LEGACY_PLACE_KEYS.has(place.id)) keys.add(place.id);
+    if (LEGACY_PLACE_KEYS.has(place.slug)) keys.add(place.slug);
+  }
+  return Array.from(keys);
+}
+
 export const places = readDataRegionIds().flatMap((region) =>
   readRegionPlaces(region)
 );

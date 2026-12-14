@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { permanentRedirect } from "next/navigation";
-import { getPlaceById, publishedPlaces, resolvePlaceBySlugInput } from "@/lib/data";
+import { getPlaceById, legacyPlaceRouteKeys, publishedPlaces, resolvePlaceBySlugInput } from "@/lib/data";
 import RedirectClient from "./redirect-client";
 
 export const metadata: Metadata = {
@@ -8,12 +8,7 @@ export const metadata: Metadata = {
 };
 
 export function generateStaticParams() {
-  const keys = new Set<string>();
-  for (const place of publishedPlaces) {
-    keys.add(place.id);
-    keys.add(place.slug);
-  }
-  return Array.from(keys).map((slug) => ({ slug }));
+  return legacyPlaceRouteKeys(publishedPlaces).map((slug) => ({ slug }));
 }
 
 export default async function GoPage({
