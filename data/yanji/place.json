@@ -288,6 +288,26 @@
   },
   {
     "id": "ynj-0015",
+    "slug": "fangchuan",
+    "region": "yanji",
+    "category": "travel",
+    "name_ko": "방천 풍경구",
+    "name_zh": "防川风景名胜区",
+    "tags": [
+      "국경",
+      "전망대"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "북·중·러 세 나라 국경이 만나는 곳",
+    "long_desc": "훈춘시 끝자락의 풍경구로, 전망대에서 북한과 러시아, 두만강 하구 쪽을 바라볼 수 있다. 연길에서 차로 가는 당일 코스로 다녀온다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%98%B2%E5%B7%9D%E9%A3%8E%E6%99%AF%E5%90%8D%E8%83%9C%E5%8C%BA&city=222400&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "防川风景名胜区",
+    "amap_search_city": "222400",
+    "region_code": "222400"
+  },
+  {
+    "id": "ynj-0016",
     "slug": "shunji-cold-noodles",
     "region": "yanji",
     "category": "food",
@@ -308,7 +328,7 @@
     "is_chain": true
   },
   {
-    "id": "ynj-0016",
+    "id": "ynj-0017",
     "slug": "fuwudalou-cold-noodles",
     "region": "yanji",
     "category": "food",
@@ -329,7 +349,7 @@
     "is_chain": true
   },
   {
-    "id": "ynj-0017",
+    "id": "ynj-0018",
     "slug": "quanzhou-bibimbap",
     "region": "yanji",
     "category": "food",
@@ -350,7 +370,7 @@
     "is_chain": true
   },
   {
-    "id": "ynj-0018",
+    "id": "ynj-0019",
     "slug": "fengmao-skewers",
     "region": "yanji",
     "category": "food",
@@ -371,7 +391,170 @@
     "is_chain": true
   },
   {
-    "id": "ynj-0019",
+    "id": "ynj-0020",
+    "slug": "jinli-skewers",
+    "region": "yanji",
+    "category": "food",
+    "name_ko": "금리 꼬치",
+    "name_zh": "金利烤串",
+    "tags": [
+      "양꼬치",
+      "숯불"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "숯불에 굽는 연길식 꼬치집",
+    "long_desc": "소고기·양고기 꼬치(烤串)와 금전골(金钱骨), 송판육(松板肉) 꼬치를 숯불에 굽는 집이다. 연길 현지 꼬치집으로 여러 여행기에 이름이 오른다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%87%91%E5%88%A9%E7%83%A4%E4%B8%B2&city=222400&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "金利烤串",
+    "amap_search_city": "222400",
+    "region_code": "222400"
+  },
+  {
+    "id": "ynj-0021",
+    "slug": "tanbalu-korean-bbq",
+    "region": "yanji",
+    "category": "food",
+    "name_ko": "탄바로 숯불고기",
+    "name_zh": "炭吧炉朝鲜族烤肉",
+    "tags": [
+      "불고기",
+      "조선족"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "조선족식 숯불고기집",
+    "long_desc": "소고기와 돼지고기를 숯불에 구워 먹는 조선족식 고기구이(烤肉)집이다. 고급 고깃집 우바르탄(偶巴尔坛) 계열의 가벼운 브랜드로 소개된다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%82%AD%E5%90%A7%E7%82%89%E6%9C%9D%E9%B2%9C%E6%97%8F%E7%83%A4%E8%82%89&city=222400&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "炭吧炉朝鲜族烤肉",
+    "amap_search_city": "222400",
+    "region_code": "222400",
+    "is_chain": true
+  },
+  {
+    "id": "ynj-0022",
+    "slug": "zhenhaibei-shellfish",
+    "region": "yanji",
+    "category": "food",
+    "name_ko": "쩐하이베이 조개구이",
+    "name_zh": "震海贝烤贝",
+    "tags": [
+      "해산물",
+      "조개구이"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "가리비·조개를 굽는 해산물 구이집",
+    "long_desc": "가리비, 북방조개, 대게 같은 해산물을 숯불에 구워 내는 집이다. 연길 본점(总店)이 알려져 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%87%E6%B5%B7%E8%B4%9D%E7%83%A4%E8%B4%9D&city=222400&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "震海贝烤贝",
+    "amap_search_city": "222400",
+    "region_code": "222400"
+  },
+  {
+    "id": "ynj-0023",
+    "slug": "yuan-grandma-ssambap",
+    "region": "yanji",
+    "category": "food",
+    "name_ko": "원할머니 쌈밥",
+    "name_zh": "元奶奶包饭",
+    "tags": [
+      "쌈밥",
+      "한식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "쌈밥과 삼겹살을 내는 한식집",
+    "long_desc": "채소에 밥과 고기를 싸 먹는 쌈밥(包饭)을 주로 내는 한식당이다. 삼겹살과 삼계탕 같은 메뉴도 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%83%E5%A5%B6%E5%A5%B6%E5%8C%85%E9%A5%AD&city=222400&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "元奶奶包饭",
+    "amap_search_city": "222400",
+    "region_code": "222400"
+  },
+  {
+    "id": "ynj-0024",
+    "slug": "bainian-stone-pot-rice",
+    "region": "yanji",
+    "category": "food",
+    "name_ko": "백년돌솥밥",
+    "name_zh": "百年石锅饭",
+    "tags": [
+      "돌솥밥",
+      "한식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "돌솥에 지은 밥을 내는 한식집",
+    "long_desc": "돌솥에 바로 지은 밥(石锅饭)을 반찬과 함께 내는 집이다. 연길 냉면집들과 함께 현지 대표 식당으로 꼽힌다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%99%BE%E5%B9%B4%E7%9F%B3%E9%94%85%E9%A5%AD&city=222400&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "百年石锅饭",
+    "amap_search_city": "222400",
+    "region_code": "222400"
+  },
+  {
+    "id": "ynj-0025",
+    "slug": "zhengtan-fried-chicken",
+    "region": "yanji",
+    "category": "food",
+    "name_ko": "정담치킨",
+    "name_zh": "正谈炸鸡",
+    "tags": [
+      "치킨",
+      "연길 브랜드"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "연길에서 시작한 한국식 치킨 체인",
+    "long_desc": "연길에서 출발해 상하이·우한 등으로 매장을 넓힌 한국식 치킨(炸鸡) 브랜드다. 연길에 첫 매장(全国首店)이 있고, 치즈를 뿌린 치킨이 대표 메뉴다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%AD%A3%E8%B0%88%E7%82%B8%E9%B8%A1&city=222400&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "正谈炸鸡",
+    "amap_search_city": "222400",
+    "region_code": "222400",
+    "is_chain": true
+  },
+  {
+    "id": "ynj-0026",
+    "slug": "zhang-samgyetang",
+    "region": "yanji",
+    "category": "food",
+    "name_ko": "장사부 삼계탕",
+    "name_zh": "张师傅参鸡汤",
+    "tags": [
+      "삼계탕",
+      "한식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "삼계탕 전문 한식당",
+    "long_desc": "인삼과 찹쌀을 넣고 닭을 통째로 고아 낸 삼계탕(参鸡汤) 전문점이다. 신화가(新华街)점이 알려져 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BC%A0%E5%B8%88%E5%82%85%E5%8F%82%E9%B8%A1%E6%B1%A4&city=222400&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "张师傅参鸡汤",
+    "amap_search_city": "222400",
+    "region_code": "222400",
+    "is_chain": true
+  },
+  {
+    "id": "ynj-0027",
+    "slug": "xingdou-restaurant",
+    "region": "yanji",
+    "category": "food",
+    "name_ko": "흥두반점",
+    "name_zh": "兴豆饭店",
+    "tags": [
+      "콩국수",
+      "현지식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "콩국수로 알려진 현지 식당",
+    "long_desc": "차가운 콩국수(凉豆面)로 알려진 연길 현지 식당이다. 본점(总店)이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%B4%E8%B1%86%E9%A5%AD%E5%BA%97&city=222400&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "兴豆饭店",
+    "amap_search_city": "222400",
+    "region_code": "222400"
+  },
+  {
+    "id": "ynj-0028",
     "slug": "yanji-west-market",
     "region": "yanji",
     "category": "mart",
@@ -392,7 +575,7 @@
     "region_code": "222400"
   },
   {
-    "id": "ynj-0020",
+    "id": "ynj-0029",
     "slug": "yanji-water-market",
     "region": "yanji",
     "category": "mart",
@@ -409,6 +592,66 @@
     "long_desc": "이른 아침부터 오전 중반까지만 열리는 아침시장으로, 찰떡(打糕), 순대(米肠), 국밥, 김치를 판다. 2026년 7월 참화가(参花街) 2599호로 옮겼다는 소개가 있다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%BB%B6%E5%90%89%E6%B0%B4%E4%B8%8A%E5%B8%82%E5%9C%BA&city=222400&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "延吉水上市场",
+    "amap_search_city": "222400",
+    "region_code": "222400"
+  },
+  {
+    "id": "ynj-0030",
+    "slug": "baili-city-mall",
+    "region": "yanji",
+    "category": "mart",
+    "name_ko": "백리성",
+    "name_zh": "百利城",
+    "tags": [
+      "쇼핑몰",
+      "도심"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "연길 도심의 대형 쇼핑몰",
+    "long_desc": "연길 시내 중심에 있는 대형 쇼핑몰로, 서시장과 연길백화점 가까이에 있다. 복무청사 냉면 지점도 이 건물에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%99%BE%E5%88%A9%E5%9F%8E&city=222400&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "百利城",
+    "amap_search_city": "222400",
+    "region_code": "222400"
+  },
+  {
+    "id": "ynj-0031",
+    "slug": "yanji-department-store",
+    "region": "yanji",
+    "category": "mart",
+    "name_ko": "연길백화점",
+    "name_zh": "延吉百货大楼",
+    "tags": [
+      "백화점",
+      "도심"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "백리성 옆의 오래된 백화점",
+    "long_desc": "연길 도심 백리성 옆에 있는 백화점이다. 의류와 생활용품 매장이 들어서 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BB%B6%E5%90%89%E7%99%BE%E8%B4%A7%E5%A4%A7%E6%A5%BC&city=222400&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "延吉百货大楼",
+    "amap_search_city": "222400",
+    "region_code": "222400"
+  },
+  {
+    "id": "ynj-0032",
+    "slug": "beida-night-market",
+    "region": "yanji",
+    "category": "mart",
+    "name_ko": "북대 야시장",
+    "name_zh": "北大夜市",
+    "tags": [
+      "야시장",
+      "길거리 음식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "간식과 잡화를 파는 야시장",
+    "long_desc": "저녁에 열리는 연길의 야시장으로, 꼬치 같은 간식과 특산품, 옷을 판다. 밤 10시 전에 문을 닫는다는 후기가 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8C%97%E5%A4%A7%E5%A4%9C%E5%B8%82&city=222400&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "北大夜市",
     "amap_search_city": "222400",
     "region_code": "222400"
   }

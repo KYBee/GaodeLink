@@ -546,6 +546,299 @@
   },
   {
     "id": "szx-0028",
+    "slug": "phoenix-house",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "펑황러우 딤섬",
+    "name_zh": "凤凰楼",
+    "tags": [
+      "딤섬",
+      "광둥요리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "1989년 문을 연 선전의 광둥식 딤섬 식당",
+    "long_desc": "선전 푸톈(福田)구 화창베이(华强北)에 본점이 있는 광둥요리 식당이다. 아침 차와 딤섬을 즐기는 짜오차(早茶)로 알려졌다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%87%A4%E5%87%B0%E6%A5%BC&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "凤凰楼",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0029",
+    "slug": "fanlou",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "판러우 딤섬",
+    "name_zh": "蘩楼",
+    "tags": [
+      "딤섬",
+      "광둥요리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "주문 즉시 빚는 딤섬으로 알려진 광둥식 찻집",
+    "long_desc": "광저우에서 시작된 광둥식 차러우(茶楼, 찻집 식당)로 손으로 빚는 딤섬(点心)이 대표 메뉴다. 뤄후 커우안(罗湖口岸)과 화창베이에 지점이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%98%A9%E6%A5%BC&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "蘩楼",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0030",
+    "slug": "shenzhen-dian-dou-de",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "뎬두더 딤섬",
+    "name_zh": "点都德",
+    "tags": [
+      "딤섬",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "광저우 노포 브랜드의 광둥식 딤섬 체인",
+    "long_desc": "광저우의 오래된 찻집 브랜드로 50가지 넘는 광둥식 딤섬을 낸다. 선전 여러 곳에 지점이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%82%B9%E9%83%BD%E5%BE%B7&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "点都德",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0031",
+    "slug": "shenzhen-tao-tao-ju",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "타오타오쥐 딤섬",
+    "name_zh": "陶陶居",
+    "tags": [
+      "딤섬",
+      "광저우노포"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "광저우 노포 찻집의 선전 지점",
+    "long_desc": "광저우에서 시작된 오래된 광둥식 찻집이다. 선전 푸톈의 줘웨중신(卓悦中心) 지점이 자주 소개된다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%99%B6%E9%99%B6%E5%B1%85&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "陶陶居",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0032",
+    "slug": "sheng-ji",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "성지주자 광둥요리",
+    "name_zh": "胜记酒家",
+    "tags": [
+      "광둥요리",
+      "딤섬"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "1989년 창업한 광둥요리·딤섬 식당",
+    "long_desc": "1989년 문을 연 광둥요리 식당으로 붉은 쌀 장펀(肠粉, 쌀피 롤)과 새우 딤섬 하가우(虾饺)로 알려졌다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%83%9C%E8%AE%B0%E9%85%92%E5%AE%B6&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "胜记酒家",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0033",
+    "slug": "chun-man-yuan",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "춘만위안 광둥요리",
+    "name_zh": "春满园",
+    "tags": [
+      "광둥요리",
+      "딤섬"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "선전에 여러 지점을 둔 광둥요리·딤섬 식당",
+    "long_desc": "선전에 여러 지점이 있는 광둥요리 식당으로 딤섬과 해산물 요리를 낸다. 서커우(蛇口) 해상세계 근처에도 지점이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%98%A5%E6%BB%A1%E5%9B%AD&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "春满园",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0034",
+    "slug": "chaoshan-damu-beef-hotpot",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "차오산 다무 소고기 훠궈",
+    "name_zh": "潮汕大目牛肉火锅",
+    "tags": [
+      "차오산훠궈",
+      "소고기"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "선전의 대표적인 차오산식 소고기 훠궈 체인",
+    "long_desc": "부위별로 썬 생소고기를 맑은 육수에 데쳐 먹는 차오산(潮汕)식 소고기 훠궈 체인이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%BD%AE%E6%B1%95%E5%A4%A7%E7%9B%AE%E7%89%9B%E8%82%89%E7%81%AB%E9%94%85&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "潮汕大目牛肉火锅",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0035",
+    "slug": "siji-yelin-coconut-chicken",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "쓰지예린 코코넛닭 훠궈",
+    "name_zh": "四季椰林椰子鸡",
+    "tags": [
+      "코코넛닭",
+      "선전명물"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "선전에서 시작된 코코넛 닭 전골 체인",
+    "long_desc": "코코넛 물에 닭을 넣어 끓이는 야쯔지(椰子鸡, 코코넛 닭 전골) 체인으로 선전에서 시작해 전국으로 퍼졌다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%9B%9B%E5%AD%A3%E6%A4%B0%E6%9E%97%E6%A4%B0%E5%AD%90%E9%B8%A1&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "四季椰林椰子鸡",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0036",
+    "slug": "guangming-guesthouse",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "광밍자오다이쒀 비둘기구이",
+    "name_zh": "光明招待所",
+    "tags": [
+      "비둘기요리",
+      "노포"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "광밍 비둘기 요리로 40년 넘게 이어온 식당",
+    "long_desc": "선전 광밍(光明)구의 오래된 식당으로 졸인 뒤 튀겨 내는 훙사오루거(红烧乳鸽, 어린 비둘기 요리)가 대표 메뉴다. 옥수수와 우유 등 농장 메뉴도 낸다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%89%E6%98%8E%E6%8B%9B%E5%BE%85%E6%89%80&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "光明招待所",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0037",
+    "slug": "lai-shi-shanshui-changfen",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "라이스 산수이 장펀",
+    "name_zh": "赖氏山水肠粉",
+    "tags": [
+      "장펀",
+      "미쉐린"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "옌톈구의 미쉐린 빕 구르망 장펀 가게",
+    "long_desc": "쌀가루 반죽을 얇게 쪄서 말아 내는 장펀(肠粉) 전문점으로 옌톈(盐田)구에 있다. 미쉐린 가이드 빕 구르망에 올랐다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%B5%96%E6%B0%8F%E5%B1%B1%E6%B0%B4%E8%82%A0%E7%B2%89&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "赖氏山水肠粉",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0038",
+    "slug": "bao-shi-fu",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "바오스푸 디저트",
+    "name_zh": "鲍师傅",
+    "tags": [
+      "디저트",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "러우쑹샤오베이로 알려진 디저트 체인",
+    "long_desc": "돼지고기 솜털 볼 러우쑹샤오베이(肉松小贝)로 알려진 베이커리 체인이다. 둥먼(东门) 등 선전 번화가에 매장이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%B2%8D%E5%B8%88%E5%82%85&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "鲍师傅",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0039",
+    "slug": "ama-handmade",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "아마서우쭤 차음료",
+    "name_zh": "阿嬷手作",
+    "tags": [
+      "차음료",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "수제 재료로 만드는 차 음료 체인",
+    "long_desc": "직접 만든 토핑을 넣는 차 음료 체인으로 완샹톈디(万象天地) 등 선전 쇼핑몰에 매장이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%98%BF%E5%AC%B7%E6%89%8B%E4%BD%9C&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "阿嬷手作",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0040",
+    "slug": "chagee",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "차지(바왕차지) 밀크티",
+    "name_zh": "霸王茶姬",
+    "tags": [
+      "밀크티",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "차 맛을 살린 밀크티로 알려진 전국 체인",
+    "long_desc": "찻잎 맛을 살린 우유차로 알려진 중국 차 음료 체인이다. 선전 코코파크 등 쇼핑몰에 매장이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "霸王茶姬",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0041",
+    "slug": "molly-tea",
+    "region": "shenzhen",
+    "category": "food",
+    "name_ko": "몰리티(모리나이바이)",
+    "name_zh": "茉莉奶白",
+    "tags": [
+      "밀크티",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "재스민차 밀크티 체인",
+    "long_desc": "재스민차를 바탕으로 한 우유차를 내는 차 음료 체인이다. 선전 쇼핑몰에서 찾아볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8C%89%E8%8E%89%E5%A5%B6%E7%99%BD&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "茉莉奶白",
+    "amap_search_city": "440300",
+    "region_code": "440300",
+    "is_chain": true
+  },
+  {
+    "id": "szx-0042",
     "slug": "huaqiangbei",
     "region": "shenzhen",
     "category": "mart",
@@ -565,7 +858,7 @@
     "region_code": "440300"
   },
   {
-    "id": "szx-0029",
+    "id": "szx-0043",
     "slug": "coco-park",
     "region": "shenzhen",
     "category": "mart",
@@ -585,7 +878,7 @@
     "region_code": "440300"
   },
   {
-    "id": "szx-0030",
+    "id": "szx-0044",
     "slug": "mixc-luohu",
     "region": "shenzhen",
     "category": "mart",
@@ -605,7 +898,7 @@
     "region_code": "440300"
   },
   {
-    "id": "szx-0031",
+    "id": "szx-0045",
     "slug": "sams-club",
     "region": "shenzhen",
     "category": "mart",
@@ -626,7 +919,7 @@
     "is_chain": true
   },
   {
-    "id": "szx-0032",
+    "id": "szx-0046",
     "slug": "costco-shenzhen",
     "region": "shenzhen",
     "category": "mart",
@@ -647,7 +940,7 @@
     "is_chain": true
   },
   {
-    "id": "szx-0033",
+    "id": "szx-0047",
     "slug": "mixc-world",
     "region": "shenzhen",
     "category": "mart",
@@ -667,7 +960,7 @@
     "region_code": "440300"
   },
   {
-    "id": "szx-0034",
+    "id": "szx-0048",
     "slug": "holiday-plaza",
     "region": "shenzhen",
     "category": "mart",
@@ -683,6 +976,106 @@
     "long_desc": "화교성 세계지창역과 연결된 쇼핑몰이다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%8A%E7%94%B0%E5%81%87%E6%97%A5%E5%B9%BF%E5%9C%BA&city=440300&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "益田假日广场",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0049",
+    "slug": "coastal-city",
+    "region": "shenzhen",
+    "category": "mart",
+    "name_ko": "하이안청 쇼핑몰",
+    "name_zh": "海岸城",
+    "tags": [
+      "쇼핑몰",
+      "난산"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "난산구 서커우 인근 대형 쇼핑몰",
+    "long_desc": "선전 난산(南山)구 허우하이(后海) 일대의 대형 쇼핑몰로 식당과 브랜드 매장이 모여 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%B7%E5%B2%B8%E5%9F%8E&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "海岸城",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0050",
+    "slug": "one-avenue",
+    "region": "shenzhen",
+    "category": "mart",
+    "name_ko": "줘웨중신(원 애비뉴)",
+    "name_zh": "卓悦中心",
+    "tags": [
+      "쇼핑몰",
+      "푸톈"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "푸톈구의 대형 복합 쇼핑몰",
+    "long_desc": "선전 푸톈구의 대형 쇼핑몰로 영문명은 One Avenue다. 타오타오쥐 등 인기 식당 지점이 입점해 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%93%E6%82%A6%E4%B8%AD%E5%BF%83&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "卓悦中心",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0051",
+    "slug": "shenzhen-bay-mixc",
+    "region": "shenzhen",
+    "category": "mart",
+    "name_ko": "선전만 완샹청",
+    "name_zh": "深圳湾万象城",
+    "tags": [
+      "쇼핑몰",
+      "난산"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "선전만 인근의 대형 쇼핑몰",
+    "long_desc": "선전 난산구 선전만(深圳湾) 인근의 완샹청(万象城, MixC) 쇼핑몰이다. 뤄후의 완샹청과는 다른 곳이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B7%B1%E5%9C%B3%E6%B9%BE%E4%B8%87%E8%B1%A1%E5%9F%8E&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "深圳湾万象城",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0052",
+    "slug": "chung-ying-street",
+    "region": "shenzhen",
+    "category": "mart",
+    "name_ko": "중잉제(중영가)",
+    "name_zh": "中英街",
+    "tags": [
+      "쇼핑거리",
+      "홍콩접경"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "선전과 홍콩 경계에 걸친 쇼핑 거리",
+    "long_desc": "옌톈구 사터우자오(沙头角)에 있는 거리로 한쪽은 선전, 한쪽은 홍콩에 속한다. 홍콩 물건을 사는 쇼핑 거리로 알려졌고 들어가려면 별도 통행 허가가 필요하다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%AD%E8%8B%B1%E8%A1%97&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "中英街",
+    "amap_search_city": "440300",
+    "region_code": "440300"
+  },
+  {
+    "id": "szx-0053",
+    "slug": "luohu-commercial-city",
+    "region": "shenzhen",
+    "category": "mart",
+    "name_ko": "뤄후 상업성",
+    "name_zh": "罗湖商业城",
+    "tags": [
+      "쇼핑상가",
+      "뤄후"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "뤄후 커우안 옆의 대형 쇼핑 상가",
+    "long_desc": "뤄후(罗湖) 커우안 바로 옆에 있는 대형 상가로 옷, 가방, 잡화 등을 파는 작은 가게가 모여 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%BD%97%E6%B9%96%E5%95%86%E4%B8%9A%E5%9F%8E&city=440300&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "罗湖商业城",
     "amap_search_city": "440300",
     "region_code": "440300"
   }

@@ -448,6 +448,245 @@
   },
   {
     "id": "ctu-0022",
+    "slug": "huangcheng-laoma",
+    "region": "chengdu",
+    "category": "food",
+    "name_ko": "황청라오마 훠궈",
+    "name_zh": "皇城老妈",
+    "tags": [
+      "훠궈",
+      "노포",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "청두의 오래된 훠궈 브랜드",
+    "long_desc": "1980년대에 시작된 청두 훠궈 브랜드다. 소기름(牛油) 홍탕 훠궈를 내는 대형 매장으로 알려져 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9A%87%E5%9F%8E%E8%80%81%E5%A6%88&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "皇城老妈",
+    "amap_search_city": "510100",
+    "region_code": "510100",
+    "is_chain": true
+  },
+  {
+    "id": "ctu-0023",
+    "slug": "shudaxia-hotpot",
+    "region": "chengdu",
+    "category": "food",
+    "name_ko": "촉대협 훠궈",
+    "name_zh": "蜀大侠火锅",
+    "tags": [
+      "훠궈",
+      "무협풍",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "무협 콘셉트 인테리어의 훠궈 체인",
+    "long_desc": "무협(武侠) 콘셉트로 꾸민 청두 훠궈 체인이다. 춘시루(春熙路) 근처에도 매장이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%9C%80%E5%A4%A7%E4%BE%A0%E7%81%AB%E9%94%85&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "蜀大侠火锅",
+    "amap_search_city": "510100",
+    "region_code": "510100",
+    "is_chain": true
+  },
+  {
+    "id": "ctu-0024",
+    "slug": "dalongyi-hotpot",
+    "region": "chengdu",
+    "category": "food",
+    "name_ko": "다롱이 훠궈",
+    "name_zh": "大龙燚火锅",
+    "tags": [
+      "훠궈",
+      "마라",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "매운맛이 강한 청두 훠궈 체인",
+    "long_desc": "청두에서 시작된 훠궈 체인으로, 얼얼하고 매운 홍탕으로 알려져 있다. 타이구리(太古里) 근처에도 매장이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E9%BE%99%E7%87%9A%E7%81%AB%E9%94%85&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "大龙燚火锅",
+    "amap_search_city": "510100",
+    "region_code": "510100",
+    "is_chain": true
+  },
+  {
+    "id": "ctu-0025",
+    "slug": "cuiniangniang-hotpot",
+    "region": "chengdu",
+    "category": "food",
+    "name_ko": "추이냥냥 훠궈",
+    "name_zh": "翠娘娘老火锅",
+    "tags": [
+      "훠궈",
+      "춘시루",
+      "현지식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "춘시루의 인기 노포풍 훠궈집",
+    "long_desc": "춘시루에 매장이 있는 청두식 훠궈집이다. Trip.com 청두 맛집 순위에 올라 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%BF%A0%E5%A8%98%E5%A8%98%E8%80%81%E7%81%AB%E9%94%85&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "翠娘娘老火锅",
+    "amap_search_city": "510100",
+    "region_code": "510100"
+  },
+  {
+    "id": "ctu-0026",
+    "slug": "jianshe-road-snack-street",
+    "region": "chengdu",
+    "category": "food",
+    "name_ko": "건설로 야시장",
+    "name_zh": "建设路小吃街",
+    "tags": [
+      "야시장",
+      "길거리음식",
+      "현지인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "대학가 근처 현지인 먹자거리",
+    "long_desc": "청두 동쪽 청화구(成华区)의 먹자거리다. 꼬치, 오징어구이, 카오렁몐(烤冷面) 같은 길거리 음식이 많다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BB%BA%E8%AE%BE%E8%B7%AF%E5%B0%8F%E5%90%83%E8%A1%97&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "建设路小吃街",
+    "amap_search_city": "510100",
+    "region_code": "510100"
+  },
+  {
+    "id": "ctu-0027",
+    "slug": "yulin-road",
+    "region": "chengdu",
+    "category": "food",
+    "name_ko": "위린루",
+    "name_zh": "玉林路",
+    "tags": [
+      "먹자거리",
+      "현지인",
+      "야간"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "현지 식당과 바가 모인 골목",
+    "long_desc": "우허우구(武侯区)의 주택가 거리로, 소규모 식당과 꼬치집, 바가 모여 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%8E%89%E6%9E%97%E8%B7%AF&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "玉林路",
+    "amap_search_city": "510100",
+    "region_code": "510100"
+  },
+  {
+    "id": "ctu-0028",
+    "slug": "jiazhou-yepopo-bobo-chicken",
+    "region": "chengdu",
+    "category": "food",
+    "name_ko": "예포포 보보지",
+    "name_zh": "嘉州叶婆婆钵钵鸡",
+    "tags": [
+      "보보지",
+      "냉꼬치",
+      "간식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "러산식 차가운 꼬치 보보지 가게",
+    "long_desc": "보보지(钵钵鸡)는 꼬치에 꿴 재료를 고추기름 양념에 담가 차갑게 먹는 러산(乐山) 음식이다. 타이구리와 진리에 매장이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%98%89%E5%B7%9E%E5%8F%B6%E5%A9%86%E5%A9%86%E9%92%B5%E9%92%B5%E9%B8%A1&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "嘉州叶婆婆钵钵鸡",
+    "amap_search_city": "510100",
+    "region_code": "510100",
+    "is_chain": true
+  },
+  {
+    "id": "ctu-0029",
+    "slug": "malubianbian-chuanchuan",
+    "region": "chengdu",
+    "category": "food",
+    "name_ko": "마루볜볜 촨촨샹",
+    "name_zh": "马路边边串串香",
+    "tags": [
+      "촨촨샹",
+      "꼬치",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "옛 노점 분위기의 꼬치 훠궈 체인",
+    "long_desc": "촨촨샹(串串香)은 꼬치를 매운 육수에 익혀 먹는 청두 음식이다. 1980~90년대 길거리 노점 분위기로 꾸민 체인이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%A9%AC%E8%B7%AF%E8%BE%B9%E8%BE%B9%E4%B8%B2%E4%B8%B2%E9%A6%99&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "马路边边串串香",
+    "amap_search_city": "510100",
+    "region_code": "510100",
+    "is_chain": true
+  },
+  {
+    "id": "ctu-0030",
+    "slug": "shuangliu-laoma-rabbit-head",
+    "region": "chengdu",
+    "category": "food",
+    "name_ko": "솽류 라오마 투터우",
+    "name_zh": "双流老妈兔头",
+    "tags": [
+      "토끼머리",
+      "간식",
+      "노포"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "청두 명물 토끼머리 전문점",
+    "long_desc": "양념에 졸인 토끼머리(兔头)로 알려진 가게다. 오향(五香)과 매운맛을 고를 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8F%8C%E6%B5%81%E8%80%81%E5%A6%88%E5%85%94%E5%A4%B4&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "双流老妈兔头",
+    "amap_search_city": "510100",
+    "region_code": "510100",
+    "is_chain": true
+  },
+  {
+    "id": "ctu-0031",
+    "slug": "liaolaoma-trotter-soup",
+    "region": "chengdu",
+    "category": "food",
+    "name_ko": "랴오라오마 족발탕",
+    "name_zh": "廖老妈蹄花",
+    "tags": [
+      "족발탕",
+      "노포",
+      "보양식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "뽀얀 국물의 돼지족 탕 전문점",
+    "long_desc": "돼지족과 흰강낭콩을 푹 끓인 티화탕(蹄花汤)을 내는 청두 노포다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BB%96%E8%80%81%E5%A6%88%E8%B9%84%E8%8A%B1&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "廖老妈蹄花",
+    "amap_search_city": "510100",
+    "region_code": "510100",
+    "is_chain": true
+  },
+  {
+    "id": "ctu-0032",
+    "slug": "maojiao-huola",
+    "region": "chengdu",
+    "category": "food",
+    "name_ko": "마오자오훠라",
+    "name_zh": "冒椒火辣",
+    "tags": [
+      "훠궈분",
+      "꼬치",
+      "현지식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "훠궈 당면과 꼬치를 파는 가게",
+    "long_desc": "매운 육수에 넓적한 당면(火锅粉)과 꼬치를 익혀 내는 가게다. 쿠이싱러우제(奎星楼街)점이 알려져 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%86%92%E6%A4%92%E7%81%AB%E8%BE%A3&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "冒椒火辣",
+    "amap_search_city": "510100",
+    "region_code": "510100",
+    "is_chain": true
+  },
+  {
+    "id": "ctu-0033",
     "slug": "chunxi-road",
     "region": "chengdu",
     "category": "mart",
@@ -468,7 +707,7 @@
     "region_code": "510100"
   },
   {
-    "id": "ctu-0023",
+    "id": "ctu-0034",
     "slug": "chengdu-ifs",
     "region": "chengdu",
     "category": "mart",
@@ -489,7 +728,7 @@
     "region_code": "510100"
   },
   {
-    "id": "ctu-0024",
+    "id": "ctu-0035",
     "slug": "taikoo-li-chengdu",
     "region": "chengdu",
     "category": "mart",
@@ -506,6 +745,90 @@
     "long_desc": "사천식 전통 가옥 양식을 현대적으로 재해석한 개방형 쇼핑 단지다. 옛 사찰 대자사(大慈寺)를 둘러싸고 브랜드 매장과 카페가 들어서 있다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%E8%BF%9C%E6%B4%8B%E5%A4%AA%E5%8F%A4%E9%87%8C&city=510100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "成都远洋太古里",
+    "amap_search_city": "510100",
+    "region_code": "510100"
+  },
+  {
+    "id": "ctu-0036",
+    "slug": "skp-chengdu",
+    "region": "chengdu",
+    "category": "mart",
+    "name_ko": "청두 SKP",
+    "name_zh": "成都SKP",
+    "tags": [
+      "쇼핑몰",
+      "명품",
+      "공원"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "지상은 공원인 대형 지하 쇼핑몰",
+    "long_desc": "2022년 톈푸대도(天府大道)에 문을 연 쇼핑몰이다. 지상은 공원이고 매장은 지하에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BDSKP&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "成都SKP",
+    "amap_search_city": "510100",
+    "region_code": "510100"
+  },
+  {
+    "id": "ctu-0037",
+    "slug": "new-century-global-center",
+    "region": "chengdu",
+    "category": "mart",
+    "name_ko": "뉴센추리 글로벌센터",
+    "name_zh": "新世纪环球中心",
+    "tags": [
+      "쇼핑몰",
+      "워터파크",
+      "초대형"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "워터파크를 갖춘 초대형 복합 건물",
+    "long_desc": "청두 남쪽의 대형 복합 건물이다. 쇼핑몰, 호텔, 실내 워터파크가 함께 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B0%E4%B8%96%E7%BA%AA%E7%8E%AF%E7%90%83%E4%B8%AD%E5%BF%83&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "新世纪环球中心",
+    "amap_search_city": "510100",
+    "region_code": "510100"
+  },
+  {
+    "id": "ctu-0038",
+    "slug": "fangsuo-bookstore",
+    "region": "chengdu",
+    "category": "mart",
+    "name_ko": "팡숴 서점",
+    "name_zh": "方所",
+    "tags": [
+      "서점",
+      "타이구리",
+      "문화공간"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "타이구리 지하의 대형 서점",
+    "long_desc": "타이구리(太古里) 지하에 있는 서점 겸 문화 공간이다. 책과 문구, 생활용품을 판다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B9%E6%89%80&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "方所",
+    "amap_search_city": "510100",
+    "region_code": "510100"
+  },
+  {
+    "id": "ctu-0039",
+    "slug": "mixc-chengdu",
+    "region": "chengdu",
+    "category": "mart",
+    "name_ko": "청두 완샹청",
+    "name_zh": "成都万象城",
+    "tags": [
+      "쇼핑몰",
+      "대형",
+      "동부"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "청화구의 대형 쇼핑몰",
+    "long_desc": "청두 동쪽 청화구(成华区)에 있는 대형 쇼핑몰(MixC)이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%E4%B8%87%E8%B1%A1%E5%9F%8E&city=510100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "成都万象城",
     "amap_search_city": "510100",
     "region_code": "510100"
   }
