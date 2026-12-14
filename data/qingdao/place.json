@@ -818,5 +818,315 @@
     "status": "published",
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
     "region_code": "370200"
+  },
+  {
+    "id": "qd-0209",
+    "slug": "qingdao-beer-street",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "칭다오 맥주거리",
+    "name_zh": "登州路啤酒街",
+    "tags": [
+      "맥주",
+      "거리",
+      "야식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "맥주박물관 앞 맥줏집 거리",
+    "long_desc": "칭다오 맥주박물관 앞 덩저우루를 따라 생맥주집과 해산물 가게가 이어진 거리.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%99%BB%E5%B7%9E%E8%B7%AF%E5%95%A4%E9%85%92%E8%A1%97&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "登州路啤酒街",
+    "amap_search_city": "370200",
+    "region_code": "370200"
+  },
+  {
+    "id": "qd-0210",
+    "slug": "qingdao-polar-ocean-park",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "칭다오 극지해양공원",
+    "name_zh": "青岛极地海洋公园",
+    "tags": [
+      "아쿠아리움",
+      "아이와 함께"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "극지 동물과 돌고래 공연이 있는 해양공원",
+    "long_desc": "펭귄, 벨루가 등 극지 동물과 공연을 볼 수 있는 해양공원.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B2%9B%E6%9E%81%E5%9C%B0%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "青岛极地海洋公园",
+    "amap_search_city": "370200",
+    "region_code": "370200"
+  },
+  {
+    "id": "qd-0211",
+    "slug": "yunxiao-road-food-street",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "윈샤오루 먹자거리",
+    "name_zh": "云霄路美食街",
+    "tags": [
+      "먹자골목",
+      "해산물",
+      "칭다오요리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "칭다오 해산물 식당이 모인 거리",
+    "long_desc": "5·4 광장 북쪽에 있는 먹자거리로 해산물 만두, 칭다오 요리 식당이 모여 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%BA%91%E9%9C%84%E8%B7%AF%E7%BE%8E%E9%A3%9F%E8%A1%97&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "云霄路美食街",
+    "amap_search_city": "370200",
+    "region_code": "370200"
+  },
+  {
+    "id": "qd-0212",
+    "slug": "fantawild-qingdao",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "칭다오 팡터 몽환왕국",
+    "name_zh": "方特梦幻王国",
+    "tags": [
+      "테마파크",
+      "아이와 함께"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "황다오 쪽 대형 놀이공원",
+    "long_desc": "놀이기구와 실내 어트랙션이 있는 테마파크. 시내에서 바다 건너 황다오 쪽에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B2%9B%E6%96%B9%E7%89%B9%E6%A2%A6%E5%B9%BB%E7%8E%8B%E5%9B%BD&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "青岛方特梦幻王国",
+    "amap_search_city": "370200",
+    "region_code": "370200"
+  },
+  {
+    "id": "qd-0213",
+    "slug": "qingdao-ferry",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "칭다오 페리 유람선",
+    "name_zh": "青岛轮渡",
+    "tags": [
+      "유람선",
+      "바다"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "바다를 건너 황다오를 오가는 배",
+    "long_desc": "시내와 황다오를 잇는 페리로 바다 위에서 칭다오 스카이라인을 볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B2%9B%E8%BD%AE%E6%B8%A1&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "青岛轮渡",
+    "amap_search_city": "370200",
+    "region_code": "370200"
+  },
+  {
+    "id": "qd-0214",
+    "slug": "shilaoren-beach",
+    "region": "qingdao",
+    "category": "travel",
+    "name_ko": "스라오런 해수욕장",
+    "name_zh": "石老人海水浴场",
+    "tags": [
+      "해변",
+      "산책"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "바다 위 바위가 있는 넓은 해변",
+    "long_desc": "바다에 선 노인 모양 바위로 이름 붙은 라오산구의 넓은 해수욕장.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9F%B3%E8%80%81%E4%BA%BA%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%9C%BA&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "石老人海水浴场",
+    "amap_search_city": "370200",
+    "region_code": "370200"
+  },
+  {
+    "id": "qd-0215",
+    "slug": "chuange-fish-dumplings",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "촨거 생선물만두",
+    "name_zh": "船歌鱼水饺",
+    "tags": [
+      "물만두",
+      "해산물",
+      "칭다오요리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "생선 소 물만두로 유명한 칭다오 식당",
+    "long_desc": "삼치 등 생선 소를 넣은 물만두와 칭다오 해산물 요리를 파는 식당. 지점이 여러 곳이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%88%B9%E6%AD%8C%E9%B1%BC%E6%B0%B4%E9%A5%BA&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "船歌鱼水饺",
+    "amap_search_city": "370200",
+    "region_code": "370200",
+    "is_chain": true
+  },
+  {
+    "id": "qd-0216",
+    "slug": "dechao-seafood",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "더차오 해산물",
+    "name_zh": "德超海鲜",
+    "tags": [
+      "해산물",
+      "칭다오요리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "하이창 비빔밥으로 알려진 칭다오 요리집",
+    "long_desc": "개불(海肠)을 밥에 올려 비벼 먹는 하이창라오판(海肠捞饭)으로 알려진 해산물 식당.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BE%B7%E8%B6%85%E6%B5%B7%E9%B2%9C+%E6%B5%B7%E8%82%A0%E6%8D%9E%E9%A5%AD&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "德超海鲜 海肠捞饭",
+    "amap_search_city": "370200",
+    "region_code": "370200"
+  },
+  {
+    "id": "qd-0217",
+    "slug": "qianhaiyan",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "첸하이옌",
+    "name_zh": "前海沿",
+    "tags": [
+      "물만두",
+      "해산물",
+      "칭다오요리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "해산물 물만두와 칭다오 가정식",
+    "long_desc": "해산물 물만두와 칭다오 가정식을 파는 식당. 5·4 광장 근처 지점이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%89%8D%E6%B5%B7%E6%B2%BF+%E6%B5%B7%E9%B2%9C%E6%B0%B4%E9%A5%BA&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "前海沿 海鲜水饺",
+    "amap_search_city": "370200",
+    "region_code": "370200",
+    "is_chain": true
+  },
+  {
+    "id": "qd-0218",
+    "slug": "haidao-beer-house",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "하이다오 맥주집",
+    "name_zh": "海岛啤酒屋",
+    "tags": [
+      "맥주",
+      "해산물",
+      "타이동"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "타이동의 생맥주·해산물 집",
+    "long_desc": "생맥주와 해산물을 같이 파는 타이동 근처 맥줏집.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%B7%E5%B2%9B%E5%95%A4%E9%85%92%E5%B1%8B&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "海岛啤酒屋",
+    "amap_search_city": "370200",
+    "region_code": "370200"
+  },
+  {
+    "id": "qd-0219",
+    "slug": "minguo-seafood-dumplings",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "민궈하이 해물만두",
+    "name_zh": "民国海海鲜饺子楼",
+    "tags": [
+      "물만두",
+      "해산물",
+      "잔교"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "잔교 근처 해물 물만두 집",
+    "long_desc": "칭다오역·잔교 근처 호텔 안에 있는 해물 물만두 식당.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B0%91%E5%9B%BD%E6%B5%B7%E6%B5%B7%E9%B2%9C%E9%A5%BA%E5%AD%90%E6%A5%BC&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "民国海海鲜饺子楼",
+    "amap_search_city": "370200",
+    "region_code": "370200"
+  },
+  {
+    "id": "qd-0220",
+    "slug": "zhongpin-guotie",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "중핀 라오팡쯔 궈톄",
+    "name_zh": "众品老方子锅贴甜沫",
+    "tags": [
+      "아침",
+      "군만두"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "군만두와 좁쌀죽을 파는 아침 가게",
+    "long_desc": "군만두 궈톄(锅贴)와 산둥식 좁쌀죽 톈모(甜沫)를 파는 아침 가게.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%BC%97%E5%93%81%E8%80%81%E6%96%B9%E5%AD%90%E9%94%85%E8%B4%B4%E7%94%9C%E6%B2%AB&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "众品老方子锅贴甜沫",
+    "amap_search_city": "370200",
+    "region_code": "370200"
+  },
+  {
+    "id": "qd-0221",
+    "slug": "no33-courtyard",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "33호 대원",
+    "name_zh": "33号大院",
+    "tags": [
+      "칭다오요리",
+      "해산물",
+      "잔교"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "잔교 근처 칭다오 가정식 식당",
+    "long_desc": "잔교 근처에 있는 칭다오 가정식·해산물 식당.",
+    "amap_uri": "https://uri.amap.com/search?keyword=33%E5%8F%B7%E5%A4%A7%E9%99%A2+%E6%A0%88%E6%A1%A5%E5%BA%97&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "33号大院 栈桥店",
+    "amap_search_city": "370200",
+    "region_code": "370200"
+  },
+  {
+    "id": "qd-0222",
+    "slug": "jiulong-restaurant",
+    "region": "qingdao",
+    "category": "food",
+    "name_ko": "주룽 식당",
+    "name_zh": "九龙餐厅",
+    "tags": [
+      "칭다오요리",
+      "노포"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "성당 근처 칭다오 요리 노포",
+    "long_desc": "성 미카엘 성당 근처의 칭다오 요리 노포.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B9%9D%E9%BE%99%E9%A4%90%E5%8E%85+%E5%A4%A7%E6%B2%BD%E8%B7%AF%E5%BA%97&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "九龙餐厅 大沽路店",
+    "amap_search_city": "370200",
+    "region_code": "370200"
+  },
+  {
+    "id": "qd-0223",
+    "slug": "liqun-taidong",
+    "region": "qingdao",
+    "category": "mart",
+    "name_ko": "리췬 타이동점",
+    "name_zh": "利群",
+    "tags": [
+      "마트",
+      "백화점",
+      "타이동"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "타이동 보행가의 칭다오 백화점·마트",
+    "long_desc": "칭다오 지역 유통 체인 리췬의 타이동점으로 간식과 칭다오 맥주를 사기 좋다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%88%A9%E7%BE%A4+%E5%8F%B0%E4%B8%9C&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "利群 台东",
+    "amap_search_city": "370200",
+    "region_code": "370200"
   }
 ]

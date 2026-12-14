@@ -11,6 +11,12 @@ const REGION_DEFAULTS = {
   dalian: { amap_citycode: "210200", name_ko: "대련", name_zh: "大连" },
   xian: { amap_citycode: "610100", name_ko: "시안", name_zh: "西安" },
   nanjing: { amap_citycode: "320100", name_ko: "난징", name_zh: "南京" },
+  chongqing: { amap_citycode: "500000", name_ko: "충칭", name_zh: "重庆" },
+  zhangjiajie: { amap_citycode: "430800", name_ko: "장가계", name_zh: "张家界" },
+  chengdu: { amap_citycode: "510100", name_ko: "청두", name_zh: "成都" },
+  shenzhen: { amap_citycode: "440300", name_ko: "선전", name_zh: "深圳" },
+  guangzhou: { amap_citycode: "440100", name_ko: "광저우", name_zh: "广州" },
+  yanji: { amap_citycode: "222400", name_ko: "연길", name_zh: "延吉" },
   harbin: { amap_citycode: "230100", name_ko: "하얼빈", name_zh: "哈尔滨" },
 };
 
