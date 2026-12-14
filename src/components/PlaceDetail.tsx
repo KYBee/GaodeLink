@@ -8,6 +8,8 @@ import { buildAmapLink } from "@/lib/amap";
 import { CATEGORY_LABELS, REGION_LABELS } from "@/lib/constants";
 import { getMapTarget } from "@/lib/mapTarget";
 import { placeKey } from "@/lib/mylist";
+import { PC_WEB_BUTTON_LABEL, PC_WEB_NOTE, PHONE_OPEN_LEAD, PHONE_OPEN_TITLE, phoneOpenTarget } from "@/lib/phoneOpen";
+import { qrSvg } from "@/lib/qr";
 import { placeJsonLd } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 import type { Brand, Place } from "@/lib/types";
@@ -20,11 +22,26 @@ interface PlaceDetailProps {
 const PRIMARY_BUTTON =
   "rounded-2xl bg-[color:var(--point-strong)] px-6 text-center font-bold text-white transition hover:opacity-90";
 
+// 테두리 버튼 줄: 높이 48px, 모서리 14px
+const OUTLINE_BUTTON =
+  "inline-flex min-h-12 w-full items-center justify-center gap-1.5 rounded-[14px] border-[1.5px] border-[color:var(--ring)]/30 bg-[color:var(--card)] px-[18px] text-center text-[15px] font-bold text-[color:var(--ink)] transition hover:border-[color:var(--ring)]/60 sm:w-auto";
+// CopyButton은 모양을 받지 않아서 감싸는 요소에서 맞춘다.
+const COPY_WRAP =
+  "contents [&>button]:inline-flex [&>button]:min-h-12 [&>button]:items-center [&>button]:justify-center [&>button]:rounded-[14px] [&>button]:border-[1.5px] [&>button]:bg-[color:var(--card)] [&>button]:px-[18px] [&>button]:py-0 [&>button]:text-[15px] [&>button]:font-bold";
+
+const AFTER_MAP_BUTTONS = [
+  { zh: "路线", ko: "길찾기" },
+  { zh: "打车", ko: "택시 부르기" },
+];
+
 // 장소 상세 화면은 이 컴포넌트 한 벌만 쓴다. (/place/[slug], /[region]/place/[slug] 공용)
-export default function PlaceDetail({ place, brand }: PlaceDetailProps) {
+export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
   const regionLabel = REGION_LABELS[place.region] ?? place.region;
   const target = getMapTarget(place);
   const mapCopyUrl = buildAmapLink(target.place, "web");
+  // 폰 카메라로 찍을 주소. 빌드할 때 QR을 그려 둔다.
+  const phoneUrl = buildAmapLink(target.place, "mobile");
+  const phoneQr = await qrSvg(phoneUrl);
   const brandSearchPlace = brand
     ? {
         region: place.region,
@@ -41,87 +58,149 @@ export default function PlaceDetail({ place, brand }: PlaceDetailProps) {
     <main className="grid-overlay pb-36 md:pb-0">
       <JsonLd data={placeJsonLd(place, regionLabel, SITE_URL)} />
       <SiteHeader />
-      <section className="container space-y-8 py-8 md:py-12">
-        <header className="space-y-3">
-          <Link
-            href={`/${place.region}/${place.category}`}
-            className="inline-flex min-h-11 items-center text-sm font-bold text-[color:var(--muted)] underline-offset-4 hover:underline"
-          >
-            {regionLabel} · {CATEGORY_LABELS[place.category]}
-          </Link>
-          <p
-            lang="zh-CN"
-            className="zh break-words text-[64px] font-black leading-none tracking-tight sm:text-[92px] md:text-[128px]"
-          >
-            {place.name_zh}
-          </p>
-          <h1 className="break-words text-[26px] font-black leading-tight tracking-tight md:text-4xl">
-            {place.name_ko}
-          </h1>
-          {place.long_desc && (
-            <p className="max-w-2xl text-[15px] leading-relaxed text-[color:var(--muted)] md:text-base">
-              {place.long_desc}
-            </p>
-          )}
-          {target.isChain && (
-            <p className="text-sm text-[color:var(--muted)]">
-              체인 매장은 검색 결과에서 가까운 지점을 선택하세요.
-            </p>
-          )}
-          <div className="flex flex-wrap gap-2">
-            {place.tags.map((tag) => (
-              <span
-                key={tag}
-                className="rounded-full bg-[color:var(--tag-bg)] px-3 py-1 text-xs font-medium"
+      <div className="container flex flex-wrap gap-10 py-8 md:pb-14 md:pt-8">
+        <section className="flex min-w-0 flex-[999_1_520px] flex-col gap-8 md:gap-[18px]">
+          <header className="space-y-3 md:flex md:flex-col md:gap-[18px] md:space-y-0">
+            <nav
+              aria-label="위치"
+              className="flex flex-wrap items-center gap-x-1.5 text-sm font-bold text-[color:var(--muted)]"
+            >
+              <Link
+                href={`/${place.region}`}
+                className="inline-flex min-h-11 items-center !underline underline-offset-4 md:min-h-0"
               >
-                #{tag}
-              </span>
-            ))}
-          </div>
-        </header>
+                {regionLabel}
+              </Link>
+              <span aria-hidden="true">·</span>
+              <Link
+                href={`/${place.region}/${place.category}`}
+                className="inline-flex min-h-11 items-center !underline underline-offset-4 md:min-h-0"
+              >
+                {CATEGORY_LABELS[place.category]}
+              </Link>
+            </nav>
+            <p
+              lang="zh-CN"
+              className="zh break-words text-[64px] font-black leading-none tracking-tight sm:text-[92px] md:text-[128px] lg:text-[168px]"
+            >
+              {place.name_zh}
+            </p>
+            <h1 className="break-words text-[26px] font-black leading-tight tracking-tight md:text-[40px]">
+              {place.name_ko}
+            </h1>
+            {place.long_desc && (
+              <p className="max-w-[560px] text-[15px] leading-relaxed text-[color:var(--body-text)] md:text-[17px] md:leading-[1.7]">
+                {place.long_desc}
+              </p>
+            )}
+            {target.isChain && (
+              <p className="text-sm text-[color:var(--muted)]">
+                체인 매장은 검색 결과에서 가까운 지점을 선택하세요.
+              </p>
+            )}
+            <div className="flex flex-wrap gap-2">
+              {place.tags.map((tag) => (
+                <span
+                  key={tag}
+                  className="rounded-full bg-[color:var(--tag-bg)] px-3 py-1 text-xs font-medium"
+                >
+                  #{tag}
+                </span>
+              ))}
+            </div>
+          </header>
 
-        <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+          <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center">
+            <span className={COPY_WRAP}>
+              <CopyButton label="중국어명 복사" value={place.name_zh} />
+            </span>
+            <Link
+              href={`/show?zh=${encodeURIComponent(place.name_zh)}&ko=${encodeURIComponent(place.name_ko)}`}
+              className={OUTLINE_BUTTON}
+            >
+              보여주기
+            </Link>
+            <SaveButton
+              placeKey={placeKey(place)}
+              placeName={place.name_ko}
+              className="w-full sm:w-auto"
+            />
+            <span className={COPY_WRAP}>
+              <CopyButton label="링크 복사" value={mapCopyUrl} />
+            </span>
+            {brandSearchPlace && brand && (
+              <AmapOpenButton place={brandSearchPlace} className={OUTLINE_BUTTON}>
+                더보기: {brand.name_ko} {regionLabel} 지점
+              </AmapOpenButton>
+            )}
+          </div>
+
+          <section aria-labelledby="after-map" className="flex flex-col gap-2 md:mt-3 md:gap-[18px]">
+            <h2 id="after-map" className="text-sm font-bold text-[color:var(--muted)] md:text-[15px]">
+              지도를 연 다음
+            </h2>
+            <ul className="flex flex-wrap gap-2 md:gap-2.5">
+              {AFTER_MAP_BUTTONS.map((item) => (
+                <li
+                  key={item.zh}
+                  className="flex flex-1 items-center gap-2.5 rounded-[14px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] px-3 py-2.5 md:flex-none md:gap-3 md:px-4 md:py-3"
+                >
+                  <span lang="zh-CN" className="zh text-xl font-black md:text-2xl">
+                    {item.zh}
+                  </span>
+                  <span className="text-[13px] text-[color:var(--muted)] md:text-sm">{item.ko}</span>
+                </li>
+              ))}
+            </ul>
+            <p>
+              <Link href="/guide" className="text-[13px] font-bold text-[color:var(--ink)] !underline underline-offset-4">
+                고덕지도 사용법: 지도를 연 다음 누를 버튼
+              </Link>
+            </p>
+          </section>
+
+          {/* 폰에서 앱으로 열 때 도움말. PC는 오른쪽 상자가 대신한다. */}
+          <div className="space-y-1 text-xs leading-relaxed text-[color:var(--muted)] md:hidden">
+            <p>
+              안 열리면 ‘중국어명 복사’로 복사해서 고덕지도 검색창에 붙여넣어
+              주세요.
+            </p>
+            <p>
+              앱에서 휴대폰 번호 로그인 창이 뜨면 닫고, 여기로 돌아와 한 번 더 눌러 주세요.
+            </p>
+          </div>
+        </section>
+
+        {/* PC: 폰 카메라로 찍어서 고덕지도 앱으로 넘긴다. */}
+        <aside
+          aria-labelledby="phone-open"
+          className="hidden max-w-[380px] flex-[1_1_320px] flex-col items-center gap-4 self-start rounded-3xl border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-7 md:flex"
+        >
+          <h2 id="phone-open" className="text-xl font-black">
+            {PHONE_OPEN_TITLE}
+          </h2>
+          <div
+            role="img"
+            aria-label={`${PHONE_OPEN_TITLE} QR 코드`}
+            data-qr-url={phoneUrl}
+            className="size-[200px] overflow-hidden rounded-xl bg-white p-1 [&>svg]:size-full"
+            dangerouslySetInnerHTML={{ __html: phoneQr }}
+          />
+          <p className="text-center text-sm leading-relaxed text-[color:var(--muted)]">
+            {PHONE_OPEN_LEAD}
+            <br />
+            {phoneOpenTarget(place.name_ko, target.isChain)}
+          </p>
           <AmapOpenButton
             place={target.place}
-            className={`hidden min-h-14 text-lg md:block ${PRIMARY_BUTTON}`}
+            desktop="direct"
+            className="min-h-[52px] w-full rounded-2xl bg-[color:var(--point-strong)] px-6 text-base font-bold text-white transition hover:opacity-90"
           >
-            {target.label}
+            {PC_WEB_BUTTON_LABEL}
           </AmapOpenButton>
-          <SaveButton placeKey={placeKey(place)} placeName={place.name_ko} />
-          <Link
-            href={`/show?zh=${encodeURIComponent(place.name_zh)}&ko=${encodeURIComponent(place.name_ko)}`}
-            className="w-full rounded-full border border-[color:var(--ring)]/30 px-5 py-3 text-center text-sm font-semibold transition hover:border-[color:var(--point)]/40 sm:w-auto"
-          >
-            보여주기
-          </Link>
-          <CopyButton label="중국어명 복사" value={place.name_zh} />
-          <CopyButton label="링크 복사" value={mapCopyUrl} />
-          {brandSearchPlace && brand && (
-            <AmapOpenButton
-              place={brandSearchPlace}
-              className="w-full rounded-full border border-[color:var(--ring)]/20 px-5 py-3 text-center text-sm font-semibold sm:w-auto"
-            >
-              더보기: {brand.name_ko} {regionLabel} 지점
-            </AmapOpenButton>
-          )}
-        </div>
-
-        <div className="space-y-1 text-xs leading-relaxed text-[color:var(--muted)]">
-          <p>
-            안 열리면 ‘중국어명 복사’로 복사해서 고덕지도 검색창에 붙여넣어
-            주세요.
-          </p>
-          <p>
-            앱에서 휴대폰 번호 로그인 창이 뜨면 닫고, 여기로 돌아와 한 번 더 눌러 주세요.
-          </p>
-          <p>PC/일부 브라우저에서는 보안 페이지로 이동할 수 있어요.</p>
-          <p>
-            <Link href="/guide" className="font-bold text-[color:var(--ink)] underline underline-offset-4">
-              고덕지도 사용법: 지도를 연 다음 누를 버튼
-            </Link>
-          </p>
-        </div>
-      </section>
+          <p className="text-center text-xs leading-normal text-[color:var(--muted)]">{PC_WEB_NOTE}</p>
+        </aside>
+      </div>
 
       {/* 폰에서는 엄지가 닿는 화면 아래에 항상 떠 있다. */}
       <div className="fixed inset-x-0 bottom-0 z-20 border-t border-[color:var(--ring)]/12 bg-[color:var(--card)] px-4 pb-[calc(1rem+env(safe-area-inset-bottom))] pt-3 md:hidden">

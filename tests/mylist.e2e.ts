@@ -22,15 +22,24 @@ test("the map opens straight from a list card without visiting the detail page",
   );
   await page.goto("/dalian/food");
   const card = page.locator("article").filter({ hasText: "시딩" });
+  await card.getByRole("button", { name: "지도에서 지점 선택", exact: true }).click();
+  // PC에서는 폰으로 넘기는 QR 창이 먼저 뜬다.
+  const dialog = page.getByRole("dialog", { name: "폰으로 열기" });
+  await expect(dialog).toBeVisible();
+  const phoneUrl = new URL((await dialog.getByRole("img", { name: "폰으로 열기 QR 코드" }).getAttribute("data-qr-url")) ?? "");
+  expect(phoneUrl.origin + phoneUrl.pathname).toBe("https://uri.amap.com/search");
+  expect(phoneUrl.searchParams.get("callnative")).toBe("1");
+  expect(phoneUrl.searchParams.get("keyword")).toBe("喜鼎海胆水饺");
   const [popup] = await Promise.all([
     page.waitForEvent("popup"),
-    card.getByRole("button", { name: "지도에서 지점 선택", exact: true }).click(),
+    dialog.getByRole("button", { name: "이 PC에서 웹으로 열기", exact: true }).click(),
   ]);
   await popup.waitForLoadState("domcontentloaded");
   const url = new URL(popup.url());
   expect(url.origin).toBe("https://uri.amap.com");
   expect(url.searchParams.get("keyword")).toBe("喜鼎海胆水饺");
   expect(url.searchParams.get("city")).toBe("210200");
+  expect(url.searchParams.get("callnative")).toBe("0");
   await expect(page).toHaveURL(/\/dalian\/food$/);
 });
 
@@ -87,14 +96,15 @@ test("the show screen puts the Chinese name up large on a white card, whatever t
   expect(await page.locator("main").evaluate((el) => getComputedStyle(el).backgroundColor)).toBe("rgb(255, 255, 255)");
 });
 
-test("night mode follows the phone setting and the header button overrides and remembers it", async ({ page }) => {
+test("night mode follows the phone setting and the header menu overrides and remembers it", async ({ page }) => {
   await page.emulateMedia({ colorScheme: "dark" });
   await page.goto("/dalian/food");
   const ink = () => page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue("--ink").trim());
   expect(await ink()).toBe("#f3ece2");
-  await page.getByRole("button", { name: "밝은 화면으로 바꾸기" }).click();
+  await page.getByRole("button", { name: /화면 모드 고르기 \(지금: 폰 설정 따르기\)/ }).click();
+  await page.getByRole("radio", { name: "밝은 화면" }).click();
   expect(await ink()).toBe("#1f1a17");
   await page.reload();
   expect(await ink()).toBe("#1f1a17");
-  await expect(page.getByRole("button", { name: "야간 모드로 바꾸기" })).toBeVisible();
+  await expect(page.getByRole("button", { name: /지금: 밝은 화면/ })).toBeVisible();
 });

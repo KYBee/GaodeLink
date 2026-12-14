@@ -12,6 +12,10 @@
   --ring: #1f1a17;
   --accent-text: #9a3412;
   --tag-bg: rgba(31, 26, 23, 0.06);
+  /* 검색창 같은 입력 칸 바탕 */
+  --field: #ffffff;
+  /* 본문 설명 글자 (흐린 글자보다 진하게) */
+  --body-text: #4a423b;
   --page-glow-1: #fff7ed;
   --page-glow-2: #ffe9d6;
   --grid-line: rgba(31, 26, 23, 0.04);
@@ -29,6 +33,8 @@
     --ring: #f3ece2;
     --accent-text: #ff9a62;
     --tag-bg: rgba(243, 236, 226, 0.1);
+    --field: #2a231d;
+    --body-text: #d6cbbd;
     --page-glow-1: #2a1f17;
     --page-glow-2: #1d1712;
     --grid-line: rgba(243, 236, 226, 0.04);
@@ -44,6 +50,8 @@
   --ring: #f3ece2;
   --accent-text: #ff9a62;
   --tag-bg: rgba(243, 236, 226, 0.1);
+  --field: #2a231d;
+  --body-text: #d6cbbd;
   --page-glow-1: #2a1f17;
   --page-glow-2: #1d1712;
   --grid-line: rgba(243, 236, 226, 0.04);
@@ -77,9 +85,12 @@ main {
   color: #fff;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+/* 레이어 밖에 두면 Tailwind의 글자색·밑줄 클래스를 이겨 버려서 base 레이어에 둔다. */
+@layer base {
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
 }
 
 .container {

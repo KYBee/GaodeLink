@@ -9,12 +9,20 @@ test("every place URL points search engines at one canonical address", async ({ 
   }
 });
 
-test("home search finds a place in any city and opens its detail page", async ({ page }) => {
+test("home search finds a place in any city and opens its detail page", async ({ page, isMobile }) => {
   await page.goto("/");
-  await page.getByPlaceholder(/전체 도시에서 검색/).fill("外滩");
-  await page.getByRole("link", { name: /와이탄/ }).first().click();
+  // 폰은 본문 검색창, PC는 머리말 검색창. 제출하면 검색 화면으로 간다.
+  const box = (isMobile ? page.locator("main > section") : page.locator("header")).getByPlaceholder(/전체 도시에서 검색/);
+  await box.fill("外滩");
+  await box.press("Enter");
+  await expect(page).toHaveURL(/\/search\?q=/);
+  await page.locator("main article").getByRole("link", { name: /와이탄/ }).first().click();
   await expect(page).toHaveURL(/\/shanghai\/place\/shanghai-the-bund$/);
-  await expect(page.getByRole("button", { name: "지도 열기", exact: true })).toBeVisible();
+  // 폰은 아래 고정 버튼, PC는 오른쪽 '폰으로 열기' 칸의 웹 버튼이 주 동작이다.
+  const main = isMobile
+    ? page.getByRole("button", { name: "지도 열기", exact: true })
+    : page.getByRole("button", { name: "이 PC에서 웹으로 열기", exact: true });
+  await expect(main).toBeVisible();
 });
 
 test("the sitemap lists canonical place pages and leaves out share redirects", async ({ request }) => {

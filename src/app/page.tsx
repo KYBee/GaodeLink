@@ -1,70 +1,91 @@
 import Link from "next/link";
-import HomeExplorer from "@/components/HomeExplorer";
-import Logo from "@/components/Logo";
-import { CATEGORY_LABELS, REGION_LABELS } from "@/lib/constants";
+import HeaderSearch from "@/components/HeaderSearch";
+import SiteHeader from "@/components/SiteHeader";
 import { getRegionDirectoryCards, publishedPlaces } from "@/lib/data";
-import { placeCanonicalPath } from "@/lib/seo";
+import { countByRegion } from "@/lib/searchView";
 
 const STEPS = [
-  { title: "도시와 장소 고르기", body: "여행지·식당·마트에서 찾거나 바로 검색" },
+  { title: "도시와 장소 고르기", body: "여행지·맛집·마트에서 찾거나 바로 검색" },
   { title: "‘지도 열기’ 누르기", body: "한자를 입력할 필요가 없어요" },
-  { title: "고덕지도에서 확인", body: "고덕지도 앱에서 검색 결과가 열려요" },
+  { title: "고덕지도에서 확인", body: "앱이 없으면 웹에서 열려요" },
 ];
 
+const CARD = "rounded-[18px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] md:rounded-[20px]";
+
 export default function Home() {
+  const counts = countByRegion(publishedPlaces);
   const regions = getRegionDirectoryCards().map((region) => ({
     ...region,
-    count: publishedPlaces.filter((place) => place.region === region.id).length,
-  }));
-
-  const items = publishedPlaces.map((place) => ({
-    id: place.id,
-    href: placeCanonicalPath(place),
-    name_ko: place.name_ko,
-    name_zh: place.name_zh,
-    tags: place.tags,
-    context: `${REGION_LABELS[place.region] ?? place.region} · ${CATEGORY_LABELS[place.category]}`,
+    count: counts[region.id] ?? 0,
   }));
 
   return (
-    <main className="grid-overlay">
-      <section className="container flex min-h-screen flex-col justify-center gap-10 py-16">
-        <header className="space-y-4">
-          <div className="flex items-center gap-3">
-            <h1 className="font-[var(--font-display)] text-4xl font-semibold leading-tight md:text-6xl">
-              고덕링크
-            </h1>
-            <Logo className="h-10 w-10 shrink-0" />
-          </div>
-          <p className="max-w-2xl text-base text-[color:var(--muted)] md:text-lg">
-            고덕지도 사용 시 한자 타이핑이 어려워 만들어버린 사이트.
-          </p>
-        </header>
+    <main className="grid-overlay min-h-screen">
+      <SiteHeader />
+      <section className="container flex flex-col gap-3.5 pb-12 pt-3.5 md:gap-6 md:pb-16 md:pt-10">
+        <h1 className="text-[26px] font-black leading-[1.3] tracking-[-0.02em] md:text-[52px] md:leading-[1.2] md:tracking-[-0.03em]">
+          한자 입력 없이
+          <br />
+          고덕지도 열기
+        </h1>
 
-        <ol className="surface grid gap-3 px-5 py-4 md:grid-cols-3 md:gap-6">
+        {/* 자바스크립트 없이도 /search 로 넘어간다. PC는 머리말 검색창을 쓴다. */}
+        <HeaderSearch
+          className="md:hidden"
+          inputClassName="h-12 px-4 text-[15px]"
+          placeholder="전체 도시에서 검색 (예: 와이탄, 外滩, 훠궈)"
+        />
+
+        <ol
+          aria-label="쓰는 방법"
+          className={`${CARD} flex gap-3 px-3.5 py-3 md:flex-wrap md:gap-x-8 md:gap-y-5 md:px-6 md:py-[22px]`}
+        >
           {STEPS.map((step, index) => (
-            <li key={step.title} className="flex items-baseline gap-3">
-              <span className="text-sm font-semibold text-[color:var(--point)]">
+            <li
+              key={step.title}
+              className="flex flex-[1_1_0] flex-col gap-0.5 md:flex-[1_1_220px] md:flex-row md:items-start md:gap-3"
+            >
+              <span className="text-[13px] font-black text-[color:var(--accent-text)] md:text-[28px] md:leading-none">
                 {index + 1}
               </span>
-              <span className="min-w-0 text-sm">
-                <span className="font-semibold">{step.title}</span>
-                <span className="text-xs text-[color:var(--muted)]">
-                  {" · "}
-                  {step.body}
-                </span>
+              <span className="flex flex-col gap-0.5">
+                <span className="text-xs leading-[1.45] md:text-base md:font-bold">{step.title}</span>
+                <span className="hidden text-sm text-[color:var(--muted)] md:block">{step.body}</span>
               </span>
             </li>
           ))}
         </ol>
 
-        <p className="-mt-6 text-sm">
-          <Link href="/guide" className="font-bold underline underline-offset-4">
+        <div id="regions" className="grid scroll-mt-6 grid-cols-2 gap-2.5 md:grid-cols-4 md:gap-4">
+          {regions.map((region) => (
+            <Link
+              key={region.id}
+              href={`/${region.id}`}
+              className={`${CARD} flex min-w-0 flex-col gap-0.5 px-3.5 py-3 transition hover:border-[color:var(--ring)]/40 md:gap-1 md:p-5`}
+            >
+              <span lang="zh-CN" className="zh break-words text-[30px] font-black leading-[1.2] md:text-[44px]">
+                {region.label_zh}
+              </span>
+              <span className="text-base font-bold md:text-xl">{region.label_ko}</span>
+              <span className="hidden text-sm text-[color:var(--muted)] md:block">{region.tagline}</span>
+              <span className="text-xs text-[color:var(--muted)] md:text-[13px] md:font-bold md:text-[color:var(--accent-text)]">
+                장소 {region.count}곳
+              </span>
+            </Link>
+          ))}
+        </div>
+
+        <p className="flex flex-wrap gap-x-5 text-sm text-[color:var(--muted)]">
+          <Link href="/guide" className="inline-flex min-h-11 items-center underline underline-offset-4">
             고덕지도가 처음이라면: 사용법 보기
           </Link>
+          <Link href="/arrival-card" className="inline-flex min-h-11 items-center underline underline-offset-4">
+            중국 입국신고서 작성 가이드
+          </Link>
+          <Link href="/phrases" className="inline-flex min-h-11 items-center underline underline-offset-4">
+            급할 때 쓰는 중국어
+          </Link>
         </p>
-
-        <HomeExplorer regions={regions} items={items} />
       </section>
     </main>
   );

@@ -1,5 +1,8 @@
 import type { MetadataRoute } from "next";
+import { bundlePath } from "@/lib/bundles";
+import { getAllCardNews } from "@/lib/cardnews";
 import {
+  bundles,
   getPublishedRegionCategoryPairs,
   getPublishedRegions,
   publishedPlaces,
@@ -9,18 +12,16 @@ import { SITE_URL } from "@/lib/site";
 
 export const dynamic = "force-static";
 
-// /shanghai 는 /shanghai/travel 로 리다이렉트되므로 사이트맵에서 제외한다.
-const REDIRECT_ONLY_REGIONS = new Set(["shanghai"]);
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const home: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/`, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE_URL}/guide`, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${SITE_URL}/arrival-card`, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${SITE_URL}/phrases`, changeFrequency: "monthly", priority: 0.7 },
   ];
 
-  const regions: MetadataRoute.Sitemap = getPublishedRegions()
-    .filter((region) => !REDIRECT_ONLY_REGIONS.has(region))
-    .map((region) => ({
+  const regions: MetadataRoute.Sitemap = getPublishedRegions().map((region) => ({
       url: `${SITE_URL}${regionPath(region)}`,
       changeFrequency: "weekly",
       priority: 0.8,
@@ -40,5 +41,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...home, ...regions, ...categories, ...places];
+  const bundlePages: MetadataRoute.Sitemap = bundles.map((bundle) => ({
+    url: `${SITE_URL}${bundlePath(bundle)}`,
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }));
+
+  const cardNews: MetadataRoute.Sitemap = getAllCardNews().map((item) => ({
+    url: `${SITE_URL}/cardnews/${item.slug}`,
+    lastModified: item.date,
+    changeFrequency: "monthly",
+    priority: 0.5,
+  }));
+  const cardNewsIndex: MetadataRoute.Sitemap = cardNews.length
+    ? [{ url: `${SITE_URL}/cardnews`, changeFrequency: "weekly", priority: 0.6 }]
+    : [];
+
+  return [...home, ...regions, ...categories, ...bundlePages, ...cardNewsIndex, ...cardNews, ...places];
 }
