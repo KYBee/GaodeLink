@@ -1,6 +1,6 @@
 ---
-title: "하얼빈 타다오스(塔道斯), 1901년부터 있던 러시아 음식점"
-description: "하얼빈 중앙대가 러시아 음식점 타다오스(塔道斯 TATOC). 보르시, 마늘빵, 샤슬릭, 자체 맥주, 메뉴판 가격."
+title: "하얼빈 타톡(塔道斯), 1901년부터 있던 러시아 음식점"
+description: "하얼빈 중앙대가 러시아 음식점 타톡(塔道斯 TATOC). 보르시, 마늘빵, 샤슬릭, 자체 맥주, 메뉴판 가격."
 date: "2026-12-14"
 city: harbin
 type: "가 본 곳 후기"
@@ -8,7 +8,7 @@ cover: /blog/harbin-tatoc/storefront.jpg
 places: [harbin/tatoc]
 ---
 
-하얼빈 중앙대가(中央大街)에서 러시아 음식을 먹으려고 타다오스(塔道斯)에 갔다. 간판에 TATOC, 始创于1901年(1901년 창업)이라고 적혀 있다. 하얼빈에서 제일 오래된 서양식 식당으로 알려진 곳이다.
+하얼빈 중앙대가(中央大街)에서 러시아 음식을 먹으려고 타톡(塔道斯)에 갔다. 간판에 TATOC, 始创于1901年(1901년 창업)이라고 적혀 있다. 하얼빈에서 제일 오래된 서양식 식당으로 알려진 곳이다.
 
 ::photo /blog/harbin-tatoc/storefront.jpg | TATOC 간판. 아래 始创于1901年은 '1901년 창업'
 
@@ -17,8 +17,8 @@ places: [harbin/tatoc]
 주소
 - 중국어: 哈尔滨市道里区中央大街127号
 - 한글: 하얼빈시 다오리구 중양다제 127호
-- 고덕링크: [타다오스 지도 열기](/harbin/place/tatoc)
-- 따종디엔핑: [타다오스 중앙대가점 페이지](https://www.dianping.com/shop/H82oWPXRY9OD51no)
+- 고덕링크: [타톡 지도 열기](/harbin/place/tatoc)
+- 따종디엔핑: [타톡 중앙대가점 페이지](https://www.dianping.com/shop/H82oWPXRY9OD51no)
 
 안으로 들어가면 나무 바가 있고, 그 위에도 TATOC이라고 새겨져 있다.
 
@@ -41,7 +41,7 @@ places: [harbin/tatoc]
 | 메뉴판 이름 | 뜻 | 가격 |
 |---|---|---|
 | 蒜茸面包(쏸룽몐바오) | 마늘빵 | 28위안 |
-| 塔道斯面包一套(타다오스몐바오 이타오) | 빵 바구니 (블루베리잼, 버터) | 32위안 |
+| 塔道斯面包一套(타톡 빵 세트) | 빵 바구니 (블루베리잼, 버터) | 32위안 |
 | 串烧安格斯牛肉(촨사오안거쓰뉴러우) | 앵거스 소고기 샤슬릭 300g | 98위안 |
 | 串烧新西兰羊排(촨사오신시란양파이) | 뉴질랜드 양갈비 샤슬릭 400g | 88위안 |
 | 高加索肉泥大串(가오자쒀러우니다촨) | 캅카스식 다진 고기 꼬치 300g | 68위안 |
@@ -63,6 +63,8 @@ places: [harbin/tatoc]
 
 ::photo /blog/harbin-tatoc/meat.jpg | 고기 단면
 
+고기는 시킨 게 다 맛있었다.
+
 고기를 칸칸이 나눠 담은 모둠 접시, 치즈 얹은 파스타 그라탱, 버섯 소스 요리도 시켰다.
 
 ::photo /blog/harbin-tatoc/platter.jpg | 고기 모둠 접시
@@ -74,8 +76,6 @@ places: [harbin/tatoc]
 맥주는 이 집 이름이 붙은 병맥주를 마셨다.
 
 ::photo /blog/harbin-tatoc/beer.jpg | 塔道斯 TATOC 병맥주
-
-<div style="background:#fff3b0;border:1px solid #e0b800;border-radius:8px;padding:10px 12px;margin:14px 0;color:#222"><b>Q13.</b> 이 집에서 제일 맛있었던 것, 아쉬웠던 것 하나씩. 고기 모둠 접시랑 버섯 요리 이름 기억나면 같이<br><span style="color:#555">보기: 예: 샤슬릭이 제일 좋았고 파스타는 평범했다</span></div>
 
 ## 추천 메뉴
 
