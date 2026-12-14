@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { THEME_LABELS, THEME_MODES, parseThemeChoice } from "./theme";
+import { THEME_LABELS, nextTheme, parseThemeChoice } from "./theme";
 
 describe("parseThemeChoice", () => {
   it("keeps an explicit light or dark choice", () => {
@@ -7,16 +7,19 @@ describe("parseThemeChoice", () => {
     expect(parseThemeChoice("dark")).toBe("dark");
   });
 
-  it("treats missing or unknown values as following the phone", () => {
+  it("treats missing or unknown values as not chosen yet", () => {
     for (const value of [null, undefined, "", "auto", "system", "DARK"]) {
-      expect(parseThemeChoice(value)).toBe("system");
+      expect(parseThemeChoice(value)).toBeNull();
     }
   });
 });
 
-describe("theme modes", () => {
-  it("offers following the phone first, then light, then dark, each with a Korean label", () => {
-    expect(THEME_MODES).toEqual(["system", "light", "dark"]);
-    expect(THEME_MODES.map((mode) => THEME_LABELS[mode])).toEqual(["폰 설정 따르기", "밝은 화면", "어두운 화면"]);
+describe("theme toggle", () => {
+  it("switches only between light and dark", () => {
+    expect(nextTheme("light")).toBe("dark");
+    expect(nextTheme("dark")).toBe("light");
+    expect(Object.keys(THEME_LABELS)).toEqual(["light", "dark"]);
+    expect(THEME_LABELS.light).toBe("밝은 화면");
+    expect(THEME_LABELS.dark).toBe("어두운 화면");
   });
 });

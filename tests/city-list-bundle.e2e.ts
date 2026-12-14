@@ -34,68 +34,35 @@ function categoryNav(page: Page) {
 
 // ── 도시 화면 ─────────────────────────────────────────
 
-test("city page shows the Hanzi name, the total and the three category cards with counts", async ({ page }) => {
+test("picking a city shows the first category list right away, with no category-card step", async ({ page }) => {
   await page.goto("/dalian");
-  await expect(page.getByRole("heading", { level: 1, name: "대련" })).toBeVisible();
-  const hanzi = page.locator('main span[lang="zh-CN"]', { hasText: "大连" });
-  await expect(hanzi).toBeVisible();
-  await expect(page.getByText(`장소 ${publishedPlaces("dalian").length}곳`)).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: "대련 여행지" })).toBeVisible();
+  await expect(page.locator('main span[lang="zh-CN"]', { hasText: "大连" }).first()).toBeVisible();
+  await expect(page.locator("main article")).toHaveCount(countOf("dalian", "travel"));
 
   const nav = categoryNav(page);
-  for (const [category, label] of [
-    ["travel", "여행지"],
-    ["food", "맛집"],
-    ["mart", "마트"],
-  ]) {
-    const link = nav.getByRole("link", { name: new RegExp(`^${label} ${countOf("dalian", category)}곳`) });
-    await expect(link).toBeVisible();
-    await expect(link).toHaveAttribute("href", `/dalian/${category}`);
-  }
   await expect(nav.getByRole("link")).toHaveCount(3);
+  await expect(nav.getByRole("link", { name: `여행지 ${countOf("dalian", "travel")}`, exact: true })).toHaveAttribute(
+    "aria-current",
+    "page"
+  );
+  await expect(nav.locator('[aria-current="page"]')).toHaveCount(1);
 });
 
-test("city category cards preview the first place names, and mart shows its blurb", async ({ page }) => {
-  await page.goto("/dalian");
-  const travelNames = publishedPlaces("dalian")
-    .filter((place) => place.category === "travel")
-    .slice(0, 3)
-    .map((place) => place.name_ko)
-    .join(", ");
-  await expect(categoryNav(page).getByRole("link", { name: /^여행지/ })).toContainText(travelNames);
-  await expect(categoryNav(page).getByRole("link", { name: /^마트/ })).toContainText("장 보기와 기념품");
-});
-
-test("the Hanzi city name is larger than the Korean heading", async ({ page }) => {
-  await page.goto("/dalian");
-  const size = (locator: ReturnType<Page["locator"]>) =>
-    locator.evaluate((el) => parseFloat(getComputedStyle(el).fontSize));
-  const zh = await size(page.locator('main span[lang="zh-CN"]', { hasText: "大连" }));
-  const ko = await size(page.getByRole("heading", { level: 1, name: "대련" }));
-  expect(zh).toBeGreaterThan(ko * 2);
-});
-
-test("a category card opens that list", async ({ page }) => {
+test("switching tabs on the city screen opens that list", async ({ page }) => {
   await page.goto("/dalian");
   await categoryNav(page).getByRole("link", { name: /^맛집/ }).click();
   await expect(page).toHaveURL(/\/dalian\/food$/);
   await expect(page.getByRole("heading", { level: 1, name: "대련 맛집" })).toBeVisible();
+  await expect(page.locator("main article")).toHaveCount(countOf("dalian", "food"));
 });
 
-test("category cards are at least 44px tall", async ({ page }) => {
-  await page.goto("/qingdao");
-  for (const link of await categoryNav(page).getByRole("link").all()) {
-    const box = await link.boundingBox();
-    expect(box?.height ?? 0).toBeGreaterThanOrEqual(44);
-  }
-});
-
-test("/shanghai renders the city page instead of redirecting", async ({ page }) => {
+test("/shanghai renders the city list instead of redirecting", async ({ page }) => {
   const response = await page.goto("/shanghai");
   expect(response?.status()).toBe(200);
   await expect(page).toHaveURL(/\/shanghai\/?$/);
-  await expect(page.getByRole("heading", { level: 1, name: "상하이" })).toBeVisible();
-  await expect(page.locator('main span[lang="zh-CN"]', { hasText: "上海" })).toBeVisible();
-  await expect(categoryNav(page).getByRole("link", { name: new RegExp(`^여행지 ${countOf("shanghai", "travel")}곳`) })).toHaveAttribute(
+  await expect(page.getByRole("heading", { level: 1, name: "상하이 여행지" })).toBeVisible();
+  await expect(categoryNav(page).getByRole("link", { name: `여행지 ${countOf("shanghai", "travel")}`, exact: true })).toHaveAttribute(
     "href",
     "/shanghai/travel"
   );
@@ -211,11 +178,11 @@ test("the PC QR footer note shows only on PC", async ({ page, isMobile }) => {
   else await expect(note).toBeVisible();
 });
 
-test("on a phone the list back link returns to the city", async ({ page, isMobile }) => {
+test("on a phone the list back link returns to the city picker", async ({ page, isMobile }) => {
   test.skip(!isMobile, "PC shows the logo bar instead");
   await page.goto("/dalian/food");
-  await page.getByRole("link", { name: "대련", exact: true }).click();
-  await expect(page).toHaveURL(/\/dalian$/);
+  await page.getByRole("link", { name: "도시 고르기" }).click();
+  await expect(page).toHaveURL(/\/$/);
 });
 
 test("list page in dark mode uses the dark card and ink colors", async ({ page }) => {
