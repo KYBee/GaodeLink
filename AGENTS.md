@@ -32,6 +32,7 @@ These rules apply to all automated changes in this repository.
 - One PR per post or per data batch. The PR description lists the topic, the places linked, and every image with its source.
 - Images: the user's own photos, or photos under a license that allows reuse (record the source URL and license in the PR). No scraped images.
 - Text is written fresh. Do not paste from blogs or videos; link the source instead (`docs/05_CONTENT_POLICY.md`).
+- Blog posts follow the tone and wording standard in `docs/09_BLOG_STYLE.md`: 해요체 throughout, full sentences instead of bare noun fragments, and no impressions the user did not give.
 - Do not publish photos showing identifiable faces unless the user approved that photo.
 
 ## AMap Links
