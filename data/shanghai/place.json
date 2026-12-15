@@ -1455,5 +1455,26 @@
     "amap_search_city": "310000",
     "region_code": "310000",
     "is_chain": true
+  },
+  {
+    "id": "sh-0230",
+    "slug": "shanghai-hwlt-tea-house",
+    "region": "shanghai",
+    "category": "food",
+    "name_ko": "훙워란탕(예원 테라스 찻집)",
+    "name_zh": "泓沃澜堂",
+    "tags": [
+      "찻집",
+      "예원",
+      "테라스"
+    ],
+    "amap_poiid": "",
+    "amap_search_keyword": "泓沃澜堂",
+    "amap_search_city": "310000",
+    "status": "published",
+    "short_desc": "예원 화바오러우 2층에서 예원 지붕을 보며 차를 마시는 테라스 찻집.",
+    "long_desc": "예원 화바오러우 2층에서 예원 지붕을 보며 차를 마시는 테라스 찻집.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%93%E6%B2%83%E6%BE%9C%E5%A0%82&city=310000&view=list&callnative=1&src=gaodelink",
+    "region_code": "310000"
   }
 ]
