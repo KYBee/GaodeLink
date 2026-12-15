@@ -13,7 +13,9 @@ export const dynamic = "force-static";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return getAllPosts().map((post) => ({ slug: post.slug }));
+  const slugs = getAllPosts().map((post) => ({ slug: post.slug }));
+  // 정적 내보내기는 빈 목록을 받지 않는다. 글이 하나도 없을 때는 404가 되는 자리만 하나 만든다.
+  return slugs.length ? slugs : [{ slug: "_" }];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
