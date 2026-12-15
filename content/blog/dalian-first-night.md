@@ -13,13 +13,13 @@ places: [dalian/xi-ding, dalian/west-street-night-market]
 
 ## 시딩에서 성게만두
 
-시딩은 성게만두로 유명한 대련 맛집이에요. 대련 시내에 지점이 여러 곳 있어서, 고덕지도에서는 가게 이름 전체인 喜鼎海胆水饺로 검색해야 지점 목록이 나와요. 喜鼎 두 글자만 넣으면 결과가 안 나와요.
+시딩은 성게만두로 알려진 대련 식당이에요. 대련 시내에 지점이 여러 곳 있어서, 고덕지도에서는 가게 이름 전체인 喜鼎海胆水饺로 검색해야 지점 목록이 나와요. 喜鼎 두 글자만 넣으면 결과가 안 나와요.
 
 ::place dalian/xi-ding
 
 ::photo /blog/dalian-first-night/xiding-sea-urchin-dumpling.jpg | 반으로 가른 성게만두. 속이 노란색이에요
 
-만두는 작은 그릇에 따로 담겨 나와요. 한 입 베어 물면 노란 성게 속이 보여요.
+만두는 작은 그릇에 따로 담겨 나왔어요. 한 입 베어 물면 노란 성게 속이 보여요.
 
 ::photo /blog/dalian-first-night/xiding-dumplings.jpg | 그릇에 담겨 나온 만두와 차
 
