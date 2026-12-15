@@ -24,7 +24,7 @@ places: [dalian/haipai-xiaochu]
 
 ## 홍샤오로우
 
-**红烧肉(홍샤오로우)**, 간장과 설탕에 졸인 삼겹살. 이 집 후기마다 빠지지 않는 메뉴다. 뚝배기에 담겨 나온다.
+**红烧肉(홍샤오로우)**, 간장과 설탕에 졸인 삼겹살. 이 집 후기마다 빠지지 않는 메뉴다. 뚝배기에 담겨 나온다. 먹어 보니 꿀맛이었다.
 
 ::photo /blog/dalian-haipai-xiaochu/hongshao-rou.jpg | 홍샤오로우
 
@@ -46,7 +46,7 @@ places: [dalian/haipai-xiaochu]
 
 ::photo /blog/dalian-haipai-xiaochu/shrimp-egg.jpg | 새우살 달걀볶음
 
-볶음밥은 두 가지를 시켰다. 하나는 **蛋炒饭(단차오판)**, 달걀볶음밥이고, 다른 하나는 간장으로 볶은 갈색 볶음밥이다.
+볶음밥은 두 가지를 시켰다. 하나는 **蛋炒饭(단차오판)**, 달걀볶음밥이고, 다른 하나는 갈색 볶음밥인데 간장볶음밥 느낌이었다. 볶음밥도 맛있었다.
 
 ::photo /blog/dalian-haipai-xiaochu/egg-fried-rice.jpg | 달걀볶음밥
 

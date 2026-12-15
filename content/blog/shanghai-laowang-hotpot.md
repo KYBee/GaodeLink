@@ -10,7 +10,7 @@ places: [shanghai/shanghai-laowang-hotpot]
 
 상하이에서 점심으로 훠궈를 먹으러 라오왕(捞王)에 갔다. 정식 이름은 捞王锅物料理(라오왕 궈우랴오리). 빨간 마라 국물로 유명한 하이디라오와 달리, 하얀 국물이 대표 메뉴인 훠궈 체인이다.
 
-창가 자리에서 공원이 내려다보였다.
+우리가 간 곳은 난징동루(南京东路) 백화점 쪽에 있는 지점이다. 창가 자리에서 공원이 내려다보였다.
 
 ::place shanghai/shanghai-laowang-hotpot
 
@@ -37,7 +37,9 @@ places: [shanghai/shanghai-laowang-hotpot]
 
 ::photo /blog/shanghai-laowang-hotpot/meat-table.jpg | 고기와 채소 한 상
 
-전체적으로 좋았다.
+하얀 국물이 진짜 맛있었다. 중국에서 먹어 본 훠궈 중에 한국 사람이 제일 좋아할 만한 맛이었다. 나도 정말 맛있게 먹어서 친구들한테 추천하고 있다.
+
+얼마 나왔는지는 기억이 안 나서 찾아봤다. 라오왕 1인 평균은 120위안 안팎으로 나온다([2021년 기사](https://www.jiemian.com/article/6560709.html), [2022년 기사](https://www.21jingji.com/article/20220316/herald/fcee781024a7f8506dd176d391fff61c.html)). 따종디엔핑에도 난징동루 世茂广场(스마오광창)점이 1인 115위안으로 나온다(2026년 12월 확인).
 
 ## 추천 메뉴
 

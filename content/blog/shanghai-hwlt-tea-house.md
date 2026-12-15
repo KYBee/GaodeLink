@@ -30,6 +30,8 @@ places: [shanghai/shanghai-hwlt-tea-house]
 
 자리는 실내도 있고 바깥 테라스도 있다. 테라스 난간에 금색 사자상이 줄지어 있고, 그 너머로 예원 건물이 보인다.
 
+테라스 자리는 20분쯤 기다렸다. 안에서 기다리고 있으니까 테라스에 자리가 났을 때 옮겨 주셨다.
+
 ::photo /blog/shanghai-hwlt-tea-house/balcony-day.jpg | 테라스 자리
 
 ::photo /blog/shanghai-hwlt-tea-house/view-day.jpg | 테라스에서 본 맞은편 건물

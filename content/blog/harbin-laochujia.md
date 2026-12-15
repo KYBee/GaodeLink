@@ -10,9 +10,9 @@ places: [harbin/laochujia-dongbei-cuisine]
 
 하얼빈에서 꿔바로우를 먹으러 라오추자(老厨家)에 갔다. 꿔바로우를 처음 만든 집으로 알려진 곳이다. 간판에 HARBIN 1907이라고 적혀 있다.
 
-백종원 님이 스트리트 푸드 파이터 하얼빈 편에서 꿔바로우를 먹은 집이기도 하다. [스트리트 푸드 파이터 하얼빈 편 클립](https://www.youtube.com/watch?v=0StZIXba45E)
+백종원 님이 스트리트 푸드 파이터 하얼빈 편(2018년 6월 11일 방송)에서 꿔바로우를 먹은 집이기도 하다. [스트리트 푸드 파이터 하얼빈 편 클립](https://www.youtube.com/watch?v=0StZIXba45E)
 
-우리는 중앙대가(中央大街, 중양다제) 근처 지점으로 갔다.
+우리는 중앙대가(中央大街, 중양다제) 근처 지점으로 갔다. 웨이팅이 있어서 40분쯤 기다렸다가 들어갔다.
 
 ::photo /blog/harbin-laochujia/storefront.jpg | 老厨家 간판
 
@@ -34,7 +34,7 @@ places: [harbin/laochujia-dongbei-cuisine]
 
 ::photo /blog/harbin-laochujia/guobaorou.jpg | 우리가 받은 꿔바로우
 
-꿔바로우는 맛있었다.
+한국에서 먹던 꿔바로우보다 바삭한 정도가 완벽했다. 한국 건 신맛이 살짝 강한데, 여기는 단맛이 조금 났던 것 같다.
 
 ## 같이 먹은 것
 

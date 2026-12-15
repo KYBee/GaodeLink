@@ -63,7 +63,7 @@ places: [harbin/tatoc]
 
 ::photo /blog/harbin-tatoc/meat.jpg | 고기 단면
 
-고기는 시킨 게 다 맛있었다.
+샤슬릭은 메뉴판에 적힌 대로 45분쯤 기다렸던 것 같다. 어떤 고기였는지는 기억이 안 나는데, 고기는 시킨 게 다 맛있었다.
 
 고기를 칸칸이 나눠 담은 모둠 접시, 치즈 얹은 파스타 그라탱, 버섯 소스 요리도 시켰다.
 
@@ -73,9 +73,11 @@ places: [harbin/tatoc]
 
 ::photo /blog/harbin-tatoc/pot.jpg | 버섯 소스 요리
 
-맥주는 이 집 이름이 붙은 병맥주를 마셨다.
+맥주는 이 집 이름이 붙은 병맥주를 마셨다. 시원하고 맛있었다.
 
 ::photo /blog/harbin-tatoc/beer.jpg | 塔道斯 TATOC 병맥주
+
+러시아 음식은 여기서 먹어도 괜찮을 것 같았다.
 
 ## 추천 메뉴
 

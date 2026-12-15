@@ -12,6 +12,8 @@ places: [dalian/lubuli-restaurant]
 
 입구에 커다란 곰 조각상이 卢布里 간판을 들고 서 있어서 찾기는 쉽다.
 
+우리는 여섯 명이 갔는데, 3층에 룸을 하나 내줘서 쾌적하게 먹었다.
+
 ::info
 - 이름: 루브리 卢布里西餐厅
 - 주소: 辽宁省大连市沙河口区滨海西路555号
@@ -48,7 +50,7 @@ places: [dalian/lubuli-restaurant]
 
 ::photo /blog/dalian-lubuli/mushrooms.jpg | 양송이구이
 
-샤슬릭(꼬치구이)도 시켰다. 고기 꼬치 옆에 구운 고추랑 얇은 빵이 같이 나온다.
+샤슬릭(꼬치구이)도 시켰다. 고기 꼬치 옆에 구운 고추랑 얇은 빵이 같이 나온다. 샤슬릭이 맛있었다.
 
 ::photo /blog/dalian-lubuli/shashlik.jpg | 샤슬릭
 

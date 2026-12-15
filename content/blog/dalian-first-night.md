@@ -15,11 +15,15 @@ places: [dalian/xi-ding, dalian/west-street-night-market]
 
 시딩은 성게만두로 알려진 대련 식당이다. 대련 시내에 지점이 여러 곳 있어서, 고덕지도에서는 가게 이름 전체인 喜鼎海胆水饺로 검색해야 지점 목록이 나온다. 喜鼎 두 글자만 넣으면 결과가 안 나온다.
 
+우리가 간 곳은 광장 근처 지점이었는데, 정확히 어느 지점인지는 기억이 안 난다.
+
 ::place dalian/xi-ding
 
 ::photo /blog/dalian-first-night/xiding-sea-urchin-dumpling.jpg | 반으로 가른 성게만두. 속이 노란색이다
 
-만두는 작은 그릇에 따로 담겨 나왔다. 한 입 베어 물면 노란 성게 속이 보인다.
+만두는 작은 그릇에 따로 담겨 나왔다. 한 입 베어 물면 노란 성게 속이 보인다. 고소하고 성게알이 많이 들어 있어서 좋았다.
+
+만두 값은 기억이 안 나서 찾아봤다. 성게만두는 두 개가 한 접시이고, 2024년과 2025년 글에는 한 접시 18위안으로 나온다([2024년 10월 글](https://club.autohome.com.cn/bbs/thread/5dae31b81856ec53/109544501-1.html), [2025년 1월 글](https://www.bkwk.cn/article/dlbcjzdglkbymwbc.html), [씨트립 후기](https://you.ctrip.com/food/4/15520091.html)). 2026년 6월 기사에는 한 접시 22위안으로 올라 있다([제몐 기사](https://www.jiemian.com/article/14519237.html)).
 
 ::photo /blog/dalian-first-night/xiding-dumplings.jpg | 그릇에 담겨 나온 만두와 차
 

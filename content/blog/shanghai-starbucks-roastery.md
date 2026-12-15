@@ -26,6 +26,8 @@ places: []
 
 가운데에 커다란 구리색 통이 서 있다. 그 둘레로 커피 볶는 기계와 원두 포대가 놓여 있고, 천장 쪽으로 구리 관이 이어진다. 위층 난간에서 내려다보면 매장이 한눈에 보인다.
 
+자리 잡기는 힘들었다. 친구들이랑 나눠서 돌아다니면서 자리가 날 때까지 기다렸다가 앉았던 것 같다.
+
 ::photo /blog/shanghai-starbucks-roastery/cask.jpg | 위층에서 내려다본 매장. 왼쪽이 구리 통
 
 ::photo /blog/shanghai-starbucks-roastery/roasting-wikimedia.jpg | 1층 로스팅 구역. 원두가 관을 타고 이동한다

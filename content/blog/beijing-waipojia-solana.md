@@ -45,7 +45,7 @@ places: [beijing/waipojia-beijing]
 
 ::photo /blog/beijing-waipojia-solana/garlic-shrimp.jpg | 쏸룽펀쓰샤
 
-마파두부는 9.9위안이라 하나쯤 시키기 부담 없다.
+마파두부는 9.9위안으로 요리 중에 제일 저렴한데, 진짜 맛있었다. 와이포지아는 예전부터 3위안짜리 마파두부를 대표 메뉴로 팔던 체인이기도 하다([2013년 기사](https://finance.cnr.cn/gs/201306/t20130626_512906494.shtml), [2016년 기사](https://m.canyin88.com/zhuanlan/wangwenmin/2016/0819/42351.html), [2017년 기사](https://cj.sina.com.cn/article/detail/5075846512/416338)).
 
 ::photo /blog/beijing-waipojia-solana/mapo-tofu.jpg | 마파두부
 
@@ -58,5 +58,5 @@ places: [beijing/waipojia-beijing]
 영수증에 있던 것 중에 골랐다.
 
 - **蒜蓉粉丝虾(쏸룽펀쓰샤)**, 마늘 당면 새우찜
-- **麻婆豆腐(마포더우푸)**, 마파두부
+- **麻婆豆腐(마포더우푸)**, 마파두부. 제일 저렴한데 진짜 맛있었다.
 - **杭州小笼包(항저우샤오롱바오)**, 작은 찐만두
