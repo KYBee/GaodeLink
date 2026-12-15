@@ -566,5 +566,397 @@
     "amap_search_keyword": "Big-U超市",
     "amap_search_city": "210200",
     "region_code": "210200"
+  },
+  {
+    "id": "dln-0048",
+    "slug": "laohutan-ocean-park",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "라오후탄 해양공원",
+    "name_zh": "老虎滩海洋公园",
+    "tags": [
+      "아쿠아리움",
+      "아이와 함께",
+      "바다"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "극지관과 공연이 있는 다롄 대표 해양공원",
+    "long_desc": "해안을 따라 극지관, 산호관, 동물 공연장이 있는 해양공원.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%80%81%E8%99%8E%E6%BB%A9%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "老虎滩海洋公园",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0049",
+    "slug": "sun-asia-ocean-world",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "성야 해양세계",
+    "name_zh": "圣亚海洋世界",
+    "tags": [
+      "아쿠아리움",
+      "아이와 함께",
+      "성해광장"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "성해광장 옆 해저 터널 아쿠아리움",
+    "long_desc": "성해광장 근처의 아쿠아리움으로 해저 터널과 극지관이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%9C%A3%E4%BA%9A%E6%B5%B7%E6%B4%8B%E4%B8%96%E7%95%8C&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "圣亚海洋世界",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0050",
+    "slug": "dalian-forest-zoo",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "다롄 삼림동물원",
+    "name_zh": "大连森林动物园",
+    "tags": [
+      "동물원",
+      "아이와 함께"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "산자락에 만든 넓은 동물원",
+    "long_desc": "산비탈을 따라 걷는 구역과 사파리 구역이 있는 넓은 동물원.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E8%BF%9E%E6%A3%AE%E6%9E%97%E5%8A%A8%E7%89%A9%E5%9B%AD&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "大连森林动物园",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0051",
+    "slug": "baiyushan",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "바이위산",
+    "name_zh": "白玉山景区",
+    "tags": [
+      "전망",
+      "역사",
+      "뤼순"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "뤼순항을 내려다보는 산",
+    "long_desc": "뤼순항과 시내를 내려다볼 수 있는 산으로 뤼순 근대사 유적과 함께 둘러본다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%99%BD%E7%8E%89%E5%B1%B1%E6%99%AF%E5%8C%BA&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "白玉山景区",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0052",
+    "slug": "bangchuidao",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "방추이다오",
+    "name_zh": "棒棰岛",
+    "tags": [
+      "바다",
+      "산책",
+      "해변"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "조용한 해변과 섬 풍경",
+    "long_desc": "방망이 모양 섬을 바라보는 해변 경구로 해안 산책로가 이어진다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%A3%92%E6%A3%B0%E5%B2%9B&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "棒棰岛",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0053",
+    "slug": "xinghai-bay-bridge",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "성해만 대교",
+    "name_zh": "星海湾跨海大桥",
+    "tags": [
+      "야경",
+      "다리",
+      "바다"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "성해광장 앞 바다를 가로지르는 다리",
+    "long_desc": "성해광장 앞바다를 가로지르는 현수교로 밤 조명이 유명하다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%98%9F%E6%B5%B7%E6%B9%BE%E8%B7%A8%E6%B5%B7%E5%A4%A7%E6%A1%A5&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "星海湾跨海大桥",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0054",
+    "slug": "russian-street-dalian",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "러시아 거리",
+    "name_zh": "俄罗斯风情街",
+    "tags": [
+      "거리",
+      "기념품",
+      "건축"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "러시아풍 건물과 기념품 가게 거리",
+    "long_desc": "러시아풍 건물이 남아 있는 거리로 기념품 가게가 모여 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%BF%84%E7%BD%97%E6%96%AF%E9%A3%8E%E6%83%85%E8%A1%97&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "俄罗斯风情街",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0055",
+    "slug": "zhongshan-square-dalian",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "중산광장",
+    "name_zh": "中山广场",
+    "tags": [
+      "광장",
+      "근대건축",
+      "야경"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "근대 건축물이 둥글게 둘러싼 광장",
+    "long_desc": "원형 광장 둘레에 20세기 초 근대 건축물이 늘어서 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "中山广场",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0056",
+    "slug": "jinshitan",
+    "region": "dalian",
+    "category": "travel",
+    "name_ko": "진스탄",
+    "name_zh": "金石滩",
+    "tags": [
+      "해변",
+      "지질공원",
+      "근교"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "기암 해안과 해변이 있는 근교 관광지",
+    "long_desc": "독특한 바위 해안 지질공원과 해수욕장이 있는 근교 관광지.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%87%91%E7%9F%B3%E6%BB%A9&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "金石滩",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0057",
+    "slug": "pinhailou",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "핀하이러우",
+    "name_zh": "品海楼",
+    "tags": [
+      "해산물",
+      "하이창라오판"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다롄 해산물과 하이창 비빔밥 식당",
+    "long_desc": "다롄식 해산물 요리와 개불 비빔밥 하이창라오판, 해산물 물만두로 알려진 식당.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%93%81%E6%B5%B7%E6%A5%BC&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "品海楼",
+    "amap_search_city": "210200",
+    "region_code": "210200",
+    "is_chain": true
+  },
+  {
+    "id": "dln-0058",
+    "slug": "linzhi-68",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "린즈류바 다롄 노채관",
+    "name_zh": "林之六八",
+    "tags": [
+      "다롄요리",
+      "노포"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다롄 옛 가정식 식당",
+    "long_desc": "다롄 옛 가정식을 내는 식당으로 톈진가 근처에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%9E%97%E4%B9%8B%E5%85%AD%E5%85%AB+%E5%A4%A7%E8%BF%9E%E8%80%81%E8%8F%9C%E9%A6%86&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "林之六八 大连老菜馆",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0059",
+    "slug": "nanshan-fishing-village",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "난산 샤오위춘",
+    "name_zh": "南山小渔村",
+    "tags": [
+      "해산물",
+      "포장마차"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "해산물 포장마차식 식당",
+    "long_desc": "해산물을 골라 조리법을 정해 먹는 포장마차식 해산물 식당.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E5%B1%B1%E5%B0%8F%E6%B8%94%E6%9D%91%E6%B5%B7%E9%B2%9C%E5%A4%A7%E6%8E%92%E6%A1%A3&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "南山小渔村海鲜大排档",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0060",
+    "slug": "haiwei-dangjia",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "하이웨이당자",
+    "name_zh": "海味当家",
+    "tags": [
+      "해산물",
+      "찜"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "해산물 찜솥 식당",
+    "long_desc": "해산물을 찜솥에 층층이 쪄서 먹는 식당. 성해광장 근처 지점이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%B7%E5%91%B3%E5%BD%93%E5%AE%B6+%E8%92%B8%E9%94%85%E6%B5%B7%E9%B2%9C&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "海味当家 蒸锅海鲜",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0061",
+    "slug": "mengge-menzi",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "멍거 먼쯔",
+    "name_zh": "孟哥焖子",
+    "tags": [
+      "다롄간식",
+      "간식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다롄 간식 먼쯔 전문점",
+    "long_desc": "녹말묵을 구워 깨장과 마늘 소스를 뿌리는 다롄 간식 먼쯔(焖子) 가게.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%AD%9F%E5%93%A5%E7%84%96%E5%AD%90&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "孟哥焖子",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0062",
+    "slug": "lvda-yinxiang",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "뤼다인샹",
+    "name_zh": "旅大印象",
+    "tags": [
+      "해산물",
+      "다롄요리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다롄 가정식 해산물 식당",
+    "long_desc": "다롄 가정식 해산물과 하이창라오판을 파는 식당.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%97%85%E5%A4%A7%E5%8D%B0%E8%B1%A1&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "旅大印象",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0063",
+    "slug": "siyunlou",
+    "region": "dalian",
+    "category": "food",
+    "name_ko": "쓰윈러우",
+    "name_zh": "四云楼",
+    "tags": [
+      "통닭",
+      "다롄요리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "통닭구이로 알려진 다롄 식당",
+    "long_desc": "통닭구이로 알려진 다롄 식당.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%9B%9B%E4%BA%91%E6%A5%BC&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "四云楼",
+    "amap_search_city": "210200",
+    "region_code": "210200"
+  },
+  {
+    "id": "dln-0064",
+    "slug": "ole-dalian",
+    "region": "dalian",
+    "category": "mart",
+    "name_ko": "올레",
+    "name_zh": "Ole精品超市",
+    "tags": [
+      "마트",
+      "수입식품"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "백화점 안 고급 슈퍼마켓",
+    "long_desc": "수입 식품과 간식이 많은 고급 슈퍼마켓으로 주로 쇼핑몰 안에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=Ole%E7%B2%BE%E5%93%81%E8%B6%85%E5%B8%82&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "Ole精品超市",
+    "amap_search_city": "210200",
+    "region_code": "210200",
+    "is_chain": true
+  },
+  {
+    "id": "dln-0065",
+    "slug": "walmart-dalian",
+    "region": "dalian",
+    "category": "mart",
+    "name_ko": "월마트",
+    "name_zh": "沃尔玛",
+    "tags": [
+      "마트",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "대형마트 체인",
+    "long_desc": "간식, 차, 조미료를 사기 좋은 대형마트 체인.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B2%83%E5%B0%94%E7%8E%9B&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "沃尔玛",
+    "amap_search_city": "210200",
+    "region_code": "210200",
+    "is_chain": true
+  },
+  {
+    "id": "dln-0066",
+    "slug": "victory-square-dalian",
+    "region": "dalian",
+    "category": "mart",
+    "name_ko": "승리광장",
+    "name_zh": "胜利广场",
+    "tags": [
+      "쇼핑",
+      "지하상가",
+      "역앞"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "다롄역 앞 지하 쇼핑 상가",
+    "long_desc": "다롄역 앞 지하로 이어진 대형 쇼핑 상가.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%83%9C%E5%88%A9%E5%B9%BF%E5%9C%BA&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "胜利广场",
+    "amap_search_city": "210200",
+    "region_code": "210200"
   }
 ]

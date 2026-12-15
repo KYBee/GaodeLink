@@ -775,5 +775,250 @@
     "amap_search_keyword": "泡泡玛特",
     "amap_search_city": "370600",
     "region_code": "370600"
+  },
+  {
+    "id": "ynt-0038",
+    "slug": "sanxian-mountain",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "삼선산",
+    "name_zh": "三仙山",
+    "tags": [
+      "정원",
+      "사찰",
+      "펑라이"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "펑라이의 신선 전설 정원",
+    "long_desc": "펑라이 해안의 신선 전설을 주제로 한 정원형 관광지.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%89%E4%BB%99%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "三仙山风景区",
+    "amap_search_city": "370600",
+    "region_code": "370600"
+  },
+  {
+    "id": "ynt-0039",
+    "slug": "baxian-guohai",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "팔선과해",
+    "name_zh": "八仙过海",
+    "tags": [
+      "바다",
+      "전설",
+      "펑라이"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "팔선 전설을 주제로 한 바닷가 관광지",
+    "long_desc": "여덟 신선이 바다를 건넜다는 전설을 주제로 한 펑라이 바닷가 관광지.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%AB%E4%BB%99%E8%BF%87%E6%B5%B7%E6%99%AF%E5%8C%BA&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "八仙过海景区",
+    "amap_search_city": "370600",
+    "region_code": "370600"
+  },
+  {
+    "id": "ynt-0040",
+    "slug": "penglai-oriental-ocean",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "펑라이 오락보 해양극지세계",
+    "name_zh": "蓬莱欧乐堡海洋极地世界",
+    "tags": [
+      "아쿠아리움",
+      "아이와 함께",
+      "펑라이"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "펑라이의 해양·극지 아쿠아리움",
+    "long_desc": "펑라이에 있는 해양·극지 동물 아쿠아리움.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%93%AC%E8%8E%B1%E6%AC%A7%E4%B9%90%E5%A0%A1%E6%B5%B7%E6%B4%8B%E6%9E%81%E5%9C%B0%E4%B8%96%E7%95%8C&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "蓬莱欧乐堡海洋极地世界",
+    "amap_search_city": "370600",
+    "region_code": "370600"
+  },
+  {
+    "id": "ynt-0041",
+    "slug": "longkou-nanshan",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "룽커우 난산 관광지구",
+    "name_zh": "龙口南山旅游景区",
+    "tags": [
+      "불교",
+      "대불",
+      "근교"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "큰 청동 좌불이 있는 근교 관광지",
+    "long_desc": "룽커우시에 있는 불교 관광지로 큰 청동 좌불로 알려져 있다. 시내의 난산 공원과 다른 곳이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%BE%99%E5%8F%A3%E5%8D%97%E5%B1%B1%E6%97%85%E6%B8%B8%E6%99%AF%E5%8C%BA&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "龙口南山旅游景区",
+    "amap_search_city": "370600",
+    "region_code": "370600"
+  },
+  {
+    "id": "ynt-0042",
+    "slug": "changdao",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "창다오",
+    "name_zh": "长岛",
+    "tags": [
+      "섬",
+      "바다",
+      "근교"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "펑라이에서 배로 가는 섬",
+    "long_desc": "펑라이항에서 배를 타고 가는 섬으로 해안 풍경이 좋다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%95%BF%E5%B2%9B&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "长岛",
+    "amap_search_city": "370600",
+    "region_code": "370600"
+  },
+  {
+    "id": "ynt-0043",
+    "slug": "yantai-first-beach",
+    "region": "yantai",
+    "category": "travel",
+    "name_ko": "제1해수욕장",
+    "name_zh": "第一海水浴场",
+    "tags": [
+      "해변",
+      "산책"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "시내 바닷가 해수욕장",
+    "long_desc": "시내 가까이 있는 모래 해변.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E7%AC%AC%E4%B8%80%E6%B5%B7%E6%B0%B4%E6%B5%B4%E5%9C%BA&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "烟台第一海水浴场",
+    "amap_search_city": "370600",
+    "region_code": "370600"
+  },
+  {
+    "id": "ynt-0044",
+    "slug": "yikuai-doufu",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "이콰이 더우푸",
+    "name_zh": "一块豆腐",
+    "tags": [
+      "산둥요리",
+      "해산물"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "산둥 요리·해산물 식당",
+    "long_desc": "산둥 요리와 해산물을 파는 식당.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%80%E5%9D%97%E8%B1%86%E8%85%90+%E5%8D%97%E5%A4%A7%E8%A1%97&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "一块豆腐 南大街",
+    "amap_search_city": "370600",
+    "region_code": "370600"
+  },
+  {
+    "id": "ynt-0045",
+    "slug": "baxian-penglai-noodles",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "바셴 펑라이 샤오몐",
+    "name_zh": "8鲜蓬莱小面",
+    "tags": [
+      "면",
+      "펑라이"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "펑라이식 작은 국수",
+    "long_desc": "펑라이식 해산물 국물 국수 샤오몐(小面) 가게.",
+    "amap_uri": "https://uri.amap.com/search?keyword=8%E9%B2%9C%E8%93%AC%E8%8E%B1%E5%B0%8F%E9%9D%A2&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "8鲜蓬莱小面",
+    "amap_search_city": "370600",
+    "region_code": "370600"
+  },
+  {
+    "id": "ynt-0046",
+    "slug": "wanshenghe",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "완성허",
+    "name_zh": "万盛合",
+    "tags": [
+      "산둥요리",
+      "해산물"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "어인부두 근처 산둥 요리 식당",
+    "long_desc": "어인부두 근처의 산둥 요리·해산물 식당.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%87%E7%9B%9B%E5%90%88+%E6%B8%94%E4%BA%BA%E7%A0%81%E5%A4%B4&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "万盛合 渔人码头",
+    "amap_search_city": "370600",
+    "region_code": "370600"
+  },
+  {
+    "id": "ynt-0047",
+    "slug": "rongxiang-seafood",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "룽샹 해산물",
+    "name_zh": "荣祥海鲜",
+    "tags": [
+      "해산물",
+      "차오양가"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "차오양가 해산물 식당",
+    "long_desc": "차오양가에 있는 해산물·산둥 요리 식당.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8D%A3%E7%A5%A5%E6%B5%B7%E9%B2%9C+%E6%9C%9D%E9%98%B3%E8%A1%97&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "荣祥海鲜 朝阳街",
+    "amap_search_city": "370600",
+    "region_code": "370600"
+  },
+  {
+    "id": "ynt-0048",
+    "slug": "fuji-geda-soup",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "푸지 거다탕",
+    "name_zh": "福记疙瘩汤",
+    "tags": [
+      "수제비",
+      "해산물"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "해산물 수제비탕 집",
+    "long_desc": "밀가루 반죽을 작게 떠 넣은 해산물 수제비탕 거다탕(疙瘩汤)과 가정식을 파는 집.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%A6%8F%E8%AE%B0%E7%96%99%E7%98%A9%E6%B1%A4&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "福记疙瘩汤",
+    "amap_search_city": "370600",
+    "region_code": "370600"
+  },
+  {
+    "id": "ynt-0049",
+    "slug": "dongsheng-guanjiang-bao",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "둥성 관장바오",
+    "name_zh": "东升灌浆包",
+    "tags": [
+      "아침",
+      "만두"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "육즙 만두 아침 가게",
+    "long_desc": "육즙이 많은 관장바오(灌浆包)를 파는 아침 가게.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%9C%E5%8D%87%E7%81%8C%E6%B5%86%E5%8C%85+%E8%BE%9B%E5%BA%84%E8%A1%97&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "东升灌浆包 辛庄街",
+    "amap_search_city": "370600",
+    "region_code": "370600"
   }
 ]

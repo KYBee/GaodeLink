@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { parseBundles, type Bundle } from "./bundles";
 import { CATEGORY_LABELS, REGION_LABELS, REGIONS } from "./constants";
+import { resolveLegacyKeys } from "./legacyRedirects";
 import { placeKey } from "./mylist";
 import type { SearchItem } from "./search";
 import { placeCanonicalPath } from "./seo";
@@ -54,6 +55,13 @@ function readDataRegionIds(): RegionId[] {
     return REGIONS.map((region) => region.id);
   }
 }
+
+// 예전 주소(/place/{id|slug}, /go/{id|slug})를 열어 줄 장소 키 목록.
+// 새 도시를 넣기 전(2026-12-14) 공개돼 있던 장소만 담는다. 이후 추가한 장소는 이 주소가 공유된 적이 없다.
+// 이 주소들은 public/_redirects 로 넘긴다(src/lib/legacyRedirects.ts).
+export const legacyPlaceKeySet = new Set(
+  readJsonArray<string>(path.join(process.cwd(), "data", "legacy-place-keys.json"))
+);
 
 export const places = readDataRegionIds().flatMap((region) =>
   readRegionPlaces(region)
@@ -122,6 +130,11 @@ export function getPlacesByRegionCategory(
 
 export function getPlacesByCategory(category: CategoryId): Place[] {
   return publishedPlaces.filter((place) => place.category === category);
+}
+
+/** 예전 주소 키 → 그 주소가 보여 주던 공개 장소. /go 페이지와 public/_redirects 가 같은 규칙을 쓴다. */
+export function getLegacyKeyTargets(): Map<string, Place> {
+  return resolveLegacyKeys(places, legacyPlaceKeySet);
 }
 
 export function getBrandById(id: string): Brand | undefined {
