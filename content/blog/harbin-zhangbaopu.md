@@ -33,6 +33,8 @@ places: [harbin/zhangbaopu]
 
 **包子(바오쯔)**. 찜기째 나온다. 소에 따라 모양이 조금씩 다르다. 메뉴에 있는 걸 다 시켰던 것 같다. 한 번쯤 먹어 볼 만한 맛이었다.
 
+값은 기억이 안 나서 찾아봤다. 2026년에 올라온 후기에는 두부 바오쯔(豆腐包子)가 한 개 4위안, 갈비 바오쯔(排骨肉包子)가 한 개 6위안으로 나온다([2026년 1월 글 1](https://m.blog.naver.com/nyulog/224142420476), [2026년 1월 글 2](https://m.blog.naver.com/celjay/224144707703), [2026년 11월 글](https://m.blog.naver.com/gayeon0114/224465885392)). 갈비 바오쯔 6위안은 [씨트립 2026년 9월 후기](https://you.ctrip.com/food/151/4925426.html)에도 나온다. 2025년 1월에 다녀온 [글](https://m.blog.naver.com/bpkarijju/224140520821) 하나는 갈비 두 개와 두부 두 개를 합쳐 30위안이라고 적어서, 우리가 갔을 때는 값이 달랐을 수 있다.
+
 ::photo /blog/harbin-zhangbaopu/buns.jpg | 찜기째 나온 바오쯔
 
 ::photo /blog/harbin-zhangbaopu/buns2.jpg | 두 가지 바오쯔
