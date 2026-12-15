@@ -15,7 +15,7 @@ places: [dalian/xi-ding, dalian/west-street-night-market]
 
 시딩은 성게만두로 알려진 대련 식당이다. 대련 시내에 지점이 여러 곳 있어서, 고덕지도에서는 가게 이름 전체인 喜鼎海胆水饺로 검색해야 지점 목록이 나온다. 喜鼎 두 글자만 넣으면 결과가 안 나온다.
 
-우리가 간 곳은 광장 근처 지점이었는데, 정확히 어느 지점인지는 기억이 안 난다.
+우리가 간 곳은 성해광장(星海广场, 싱하이광장) 근처 지점이다. 찾아보니 시딩은 성해광장 쪽에 지점이 있고([2024년 10월 글](https://club.autohome.com.cn/bbs/thread/5dae31b81856ec53/109544501-1.html), [2025년 1월 글](https://www.bkwk.cn/article/dlbcjzdglkbymwbc.html), [트립닷컴 후기](https://sa.trip.com/travel-guide/dalian-4-restaurant/rest-77283224)), 따종디엔핑에는 [星海湾壹号店(싱하이완 이하오점)](https://m.dianping.com/shop/k4KyHcY5sNZiSX48)이라는 이름으로 올라 있다(2026년 12월 확인).
 
 ::place dalian/xi-ding
 
