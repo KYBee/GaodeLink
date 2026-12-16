@@ -1,6 +1,6 @@
 ---
-title: "대련 루브리 레스토랑(卢布里西餐厅), 성해광장 옆 러시아 음식점"
-description: "대련 성해광장 근처 러시아 음식점 루브리(卢布里西餐厅 星海广场店). 보르시, 숯불 소시지, 양송이구이, 샤슬릭."
+title: "대련 루브리(卢布里) 성해광장점: 러시아식 숯불 소시지, 샤슬릭, 보르시"
+description: "대련 성해광장 근처 러시아 음식점 루브리(卢布里西餐厅 星海广场店). 화로째 나오는 숯불 소시지, 맛있었던 샤슬릭, 보르시, 치즈 얹은 양송이구이."
 date: "2026-12-14"
 city: dalian
 type: "가 본 곳 후기"
@@ -12,7 +12,13 @@ places: [dalian/lubuli-restaurant]
 
 입구에 커다란 곰 조각상이 卢布里 간판을 들고 서 있어서 찾기는 쉽다.
 
+::photo /blog/dalian-lubuli/bear-sign.jpg | 卢布里 간판을 든 곰 조각상
+
 우리는 여섯 명이 갔는데, 3층에 룸을 하나 내줘서 쾌적하게 먹었다.
+
+가게 안은 벽에 큰 천 그림을 걸고 꽃으로 꾸며 놓았다.
+
+::photo /blog/dalian-lubuli/inside.jpg | 가게 안 장식과 테이블
 
 ::info
 - 이름: 루브리 卢布里西餐厅
@@ -24,7 +30,9 @@ places: [dalian/lubuli-restaurant]
 
 卢布里는 지점이 여러 곳이라 고덕지도에서는 '卢布里 星海广场'까지 넣고 검색하는 게 편하다.
 
-::photo /blog/dalian-lubuli/placemat.jpg | 자리에 깔려 있던 무늬 접시와 종이 매트
+자리에는 무늬 접시와 종이 매트가 깔려 있었다.
+
+::photo /blog/dalian-lubuli/placemat.jpg | 무늬 접시와 종이 매트
 
 ## 수프랑 샐러드
 
@@ -32,9 +40,11 @@ places: [dalian/lubuli-restaurant]
 
 ::photo /blog/dalian-lubuli/borscht.jpg | 보르시
 
-샐러드도 하나 시켰다.
+채소 샐러드도 하나 시켰다.
 
 ::photo /blog/dalian-lubuli/salad.jpg | 채소 샐러드
+
+음료도 같이 시켰다.
 
 ::photo /blog/dalian-lubuli/drink.jpg | 같이 시킨 음료
 
@@ -50,19 +60,12 @@ places: [dalian/lubuli-restaurant]
 
 ::photo /blog/dalian-lubuli/mushrooms.jpg | 양송이구이
 
-샤슬릭(꼬치구이)도 시켰다. 고기 꼬치 옆에 구운 고추랑 얇은 빵이 같이 나온다. 샤슬릭이 맛있었다.
+샤슬릭(꼬치구이)도 시켰다. 고기 꼬치 옆에 구운 고추랑 얇은 빵이 같이 나온다.
 
 ::photo /blog/dalian-lubuli/shashlik.jpg | 샤슬릭
 
-미트소스 스파게티.
+샤슬릭이 맛있었다.
+
+미트소스 스파게티도 시켰다.
 
 ::photo /blog/dalian-lubuli/spaghetti.jpg | 미트소스 스파게티
-
-## 추천 메뉴
-
-우리가 먹은 것 중에 하나씩 시켜 먹어 봐도 좋을 듯.
-
-- **乌克兰红菜汤(우커란훙차이탕)**, 보르시
-- **俄式炭烤香肠(어스탄카오샹창)**, 숯불 소시지
-- 치즈 얹은 양송이구이
-- 샤슬릭(꼬치구이)

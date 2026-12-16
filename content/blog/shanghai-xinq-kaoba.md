@@ -1,6 +1,6 @@
 ---
-title: "상하이 양꼬치 신큐 카오바, 진열장에서 골라 먹는 신장 꼬치집"
-description: "상하이 다푸차오 근처 신장식 양꼬치집 신큐 카오바(新Q烤吧). 주문 방법, 2025년 6월 메뉴판 가격, 고덕지도 링크."
+title: "상하이 신큐 카오바(新Q烤吧): 진열장에서 골라 먹는 양꼬치, 양송이 꼬치, 구운 난"
+description: "상하이 다푸차오 근처 신장식 양꼬치집 신큐 카오바(新Q烤吧). 진열장에서 고르는 양꼬치와 양송이 꼬치, 구운 난(烤馕), 주문 방법, 2025년 6월 메뉴판 가격."
 date: "2026-12-13"
 visited: "2025-06"
 city: shanghai
@@ -30,29 +30,51 @@ places: [shanghai/shanghai-xinq-kaoba]
 
 쟁반 하나 들고 냉장고에서 먹고 싶은 꼬치를 직접 골라 담는 방식이다. 다 담아서 주방에 넘기면 구워서 자리로 갖다준다. 칸마다 한자 이름표가 붙어 있지만, 눈으로 보고 고르면 되니까 중국어를 못 해도 주문은 어렵지 않다.
 
-::photo /blog/shanghai-xinq-kaoba/tray.jpg | 우리가 고른 꼬치. 양고기랑 양송이
+우리는 양고기 꼬치와 양송이 꼬치를 골라 담았다.
 
-::photo /blog/shanghai-xinq-kaoba/case-naankeng.jpg | 갈고리에 걸린 큰 고기 덩어리, 이름표는 馕坑肉(낭컹러우)
+::photo /blog/shanghai-xinq-kaoba/tray.jpg | 우리가 고른 양고기 꼬치와 양송이 꼬치
+
+::photo /blog/shanghai-xinq-kaoba/case-naankeng.jpg | 갈고리에 걸린 馕坑肉(낭컹러우)
 
 갈고리에 통째로 걸려 있는 건 馕坑肉(낭컹러우), 화덕에 구운 양고기다. 馕坑(낭컹)은 신장에서 난(빵)을 굽는 진흙 화덕인데, 고기를 갈고리에 걸어 이 화덕 안에 넣고 남은 열로 천천히 익힌다고 한다. 걸어서 굽는다고 架子肉(자쯔러우)라고도 부른다.
 
+진열장에는 이 밖에도 꼬치 종류가 많다. 아래는 진열장에 있던 다른 꼬치들이다.
+
+작은 양갈비 꼬치.
+
 ::photo /blog/shanghai-xinq-kaoba/case-lamb-ribs.jpg | 작은 양갈비 꼬치
 
-::photo /blog/shanghai-xinq-kaoba/case-chicken-feet.jpg | 이름표는 소 양(위) 꼬치인데 꽂혀 있는 건 닭발
+이름표는 **烤牛肚(카오뉴두)**, 소 양(위) 꼬치인데 그 칸에 꽂혀 있는 건 닭발이다.
+
+::photo /blog/shanghai-xinq-kaoba/case-chicken-feet.jpg | 烤牛肚 이름표 아래 닭발 꼬치
+
+채소 꼬치만 모아 둔 칸도 있다.
 
 ::photo /blog/shanghai-xinq-kaoba/case-veg.jpg | 채소 꼬치 칸
 
-::photo /blog/shanghai-xinq-kaoba/case-skewers.jpg | 손잡이 색 다른 꼬치가 한 칸 가득
+손잡이 색이 다른 고기 꼬치가 한 칸 가득 꽂혀 있다.
 
-::photo /blog/shanghai-xinq-kaoba/case-shelves.jpg | 이름표는 法排(파파이), 뼈 붙은 양갈비
+::photo /blog/shanghai-xinq-kaoba/case-skewers.jpg | 손잡이 색이 다른 고기 꼬치
+
+이름표가 **法排(파파이)**인 칸에는 뼈 붙은 양갈비가 있다.
+
+::photo /blog/shanghai-xinq-kaoba/case-shelves.jpg | 法排(파파이), 뼈 붙은 양갈비
+
+고기 꼬치 칸. 위 칸은 생고기, 아래 칸은 양념한 꼬치다.
 
 ::photo /blog/shanghai-xinq-kaoba/case-shelf2.jpg | 고기 꼬치 칸
 
-::photo /blog/shanghai-xinq-kaoba/case-shelf3.jpg | 얇게 썬 고기 꼬치
+닭날개 꼬치 칸.
 
-::photo /blog/shanghai-xinq-kaoba/case-shelf4.jpg | 양념한 꼬치들
+::photo /blog/shanghai-xinq-kaoba/case-shelf3.jpg | 닭날개 꼬치
 
-::photo /blog/shanghai-xinq-kaoba/case-shelf5.jpg | 이것저것 꽂혀 있는 칸
+이름표가 **羊排肉(양파이러우)**, 양갈빗살인 칸이다. 나무 손잡이 꼬치에 꿰어 있다.
+
+::photo /blog/shanghai-xinq-kaoba/case-shelf4.jpg | 羊排肉(양파이러우) 칸
+
+하얗고 납작한 재료를 꿴 꼬치 칸도 있다.
+
+::photo /blog/shanghai-xinq-kaoba/case-shelf5.jpg | 하얀 꼬치 칸
 
 ## 메뉴판 가격 (2025년 6월)
 
@@ -75,36 +97,31 @@ places: [shanghai/shanghai-xinq-kaoba]
 
 ## 먹은 것
 
-제일 먼저 나온 건 난. 피자처럼 조각조각 잘려서 나온다.
+제일 먼저 나온 건 **烤馕(카오낭)**, 구운 난. 피자처럼 조각조각 잘려서 나온다.
 
 ::photo /blog/shanghai-xinq-kaoba/naan.jpg | 피자처럼 잘라서 나온 난
 
-꼬치는 이 난 위에 얹어서 가져다줬다.
+꼬치는 이 난 위에 얹어서 가져다줬다. **羊肉串(양러우촨)**, 양꼬치.
 
 ::photo /blog/shanghai-xinq-kaoba/skewers.jpg | 난 위에 올라온 양꼬치
 
+골라 온 꼬치 중에 실패한 게 하나도 없었다. 전부 맛있었다.
+
+큼직하게 꿴 고기 꼬치도 맛있었다.
+
 ::photo /blog/shanghai-xinq-kaoba/big-skewer.jpg | 큼직하게 꿴 고기 꼬치
 
-::photo /blog/shanghai-xinq-kaoba/skewers-round.jpg | 양송이 꼬치랑 고기 꼬치
+양송이 꼬치와 고기 꼬치도 같이 나왔다. 상하이에서 양꼬치 먹을 데 찾는다면 여기 추천.
+
+::photo /blog/shanghai-xinq-kaoba/skewers-round.jpg | 양송이 꼬치와 고기 꼬치
 
 맥주는 낙타 그림 있는 캔으로 골랐다. 신장 밀맥주.
 
 ::photo /blog/shanghai-xinq-kaoba/camel-beer.jpg | 낙타 그림 캔맥주
 
+한창 먹던 중의 테이블이다. 둘이서 가서 정말 배불리 먹고 6만 원쯤 나왔던 것 같다.
+
 ::photo /blog/shanghai-xinq-kaoba/table.jpg | 한창 먹던 중의 테이블
-
-골라 온 꼬치 중에 실패한 게 하나도 없었다. 전부 맛있었다. 상하이에서 양꼬치 먹을 데 찾는다면 여기 추천.
-
-둘이서 가서 정말 배불리 먹고 6만 원쯤 나왔던 것 같다.
-
-## 추천 메뉴
-
-- **羊肉串(양러우촨)**, 양고기 꼬치
-- **양송이 꼬치**
-- **烤馕(카오낭)**, 구운 난. 꼬치를 이 위에 올려 주니까 하나쯤은 시키게 된다. 5위안.
-- **小羊排(샤오양파이)**, 뼈 붙은 양갈비 꼬치
-- **红柳烤肉(훙류카오러우)**, 위성류 나뭇가지에 꿴 큰 양고기 꼬치. 우리는 못 먹었는데 중국 기사에서는 이 집 대표 메뉴로 나온다. 20위안.
-- 여럿이 가면 **馕坑架子肉(낭컹자쯔러우)**, 화덕에 걸어 구운 양갈비도 괜찮을 것 같다. 2근(1kg)에 168위안.
 
 ## 가기 전에
 

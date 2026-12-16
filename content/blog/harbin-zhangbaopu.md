@@ -1,6 +1,6 @@
 ---
-title: "하얼빈 장바오푸(张包铺), 중화바로크 거리 만두집"
-description: "하얼빈 라오다오와이 중화바로크 거리 입구의 백년 만두집 장바오푸(张包铺 道外店). 바오쯔, 꿔바로우, 감자채 무침."
+title: "하얼빈 장바오푸(张包铺) 다오와이점: 바오쯔, 꿔바로우, 투더우쓰"
+description: "하얼빈 라오다오와이 중화바로크 거리 입구의 백년 만두집 장바오푸(张包铺 道外店). 고기·새우·달걀 소 바오쯔, 꿔바로우, 감자채 무침 투더우쓰."
 date: "2026-12-14"
 city: harbin
 type: "가 본 곳 후기"
@@ -9,6 +9,8 @@ places: [harbin/zhangbaopu]
 ---
 
 하얼빈 라오다오와이(老道外) 중화바로크 거리(中华巴洛克)를 걷다가 점심으로 장바오푸(张包铺)에 들어갔다. 백 년 넘은 바오쯔(包子, 찐빵 모양 만두)집이다.
+
+::photo /blog/harbin-zhangbaopu/storefront.jpg | 옛 거리에 있는 张包铺 가게 앞
 
 백종원 님이 스트리트 푸드 파이터 하얼빈 편(2018년 6월 11일 방송)에서 두부만두와 갈비만두를 먹은 집이기도 하다. [스트리트 푸드 파이터 하얼빈 편 만두 클립](https://www.youtube.com/watch?v=V6AQmgClxms)
 
@@ -31,19 +33,27 @@ places: [harbin/zhangbaopu]
 
 ## 바오쯔
 
-**包子(바오쯔)**. 찜기째 나온다. 소에 따라 모양이 조금씩 다르다. 메뉴에 있는 걸 다 시켰던 것 같다. 한 번쯤 먹어 볼 만한 맛이었다.
-
-값은 기억이 안 나서 찾아봤다. 2026년에 올라온 후기에는 두부 바오쯔(豆腐包子)가 한 개 4위안, 갈비 바오쯔(排骨肉包子)가 한 개 6위안으로 나온다([2026년 1월 글 1](https://m.blog.naver.com/nyulog/224142420476), [2026년 1월 글 2](https://m.blog.naver.com/celjay/224144707703), [2026년 11월 글](https://m.blog.naver.com/gayeon0114/224465885392)). 갈비 바오쯔 6위안은 [씨트립 2026년 9월 후기](https://you.ctrip.com/food/151/4925426.html)에도 나온다. 2025년 1월에 다녀온 [글](https://m.blog.naver.com/bpkarijju/224140520821) 하나는 갈비 두 개와 두부 두 개를 합쳐 30위안이라고 적어서, 우리가 갔을 때는 값이 달랐을 수 있다.
+**包子(바오쯔)**. 찜기째 나온다. 소에 따라 모양이 조금씩 다르다.
 
 ::photo /blog/harbin-zhangbaopu/buns.jpg | 찜기째 나온 바오쯔
 
+메뉴에 있는 걸 다 시켰던 것 같다. 한 번쯤 먹어 볼 만한 맛이었다.
+
 ::photo /blog/harbin-zhangbaopu/buns2.jpg | 두 가지 바오쯔
 
-반으로 갈라 봤다.
+2026년에 올라온 후기에는 두부 바오쯔(豆腐包子)가 한 개 4위안, 갈비 바오쯔(排骨肉包子)가 한 개 6위안으로 나온다([2026년 1월 글 1](https://m.blog.naver.com/nyulog/224142420476), [2026년 1월 글 2](https://m.blog.naver.com/celjay/224144707703), [2026년 11월 글](https://m.blog.naver.com/gayeon0114/224465885392)). 갈비 바오쯔 6위안은 [씨트립 2026년 9월 후기](https://you.ctrip.com/food/151/4925426.html)에도 나온다.
+
+2025년 1월에 다녀온 [글](https://m.blog.naver.com/bpkarijju/224140520821) 하나는 갈비 두 개와 두부 두 개를 합쳐 30위안이라고 적어서, 우리가 갔을 때는 값이 달랐을 수 있다.
+
+반으로 갈라 봤다. 먼저 고기소가 든 바오쯔.
 
 ::photo /blog/harbin-zhangbaopu/bun-meat.jpg | 고기소
 
+새우가 든 바오쯔.
+
 ::photo /blog/harbin-zhangbaopu/bun-shrimp.jpg | 새우가 든 소
+
+달걀이 든 바오쯔.
 
 ::photo /blog/harbin-zhangbaopu/bun-egg.jpg | 달걀이 든 소
 
@@ -56,9 +66,3 @@ places: [harbin/zhangbaopu]
 **土豆丝(투더우쓰)**, 채 썬 감자 무침.
 
 ::photo /blog/harbin-zhangbaopu/potato.jpg | 투더우쓰
-
-## 추천 메뉴
-
-- **包子(바오쯔)**, 소 종류별로 하나씩
-- **锅包肉(궈바오러우)**, 꿔바로우
-- **土豆丝(투더우쓰)**, 감자채 무침
