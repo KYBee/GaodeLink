@@ -18,6 +18,10 @@ places: [shanghai/shanghai-laowang-hotpot]
 
 라오왕 1인 평균은 120위안 안팎이다([2021년 기사](https://www.jiemian.com/article/6560709.html), [2022년 기사](https://www.21jingji.com/article/20220316/herald/fcee781024a7f8506dd176d391fff61c.html)). 따종디엔핑에는 난징동루 世茂广场(스마오광창)점이 1인 115위안으로 나온다(2026년 12월 확인).
 
+::photo /blog/shanghai-laowang-hotpot/menu-dianping.jpg | 捞王猪肚鸡火锅(上海世茂广场店) 메뉴판 (2019년 6월에 올라온 사진)
+
+메뉴판 사진 출처: [따종디엔핑](https://www.dianping.com/photos/1610657682)
+
 ## 국물은 반반
 
 냄비 가운데가 막혀 있어서 국물 두 가지를 고를 수 있다. 우리는 하얀 국물과 빨간 마라 국물 반반으로 했다.

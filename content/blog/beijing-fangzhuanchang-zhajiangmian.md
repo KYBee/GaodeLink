@@ -24,6 +24,10 @@ places: [beijing/fangzhuanchang-69-noodles]
 
 고덕지도에서는 '方砖厂69号炸酱面 颐和园'으로 검색하면 이 지점이 나온다.
 
+::photo /blog/beijing-fangzhuanchang-zhajiangmian/menu-dianping.jpg | 方砖厂69号炸酱面(颐和园星悦荟店) 메뉴판 (2025년 12월에 올라온 사진)
+
+메뉴판 사진 출처: [따종디엔핑](https://www.dianping.com/photos/7665631502)
+
 ## 면이랑 고명이 따로 나온다
 
 **炸酱面(자장몐)**, 베이징식 짜장면이다. 한국 짜장면처럼 소스를 부어서 나오는 게 아니라, 하얀 면 한 그릇에 짜장 소스 한 종지, 고명 접시가 따로 나온다. 짜장 소스랑 고명을 면에 넣고 직접 비벼 먹는다.

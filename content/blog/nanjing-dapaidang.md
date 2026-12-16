@@ -26,6 +26,10 @@ places: [nanjing/nanjing-dapaidang]
 
 고덕지도에서 南京大牌档만 치면 지점이 여러 개 뜬다. 1912거리 지점은 '南京大牌档 1912'까지 넣으면 바로 나온다.
 
+::photo /blog/nanjing-dapaidang/menu-dianping.jpg | 南京大牌档(1912总统府店) 메뉴판 (2021년 3월에 올라온 사진)
+
+메뉴판 사진 출처: [따종디엔핑](https://www.dianping.com/photos/2630626251)
+
 ## 오리 두 가지
 
 **盐水鸭(옌수이야)**, 소금물에 삶은 오리다. 난징 하면 제일 먼저 나오는 음식이다. 차갑게 썰어서 나온다.

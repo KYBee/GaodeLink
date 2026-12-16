@@ -32,6 +32,10 @@ places: [shanghai/shanghai-ye-shanghai]
 
 ::photo /blog/shanghai-ye-shanghai/sign.jpg | 입구 간판과 미쉐린 인증패
 
+::photo /blog/shanghai-ye-shanghai/menu-dianping.jpg | 夜上海 메뉴판 (올린 날짜 모름)
+
+메뉴판 사진 출처: [따종디엔핑](https://www.dianping.com/photos/5440160037)
+
 ## 베이징 오리구이
 
 **北京烤鸭(베이징카오야)**, 베이징 오리구이. 오리는 요리사가 테이블 옆 카트에서 바로 썰어 준다.

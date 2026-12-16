@@ -37,6 +37,10 @@ places: [dalian/xi-ding, dalian/west-street-night-market]
 
 ::photo /blog/dalian-first-night/xiding-dish.jpg | 파를 올린 당면 요리
 
+::photo /blog/dalian-first-night/menu-dianping.jpg | 喜鼎海胆水饺(星海湾壹号店) 메뉴판 (2026년 5월에 올라온 사진)
+
+메뉴판 사진 출처: [따종디엔핑](https://www.dianping.com/photos/8277435324)
+
 ## 서안로 야시장
 
 저녁을 먹고 서안로 야시장으로 넘어갔다. 간판에 地下一层이라고 적혀 있는데, 지하 1층이라는 뜻이다. 네온사인이 달린 입구로 내려가면 실내에 노점이 쭉 이어져 있어서 비가 와도 구경할 수 있다.

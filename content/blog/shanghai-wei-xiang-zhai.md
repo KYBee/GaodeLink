@@ -24,6 +24,10 @@ places: [shanghai/shanghai-wei-xiang-zhai]
 
 ::place shanghai/shanghai-wei-xiang-zhai
 
+::photo /blog/shanghai-wei-xiang-zhai/menu-dianping.jpg | 味香斋·麻酱面(豫园店) 메뉴판 (2024년 2월에 올라온 사진)
+
+메뉴판 사진 출처: [따종디엔핑](https://www.dianping.com/photos/4629197850)
+
 ## 마장면 麻酱面
 
 **麻酱面(마장면)**, 깨장 비빔국수. 이 집에서 제일 많이 시키는 메뉴다. 국수 위에 깨장을 듬뿍 얹고, 바닥에는 빨간 고추기름이 깔려서 나온다. 깨장이 금방 뻑뻑해져서 나오자마자 비비라는 말이 많다.

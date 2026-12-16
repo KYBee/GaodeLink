@@ -34,6 +34,10 @@ places: [dalian/lubuli-restaurant]
 
 ::photo /blog/dalian-lubuli/placemat.jpg | 무늬 접시와 종이 매트
 
+::photo /blog/dalian-lubuli/menu-dianping.jpg | 卢布里西餐厅(星海广场店) 메뉴판 (2026년 4월에 올라온 사진)
+
+메뉴판 사진 출처: [따종디엔핑](https://www.dianping.com/photos/8124369639)
+
 ## 수프랑 샐러드
 
 **乌克兰红菜汤(우커란훙차이탕)**, 우크라이나식 보르시. 비트로 끓인 빨간 수프에 사워크림을 한 숟갈 얹어 준다.
