@@ -32,9 +32,18 @@ places: [shanghai/shanghai-ye-shanghai]
 
 ::photo /blog/shanghai-ye-shanghai/sign.jpg | 입구 간판과 미쉐린 인증패
 
+메뉴판에는 딤섬 같은 작은 요리도 사진과 함께 실려 있다.
+
 ::photo /blog/shanghai-ye-shanghai/menu-dianping.jpg | 夜上海 메뉴판 (올린 날짜 모름)
 
 메뉴판 사진 출처: [따종디엔핑](https://www.dianping.com/photos/5440160037)
+
+| 메뉴 | 어떤 음식 | 가격 |
+|---|---|---|
+| 萝卜丝酥饼(뤄보쓰쑤빙) | 무채를 넣은 바삭한 파이 | 3개 28위안 |
+| 鹅肝蟹壳黄(어간셰커황) | 거위 간과 돼지고기를 넣어 구운 페이스트리 | 3개 48위안 |
+| 鲜肉牛肝菌锅贴(셴러우뉴간쥔궈톄) | 돼지고기와 포르치니 버섯 군만두 | 3개 38위안 |
+| 时蔬春卷(스수춘쥐안) | 채소 춘권 | 3개 22위안 |
 
 ## 베이징 오리구이
 
@@ -48,7 +57,7 @@ places: [shanghai/shanghai-ye-shanghai]
 
 ## 오리 껍질 캐비어
 
-오리 껍질은 따로 한 접시 나왔다. 하얀 밥 조각 위에 오리 껍질을 올리고, 그 위에 캐비어를 얹은 한 입짜리다. 이 집 후기마다 캐비어 얹은 오리 껍질 얘기가 꼭 나온다.
+오리 껍질은 따로 한 접시 나왔다. 하얀 밥 조각 위에 오리 껍질을 올리고, 그 위에 캐비어를 얹은 한 입짜리다.
 
 ::photo /blog/shanghai-ye-shanghai/duck-rice.jpg | 밥 위에 오리 껍질과 캐비어
 
@@ -60,7 +69,7 @@ places: [shanghai/shanghai-ye-shanghai]
 
 ::photo /blog/shanghai-ye-shanghai/xiaolongbao.jpg | 샤오롱바오
 
-**糟溜鱼片(짜오류위피엔)**, 술지게미 소스에 볶은 생선살. 하얀 생선살에 목이버섯, 완두콩이 들어가고, 소스가 묽어서 수프처럼 떠먹는다. 상하이 전통 요리라고 한다.
+**糟溜鱼片(짜오류위피엔)**, 술지게미 소스에 볶은 생선살. 하얀 생선살에 목이버섯, 완두콩이 들어가고, 소스가 묽어서 수프처럼 떠먹는다. 상하이 전통 요리다.
 
 ::photo /blog/shanghai-ye-shanghai/fish-soup.jpg | 짜오류위피엔
 

@@ -20,7 +20,7 @@ places: [shanghai/shanghai-waipojia]
 
 ## 통닭 뚝배기
 
-닭 한 마리를 통째로 뚝배기에 담아 나왔다. 와이포지아 대표 메뉴인 **茶香鸡(차샹지)**, 찻잎 향을 입힌 닭으로 보인다.
+닭 한 마리를 통째로 뚝배기에 담아 나왔다.
 
 ::photo /blog/shanghai-waipojia/chicken-pot.jpg | 뚝배기에 담긴 통닭
 
@@ -38,6 +38,6 @@ places: [shanghai/shanghai-waipojia]
 
 ::photo /blog/shanghai-waipojia/pork-pot.jpg | 돼지고기 뚝배기
 
-검게 볶은 고기 요리도 하나 시켰다. 오이 조각을 곁들여 나왔다.
+검게 볶은 고기 요리도 하나 시켰는데, 오이 조각을 곁들여 나왔다.
 
 ::photo /blog/shanghai-waipojia/fried-meat.jpg | 검게 볶은 고기

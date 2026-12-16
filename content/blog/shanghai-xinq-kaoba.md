@@ -36,15 +36,13 @@ places: [shanghai/shanghai-xinq-kaoba]
 
 ::photo /blog/shanghai-xinq-kaoba/case-naankeng.jpg | 갈고리에 걸린 馕坑肉(낭컹러우)
 
-갈고리에 통째로 걸려 있는 건 馕坑肉(낭컹러우), 화덕에 구운 양고기다. 馕坑(낭컹)은 신장에서 난(빵)을 굽는 진흙 화덕인데, 고기를 갈고리에 걸어 이 화덕 안에 넣고 남은 열로 천천히 익힌다고 한다. 걸어서 굽는다고 架子肉(자쯔러우)라고도 부른다.
+갈고리에 통째로 걸려 있는 건 馕坑肉(낭컹러우), 화덕에 구운 양고기다. 馕坑(낭컹)은 신장에서 난(빵)을 굽는 진흙 화덕인데, 고기를 갈고리에 걸어 이 화덕 안에 넣고 남은 열로 천천히 익힌다. 걸어서 굽는다고 架子肉(자쯔러우)라고도 부른다.
 
-진열장에는 이 밖에도 꼬치 종류가 많다. 아래는 진열장에 있던 다른 꼬치들이다.
-
-작은 양갈비 꼬치.
+진열장에는 이 밖에도 꼬치 종류가 많다. 작은 양갈비 꼬치도 있다.
 
 ::photo /blog/shanghai-xinq-kaoba/case-lamb-ribs.jpg | 작은 양갈비 꼬치
 
-이름표는 **烤牛肚(카오뉴두)**, 소 양(위) 꼬치인데 그 칸에 꽂혀 있는 건 닭발이다.
+이름표가 **烤牛肚(카오뉴두)**, 소 양(위) 꼬치인 칸에는 닭발이 꽂혀 있었다.
 
 ::photo /blog/shanghai-xinq-kaoba/case-chicken-feet.jpg | 烤牛肚 이름표 아래 닭발 꼬치
 
@@ -52,7 +50,7 @@ places: [shanghai/shanghai-xinq-kaoba]
 
 ::photo /blog/shanghai-xinq-kaoba/case-veg.jpg | 채소 꼬치 칸
 
-손잡이 색이 다른 고기 꼬치가 한 칸 가득 꽂혀 있다.
+손잡이 색이 다른 고기 꼬치가 한 칸 가득 꽂혀 있는 칸도 있다.
 
 ::photo /blog/shanghai-xinq-kaoba/case-skewers.jpg | 손잡이 색이 다른 고기 꼬치
 
@@ -60,15 +58,15 @@ places: [shanghai/shanghai-xinq-kaoba]
 
 ::photo /blog/shanghai-xinq-kaoba/case-shelves.jpg | 法排(파파이), 뼈 붙은 양갈비
 
-고기 꼬치 칸. 위 칸은 생고기, 아래 칸은 양념한 꼬치다.
+고기 꼬치 칸은 위 칸이 생고기, 아래 칸이 양념한 꼬치다.
 
 ::photo /blog/shanghai-xinq-kaoba/case-shelf2.jpg | 고기 꼬치 칸
 
-닭날개 꼬치 칸.
+닭날개 꼬치도 따로 모여 있다.
 
 ::photo /blog/shanghai-xinq-kaoba/case-shelf3.jpg | 닭날개 꼬치
 
-이름표가 **羊排肉(양파이러우)**, 양갈빗살인 칸이다. 나무 손잡이 꼬치에 꿰어 있다.
+**羊排肉(양파이러우)**, 양갈빗살은 나무 손잡이 꼬치에 꿰어 있다.
 
 ::photo /blog/shanghai-xinq-kaoba/case-shelf4.jpg | 羊排肉(양파이러우) 칸
 
@@ -82,7 +80,7 @@ places: [shanghai/shanghai-xinq-kaoba]
 
 ::photo /blog/shanghai-xinq-kaoba/menu.jpg | 테이블에 깔려 있던 메뉴판
 
-많이들 먹는 것만 추려 보면 이 정도다.
+많이 먹는 메뉴 가격은 이렇다.
 
 | 메뉴판 이름 | 뜻 | 가격 |
 |---|---|---|
@@ -93,7 +91,7 @@ places: [shanghai/shanghai-xinq-kaoba]
 | 烤馕(카오낭) | 구운 난 | 5위안 |
 | 馕坑架子肉(낭컹자쯔러우) | 화덕에 걸어 구운 양갈비 | 2근(1kg)에 168위안 |
 
-양 한 마리 통구이도 있었다. 1888위안이고 하루 전에 예약해야 한다고 적혀 있었다.
+양 한 마리 통구이도 있다. 1888위안이고 하루 전에 예약해야 한다.
 
 ## 먹은 것
 
@@ -126,5 +124,5 @@ places: [shanghai/shanghai-xinq-kaoba]
 ## 가기 전에
 
 - 결제는 알리페이로 했다.
-- 새벽까지 영업한다고 하니 늦게 가도 된다.
+- 새벽까지 영업해서 늦게 가도 된다.
 - 양 통구이는 하루 전 예약.

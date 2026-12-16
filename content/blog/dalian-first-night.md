@@ -15,7 +15,7 @@ places: [dalian/xi-ding, dalian/west-street-night-market]
 
 시딩은 성게만두로 알려진 대련 식당이다. 대련 시내에 지점이 여러 곳 있어서, 고덕지도에서는 가게 이름 전체인 喜鼎海胆水饺로 검색해야 지점 목록이 나온다. 喜鼎 두 글자만 넣으면 결과가 안 나온다.
 
-우리가 간 곳은 성해광장(星海广场, 싱하이광장) 근처 지점이다. 시딩은 성해광장 쪽에 지점이 있다([2024년 10월 글](https://club.autohome.com.cn/bbs/thread/5dae31b81856ec53/109544501-1.html), [2025년 1월 글](https://www.bkwk.cn/article/dlbcjzdglkbymwbc.html), [트립닷컴 후기](https://sa.trip.com/travel-guide/dalian-4-restaurant/rest-77283224)). 따종디엔핑에는 [星海湾壹号店(싱하이완 이하오점)](https://m.dianping.com/shop/k4KyHcY5sNZiSX48)이라는 이름으로 올라 있다(2026년 12월 확인).
+시딩은 성해광장(星海广场, 싱하이광장) 근처에도 지점이 있고, 우리가 간 곳이 여기다([1](https://club.autohome.com.cn/bbs/thread/5dae31b81856ec53/109544501-1.html), [2](https://www.bkwk.cn/article/dlbcjzdglkbymwbc.html), [3](https://sa.trip.com/travel-guide/dalian-4-restaurant/rest-77283224)). 따종디엔핑 지점 이름은 [星海湾壹号店(싱하이완 이하오점)](https://m.dianping.com/shop/k4KyHcY5sNZiSX48)이다.
 
 ::place dalian/xi-ding
 
@@ -27,7 +27,7 @@ places: [dalian/xi-ding, dalian/west-street-night-market]
 
 ::photo /blog/dalian-first-night/xiding-dumplings.jpg | 그릇에 담겨 나온 만두와 차
 
-성게만두는 두 개가 한 접시다. 2024년과 2025년 글에는 한 접시 18위안으로 나온다([2024년 10월 글](https://club.autohome.com.cn/bbs/thread/5dae31b81856ec53/109544501-1.html), [2025년 1월 글](https://www.bkwk.cn/article/dlbcjzdglkbymwbc.html), [씨트립 후기](https://you.ctrip.com/food/4/15520091.html)). 2026년 6월 기사에는 한 접시 22위안으로 올라 있다([제몐 기사](https://www.jiemian.com/article/14519237.html)).
+성게만두는 두 개가 한 접시고, 값은 대략 18~22위안이다([1](https://club.autohome.com.cn/bbs/thread/5dae31b81856ec53/109544501-1.html), [2](https://www.bkwk.cn/article/dlbcjzdglkbymwbc.html), [3](https://you.ctrip.com/food/4/15520091.html), [4](https://www.jiemian.com/article/14519237.html)).
 
 만두 말고 굴튀김도 시켰다.
 
@@ -37,9 +37,15 @@ places: [dalian/xi-ding, dalian/west-street-night-market]
 
 ::photo /blog/dalian-first-night/xiding-dish.jpg | 파를 올린 당면 요리
 
+메뉴판에서도 성게만두가 한 쪽을 통째로 차지한다.
+
 ::photo /blog/dalian-first-night/menu-dianping.jpg | 喜鼎海胆水饺(星海湾壹号店) 메뉴판 (2026년 5월에 올라온 사진)
 
 메뉴판 사진 출처: [따종디엔핑](https://www.dianping.com/photos/8277435324)
+
+| 메뉴 | 어떤 음식 | 가격 |
+|---|---|---|
+| 原汁海胆水饺(위안즈 하이단수이자오) | 성게만두 | 1인분(2개) 18위안 |
 
 ## 서안로 야시장
 

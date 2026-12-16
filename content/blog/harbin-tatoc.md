@@ -38,7 +38,7 @@ places: [harbin/tatoc]
 
 ::photo /blog/harbin-tatoc/menu-shashlik.jpg | 샤슬릭 메뉴
 
-메뉴판에 있는 것 중 몇 개만 옮기면 이렇다.
+빵과 샤슬릭 몇 가지 가격은 이렇다.
 
 | 메뉴판 이름 | 뜻 | 가격 |
 |---|---|---|
@@ -51,7 +51,7 @@ places: [harbin/tatoc]
 
 ## 먹은 것
 
-**乌克兰红菜汤(우커란훙차이탕)**, 우크라이나식 보르시.
+**乌克兰红菜汤(우커란훙차이탕)**, 우크라이나식 보르시. 红菜汤(홍차이탕)은 보르시가 하얼빈으로 넘어와 중국식 이름이 붙은 것이다. 백종원 님도 스트리트 푸드 파이터 하얼빈 편 [5분 36초](https://www.youtube.com/watch?v=0StZIXba45E&t=336s)부터 홍차이탕을 먹으며 이 얘기를 한다.
 
 ::photo /blog/harbin-tatoc/borscht.jpg | 보르시
 
@@ -63,7 +63,7 @@ places: [harbin/tatoc]
 
 ::photo /blog/harbin-tatoc/skewer.jpg | 샤슬릭과 TATOC 맥주
 
-잘라 본 고기 단면.
+고기를 잘라 보면 속은 이렇다.
 
 ::photo /blog/harbin-tatoc/meat.jpg | 고기 단면
 
@@ -73,11 +73,11 @@ places: [harbin/tatoc]
 
 고기는 시킨 게 다 맛있었다.
 
-치즈 얹은 파스타 그라탱.
+치즈 얹은 파스타 그라탱도 시켰다.
 
 ::photo /blog/harbin-tatoc/pasta.jpg | 파스타 그라탱
 
-버섯 소스 요리.
+버섯 소스 요리도 하나 시켰다.
 
 ::photo /blog/harbin-tatoc/pot.jpg | 버섯 소스 요리
 

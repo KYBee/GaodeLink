@@ -16,11 +16,20 @@ places: [shanghai/shanghai-laowang-hotpot]
 
 捞王은 상하이에 지점이 많다. 고덕지도에서 捞王을 치고 지금 있는 곳과 가까운 지점을 고르면 된다.
 
-라오왕 1인 평균은 120위안 안팎이다([2021년 기사](https://www.jiemian.com/article/6560709.html), [2022년 기사](https://www.21jingji.com/article/20220316/herald/fcee781024a7f8506dd176d391fff61c.html)). 따종디엔핑에는 난징동루 世茂广场(스마오광창)점이 1인 115위안으로 나온다(2026년 12월 확인).
+라오왕은 1인 120위안 안팎이다([1](https://www.jiemian.com/article/6560709.html), [2](https://www.21jingji.com/article/20220316/herald/fcee781024a7f8506dd176d391fff61c.html)). 난징동루 世茂广场(스마오광창)점은 1인 115위안 정도다(2026년 기준).
 
 ::photo /blog/shanghai-laowang-hotpot/menu-dianping.jpg | 捞王猪肚鸡火锅(上海世茂广场店) 메뉴판 (2019년 6월에 올라온 사진)
 
 메뉴판 사진 출처: [따종디엔핑](https://www.dianping.com/photos/1610657682)
+
+| 메뉴 | 어떤 음식 | 가격 |
+|---|---|---|
+| 胡椒猪肚鸡(후자오주두지) | 후추 돼지위 닭 국물 | 중간 냄비 88위안, 큰 냄비 128위안 |
+| 麻辣锅(마라궈) | 마라 국물 | 한 냄비 68위안 |
+| 菌菇锅(쥔구궈) | 버섯 국물 | 한 냄비 68위안 |
+| 猪肚鸡麻辣锅(주두지마라궈) | 돼지위 닭 국물과 마라 국물 | 한 냄비 128위안 |
+| 猪肚鸡菌菇锅(주두지쥔구궈) | 돼지위 닭 국물과 버섯 국물 | 한 냄비 118위안 |
+| 番茄牛膝骨锅(판체뉴시구궈) | 토마토 소 무릎뼈 국물(하루 한정) | 한 냄비 88위안 |
 
 ## 국물은 반반
 
@@ -34,14 +43,14 @@ places: [shanghai/shanghai-laowang-hotpot]
 
 ## 넣어 먹은 것
 
-**蛋饺(단자오)**, 달걀 지단으로 고기소를 싼 만두. 국물에 넣어 익혀 먹는다.
+**蛋饺(단자오)**는 달걀 지단으로 고기소를 싼 만두다. 국물에 넣어 익혀 먹는다.
 
 ::photo /blog/shanghai-laowang-hotpot/egg-dumpling.jpg | 단자오
 
-얇게 말아 낸 고기는 얼음 위에 올려 나온다.
+얇게 말아 낸 고기는 얼음 위에 올려서 나온다.
 
 ::photo /blog/shanghai-laowang-hotpot/meat.jpg | 얼음 위에 올린 고기
 
-고기와 채소를 같이 올린 한 상.
+고기와 채소가 같이 올라온 테이블이다.
 
 ::photo /blog/shanghai-laowang-hotpot/meat-table.jpg | 고기와 채소 한 상

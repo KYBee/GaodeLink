@@ -12,7 +12,9 @@ places: [harbin/zhangbaopu]
 
 ::photo /blog/harbin-zhangbaopu/storefront.jpg | 옛 거리에 있는 张包铺 가게 앞
 
-백종원 님이 스트리트 푸드 파이터 하얼빈 편(2018년 6월 11일 방송)에서 두부만두와 갈비만두를 먹은 집이기도 하다. [스트리트 푸드 파이터 하얼빈 편 만두 클립](https://www.youtube.com/watch?v=V6AQmgClxms)
+1902년에 문을 연 집이다([소후 2021](https://www.sohu.com/a/476016198_121119044), [소후 2026](https://www.sohu.com/a/1017422838_122358233), [바이두](https://set.baidu.com/view/04fd5a585acfa1c7aa00ccdf.html)). 간판에도 1902가 적혀 있다.
+
+백종원 님도 스트리트 푸드 파이터 하얼빈 편(2018년 6월 11일 방송)에서 이 집 두부만두와 갈비만두를 먹었다. 영상 [11초](https://www.youtube.com/watch?v=V6AQmgClxms&t=11s)쯤 1902년에 문을 연 백 년 만둣집이라고 소개하고, [1분 52초](https://www.youtube.com/watch?v=V6AQmgClxms&t=112s)부터 두부를 볶아 넣은 두부만두를 먹는다. 다른 집에서는 수지가 안 맞아 잘 안 파는 만두라는 설명도 나온다. [4분 5초](https://www.youtube.com/watch?v=V6AQmgClxms&t=245s)부터는 갈비만두인데, 뼈가 붙은 갈비가 통째로 들어 있어서 조심해서 먹어야 한다.
 
 웨이팅이 있어서 30분쯤 기다렸다. 근처에 시장 같은 옛 거리가 있어서 구경하다 보니 시간이 금방 갔다.
 
@@ -23,7 +25,7 @@ places: [harbin/zhangbaopu]
 
 ::place harbin/zhangbaopu
 
-중화바로크 거리 정문 쪽, 南勋街(난쉰제)와 二道街(얼다오제)가 만나는 모퉁이에 있다. 南二道街(난얼다오제)는 오래된 식당이 모여 있는 먹자골목으로 알려져 있다([2018년 글](https://k.sina.cn/article_5840398709_15c1d6975001004p2h.html), [2024년 하얼빈일보 기사](https://finance.sina.com.cn/jjxw/2024-09-01/doc-incmraiw2478852.shtml), [2025년 기사](https://hlj.ifeng.com/c/8kE7jhBXjHj)).
+중화바로크 거리 정문 쪽, 南勋街(난쉰제)와 二道街(얼다오제)가 만나는 모퉁이에 있다. 南二道街(난얼다오제)는 오래된 식당이 모여 있는 먹자골목이다([1](https://k.sina.cn/article_5840398709_15c1d6975001004p2h.html), [2](https://finance.sina.com.cn/jjxw/2024-09-01/doc-incmraiw2478852.shtml), [3](https://hlj.ifeng.com/c/8kE7jhBXjHj)).
 
 ## 유리창 너머로 빚는다
 
@@ -41,9 +43,7 @@ places: [harbin/zhangbaopu]
 
 ::photo /blog/harbin-zhangbaopu/buns2.jpg | 두 가지 바오쯔
 
-2026년에 올라온 후기에는 두부 바오쯔(豆腐包子)가 한 개 4위안, 갈비 바오쯔(排骨肉包子)가 한 개 6위안으로 나온다([2026년 1월 글 1](https://m.blog.naver.com/nyulog/224142420476), [2026년 1월 글 2](https://m.blog.naver.com/celjay/224144707703), [2026년 11월 글](https://m.blog.naver.com/gayeon0114/224465885392)). 갈비 바오쯔 6위안은 [씨트립 2026년 9월 후기](https://you.ctrip.com/food/151/4925426.html)에도 나온다.
-
-2025년 1월에 다녀온 [글](https://m.blog.naver.com/bpkarijju/224140520821) 하나는 갈비 두 개와 두부 두 개를 합쳐 30위안이라고 적어서, 우리가 갔을 때는 값이 달랐을 수 있다.
+두부 바오쯔(豆腐包子)는 한 개 4위안, 갈비 바오쯔(排骨肉包子)는 한 개 6위안이다(2026년 기준, [1](https://m.blog.naver.com/nyulog/224142420476), [2](https://m.blog.naver.com/celjay/224144707703), [3](https://m.blog.naver.com/gayeon0114/224465885392), [4](https://you.ctrip.com/food/151/4925426.html)). 2025년 1월에는 갈비 두 개와 두부 두 개를 합쳐 30위안이었다([5](https://m.blog.naver.com/bpkarijju/224140520821)).
 
 반으로 갈라 봤다. 먼저 고기소가 든 바오쯔.
 

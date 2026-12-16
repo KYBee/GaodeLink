@@ -26,15 +26,20 @@ places: [dalian/haipai-xiaochu]
 
 메뉴판 사진 출처: [따종디엔핑](https://www.dianping.com/photos/3579403954)
 
+| 메뉴 | 어떤 음식 | 가격 |
+|---|---|---|
+| 面筋塞肉(몐진싸이러우) | 밀 글루텐 반죽(몐진) 속에 고기를 채운 요리 | 한 접시 39위안 |
+| 响油鳝丝(샹유산쓰) | 뜨거운 기름을 끼얹은 드렁허리(민물장어) 채볶음 | 한 접시 59위안 |
+
 ## 홍샤오로우
 
-**红烧肉(홍샤오로우)**, 간장과 설탕에 졸인 삼겹살. 이 집 후기마다 빠지지 않는 메뉴다. 뚝배기에 담겨 나온다.
+**红烧肉(홍샤오로우)**, 간장과 설탕에 졸인 삼겹살이다. 이 집 대표 메뉴이고, 뚝배기에 담겨 나온다.
 
 ::photo /blog/dalian-haipai-xiaochu/hongshao-rou.jpg | 홍샤오로우
 
 먹어 보니 꿀맛이었다. 같이 간 친구들에게 인기가 많았다.
 
-2025년 12월부터 2026년 12월 사이에 올라온 후기 네 편에 59위안으로 나온다([2025년 12월 글](https://m.blog.naver.com/piyar13/224106311147), [2026년 11월 글 1](https://m.blog.naver.com/haponyy/224483682813), [2026년 11월 글 2](https://m.blog.naver.com/tablentravel/224487599601), [2026년 12월 글](https://m.blog.naver.com/kimjto/224514971062)). 메뉴판에는 招牌海派红烧肉로 적혀 있다고 한다. 우리가 갔을 때와는 값이 다를 수 있다.
+가격은 59위안이다([1](https://m.blog.naver.com/piyar13/224106311147), [2](https://m.blog.naver.com/haponyy/224483682813), [3](https://m.blog.naver.com/tablentravel/224487599601), [4](https://m.blog.naver.com/kimjto/224514971062)).
 
 ## 볶음밥
 
