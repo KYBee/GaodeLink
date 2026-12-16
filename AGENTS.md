@@ -30,7 +30,7 @@ These rules apply to all automated changes in this repository.
 ## Automated Content PRs
 - Scheduled content work (blog posts, place data additions) opens a PR and never merges it. The user approves and merges.
 - One PR per post or per data batch. The PR description lists the topic, the places linked, and every image with its source.
-- Images: the user's own photos, or photos under a license that allows reuse (record the source URL and license in the PR). No scraped images, with one exception the user chose on 2026-12-17: menu photos from Dianping or similar may be captured for information, with the source line under the photo (`docs/09_BLOG_STYLE.md` section 9).
+- Images: the user's own photos, or photos under a license that allows reuse (record the source URL and license in the PR). No scraped images. The one exception, chosen by the user on 2026-12-17: menu photos (only menus) from Dianping or similar may be captured for information, with a source line under the photo (`docs/09_BLOG_STYLE.md` section 9). Storefront, food, review, receipt, and order-screen photos from other people are still not allowed.
 - Text is written fresh. Do not paste from blogs or videos; link the source instead (`docs/05_CONTENT_POLICY.md`).
 - Blog posts start from `docs/10_BLOG_TEMPLATE.md` and follow `docs/09_BLOG_STYLE.md`: titles that name the food or sights, no closing "추천 메뉴" list, a line per photo, plain statements instead of research narration, timestamped video links, menu capture plus table, facts checked in three sources, and `~다`체 for body text (the user's choice), the common Korean travel-blog wording listed there, and no impressions the user did not give.
 - Do not publish photos showing identifiable faces unless the user approved that photo.

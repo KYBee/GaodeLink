@@ -27,7 +27,7 @@ places: [dalian/xi-ding, dalian/west-street-night-market]
 
 ::photo /blog/dalian-first-night/xiding-dumplings.jpg | 그릇에 담겨 나온 만두와 차
 
-성게만두는 두 개가 한 접시고, 값은 대략 18~22위안이다([1](https://club.autohome.com.cn/bbs/thread/5dae31b81856ec53/109544501-1.html), [2](https://www.bkwk.cn/article/dlbcjzdglkbymwbc.html), [3](https://you.ctrip.com/food/4/15520091.html), [4](https://www.jiemian.com/article/14519237.html)).
+성게만두는 두 개가 한 접시고, 값은 18위안이다.
 
 만두 말고 굴튀김도 시켰다.
 
