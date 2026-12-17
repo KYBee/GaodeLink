@@ -1,6 +1,6 @@
 ---
-title: "하얼빈 타톡(塔道斯), 1901년부터 있던 러시아 음식점"
-description: "하얼빈 중앙대가 러시아 음식점 타톡(塔道斯 TATOC). 보르시, 마늘빵, 샤슬릭, 자체 맥주, 메뉴판 가격."
+title: "하얼빈 타톡(塔道斯) 중앙대가: 샤슬릭, 마늘빵, 보르시, 塔道斯 병맥주"
+description: "하얼빈 중앙대가에서 1901년 창업한 러시아 음식점 타톡(塔道斯 TATOC). 맛있었던 샤슬릭과 고기 요리, 이 집 이름이 붙은 병맥주, 보르시, 마늘빵, 메뉴판 가격."
 date: "2026-12-14"
 city: harbin
 type: "가 본 곳 후기"
@@ -8,9 +8,9 @@ cover: /blog/harbin-tatoc/storefront.jpg
 places: [harbin/tatoc]
 ---
 
-하얼빈 중앙대가(中央大街)에서 러시아 음식을 먹으려고 타톡(塔道斯)에 갔다. 간판에 TATOC, 始创于1901年(1901년 창업)이라고 적혀 있다. 하얼빈에서 제일 오래된 서양식 식당으로 알려진 곳이다.
+하얼빈 중앙대가(中央大街, 중양다제)에서 러시아 음식을 먹으려고 타톡(塔道斯)에 갔다. 간판에 TATOC, 始创于1901年(1901년 창업)이라고 적혀 있다. 하얼빈에서 제일 오래된 서양식 식당으로 알려진 곳이다.
 
-::photo /blog/harbin-tatoc/storefront.jpg | TATOC 간판. 아래 始创于1901年은 '1901년 창업'
+::photo /blog/harbin-tatoc/storefront.jpg | TATOC 간판과 始创于1901年
 
 ::info
 - 이름: 타톡 塔道斯西餐厅
@@ -30,13 +30,15 @@ places: [harbin/tatoc]
 
 ::photo /blog/harbin-tatoc/menu-cover.jpg | 가죽 표지 메뉴판
 
-::photo /blog/harbin-tatoc/menu-bread.jpg | 빵 메뉴
+빵 메뉴 페이지에는 마늘빵과 빵 바구니 세트가 있다.
 
-::photo /blog/harbin-tatoc/menu-shashlik.jpg | 샤슬릭 메뉴
+::photo /blog/harbin-tatoc/menu-bread.jpg | 빵 메뉴
 
 샤슬릭 페이지 아래에 以上烤品约45分钟이라고 적혀 있다. '위 구이는 45분쯤 걸린다'는 뜻이라, 꼬치를 먹을 거면 처음에 같이 시키는 게 좋다.
 
-메뉴판에 있는 것 중 몇 개만 옮기면 이렇다.
+::photo /blog/harbin-tatoc/menu-shashlik.jpg | 샤슬릭 메뉴
+
+빵과 샤슬릭 몇 가지 가격은 이렇다.
 
 | 메뉴판 이름 | 뜻 | 가격 |
 |---|---|---|
@@ -49,39 +51,38 @@ places: [harbin/tatoc]
 
 ## 먹은 것
 
-**乌克兰红菜汤(우커란훙차이탕)**, 우크라이나식 보르시.
+**乌克兰红菜汤(우커란훙차이탕)**, 우크라이나식 보르시. 红菜汤(홍차이탕)은 보르시가 하얼빈으로 넘어와 중국식 이름이 붙은 것이다. 백종원 님도 스트리트 푸드 파이터 하얼빈 편 [5분 36초](https://www.youtube.com/watch?v=0StZIXba45E&t=336s)부터 홍차이탕을 먹으며 이 얘기를 한다.
 
 ::photo /blog/harbin-tatoc/borscht.jpg | 보르시
 
-마늘빵. 바게트를 길게 갈라 마늘 버터를 발라 구웠다.
+**蒜茸面包(쏸룽몐바오)**, 마늘빵. 바게트를 길게 갈라 마늘 버터를 발라 구웠다.
 
 ::photo /blog/harbin-tatoc/garlic-bread.jpg | 마늘빵
 
-샤슬릭은 긴 나무 판에 고기 꼬치, 피클, 소스를 같이 올려 나왔다.
+샤슬릭은 긴 나무 판에 고기 꼬치, 피클, 소스를 같이 올려 나왔다. 메뉴판에 적힌 대로 45분쯤 기다렸던 것 같다.
 
 ::photo /blog/harbin-tatoc/skewer.jpg | 샤슬릭과 TATOC 맥주
 
+고기를 잘라 보면 속은 이렇다.
+
 ::photo /blog/harbin-tatoc/meat.jpg | 고기 단면
 
-고기는 시킨 게 다 맛있었다.
-
-고기를 칸칸이 나눠 담은 모둠 접시, 치즈 얹은 파스타 그라탱, 버섯 소스 요리도 시켰다.
+고기를 칸칸이 나눠 담은 모둠 접시도 시켰다.
 
 ::photo /blog/harbin-tatoc/platter.jpg | 고기 모둠 접시
 
+고기는 시킨 게 다 맛있었다.
+
+치즈 얹은 파스타 그라탱도 시켰다.
+
 ::photo /blog/harbin-tatoc/pasta.jpg | 파스타 그라탱
+
+버섯 소스 요리도 하나 시켰다.
 
 ::photo /blog/harbin-tatoc/pot.jpg | 버섯 소스 요리
 
-맥주는 이 집 이름이 붙은 병맥주를 마셨다.
+맥주는 이 집 이름이 붙은 병맥주를 마셨다. 시원하고 맛있었다.
 
 ::photo /blog/harbin-tatoc/beer.jpg | 塔道斯 TATOC 병맥주
 
-## 추천 메뉴
-
-처음 가면 이 정도부터.
-
-- **乌克兰红菜汤(우커란훙차이탕)**, 보르시
-- **蒜茸面包(쏸룽몐바오)**, 마늘빵
-- 샤슬릭 한 가지. 45분쯤 걸리니 처음에 주문.
-- 塔道斯 이름이 붙은 병맥주
+러시아 음식은 여기서 먹어도 괜찮을 것 같았다.
