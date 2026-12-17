@@ -34,19 +34,17 @@ places: [shanghai/shanghai-waipojia]
 
 ## 같이 먹은 것
 
-**蒜蓉粉丝虾(쏸룽펀쓰샤)**, 마늘 당면 새우찜. 48위안이다. 같이 간 친구가 맛있다고 했다.
+**蒜蓉粉丝虾(쏸룽펀쓰샤)**, 마늘 당면 새우찜. 48위안(대략 9,600원)이다. 같이 간 친구가 맛있다고 했다.
 
 ::photo /blog/shanghai-waipojia/garlic-shrimp.jpg | 마늘 당면 새우찜
 
-**麻婆豆腐(마포더우푸)**, 마파두부. 9.9위안이다. 베이징에서 먹었을 때도 맛있었는데, 상하이에서 먹은 것도 맛있었다.
+**麻婆豆腐(마포더우푸)**, 마파두부. 9.9위안(대략 1,980원)이다. 베이징에서 먹었을 때도 맛있었는데, 상하이에서 먹은 것도 맛있었다.
 
 ::photo /blog/shanghai-waipojia/mapo-tofu.jpg | 마파두부
 
-**外婆红烧肉(와이포 홍샤오로우)**, 네모나게 썬 돼지고기 간장 조림을 뚝배기에 담아 낸다. 68위안이다.
+**外婆红烧肉(와이포 홍샤오로우)**, 네모나게 썬 돼지고기 간장 조림을 뚝배기에 담아 낸다. 68위안(대략 13,600원)이다.
 
 ::photo /blog/shanghai-waipojia/pork-pot.jpg | 와이포 홍샤오로우
-
-가격은 이 지점 기준이다(마늘 당면 새우찜 [1](https://m.blog.naver.com/eyanu/223211927019), [2](https://m.blog.naver.com/bjszo/223818321851), [3](https://m.blog.naver.com/yamiyami_-/223900189329) · 마파두부 [1](https://m.blog.naver.com/snowmansl1802/223912040665), [2](https://m.blog.naver.com/ajrwlal/224365266331), [3](https://m.blog.naver.com/jiyoung2d/224501571122) · 홍샤오로우 [1](https://m.blog.naver.com/sosongmm/223791037019), [2](https://m.blog.naver.com/snowmansl1802/223912040665), [3](https://m.blog.naver.com/hajin5119/224358969569)).
 
 검게 볶은 고기 요리도 하나 시켰는데, 오이 조각을 곁들여 나왔다.
 

@@ -29,10 +29,8 @@ places: [dalian/xi-ding]
 
 ::photo /blog/dalian-first-night/xiding-dish.jpg | 파를 올린 당면 요리
 
-성게만두는 **두 개에 18위안**이다(성해만 1호점, 따종디엔핑 2026년 5월 메뉴판 기준).
+성게만두는 **두 개에 18위안(대략 3,600원)**이다. 메뉴판 사진은 찍어 둔 게 없어서 [따종디엔핑](https://www.dianping.com/photos/8277435324)에서 찾았다.
 
 ::photo /blog/dalian-first-night/menu-dianping.jpg | 성해만 1호점 성게만두 메뉴판
-
-메뉴판 사진 출처: [따종디엔핑](https://www.dianping.com/photos/8277435324)
 
 시딩에서 밥을 먹고 나서는 [서안로 야시장](/blog/dalian-xian-road-night-market)으로 갔다.

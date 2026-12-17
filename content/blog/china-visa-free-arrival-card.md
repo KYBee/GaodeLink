@@ -33,7 +33,7 @@ places: []
 - **얼마나**: 한 번 들어가서 최대 30일
 - **무슨 일로**: 관광, 출장, 친척·친구 방문, 교류, 경유
 - **안 되는 것**: 취업, 유학, 취재는 지금도 비자를 따로 받아야 한다
-- **언제까지**: 원래 2026년 12월 31일까지였는데, 2026년 12월 1일에 중국이 2028년 12월 31일까지로 2년 더 늘렸다([출처](https://www.hankyung.com/article/2026120128097))
+- **언제까지**: 원래 2026년 12월 31일까지였는데, 2026년 12월 1일에 중국이 2028년 12월 31일까지로 2년 더 늘렸다
 
 30일을 넘기거나 일하러 가는 거면 무비자로 못 들어간다. 여행이면 신경 쓸 게 거의 없다.
 
@@ -151,5 +151,3 @@ places: []
 | Inviting entities or inviters | No |
 
 캡처만 올리고 칸별로 뭘 넣을지 보고 싶으면 [입국신고서 작성 도우미](/arrival-card)를 쓰면 된다. 신고서는 결국 본인이 공식 사이트에서 직접 내야 한다.
-
-참고: [주시카고 중국 총영사관 공지](https://chicago.china-consulate.gov.cn/eng/zytz_0/202512/t20251204_11767048.htm), [트립닷컴 중국 입국신고서 안내](https://www.trip.com/guide/arrival/china-entry-card-online.html), [티벳투어 전자 입국신고서 작성방법](https://tibettour.co.kr/home/china-entry-declaration-form-guide/) (2026년 12월 기준).
