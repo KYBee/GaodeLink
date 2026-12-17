@@ -115,6 +115,6 @@ places: [harbin/zhangliang-malatang-jinjue]
 
 ::photo /blog/harbin-zhangliang-malatang/subway.jpg | 근처 지하철역 입구
 
-다 먹고 나오면 근처에 완다 플라자도 있어서 같이 구경하기 좋다.
+다 먹고 나오면 근처에 완다 플라자(万达广场)도 있어서 같이 구경하기 좋다.
 
 ::photo /blog/harbin-zhangliang-malatang/wanda.jpg | 근처 완다 플라자

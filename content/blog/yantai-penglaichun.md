@@ -36,7 +36,7 @@ places: [yantai/penglaichun-restaurant]
 
 ## 먹은 것
 
-**锅贴(궈톄)**, 중국식 군만두다. 길쭉한 만두 여러 개를 붙여 바닥을 노릇하게 구워 나온다.
+**锅贴(궈톄)**, 중국식 군만두다. 길쭉한 만두 여러 개를 붙여 바닥을 노릇하게 구워 낸다.
 
 ::photo /blog/yantai-penglaichun/guotie.jpg | 궈톄
 

@@ -16,7 +16,7 @@ places: [shanghai/shanghai-laowang-hotpot]
 
 捞王은 상하이에 지점이 많다. 고덕지도에서 捞王을 치고 지금 있는 곳과 가까운 지점을 고르면 된다.
 
-국물 냄비는 한 냄비 68~128위안(대략 13,600~25,600원)이다.
+2019년 메뉴판에서 국물 냄비는 한 냄비 68~128위안(대략 13,600~25,600원)이었다.
 
 메뉴판 사진은 찍어 둔 게 없어서 [따종디엔핑](https://www.dianping.com/photos/1610657682)에서 찾았다.
 
@@ -47,7 +47,7 @@ places: [shanghai/shanghai-laowang-hotpot]
 
 ::photo /blog/shanghai-laowang-hotpot/egg-dumpling.jpg | 단자오
 
-얇게 말아 낸 고기는 얼음 위에 올려서 나온다.
+얇게 말아 낸 고기는 얼음 위에 올려 낸다.
 
 ::photo /blog/shanghai-laowang-hotpot/meat.jpg | 얼음 위에 올린 고기
 

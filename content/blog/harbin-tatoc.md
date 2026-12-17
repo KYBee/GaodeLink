@@ -2,6 +2,7 @@
 title: "하얼빈 중앙대가 타톡(塔道斯): 샤슬릭은 처음에 같이 주문"
 description: "하얼빈 중앙대가에서 1901년 창업한 러시아 음식점 타톡(塔道斯 TATOC). 맛있었던 샤슬릭과 고기 요리, 이 집 이름이 붙은 병맥주, 보르시, 마늘빵, 메뉴판 가격."
 date: "2026-12-14"
+visited: "2025-02"
 city: harbin
 type: "가 본 곳 후기"
 cover: /blog/harbin-tatoc/storefront.jpg

@@ -2,6 +2,7 @@
 title: "하얼빈 라오추자(老厨家) 중앙대가점: 꿔바로우, 튀긴 아이스크림 막대, 라피 냉채"
 description: "꿔바로우(锅包肉)를 처음 만든 집으로 알려진 하얼빈 라오추자(老厨家). 바삭한 꿔바로우, 별미였던 튀긴 아이스크림 막대(油炸冰棍), 라피 냉채, 가지튀김."
 date: "2026-12-14"
+visited: "2025-02"
 city: harbin
 type: "가 본 곳 후기"
 cover: /blog/harbin-laochujia/guobaorou.jpg

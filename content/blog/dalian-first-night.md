@@ -9,7 +9,7 @@ cover: /blog/dalian-first-night/xiding-sea-urchin-dumpling.jpg
 places: [dalian/xi-ding]
 ---
 
-대련(大连, 다롄)에 도착한 날은 비가 많이 왔다. 저녁 7시쯤 성해광장(星海广场, 싱하이광장) 근처 시딩에 갔다. 가게 앞에 자리 대기를 받는 곳이 따로 있었다.
+대련(大连, 다롄)에 도착한 날은 비가 많이 왔다. 저녁 7시쯤 성해광장(星海广场, 싱하이광장) 근처 시딩(喜鼎)에 갔다. 가게 앞에 자리 대기를 받는 곳이 따로 있었다.
 
 시딩은 대련에 지점이 여러 곳이다. 우리가 간 곳은 [성해만 1호점(星海湾壹号店)](https://www.amap.com/place/B0FFKFC7Q9)이다. 비가 많이 와서 외관은 못 찍었는데, 입구가 어떻게 생겼는지는 [따종디엔핑의 성해만 1호점 외관 사진](https://www.dianping.com/shop/k4KyHcY5sNZiSX48/photos/tag-%E7%8E%AF%E5%A2%83-%E9%97%A8%E9%9D%A2)에서 볼 수 있다.
 

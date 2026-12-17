@@ -28,8 +28,6 @@ places: [dalian/lubuli-restaurant]
 
 卢布里는 지점이 여러 곳이라 고덕지도에서는 '卢布里 星海广场'까지 넣고 검색하는 게 편하다.
 
-::photo /blog/dalian-lubuli/placemat.jpg | 무늬 접시와 종이 매트
-
 메뉴판 사진은 찍어 둔 게 없어서 [따종디엔핑](https://www.dianping.com/photos/8124369639)에서 찾았다.
 
 ::photo /blog/dalian-lubuli/menu-dianping.jpg | 卢布里西餐厅(星海广场店) 메뉴판 (2026년 4월에 올라온 사진)
