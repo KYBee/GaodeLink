@@ -56,4 +56,4 @@ places: [beijing/fangzhuanchang-69-noodles]
 
 ## 가격
 
-자장면은 대략 38위안 안팎이다([1](https://you.ctrip.com/food/1/13352507.html), [2](https://pinpai.smzdm.com/376199), [3](https://m.winshang.com/news740190.html)). 이화원 지점 1인 평균은 40위안 정도다(2026년 기준).
+자장면은 대략 38위안 안팎이다([1](https://you.ctrip.com/food/1/13352507.html), [2](https://pinpai.smzdm.com/376199), [3](https://m.winshang.com/news740190.html)).

@@ -13,14 +13,12 @@ places: [shanghai/shanghai-wei-xiang-zhai]
 
 본점은 화이하이루 근처 雁荡路(옌당루)에 있고, 요즘은 지점도 여러 곳 생겼다. 우리가 간 곳은 본점이 아니라 예원 근처 몰 1층에 있는 지점이다. 예원점(豫园店)은 河南南路(허난난루) 489호 香港名都(샹강밍두) 1층에 있다([1](https://gs.ctrip.com/html5/you/foods/fooddetail/2/130253438.html), [2](https://m.dianping.com/shop/1364081071), [3](https://sh.city8.com/cater/8dan9q794vyyb1dec3)).
 
-미쉐린 빕구르망에는 2021년부터 2023년까지 올랐다. 1인 30위안대면 먹는다.
-
 ::info
 - 이름: 웨이샹자이 味香斋
 - 본점 주소: 上海市黄浦区雁荡路14号
 - 한글 주소: 상하이시 황푸구 옌당루 14호
 - 예원점 주소: 上海市黄浦区河南南路489号 香港名都 1층
-- 1인 예산: 30위안대
+- 마장면: 한 그릇 14위안 안팎(2026년 기준)
 
 ::place shanghai/shanghai-wei-xiang-zhai
 

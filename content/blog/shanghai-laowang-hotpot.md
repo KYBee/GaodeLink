@@ -16,7 +16,7 @@ places: [shanghai/shanghai-laowang-hotpot]
 
 捞王은 상하이에 지점이 많다. 고덕지도에서 捞王을 치고 지금 있는 곳과 가까운 지점을 고르면 된다.
 
-라오왕은 1인 120위안 안팎이다([1](https://www.jiemian.com/article/6560709.html), [2](https://www.21jingji.com/article/20220316/herald/fcee781024a7f8506dd176d391fff61c.html)). 난징동루 世茂广场(스마오광창)점은 1인 115위안 정도다(2026년 기준).
+국물 냄비는 한 냄비 68~128위안이다(2019년 世茂广场점 메뉴판 기준).
 
 ::photo /blog/shanghai-laowang-hotpot/menu-dianping.jpg | 捞王猪肚鸡火锅(上海世茂广场店) 메뉴판 (2019년 6월에 올라온 사진)
 
