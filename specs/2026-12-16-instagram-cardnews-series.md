@@ -164,7 +164,7 @@
 
 ## 교차 검증
 
-- 기록: `specs/2026-12-16-instagram-cardnews-series.review/`
+- 기록: `specs/2026-12-16-instagram-cardnews-series.review/review-codex.md` (프롬프트·초안·실행 기록은 공개 저장소라 뺐다)
 - 검토자: Codex(gpt-6.3-astra, 67초) 성공. agy는 600초 시간 초과로 실패해서 대체 검토자가 없다.
 
 | ID | 지적 (한 줄) | 판단 | 이유 (한 줄) |
