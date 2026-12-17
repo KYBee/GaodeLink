@@ -6,7 +6,7 @@ visited: "2025-06"
 city: shanghai
 type: "가 본 곳 후기"
 cover: /blog/shanghai-starbucks-roastery/cask.jpg
-places: []
+places: [shanghai/shanghai-starbucks-reserve-roastery]
 ---
 
 세계에서 제일 큰 스타벅스라길래 가 봤다. 2017년에 문 열 때 그렇게 소개됐던 곳이다. 지금은 시카고, 도쿄 다음으로 세 번째쯤 되는 크기다.

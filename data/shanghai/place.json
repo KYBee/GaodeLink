@@ -1477,5 +1477,26 @@
     "long_desc": "예원 화바오러우 2층에서 예원 지붕을 보며 차를 마시는 테라스 찻집.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%93%E6%B2%83%E6%BE%9C%E5%A0%82&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000"
+  },
+  {
+    "id": "sh-0231",
+    "slug": "shanghai-starbucks-reserve-roastery",
+    "region": "shanghai",
+    "category": "travel",
+    "name_ko": "스타벅스 리저브 로스터리 상하이",
+    "name_zh": "星巴克臻选上海烘焙工坊",
+    "tags": [
+      "카페",
+      "볼거리",
+      "난징시루"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "원두를 볶는 과정까지 구경하는 대형 스타벅스",
+    "long_desc": "난징시루 싱예타이구후이(兴业太古汇)에 2017년 12월에 문을 연 스타벅스 리저브 로스터리다. 매장 안에서 원두를 볶는 큰 구리 통과 원두가 관을 타고 옮겨지는 모습을 구경할 수 있다. 주소 上海市静安区南京西路789号 兴业太古汇.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%98%9F%E5%B7%B4%E5%85%8B%E8%87%BB%E9%80%89%E4%B8%8A%E6%B5%B7%E7%83%98%E7%84%99%E5%B7%A5%E5%9D%8A&city=310000&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "星巴克臻选上海烘焙工坊",
+    "amap_search_city": "310000",
+    "region_code": "310000"
   }
 ]

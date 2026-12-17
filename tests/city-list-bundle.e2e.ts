@@ -151,10 +151,11 @@ test("list shows every place as a card linking to its place page", async ({ page
   const cards = page.locator("main article");
   await expect(cards).toHaveCount(countOf("dalian", "food"));
   const first = cards.filter({ hasText: "시딩" });
-  await expect(first.getByRole("link")).toHaveAttribute("href", "/dalian/place/xi-ding");
+  const placeLink = first.locator('a[href="/dalian/place/xi-ding"]');
+  await expect(placeLink).toBeVisible();
   await expect(first.getByRole("button", { name: /지도/ })).toBeVisible();
   await expect(first.getByRole("button", { name: "시딩 내 리스트에 담기" })).toBeVisible();
-  await first.getByRole("link").click();
+  await placeLink.click();
   await expect(page).toHaveURL(/\/dalian\/place\/xi-ding$/);
 });
 

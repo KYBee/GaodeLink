@@ -8,7 +8,9 @@ import { buildAmapLink } from "@/lib/amap";
 import { CATEGORY_LABELS, REGION_LABELS } from "@/lib/constants";
 import { getDianpingState } from "@/lib/dianping";
 import { getMapTarget } from "@/lib/mapTarget";
+import { formatBlogDate } from "@/lib/blogFormat";
 import { placeKey } from "@/lib/mylist";
+import { getPostsForPlace } from "@/lib/placePosts";
 import { PC_WEB_BUTTON_LABEL, PC_WEB_NOTE, PHONE_OPEN_LEAD, PHONE_OPEN_TITLE, phoneOpenTarget } from "@/lib/phoneOpen";
 import { qrSvg } from "@/lib/qr";
 import { placeJsonLd } from "@/lib/seo";
@@ -44,6 +46,7 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
   const phoneUrl = buildAmapLink(target.place, "mobile");
   const phoneQr = await qrSvg(phoneUrl);
   const dianping = getDianpingState(place);
+  const posts = getPostsForPlace(placeKey(place));
   const brandSearchPlace = brand
     ? {
         region: place.region,
@@ -111,6 +114,39 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
               ))}
             </div>
           </header>
+
+          {posts.length > 0 && (
+            <section aria-labelledby="place-posts" className="flex flex-col gap-2.5">
+              <h2 id="place-posts" className="text-sm font-bold text-[color:var(--muted)] md:text-[15px]">
+                가 본 후기
+              </h2>
+              <ul className="flex flex-col gap-2.5">
+                {posts.map((post) => (
+                  <li key={post.slug}>
+                    <Link
+                      href={`/blog/${post.slug}`}
+                      className="flex items-center gap-3 rounded-[18px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-2.5 pr-4 transition hover:border-[color:var(--ring)]/30"
+                    >
+                      {post.cover && (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={post.cover} alt="" loading="lazy" className="size-16 shrink-0 rounded-xl object-cover" />
+                      )}
+                      <span className="flex min-w-0 flex-col gap-0.5">
+                        <span className="text-[15px] font-bold leading-snug">{post.title}</span>
+                        <span className="text-xs text-[color:var(--muted)]">
+                          {post.visited ? `${formatBlogDate(post.visited)} 방문` : formatBlogDate(post.date)}
+                        </span>
+                      </span>
+                      <span aria-hidden="true" className="ml-auto text-lg text-[color:var(--muted)]">›</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              {target.isChain && (
+                <p className="text-xs text-[color:var(--muted)]">후기는 글에 적힌 지점 기준이에요. 다른 지점은 메뉴나 분위기가 다를 수 있어요.</p>
+              )}
+            </section>
+          )}
 
           <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center">
             <span className={COPY_WRAP}>
