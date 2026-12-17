@@ -20,6 +20,8 @@ export interface Place {
   amap_search_keyword?: string;
   amap_search_city?: string;
   amap_search_hint?: string;
+  /** 따종디엔핑 가게 주소. null = 디엔핑에 없음 확인, 생략 = 아직 안 찾아봄 */
+  dianping_url?: string | null;
   is_chain?: boolean;
   brand_id?: string;
   source_ids?: string[];

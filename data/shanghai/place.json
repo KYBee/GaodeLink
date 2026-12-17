@@ -550,7 +550,8 @@
     "short_desc": "대표 메뉴를 판매하는 식당.",
     "long_desc": "대표 메뉴를 판매하는 식당.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%9C%E4%B8%8A%E6%B5%B7&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "dianping_url": "https://www.dianping.com/shop/k135H9w7fdjirj0Y"
   },
   {
     "id": "sh-0106",

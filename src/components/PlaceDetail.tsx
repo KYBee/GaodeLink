@@ -6,6 +6,7 @@ import SaveButton from "@/components/SaveButton";
 import SiteHeader from "@/components/SiteHeader";
 import { buildAmapLink } from "@/lib/amap";
 import { CATEGORY_LABELS, REGION_LABELS } from "@/lib/constants";
+import { getDianpingState } from "@/lib/dianping";
 import { getMapTarget } from "@/lib/mapTarget";
 import { placeKey } from "@/lib/mylist";
 import { PC_WEB_BUTTON_LABEL, PC_WEB_NOTE, PHONE_OPEN_LEAD, PHONE_OPEN_TITLE, phoneOpenTarget } from "@/lib/phoneOpen";
@@ -42,6 +43,7 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
   // 폰 카메라로 찍을 주소. 빌드할 때 QR을 그려 둔다.
   const phoneUrl = buildAmapLink(target.place, "mobile");
   const phoneQr = await qrSvg(phoneUrl);
+  const dianping = getDianpingState(place);
   const brandSearchPlace = brand
     ? {
         region: place.region,
@@ -128,6 +130,23 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
             <span className={COPY_WRAP}>
               <CopyButton label="링크 복사" value={mapCopyUrl} />
             </span>
+            {dianping?.kind === "link" && (
+              <a
+                href={dianping.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={OUTLINE_BUTTON}
+              >
+                디엔핑에서 보기
+              </a>
+            )}
+            {dianping?.kind === "none" && (
+              <span
+                className="inline-flex min-h-12 w-full items-center justify-center rounded-[14px] border-[1.5px] border-dashed border-[color:var(--ring)]/25 px-[18px] text-[15px] font-bold text-[color:var(--muted)] sm:w-auto"
+              >
+                디엔핑에 없음
+              </span>
+            )}
             {brandSearchPlace && brand && (
               <AmapOpenButton place={brandSearchPlace} className={OUTLINE_BUTTON}>
                 더보기: {brand.name_ko} {regionLabel} 지점
