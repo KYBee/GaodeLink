@@ -17,6 +17,7 @@ const REGION_TO_CITY: Record<string, string> = {
   guangzhou: "440100",
   yanji: "222400",
   harbin: "230100",
+  jinan: "370100",
 };
 
 const VALID_CATEGORIES = new Set(["travel", "food", "mart"]);

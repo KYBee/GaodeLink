@@ -5,7 +5,7 @@ date: "2026-12-14"
 city: jinan
 type: "가 본 곳 후기"
 cover: /blog/jinan-bianyifang/guotie.jpg
-places: []
+places: [jinan/bianyifang-jingsan-weisi]
 ---
 
 지난(济南)에서 궈톄(锅贴)를 먹으러 볜이팡(便宜坊)에 갔다. 1933년에 지금 자리인 경삼위사(经三纬四) 사거리에서 문을 연 집이다. 옛 상업 거리 라오상부(老商埠) 한쪽 모퉁이에 있다.
@@ -17,6 +17,8 @@ places: []
 - 주소: 山东省济南市市中区经三路93号(经三纬四十字路口)
 - 한글 주소: 산둥성 지난시 스중구 징싼루 93호 (징싼루·웨이쓰루 사거리)
 - 따종디엔핑: [볜이팡 경삼위사점 페이지](https://www.dianping.com/shop/555742)
+
+::place jinan/bianyifang-jingsan-weisi
 
 고덕지도에서는 '便宜坊 经三纬四'로 검색하면 나온다. 베이징 오리집 便宜坊도 같이 뜨니 지난에 있는 곳인지 확인하고 고르면 된다.
 

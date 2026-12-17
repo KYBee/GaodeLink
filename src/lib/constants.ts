@@ -92,6 +92,12 @@ export const REGIONS: Array<{
     label_zh: "延吉",
     tagline: "조선족 문화와 백두산 길목",
   },
+  {
+    id: "jinan",
+    label_ko: "지난",
+    label_zh: "济南",
+    tagline: "샘의 도시와 산둥요리",
+  },
 ];
 
 export const CATEGORIES: Array<{
@@ -152,5 +158,6 @@ export const REGION_LABELS = REGIONS.reduce<Record<RegionId, string>>(
     shenzhen: "선전",
     guangzhou: "광저우",
     yanji: "연길",
+    jinan: "지난",
   }
 );

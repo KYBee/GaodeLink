@@ -15,6 +15,7 @@ const REGION_CITY_FALLBACK: Record<string, string> = {
   guangzhou: "440100",
   yanji: "222400",
   harbin: "230100",
+  jinan: "370100",
 };
 
 export interface AmapSearchPlaceInput {
@@ -247,6 +248,7 @@ export const AMAP_REGION_BOUNDS: Record<string, AmapBounds> = {
   shenzhen: { lat1: 22.87, lon1: 113.75, lat2: 22.44, lon2: 114.63 },
   guangzhou: { lat1: 23.94, lon1: 112.95, lat2: 22.56, lon2: 114.06 },
   yanji: { lat1: 44.51, lon1: 127.45, lat2: 41.6, lon2: 131.31 },
+  jinan: { lat1: 37.6, lon1: 116.2, lat2: 36.0, lon2: 117.97 },
 };
 
 export function buildAndroidAppIntentUrl(
