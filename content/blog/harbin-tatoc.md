@@ -1,5 +1,5 @@
 ---
-title: "하얼빈 타톡(塔道斯) 중앙대가: 샤슬릭, 마늘빵, 보르시, 塔道斯 병맥주"
+title: "하얼빈 중앙대가 타톡(塔道斯): 샤슬릭은 처음에 같이 주문"
 description: "하얼빈 중앙대가에서 1901년 창업한 러시아 음식점 타톡(塔道斯 TATOC). 맛있었던 샤슬릭과 고기 요리, 이 집 이름이 붙은 병맥주, 보르시, 마늘빵, 메뉴판 가격."
 date: "2026-12-14"
 city: harbin
@@ -20,8 +20,6 @@ places: [harbin/tatoc]
 
 ::place harbin/tatoc
 
-안으로 들어가면 나무 바가 있고, 그 위에도 TATOC이라고 새겨져 있다.
-
 ::photo /blog/harbin-tatoc/bar.jpg | 나무 바
 
 ## 메뉴판
@@ -34,7 +32,7 @@ places: [harbin/tatoc]
 
 ::photo /blog/harbin-tatoc/menu-bread.jpg | 빵 메뉴
 
-샤슬릭 페이지 아래에 以上烤品约45分钟이라고 적혀 있다. '위 구이는 45분쯤 걸린다'는 뜻이라, 꼬치를 먹을 거면 처음에 같이 시키는 게 좋다.
+샤슬릭을 먹을 거라면 처음에 같이 시키는 게 좋다. 샤슬릭 메뉴 하단에 구이류가 나오는 데 45분쯤 걸린다고 적혀 있었다.
 
 ::photo /blog/harbin-tatoc/menu-shashlik.jpg | 샤슬릭 메뉴
 
@@ -51,7 +49,7 @@ places: [harbin/tatoc]
 
 ## 먹은 것
 
-**乌克兰红菜汤(우커란훙차이탕)**, 우크라이나식 보르시. 红菜汤(홍차이탕)은 보르시가 하얼빈으로 넘어와 중국식 이름이 붙은 것이다. 백종원 님도 스트리트 푸드 파이터 하얼빈 편 [5분 36초](https://www.youtube.com/watch?v=0StZIXba45E&t=336s)부터 홍차이탕을 먹으며 이 얘기를 한다.
+수프는 메뉴판에 **乌克兰红菜汤(우크라이나식 홍차이탕)**이라고 적힌 걸 시켰다. 홍차이탕은 보르시를 중국에서 부르는 이름이다. 우크라이나식 보르시는 비트를 넣어 끓이는 수프다.
 
 ::photo /blog/harbin-tatoc/borscht.jpg | 보르시
 
@@ -59,11 +57,7 @@ places: [harbin/tatoc]
 
 ::photo /blog/harbin-tatoc/garlic-bread.jpg | 마늘빵
 
-샤슬릭은 긴 나무 판에 고기 꼬치, 피클, 소스를 같이 올려 나왔다. 메뉴판에 적힌 대로 45분쯤 기다렸던 것 같다.
-
 ::photo /blog/harbin-tatoc/skewer.jpg | 샤슬릭과 TATOC 맥주
-
-고기를 잘라 보면 속은 이렇다.
 
 ::photo /blog/harbin-tatoc/meat.jpg | 고기 단면
 
