@@ -27,3 +27,11 @@ test("a visited-place post shows the info table above the place card", async ({ 
   // 대표 사진은 한 번만 나온다
   await expect(page.locator('img[src="/blog/harbin-laochujia/guobaorou.jpg"]')).toHaveCount(1);
 });
+
+test("the header links to the blog on phones and PCs", async ({ page }) => {
+  await page.goto("/shanghai");
+  const blog = page.getByRole("navigation", { name: "사이트 이동" }).getByRole("link", { name: "블로그", exact: true });
+  await expect(blog).toBeVisible();
+  await blog.click();
+  await expect(page).toHaveURL(/\/blog\/?$/);
+});

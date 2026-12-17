@@ -22,9 +22,18 @@ export function BackChevron() {
   );
 }
 
+function BlogIcon() {
+  return (
+    <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M6 3h9l3 3v15H6z" />
+      <path d="M9 10h6M9 14h6M9 18h4" />
+    </svg>
+  );
+}
+
 const NAV_LINK = "inline-flex min-h-11 items-center text-[15px] font-bold transition hover:text-[color:var(--accent-text)]";
 
-// 폰: 로고(또는 뒤로) + 중국어 + 화면 모드 + 내 리스트. PC: 위쪽 띠에 메뉴와 전체 검색까지.
+// 폰: 로고(또는 뒤로) + 블로그 + 중국어 + 화면 모드 + 내 리스트. PC: 위쪽 띠에 메뉴와 전체 검색까지.
 export default function SiteHeader({ back }: SiteHeaderProps) {
   const showBlog = hasBlogPosts();
   return (
@@ -66,6 +75,16 @@ export default function SiteHeader({ back }: SiteHeaderProps) {
         </div>
         <div className="flex items-center gap-1.5 md:flex-[1_1_240px] md:justify-end md:gap-2.5">
           <HeaderSearch className="hidden max-w-80 flex-[1_1_200px] md:block" inputClassName="h-11 text-sm" />
+          {/* 폰에는 메뉴 줄이 없어서 블로그로 가는 작은 버튼을 둔다. */}
+          {showBlog && (
+            <Link
+              href="/blog"
+              aria-label="블로그"
+              className="flex size-11 shrink-0 items-center justify-center rounded-full border-[1.5px] border-[color:var(--ring)]/30 transition hover:border-[color:var(--ring)]/60 md:hidden"
+            >
+              <BlogIcon />
+            </Link>
+          )}
           {/* 폰에는 메뉴 줄이 없어서 급할 때 쓰는 중국어로 바로 가는 작은 버튼을 둔다. */}
           <Link
             href="/phrases"
