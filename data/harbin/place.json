@@ -895,5 +895,26 @@
     "amap_search_keyword": "秋林公司",
     "amap_search_city": "230100",
     "region_code": "230100"
+  },
+  {
+    "id": "hrb-0128",
+    "slug": "zhangliang-malatang-jinjue",
+    "region": "harbin",
+    "category": "food",
+    "name_ko": "장량마라탕 진줴완샹점(플래그십)",
+    "name_zh": "张亮麻辣烫(哈尔滨金爵万象店)",
+    "tags": [
+      "마라탕",
+      "체인",
+      "플래그십"
+    ],
+    "amap_poiid": "B0H69UJ2GX",
+    "status": "published",
+    "short_desc": "3층 건물 전체를 쓰는 장량마라탕 플래그십 매장",
+    "long_desc": "하얼빈에서 시작한 마라탕 체인 장량마라탕이 2021년에 연 큰 매장이다. 진줴완샹(金爵万象) 쇼핑몰 옆 3층 건물을 다 쓰고, 랍스터와 전복 같은 해산물 재료도 고를 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%BC%A0%E4%BA%AE%E9%BA%BB%E8%BE%A3%E7%83%AB%20%E9%87%91%E7%88%B5%E4%B8%87%E8%B1%A1%E5%BA%97&city=230100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "张亮麻辣烫 金爵万象店",
+    "amap_search_city": "230100",
+    "region_code": "230100"
   }
 ]
