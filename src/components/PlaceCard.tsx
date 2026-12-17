@@ -3,17 +3,30 @@ import AmapOpenButton from "@/components/AmapOpenButton";
 import SaveButton from "@/components/SaveButton";
 import { getMapTarget } from "@/lib/mapTarget";
 import { placeKey } from "@/lib/mylist";
+import { getPostsForPlace } from "@/lib/placePosts";
 import type { Place } from "@/lib/types";
 
 interface PlaceCardProps {
   place: Place;
   /** PC에서 이름은 왼쪽, 버튼은 오른쪽에 한 줄로 (블로그 글 속 카드) */
   wide?: boolean;
+  /** 블로그 글 안에서 그 글 자신으로 가는 후기 링크는 감춘다 */
+  currentPostSlug?: string;
+}
+
+export function PostIcon() {
+  return (
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <path d="M6 3h9l3 3v15H6z" />
+      <path d="M9 10h6M9 14h6M9 18h4" />
+    </svg>
+  );
 }
 
 // 목록에서 상세로 들어가지 않고 바로 지도를 열거나 내 리스트에 담을 수 있다.
-export default function PlaceCard({ place, wide = false }: PlaceCardProps) {
+export default function PlaceCard({ place, wide = false, currentPostSlug }: PlaceCardProps) {
   const target = getMapTarget(place);
+  const posts = getPostsForPlace(placeKey(place), currentPostSlug);
 
   return (
     <article
@@ -35,6 +48,17 @@ export default function PlaceCard({ place, wide = false }: PlaceCardProps) {
           </span>
         )}
       </Link>
+      {posts.length > 0 && (
+        <Link
+          href={`/blog/${posts[0].slug}`}
+          aria-label={`가 본 후기 읽기: ${posts[0].title}`}
+          className="inline-flex min-h-11 items-center gap-1.5 self-start rounded-full bg-[color:var(--tag-bg)] px-3.5 text-[13px] font-bold text-[color:var(--accent-text)] transition hover:opacity-80"
+        >
+          <PostIcon />
+          가 본 후기{posts.length > 1 ? ` ${posts.length}편` : ""}
+          <span aria-hidden="true">›</span>
+        </Link>
+      )}
       <div className={`flex gap-2 ${wide ? "md:shrink-0" : ""}`}>
         <AmapOpenButton
           place={target.place}
