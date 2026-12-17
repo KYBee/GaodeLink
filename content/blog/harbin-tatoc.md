@@ -20,8 +20,6 @@ places: [harbin/tatoc]
 
 ::place harbin/tatoc
 
-안으로 들어가면 나무 바가 있고, 그 위에도 TATOC이라고 새겨져 있다.
-
 ::photo /blog/harbin-tatoc/bar.jpg | 나무 바
 
 ## 메뉴판
@@ -51,7 +49,7 @@ places: [harbin/tatoc]
 
 ## 먹은 것
 
-**乌克兰红菜汤(우커란훙차이탕)**, 우크라이나식 보르시. 红菜汤(홍차이탕)은 보르시가 하얼빈으로 넘어와 중국식 이름이 붙은 것이다. 백종원 님도 스트리트 푸드 파이터 하얼빈 편 [5분 36초](https://www.youtube.com/watch?v=0StZIXba45E&t=336s)부터 홍차이탕을 먹으며 이 얘기를 한다.
+수프는 메뉴판에 **乌克兰红菜汤(우크라이나식 홍차이탕)**이라고 적힌 걸 시켰다. 홍차이탕은 보르시를 중국에서 부르는 이름이다. 우크라이나식 보르시는 비트를 넣어 끓이는 수프다.
 
 ::photo /blog/harbin-tatoc/borscht.jpg | 보르시
 
