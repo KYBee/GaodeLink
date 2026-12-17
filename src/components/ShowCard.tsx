@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { bigHanziSize } from "@/lib/phrases";
 
 const subscribeNothing = () => () => {};
 const readSearch = () => window.location.search;
@@ -12,7 +13,7 @@ export default function ShowCard() {
   const params = new URLSearchParams(search);
   const zh = (params.get("zh") ?? "").slice(0, 40);
   const ko = (params.get("ko") ?? "").slice(0, 60);
-  const size = zh.length <= 2 ? "text-[42vw] sm:text-[220px]" : zh.length <= 4 ? "text-[22vw] sm:text-[160px]" : zh.length <= 7 ? "text-[13vw] sm:text-[110px]" : "text-[9vw] sm:text-[72px]";
+  const size = bigHanziSize(zh);
 
   return (
     <main className="flex min-h-screen flex-col justify-between bg-white px-5 pb-8 pt-4 text-black" style={{ background: "#ffffff", color: "#000000" }}>
@@ -29,13 +30,12 @@ export default function ShowCard() {
         </button>
       </div>
       <div className="flex flex-col items-center gap-5 text-center">
+        <p className="rounded-full bg-black px-4 py-1.5 text-[15px] font-bold text-white">기사님께 보여 주기</p>
         <p lang="zh-CN" className="zh text-3xl font-bold">请带我去这里</p>
         <p lang="zh-CN" className={`zh break-all font-black leading-[1.05] ${size}`}>{zh || "　"}</p>
+        <p className="text-xl font-bold leading-snug">여기로 가 주세요{ko && `: ${ko}`}</p>
       </div>
-      <div className="space-y-1 text-center text-sm leading-relaxed text-neutral-700">
-        <p>위 문장: “여기로 가 주세요”{ko && ` · ${ko}`}</p>
-        <p>화면을 밝게 하고 기사님이나 점원에게 보여 주세요</p>
-      </div>
+      <p className="text-center text-sm leading-relaxed text-neutral-600">화면을 밝게 하고 기사님이나 점원에게 보여 주세요</p>
     </main>
   );
 }

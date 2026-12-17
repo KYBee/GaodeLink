@@ -1,3 +1,4 @@
+import { getAllPosts } from "@/lib/blog";
 import type { MetadataRoute } from "next";
 import { bundlePath } from "@/lib/bundles";
 import { getAllCardNews } from "@/lib/cardnews";
@@ -17,7 +18,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const home: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/`, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE_URL}/guide`, changeFrequency: "monthly", priority: 0.7 },
+    ...(getAllPosts().length
+      ? [
+          { url: `${SITE_URL}/blog`, changeFrequency: "weekly" as const, priority: 0.8 },
+          ...getAllPosts().map((post) => ({
+            url: `${SITE_URL}/blog/${post.slug}`,
+            lastModified: post.date,
+            changeFrequency: "monthly" as const,
+            priority: 0.8,
+          })),
+        ]
+      : []),
     { url: `${SITE_URL}/arrival-card`, changeFrequency: "monthly", priority: 0.7 },
+    { url: `${SITE_URL}/phrases`, changeFrequency: "monthly", priority: 0.7 },
   ];
 
   const regions: MetadataRoute.Sitemap = getPublishedRegions().map((region) => ({

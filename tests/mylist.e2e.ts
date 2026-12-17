@@ -96,15 +96,14 @@ test("the show screen puts the Chinese name up large on a white card, whatever t
   expect(await page.locator("main").evaluate((el) => getComputedStyle(el).backgroundColor)).toBe("rgb(255, 255, 255)");
 });
 
-test("night mode follows the phone setting and the header menu overrides and remembers it", async ({ page }) => {
+test("night mode follows the phone setting and the header button overrides and remembers it", async ({ page }) => {
   await page.emulateMedia({ colorScheme: "dark" });
   await page.goto("/dalian/food");
   const ink = () => page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue("--ink").trim());
   expect(await ink()).toBe("#f3ece2");
-  await page.getByRole("button", { name: /화면 모드 고르기 \(지금: 폰 설정 따르기\)/ }).click();
-  await page.getByRole("radio", { name: "밝은 화면" }).click();
+  await page.getByRole("button", { name: /밝은 화면으로 바꾸기 \(지금: 어두운 화면\)/ }).click();
   expect(await ink()).toBe("#1f1a17");
   await page.reload();
   expect(await ink()).toBe("#1f1a17");
-  await expect(page.getByRole("button", { name: /지금: 밝은 화면/ })).toBeVisible();
+  await expect(page.getByRole("button", { name: /어두운 화면으로 바꾸기 \(지금: 밝은 화면\)/ })).toBeVisible();
 });
