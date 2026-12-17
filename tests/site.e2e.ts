@@ -31,6 +31,16 @@ test("the sitemap lists canonical place pages and leaves out share redirects", a
   expect(xml).not.toContain("/go/");
 });
 
+test("a restaurant with a Dianping link shows a button that opens it", async ({ page }) => {
+  await page.goto("/shanghai/place/shanghai-ye-shanghai");
+  const link = page.getByRole("link", { name: "디엔핑에서 보기" });
+  await expect(link).toHaveAttribute("href", "https://www.dianping.com/shop/k135H9w7fdjirj0Y");
+  await expect(link).toHaveAttribute("target", "_blank");
+  // 아직 안 찾아본 가게에는 아무것도 띄우지 않는다.
+  await page.goto("/shanghai/place/shanghai-the-bund");
+  await expect(page.getByText(/디엔핑/)).toHaveCount(0);
+});
+
 test("old shared addresses still land on the same place (public/_redirects)", async ({ page }) => {
   // 예전 /place/{slug} 중 도시 접두어 없는 상하이 slug 는 상하이 장소로 간다.
   await page.goto("/place/mixue");

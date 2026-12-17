@@ -1,0 +1,303 @@
+[
+  {
+    "id": "jn-0001",
+    "slug": "baotu-spring",
+    "region": "jinan",
+    "category": "travel",
+    "name_ko": "바오투취안(표돌천)",
+    "name_zh": "趵突泉",
+    "tags": [
+      "샘",
+      "지난 3대 명소"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "지난 3대 명소 중 하나인 샘. 천하제일천으로 불린다",
+    "long_desc": "샘물이 세 줄기로 솟는 지난의 대표 샘이다. 대명호, 천불산과 함께 지난 3대 명소로 꼽히고, 천하제일천(天下第一泉) 풍경구의 중심이다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%B6%B5%E7%AA%81%E6%B3%89&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "趵突泉",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  },
+  {
+    "id": "jn-0002",
+    "slug": "daming-lake",
+    "region": "jinan",
+    "category": "travel",
+    "name_ko": "다밍후(대명호)",
+    "name_zh": "大明湖",
+    "tags": [
+      "호수",
+      "지난 3대 명소"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "구시가지 북쪽, 샘물이 모여 생긴 호수",
+    "long_desc": "지난 구시가지 북쪽에 있는 호수로, 여러 샘물이 모여 생겼다. 지난 3대 명소 중 하나다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%98%8E%E6%B9%96&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "大明湖",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  },
+  {
+    "id": "jn-0003",
+    "slug": "qianfo-mountain",
+    "region": "jinan",
+    "category": "travel",
+    "name_ko": "첸포산(천불산)",
+    "name_zh": "千佛山",
+    "tags": [
+      "산",
+      "지난 3대 명소"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "불상이 새겨진 도심 남쪽 산",
+    "long_desc": "지난 시내 남쪽의 산이다. 수나라 때 산을 따라 불상을 많이 새겨서 천불산이라는 이름이 붙었다. 지난 3대 명소 중 하나다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%83%E4%BD%9B%E5%B1%B1&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "千佛山",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  },
+  {
+    "id": "jn-0004",
+    "slug": "furong-street",
+    "region": "jinan",
+    "category": "travel",
+    "name_ko": "푸룽제(부용가)",
+    "name_zh": "芙蓉街",
+    "tags": [
+      "옛 거리",
+      "먹자골목"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "샘이 있는 옛 골목이자 먹자거리",
+    "long_desc": "취안청루 가운데에서 북쪽으로 이어지는 옛 골목이다. 길가에 부용천(芙蓉泉)이 있고, 지금은 간식 노점이 늘어선 먹자거리다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8A%99%E8%93%89%E8%A1%97&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "芙蓉街",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  },
+  {
+    "id": "jn-0005",
+    "slug": "heihu-spring",
+    "region": "jinan",
+    "category": "travel",
+    "name_ko": "헤이후취안(흑호천)",
+    "name_zh": "黑虎泉",
+    "tags": [
+      "샘",
+      "해자 산책"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "구시가지 해자 옆, 호랑이 머리에서 물이 나오는 샘",
+    "long_desc": "구시가지를 두른 해자 남쪽 기슭에 있는 샘이다. 지난 4대 샘 무리 중 하나로, 돌 호랑이 머리에서 물이 쏟아진다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%BB%91%E8%99%8E%E6%B3%89&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "黑虎泉",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  },
+  {
+    "id": "jn-0006",
+    "slug": "qushuiting-street",
+    "region": "jinan",
+    "category": "travel",
+    "name_ko": "취수이팅제(곡수정가)",
+    "name_zh": "曲水亭街",
+    "tags": [
+      "옛 거리",
+      "샘물"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "샘물이 흐르는 대명호 남쪽 옛 거리",
+    "long_desc": "대명호 남쪽, 집 앞으로 샘물이 흐르는 옛 거리다. 버드나무와 물길을 따라 걷기 좋다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%9B%B2%E6%B0%B4%E4%BA%AD%E8%A1%97&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "曲水亭街",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  },
+  {
+    "id": "jn-0007",
+    "slug": "kuanhouli",
+    "region": "jinan",
+    "category": "travel",
+    "name_ko": "콴허우리",
+    "name_zh": "宽厚里",
+    "tags": [
+      "상업 거리",
+      "야경"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "취안청루 옛 거리를 되살린 상업 거리",
+    "long_desc": "취안청루 한가운데에 옛 지난 거리 모습을 되살려 만든 상업 거리다. 식당과 상점이 모여 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%AE%BD%E5%8E%9A%E9%87%8C&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "宽厚里",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  },
+  {
+    "id": "jn-0008",
+    "slug": "quancheng-square",
+    "region": "jinan",
+    "category": "travel",
+    "name_ko": "취안청 광장",
+    "name_zh": "泉城广场",
+    "tags": [
+      "광장",
+      "도심"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "지난 도심 한가운데 큰 광장",
+    "long_desc": "지난 시내 한가운데의 큰 광장이다. 파란 샘 모양 조형물 취안뱌오(泉标)가 서 있고, 바오투취안과 가깝다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%89%E5%9F%8E%E5%B9%BF%E5%9C%BA&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "泉城广场",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  },
+  {
+    "id": "jn-0009",
+    "slug": "old-commercial-port",
+    "region": "jinan",
+    "category": "travel",
+    "name_ko": "라오상부(옛 상업 지구)",
+    "name_zh": "融汇济南老商埠",
+    "tags": [
+      "옛 건물",
+      "산책"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "1904년 개항 때 생긴 상업 지구의 옛 건물 거리",
+    "long_desc": "1904년 지난이 스스로 문을 연 상업 지구(商埠) 자리에 옛 건물을 살려 꾸민 거리다. 경사로(经三路)·위사로(纬四路) 같은 바둑판 길 이름이 남아 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%9E%8D%E6%B1%87%E6%B5%8E%E5%8D%97%E8%80%81%E5%95%86%E5%9F%A0&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "融汇济南老商埠",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  },
+  {
+    "id": "jn-0010",
+    "slug": "jinan-zoo",
+    "region": "jinan",
+    "category": "travel",
+    "name_ko": "지난 동물원",
+    "name_zh": "济南动物园",
+    "tags": [
+      "동물원",
+      "가족"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "시내 북쪽의 큰 동물원",
+    "long_desc": "시내 북쪽 톈차오구에 있는 동물원이다. 판다, 백호, 플라밍고 등을 볼 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%8E%E5%8D%97%E5%8A%A8%E7%89%A9%E5%9B%AD&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "济南动物园",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  },
+  {
+    "id": "jn-0011",
+    "slug": "shandong-museum",
+    "region": "jinan",
+    "category": "travel",
+    "name_ko": "산둥 박물관",
+    "name_zh": "山东博物馆",
+    "tags": [
+      "박물관"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "산둥성 대표 박물관",
+    "long_desc": "1954년에 문을 연 산둥성 박물관이다. 징스루(经十路)에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B1%B1%E4%B8%9C%E5%8D%9A%E7%89%A9%E9%A6%86&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "山东博物馆",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  },
+  {
+    "id": "jn-0012",
+    "slug": "bianyifang-jingsan-weisi",
+    "region": "jinan",
+    "category": "food",
+    "name_ko": "볜이팡(경삼위사점)",
+    "name_zh": "便宜坊(经三纬四店)",
+    "tags": [
+      "궈톄",
+      "산둥요리",
+      "노포"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "1933년에 문을 연 궈톄 노포",
+    "long_desc": "라오상부 경삼위사(经三纬四) 사거리에서 1933년에 문을 연 산둥요리집이다. 길쭉한 군만두 궈톄(锅贴)로 이름났다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%BE%BF%E5%AE%9C%E5%9D%8A%20%E7%BB%8F%E4%B8%89%E7%BA%AC%E5%9B%9B&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "便宜坊 经三纬四",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  },
+  {
+    "id": "jn-0013",
+    "slug": "chaoyixing",
+    "region": "jinan",
+    "category": "food",
+    "name_ko": "차오이싱(바즈러우)",
+    "name_zh": "超意兴",
+    "tags": [
+      "바즈러우",
+      "패스트푸드"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "지난식 간장 돼지고기 덮밥 바즈러우 체인",
+    "long_desc": "지난에서 시작한 중국식 패스트푸드 체인이다. 간장에 졸인 큼직한 돼지고기 把子肉(바즈러우)를 밥에 얹어 먹는다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%B6%85%E6%84%8F%E5%85%B4&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "超意兴",
+    "amap_search_city": "370100",
+    "region_code": "370100",
+    "is_chain": true
+  },
+  {
+    "id": "jn-0014",
+    "slug": "caobao-baozi",
+    "region": "jinan",
+    "category": "food",
+    "name_ko": "차오바오 바오쯔",
+    "name_zh": "草包包子铺",
+    "tags": [
+      "바오쯔",
+      "노포"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "1937년에 문을 연 국물 바오쯔 노포",
+    "long_desc": "1937년에 문을 연 지난의 바오쯔 노포다. 국물이 든 灌汤包(관탕바오)로 이름났다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%8D%89%E5%8C%85%E5%8C%85%E5%AD%90%E9%93%BA&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "草包包子铺",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  },
+  {
+    "id": "jn-0015",
+    "slug": "parc-66",
+    "region": "jinan",
+    "category": "mart",
+    "name_ko": "지난 헝룽 광장",
+    "name_zh": "济南恒隆广场",
+    "tags": [
+      "쇼핑몰",
+      "취안청루"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "취안청루 도심 쇼핑몰",
+    "long_desc": "취안청루 188호에 있는 큰 쇼핑몰이다. 취안청 광장과 육교로 이어진다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%8E%E5%8D%97%E6%81%92%E9%9A%86%E5%B9%BF%E5%9C%BA&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "济南恒隆广场",
+    "amap_search_city": "370100",
+    "region_code": "370100"
+  }
+]

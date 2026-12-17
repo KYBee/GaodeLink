@@ -79,7 +79,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         {post.blocks.map((block, index) => {
           if (block.kind === "place") {
             const place = placeByKey.get(block.key);
-            return place ? <PlaceCard key={index} place={place} wide /> : null;
+            return place ? <PlaceCard key={index} place={place} wide currentPostSlug={post.slug} /> : null;
           }
           if (block.kind === "photo") {
             return block === coverInBody ? null : <Photo key={index} src={block.src} caption={block.caption} />;

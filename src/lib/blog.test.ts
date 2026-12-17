@@ -64,6 +64,13 @@ describe("published posts", () => {
     }
   });
 
+  it("list every embedded place card in the front matter, so the place page links back to the post", () => {
+    for (const post of getAllPosts()) {
+      const embedded = post.blocks.flatMap((block) => (block.kind === "place" ? [block.key] : []));
+      for (const key of embedded) expect(post.places, `${post.slug}: ::place ${key} 가 places에 없음`).toContain(key);
+    }
+  });
+
   it("have what search results need: a description and a date", () => {
     for (const post of getAllPosts()) {
       expect(post.description.length, post.slug).toBeGreaterThan(30);

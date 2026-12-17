@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { isDianpingUrl } from "../src/lib/dianping";
 
 const REGION_TO_CITY: Record<string, string> = {
   shanghai: "310000",
@@ -16,6 +17,7 @@ const REGION_TO_CITY: Record<string, string> = {
   guangzhou: "440100",
   yanji: "222400",
   harbin: "230100",
+  jinan: "370100",
 };
 
 const VALID_CATEGORIES = new Set(["travel", "food", "mart"]);
@@ -35,6 +37,7 @@ interface PlaceLike {
   amap_uri?: unknown;
   amap_search_keyword?: unknown;
   amap_search_hint?: unknown;
+  dianping_url?: unknown;
 }
 
 function toText(value: unknown): string {
@@ -139,6 +142,12 @@ function validatePlace(
   if (uri) {
     const uriError = validateAmapUri(uri);
     if (uriError) errors.push(`${prefix}: ${uriError}`);
+  }
+
+  if (place.dianping_url !== undefined && place.dianping_url !== null) {
+    if (typeof place.dianping_url !== "string" || !isDianpingUrl(place.dianping_url.trim())) {
+      errors.push(`${prefix}: dianping_url must be an https dianping.com or dpurl.cn link, or null`);
+    }
   }
 
   return errors;
