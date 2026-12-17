@@ -687,5 +687,213 @@
     "amap_search_keyword": "名创优品",
     "amap_search_city": "230100",
     "region_code": "230100"
+  },
+  {
+    "id": "hrb-0118",
+    "slug": "harbin-pharma-6th-factory",
+    "region": "harbin",
+    "category": "travel",
+    "name_ko": "하약6창",
+    "name_zh": "哈药六厂",
+    "tags": [
+      "건축",
+      "사진",
+      "무료"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "궁전 같은 외관의 제약 공장 건물",
+    "long_desc": "유럽 궁전풍 외관으로 사진 명소가 된 제약 공장 건물. 안에는 판화 박물관이 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%93%88%E8%8D%AF%E9%9B%86%E5%9B%A2%E5%88%B6%E8%8D%AF%E5%85%AD%E5%8E%82&city=230100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "哈药集团制药六厂",
+    "amap_search_city": "230100",
+    "region_code": "230100"
+  },
+  {
+    "id": "hrb-0119",
+    "slug": "chinese-baroque-street",
+    "region": "harbin",
+    "category": "travel",
+    "name_ko": "중화 바로크 거리",
+    "name_zh": "中华巴洛克",
+    "tags": [
+      "거리",
+      "건축",
+      "라오다오와이"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "중국식 장식을 더한 바로크 건축 거리",
+    "long_desc": "라오다오와이 지역에 바로크 외관과 중국식 장식이 섞인 건물이 모인 거리.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%AD%E5%8D%8E%E5%B7%B4%E6%B4%9B%E5%85%8B%E5%8E%86%E5%8F%B2%E6%96%87%E5%8C%96%E8%A1%97%E5%8C%BA&city=230100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "中华巴洛克历史文化街区",
+    "amap_search_city": "230100",
+    "region_code": "230100"
+  },
+  {
+    "id": "hrb-0120",
+    "slug": "gogol-street",
+    "region": "harbin",
+    "category": "travel",
+    "name_ko": "고골 거리",
+    "name_zh": "果戈里大街",
+    "tags": [
+      "거리",
+      "러시아풍",
+      "쇼핑"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "러시아풍 건물이 늘어선 쇼핑 거리",
+    "long_desc": "러시아 작가 고골의 이름을 딴 거리로 러시아풍 건물과 상점이 이어진다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%9E%9C%E6%88%88%E9%87%8C%E5%A4%A7%E8%A1%97&city=230100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "果戈里大街",
+    "amap_search_city": "230100",
+    "region_code": "230100"
+  },
+  {
+    "id": "hrb-0121",
+    "slug": "play-ice-snow-world-harbin",
+    "region": "harbin",
+    "category": "travel",
+    "name_ko": "완좐 빙설세계",
+    "name_zh": "玩转冰雪世界",
+    "tags": [
+      "겨울",
+      "눈",
+      "아이와 함께"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "실내외 눈썰매·빙설 놀이터",
+    "long_desc": "겨울 빙설 놀이를 할 수 있는 테마파크.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%93%88%E5%B0%94%E6%BB%A8%E7%8E%A9%E8%BD%AC%E5%86%B0%E9%9B%AA%E4%B8%96%E7%95%8C&city=230100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "哈尔滨玩转冰雪世界",
+    "amap_search_city": "230100",
+    "region_code": "230100"
+  },
+  {
+    "id": "hrb-0122",
+    "slug": "dongfang-dumpling-king",
+    "region": "harbin",
+    "category": "food",
+    "name_ko": "둥팡 자오쯔왕",
+    "name_zh": "东方饺子王",
+    "tags": [
+      "만두",
+      "동북요리",
+      "체인"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "동북식 물만두 체인",
+    "long_desc": "동북식 물만두와 동북 가정식을 파는 체인. 중앙대가점이 성 소피아 성당 근처다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%9C%E6%96%B9%E9%A5%BA%E5%AD%90%E7%8E%8B+%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97%E5%BA%97&city=230100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "东方饺子王 中央大街店",
+    "amap_search_city": "230100",
+    "region_code": "230100",
+    "is_chain": true
+  },
+  {
+    "id": "hrb-0123",
+    "slug": "portman-western-restaurant",
+    "region": "harbin",
+    "category": "food",
+    "name_ko": "포트만 레스토랑",
+    "name_zh": "波特曼西餐厅",
+    "tags": [
+      "러시아요리",
+      "양식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "러시아식 양식 레스토랑",
+    "long_desc": "보르시와 러시아식 요리를 내는 양식 레스토랑.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A2%E7%89%B9%E6%9B%BC%E8%A5%BF%E9%A4%90%E5%8E%85&city=230100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "波特曼西餐厅",
+    "amap_search_city": "230100",
+    "region_code": "230100"
+  },
+  {
+    "id": "hrb-0124",
+    "slug": "laowei-bbq-harbin",
+    "region": "harbin",
+    "category": "food",
+    "name_ko": "라오웨이 바비큐",
+    "name_zh": "老味烧烤",
+    "tags": [
+      "바비큐",
+      "꼬치",
+      "야식"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "하얼빈 꼬치구이집",
+    "long_desc": "하얼빈식 꼬치구이를 파는 집.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%80%81%E5%91%B3%E7%83%A7%E7%83%A4+%E6%80%BB%E5%BA%97&city=230100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "老味烧烤 总店",
+    "amap_search_city": "230100",
+    "region_code": "230100"
+  },
+  {
+    "id": "hrb-0125",
+    "slug": "zhiyin-restaurant",
+    "region": "harbin",
+    "category": "food",
+    "name_ko": "즈인 주루",
+    "name_zh": "知音酒楼",
+    "tags": [
+      "동북요리"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "동북 가정식 식당",
+    "long_desc": "꿔바로우 등 동북 요리를 파는 식당.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9F%A5%E9%9F%B3%E9%85%92%E6%A5%BC&city=230100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "知音酒楼",
+    "amap_search_city": "230100",
+    "region_code": "230100"
+  },
+  {
+    "id": "hrb-0126",
+    "slug": "laorenyi-halal",
+    "region": "harbin",
+    "category": "food",
+    "name_ko": "라오런이",
+    "name_zh": "老仁义",
+    "tags": [
+      "청진요리",
+      "만두",
+      "노포"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "청진식 만두 노포",
+    "long_desc": "이슬람식 청진 요리와 소고기 만두로 알려진 노포.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E8%80%81%E4%BB%81%E4%B9%89+%E6%B8%85%E7%9C%9F&city=230100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "老仁义 清真",
+    "amap_search_city": "230100",
+    "region_code": "230100"
+  },
+  {
+    "id": "hrb-0127",
+    "slug": "churin-harbin",
+    "region": "harbin",
+    "category": "mart",
+    "name_ko": "추린",
+    "name_zh": "秋林",
+    "tags": [
+      "기념품",
+      "소시지",
+      "빵"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "홍창 소시지와 다례바 빵을 파는 노포 백화점",
+    "long_desc": "하얼빈 기념품인 홍창(红肠) 소시지와 큰 러시아식 빵 다례바(大列巴), 초콜릿 사탕을 사는 곳.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%A7%8B%E6%9E%97%E5%85%AC%E5%8F%B8&city=230100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "秋林公司",
+    "amap_search_city": "230100",
+    "region_code": "230100"
   }
 ]
