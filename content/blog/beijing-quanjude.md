@@ -40,7 +40,7 @@ places: [beijing/quanjude-wangfujing]
 
 ::photo /blog/beijing-quanjude/carving2.jpg | 껍질부터 얇게 저며 낸다
 
-썬 오리 일부는 긴 접시에 모란꽃 모양으로 둘러 담아 준다. 접시에 盛世牡丹(성스무단)이라고 적혀 있는데, '태평성대의 모란'이라는 뜻이다.
+썬 오리 일부는 긴 접시에 모란꽃 모양으로 둘러 담아 준다. 접시에 盛世牡丹(성스무단)이라고 적혀 있는데, '태평성대의 모란'이라는 뜻이다. 이렇게 담아 주는 성스무단 오리는 왕푸징점에서 한 마리 288위안이다(2026년 기준, [1](https://m.blog.naver.com/xuelaoshi/224156396610), [2](https://m.blog.naver.com/mmktravel/224284332286), [3](https://m.blog.naver.com/dydnjswjd/224491383596)).
 
 ::photo /blog/beijing-quanjude/peony-plate.jpg | 모란꽃 모양으로 담은 오리
 
