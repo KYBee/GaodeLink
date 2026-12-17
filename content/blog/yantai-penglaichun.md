@@ -9,7 +9,7 @@ cover: /blog/yantai-penglaichun/guotie.jpg
 places: [yantai/penglaichun-restaurant]
 ---
 
-연태(옌타이, 烟台) 둘째 날 점심은 산둥요리집 봉래춘(蓬莱春)에서 먹었다. 이연복 셰프가 다녀간 집이다.
+연태(옌타이, 烟台) 둘째 날 점심은 산둥요리집 봉래춘(蓬莱春)에서 먹었다. 이연복 셰프가 다녀간 집이다([영상](https://www.youtube.com/watch?v=Gwbo9D2r2TM)).
 
 여럿이 가서 원탁에 둘러앉아 접시를 하나씩 시켜 나눠 먹었다. 우리가 간 곳은 위황딩(毓璜顶) 쪽 지점이다.
 
