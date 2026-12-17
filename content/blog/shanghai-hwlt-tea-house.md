@@ -74,9 +74,7 @@ places: [shanghai/shanghai-hwlt-tea-house]
 
 ::photo /blog/shanghai-hwlt-tea-house/tea-set2.jpg | 청자색 주전자와 유리 숙우
 
-갈색 자사호 주전자에 담겨 나온 차도 있었다.
-
-::photo /blog/shanghai-hwlt-tea-house/teapot.jpg | 갈색 자사호 주전자
+::photo /blog/shanghai-hwlt-tea-house/teapot.jpg | 갈색 자사호 주전자에 담겨 나온 차
 
 나는 백차를 골랐다. 백차는 찻잎을 덖지 않고 시들려서 말린 차라 색이 연하다. 쓴맛 없이 순하고 은은하게 단맛이 돈다. 펑황단충 같은 우롱차는 그보다 꽃향이 진하고, 우이산 바위차인 톄뤄한(铁罗汉)은 구수하고 묵직한 쪽이다.
 

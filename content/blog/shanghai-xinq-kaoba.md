@@ -46,11 +46,7 @@ places: [shanghai/shanghai-xinq-kaoba]
 
 ::photo /blog/shanghai-xinq-kaoba/case-chicken-feet.jpg | 烤牛肚 이름표 아래 닭발 꼬치
 
-채소 꼬치만 모아 둔 칸도 있다.
-
 ::photo /blog/shanghai-xinq-kaoba/case-veg.jpg | 채소 꼬치 칸
-
-손잡이 색이 다른 고기 꼬치가 한 칸 가득 꽂혀 있는 칸도 있다.
 
 ::photo /blog/shanghai-xinq-kaoba/case-skewers.jpg | 손잡이 색이 다른 고기 꼬치
 
@@ -62,15 +58,11 @@ places: [shanghai/shanghai-xinq-kaoba]
 
 ::photo /blog/shanghai-xinq-kaoba/case-shelf2.jpg | 고기 꼬치 칸
 
-닭날개 꼬치도 따로 모여 있다.
-
 ::photo /blog/shanghai-xinq-kaoba/case-shelf3.jpg | 닭날개 꼬치
 
 **羊排肉(양파이러우)**, 양갈빗살은 나무 손잡이 꼬치에 꿰어 있다.
 
 ::photo /blog/shanghai-xinq-kaoba/case-shelf4.jpg | 羊排肉(양파이러우) 칸
-
-하얗고 납작한 재료를 꿴 꼬치 칸도 있다.
 
 ::photo /blog/shanghai-xinq-kaoba/case-shelf5.jpg | 하얀 꼬치 칸
 

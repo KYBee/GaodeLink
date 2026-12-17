@@ -9,11 +9,9 @@ cover: /blog/shanghai-starbucks-roastery/cask.jpg
 places: [shanghai/shanghai-starbucks-reserve-roastery]
 ---
 
-세계에서 제일 큰 스타벅스라길래 가 봤다. 2017년에 문 열 때 그렇게 소개됐던 곳이다. 지금은 시카고, 도쿄 다음으로 세 번째쯤 되는 크기다.
+세계에서 제일 큰 스타벅스라길래 가 봤다. 2017년에 문 열 때 그렇게 소개됐던 곳이다.
 
-중국어 이름은 **星巴克臻选上海烘焙工坊(싱바커 전쉬안 상하이 훙베이궁팡)**, 스타벅스 리저브 상하이 로스터리라는 뜻이다. 난징시루에 있는 쇼핑몰 兴业太古汇(싱예타이구후이) 안에 있다.
-
-밖에서 보면 로스터리 건물은 이렇게 생겼다.
+중국어 이름은 **星巴克臻选上海烘焙工坊(싱바커 전쉬안 상하이 훙베이궁팡)**, 스타벅스 리저브 상하이 로스터리라는 뜻이다. 난징시루(南京西路)에 있는 쇼핑몰 싱예타이구후이(兴业太古汇) 안에 있다.
 
 ::photo /blog/shanghai-starbucks-roastery/exterior-wikimedia.jpg | 로스터리 외관
 
@@ -34,7 +32,7 @@ places: [shanghai/shanghai-starbucks-reserve-roastery]
 
 1층 로스팅 구역에서는 볶은 원두가 관을 타고 이동한다.
 
-::photo /blog/shanghai-starbucks-roastery/roasting-wikimedia.jpg | 1층 로스팅 구역. 원두가 관을 타고 이동한다
+::photo /blog/shanghai-starbucks-roastery/roasting-wikimedia.jpg | 1층 로스팅 구역
 
 ## 커피 칵테일 咖啡特调鸡尾酒
 

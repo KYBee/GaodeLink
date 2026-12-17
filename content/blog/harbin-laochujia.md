@@ -38,7 +38,7 @@ places: [harbin/laochujia-dongbei-cuisine]
 
 ::photo /blog/harbin-laochujia/guobaorou.jpg | 우리가 받은 꿔바로우
 
-한국에서 먹던 꿔바로우보다 바삭한 정도가 완벽했다. 한국 건 신맛이 살짝 강한데, 여기는 단맛이 조금 났던 것 같다.
+한국에서 먹던 꿔바로우보다 바삭했고, 바삭한 정도가 딱 좋았다. 한국 건 신맛이 살짝 강한데, 여기는 단맛이 조금 났던 것 같다.
 
 ## 같이 먹은 것
 

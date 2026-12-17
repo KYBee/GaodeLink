@@ -31,7 +31,7 @@ places: [harbin/zhangbaopu]
 
 ::photo /blog/harbin-zhangbaopu/menu-dianping.jpg | 张包铺(道外店) 바오쯔 메뉴판 (2026년 12월에 올라온 사진)
 
-바오쯔는 한 개 값이고, 두 개부터 주문할 수 있다.
+바오쯔 값은 한 개 기준이고, 두 개부터 주문할 수 있다.
 
 | 메뉴 | 어떤 음식 | 가격 |
 |---|---|---|

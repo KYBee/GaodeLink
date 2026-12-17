@@ -11,9 +11,7 @@ places: [shanghai/shanghai-ye-shanghai]
 
 베이징 오리구이가 먹고 싶어서 신천지(新天地, 신톈디)에 있는 예상하이(夜上海)에 다녀왔다. 이름은 '밤의 상하이'라는 뜻이다.
 
-신천지 입구에는 新天地 표지석이 서 있다.
-
-::photo /blog/shanghai-ye-shanghai/xintiandi.jpg | 신천지 입구 표지석
+::photo /blog/shanghai-ye-shanghai/xintiandi.jpg | 신천지(新天地) 입구 표지석
 
 - 신천지 바로 옆 우셴지후이(无限极荟) 쇼핑몰 안에 있다.
 - 미쉐린 가이드에 2019년부터 2025년까지 매년 이름을 올렸다.

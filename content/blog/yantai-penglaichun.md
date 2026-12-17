@@ -1,6 +1,6 @@
 ---
 title: "연태 봉래춘(蓬莱春): 이연복 셰프가 다녀간 산둥요리집, 궈톄, 방울 탕수육, 홍소육"
-description: "이연복 셰프가 다녀간 연태(옌타이) 산둥요리집 봉래춘(蓬莱春) 위황딩점에서 먹은 점심. 궈톄, 마파두부, 새우튀김, 홍소육, 방울 탕수육, 볶음밥과 메뉴판."
+description: "연태(옌타이) 산둥요리집 봉래춘(蓬莱春) 위황딩점에서 먹은 점심. 궈톄, 마파두부, 새우튀김, 홍소육, 방울 탕수육, 볶음밥과 메뉴판."
 date: "2026-12-17"
 visited: "2024-12"
 city: yantai
@@ -9,7 +9,7 @@ cover: /blog/yantai-penglaichun/guotie.jpg
 places: [yantai/penglaichun-restaurant]
 ---
 
-연태(옌타이, 烟台) 둘째 날 점심은 산둥요리집 봉래춘(蓬莱春)에서 먹었다. 이연복 셰프가 다녀간 집이다([영상](https://www.youtube.com/watch?v=Gwbo9D2r2TM)).
+연태(옌타이, 烟台) 둘째 날 점심은 산둥요리집 봉래춘(蓬莱春)에서 먹었다. 이연복 셰프가 다녀간 집이다.
 
 여럿이 가서 원탁에 둘러앉아 접시를 하나씩 시켜 나눠 먹었다. 우리가 간 곳은 위황딩(毓璜顶) 쪽 지점이다.
 
@@ -40,7 +40,7 @@ places: [yantai/penglaichun-restaurant]
 
 ::photo /blog/yantai-penglaichun/guotie.jpg | 궈톄
 
-마파두부. 고추기름이 넉넉하게 들어갔다. 역시 중국 본토의 마라 맛은 맛있다.
+마파두부. 고추기름이 넉넉하게 들어갔다. 역시 중국 본토의 마라는 맛있다.
 
 ::photo /blog/yantai-penglaichun/mapo-tofu.jpg | 마파두부
 
@@ -56,9 +56,9 @@ places: [yantai/penglaichun-restaurant]
 
 ::photo /blog/yantai-penglaichun/sweet-sour-balls.jpg | 방울 탕수육
 
-어향육슬(鱼香肉丝). 돼지고기와 고추, 당근을 채 썰어 매콤달콤한 소스에 볶았다.
+돼지고기와 고추, 당근을 채 썰어 볶은 요리도 시켰다.
 
-::photo /blog/yantai-penglaichun/pork-pepper.jpg | 어향육슬
+::photo /blog/yantai-penglaichun/pork-pepper.jpg | 돼지고기 고추 볶음
 
 볶음밥은 달걀, 당근, 새우를 넣고 볶았다. 볶음밥도 최고였다.
 
