@@ -19,12 +19,9 @@ export function blogFilterOf(type?: string): BlogFilterId | undefined {
   return undefined;
 }
 
-// 장소 데이터는 없지만 글이 있는 도시
-const EXTRA_CITY_LABELS: Record<string, string> = { jinan: "지난" };
-
 /** 글 위 작은 줄: "대련 · 가 본 곳 후기". 도시가 없으면 유형만. */
 export function blogLabel(post: { city?: string; type?: string }): string {
-  const city = post.city ? REGION_LABELS[post.city] ?? EXTRA_CITY_LABELS[post.city] ?? "" : "";
+  const city = post.city ? REGION_LABELS[post.city] ?? "" : "";
   return [city, post.type].filter(Boolean).join(" · ");
 }
 
