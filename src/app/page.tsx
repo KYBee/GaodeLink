@@ -1,6 +1,7 @@
 import Link from "next/link";
 import HeaderSearch from "@/components/HeaderSearch";
 import SiteHeader from "@/components/SiteHeader";
+import { blogLabel, getAllPosts } from "@/lib/blog";
 import { getRegionDirectoryCards, publishedPlaces } from "@/lib/data";
 import { countByRegion } from "@/lib/searchView";
 
@@ -18,6 +19,10 @@ export default function Home() {
     ...region,
     count: counts[region.id] ?? 0,
   }));
+  // 홈에서 바로 들어가는 블로그 입구: 사진 있는 최근 글 몇 편
+  const posts = getAllPosts()
+    .filter((post) => post.cover)
+    .slice(0, 6);
 
   return (
     <main className="grid-overlay min-h-screen">
@@ -55,6 +60,37 @@ export default function Home() {
             </li>
           ))}
         </ol>
+
+        {posts.length > 0 && (
+          <section aria-labelledby="home-blog" className="flex flex-col gap-2.5 md:gap-4">
+            <div className="flex items-center justify-between gap-3">
+              <h2 id="home-blog" className="text-lg font-black tracking-tight md:text-2xl">
+                직접 가 본 후기
+              </h2>
+              <Link
+                href="/blog"
+                className="inline-flex min-h-11 shrink-0 items-center gap-1 text-sm font-bold text-[color:var(--accent-text)] md:text-[15px]"
+              >
+                블로그 전체 보기 <span aria-hidden="true">›</span>
+              </Link>
+            </div>
+            <ul className="-mx-4 flex snap-x gap-2.5 overflow-x-auto px-4 pb-1 md:mx-0 md:grid md:grid-cols-3 md:gap-4 md:overflow-visible md:px-0 lg:grid-cols-6">
+              {posts.map((post) => (
+                <li key={post.slug} className="w-[168px] shrink-0 snap-start md:w-auto">
+                  <Link
+                    href={`/blog/${post.slug}`}
+                    className={`${CARD} flex h-full flex-col gap-2 p-2 pb-3 transition hover:border-[color:var(--ring)]/40`}
+                  >
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={post.cover} alt="" loading="lazy" className="aspect-[4/3] w-full rounded-xl object-cover" />
+                    <span className="px-1 text-[11px] font-bold text-[color:var(--accent-text)] md:text-xs">{blogLabel(post).split(" · ")[0]}</span>
+                    <span className="line-clamp-3 px-1 text-[13px] font-bold leading-snug md:text-sm">{post.title}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <div id="regions" className="grid scroll-mt-6 grid-cols-2 gap-2.5 md:grid-cols-4 md:gap-4">
           {regions.map((region) => (
