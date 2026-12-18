@@ -10,7 +10,7 @@ export default function PlaceListClient({ places }: PlaceListClientProps) {
   return (
     <div className="grid gap-3.5 md:grid-cols-3 md:gap-4">
       {places.map((place) => (
-        <PlaceCard key={place.id} place={place} />
+        <PlaceCard key={place.id} place={place} detailOnly />
       ))}
     </div>
   );

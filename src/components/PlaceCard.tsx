@@ -10,6 +10,8 @@ interface PlaceCardProps {
   place: Place;
   /** PC에서 이름은 왼쪽, 버튼은 오른쪽에 한 줄로 (블로그 글 속 카드) */
   wide?: boolean;
+  /** 도시 목록에서는 카드 전체가 상세로 이어지고 후기는 상세에만 보인다. */
+  detailOnly?: boolean;
   /** 블로그 글 안에서 그 글 자신으로 가는 후기 링크는 감춘다 */
   currentPostSlug?: string;
 }
@@ -24,19 +26,21 @@ export function PostIcon() {
 }
 
 // 목록에서 상세로 들어가지 않고 바로 지도를 열거나 내 리스트에 담을 수 있다.
-export default function PlaceCard({ place, wide = false, currentPostSlug }: PlaceCardProps) {
+export default function PlaceCard({ place, wide = false, detailOnly = false, currentPostSlug }: PlaceCardProps) {
   const target = getMapTarget(place);
-  const posts = getPostsForPlace(placeKey(place), currentPostSlug);
+  const posts = detailOnly ? [] : getPostsForPlace(placeKey(place), currentPostSlug);
 
   return (
     <article
-      className={`flex flex-col justify-between gap-3 rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-4 md:gap-4 md:p-5 ${
+      className={`relative flex flex-col justify-between gap-3 rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-4 md:gap-4 md:p-5 ${
         wide ? "md:flex-row md:flex-wrap md:items-center md:px-6" : ""
       }`}
     >
       <Link
         href={`/${place.region}/place/${place.slug}`}
-        className="flex min-w-0 flex-col gap-0.5 md:gap-1"
+        className={`flex min-w-0 flex-col gap-0.5 md:gap-1 ${
+          detailOnly ? "after:absolute after:inset-0 after:rounded-[20px] after:content-['']" : ""
+        }`}
       >
         <span lang="zh-CN" className="zh break-words text-[30px] font-black leading-tight md:text-4xl">
           {place.name_zh}
@@ -59,7 +63,7 @@ export default function PlaceCard({ place, wide = false, currentPostSlug }: Plac
           <span aria-hidden="true">›</span>
         </Link>
       )}
-      <div className={`flex gap-2 ${wide ? "md:shrink-0" : ""}`}>
+      <div className={`flex gap-2 ${detailOnly ? "relative z-10" : ""} ${wide ? "md:shrink-0" : ""}`}>
         <AmapOpenButton
           place={target.place}
           className="min-h-12 flex-1 rounded-[14px] bg-[color:var(--point-strong)] px-4 text-base font-bold text-white transition hover:opacity-90"
