@@ -12,6 +12,8 @@ places: [shanghai/shanghai-laowang-hotpot]
 
 우리가 간 곳은 난징동루(南京东路) 백화점 쪽에 있는 지점이다. 창가 자리에서 공원이 내려다보였다.
 
+::photo /blog/shanghai-laowang-hotpot/window.jpg | 창가 자리에서 내려다본 공원
+
 ::place shanghai/shanghai-laowang-hotpot
 
 捞王은 상하이에 지점이 많다. 고덕지도에서 捞王을 치고 지금 있는 곳과 가까운 지점을 고르면 된다.

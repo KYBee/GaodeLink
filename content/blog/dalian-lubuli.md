@@ -8,11 +8,13 @@ cover: /blog/dalian-lubuli/sausage.jpg
 places: [dalian/lubuli-restaurant]
 ---
 
-대련(다롄)은 러시아 영향이 남아 있는 도시라서, 러시아 음식을 한 번 먹어 보려고 성해광장(星海广场, 싱하이광장) 근처 루브리(卢布里西餐厅)에 갔다. 점심 먹고 바로 성해광장까지 걸어갔다.
+대련(大连, 다롄)은 러시아 영향이 남아 있는 도시라서, 러시아 음식을 한 번 먹어 보려고 성해광장(星海广场, 싱하이광장) 근처 루브리(卢布里西餐厅)에 갔다.
 
 입구에 커다란 곰 조각상이 卢布里 간판을 들고 서 있어서 찾기는 쉽다.
 
 ::photo /blog/dalian-lubuli/bear-sign.jpg | 卢布里 간판을 든 곰 조각상
+
+::photo /blog/dalian-lubuli/storefront.jpg | 곰 조각상이 서 있는 가게 입구
 
 우리는 여섯 명이 갔는데, 3층에 룸을 하나 내줘서 쾌적하게 먹었다.
 
@@ -67,3 +69,7 @@ places: [dalian/lubuli-restaurant]
 미트소스 스파게티도 시켰다.
 
 ::photo /blog/dalian-lubuli/spaghetti.jpg | 미트소스 스파게티
+
+점심을 먹고 바로 성해광장까지 걸어갔다.
+
+::photo /blog/dalian-lubuli/xinghai-square.jpg | 점심 먹고 걸어간 성해광장
