@@ -9,11 +9,9 @@ cover: /blog/shanghai-starbucks-roastery/cask.jpg
 places: [shanghai/shanghai-starbucks-reserve-roastery]
 ---
 
-세계에서 제일 큰 스타벅스라길래 가 봤다. 2017년에 문 열 때 그렇게 소개됐던 곳이다. 지금은 시카고, 도쿄 다음으로 세 번째쯤 되는 크기다.
+세계에서 제일 큰 스타벅스라길래 가 봤다. 2017년에 문 열 때 그렇게 소개됐던 곳이다.
 
-중국어 이름은 **星巴克臻选上海烘焙工坊(싱바커 전쉬안 상하이 훙베이궁팡)**, 스타벅스 리저브 상하이 로스터리라는 뜻이다. 난징시루에 있는 쇼핑몰 兴业太古汇(싱예타이구후이) 안에 있다.
-
-밖에서 보면 로스터리 건물은 이렇게 생겼다.
+중국어 이름은 **星巴克臻选上海烘焙工坊(싱바커 전쉬안 상하이 훙베이궁팡)**, 스타벅스 리저브 상하이 로스터리라는 뜻이다. 난징시루(南京西路)에 있는 쇼핑몰 싱예타이구후이(兴业太古汇) 안에 있다.
 
 ::photo /blog/shanghai-starbucks-roastery/exterior-wikimedia.jpg | 로스터리 외관
 
@@ -34,7 +32,7 @@ places: [shanghai/shanghai-starbucks-reserve-roastery]
 
 1층 로스팅 구역에서는 볶은 원두가 관을 타고 이동한다.
 
-::photo /blog/shanghai-starbucks-roastery/roasting-wikimedia.jpg | 1층 로스팅 구역. 원두가 관을 타고 이동한다
+::photo /blog/shanghai-starbucks-roastery/roasting-wikimedia.jpg | 1층 로스팅 구역
 
 ## 커피 칵테일 咖啡特调鸡尾酒
 
@@ -46,12 +44,10 @@ places: [shanghai/shanghai-starbucks-reserve-roastery]
 
 | 메뉴판 이름 | 뜻 | 가격 |
 |---|---|---|
-| 绯红冰川(페이훙빙촨), Berry Velvet | '붉은 빙하'. 보드카, 라즈베리 셔벗, 콜드브루 | 108위안 |
-| 云上海岛(윈상하이다오), Java on the Clouds | '구름 위의 섬'. 럼, 콜드브루, 파인애플 커피 크림 | 108위안 |
-| 冷柚轻云(렁유칭윈), Coffee & Tonic | '차가운 자몽, 가벼운 구름'. 진, 콜드브루, 자몽, 토닉 | 98위안 |
-| 咖啡马天尼(카페이마톈니), Nitro Coffee Martini | 커피 마티니. 콜드브루, 코냑, 깔루아 | 108위안 |
-
-한 잔에 100위안 안팎이니까 한국 돈으로 2만 원 정도다(1위안 약 190원으로 계산).
+| 绯红冰川(페이훙빙촨), Berry Velvet | '붉은 빙하'. 보드카, 라즈베리 셔벗, 콜드브루 | 108위안(대략 21,600원) |
+| 云上海岛(윈상하이다오), Java on the Clouds | '구름 위의 섬'. 럼, 콜드브루, 파인애플 커피 크림 | 108위안(대략 21,600원) |
+| 冷柚轻云(렁유칭윈), Coffee & Tonic | '차가운 자몽, 가벼운 구름'. 진, 콜드브루, 자몽, 토닉 | 98위안(대략 19,600원) |
+| 咖啡马天尼(카페이마톈니), Nitro Coffee Martini | 커피 마티니. 콜드브루, 코냑, 깔루아 | 108위안(대략 21,600원) |
 
 우리는 칵테일 두 잔을 시켰다. 크림이 올라간 건 **云上海岛(윈상하이다오)**, '구름 위의 섬'이라는 뜻의 Java on the Clouds다. 다크 럼에 콜드브루, 라임, 시나몬 시럽을 넣고 파인애플 커피 크림을 얹은 칵테일이다.
 

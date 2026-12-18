@@ -8,15 +8,15 @@ cover: /blog/dalian-lubuli/sausage.jpg
 places: [dalian/lubuli-restaurant]
 ---
 
-대련(다롄)은 러시아 영향이 남아 있는 도시라서, 러시아 음식을 한 번 먹어 보려고 성해광장(星海广场, 싱하이광장) 근처 루브리(卢布里西餐厅)에 갔다. 점심 먹고 바로 성해광장까지 걸어갔다.
+대련(大连, 다롄)은 러시아 영향이 남아 있는 도시라서, 러시아 음식을 한 번 먹어 보려고 성해광장(星海广场, 싱하이광장) 근처 루브리(卢布里西餐厅)에 갔다.
 
 입구에 커다란 곰 조각상이 卢布里 간판을 들고 서 있어서 찾기는 쉽다.
 
 ::photo /blog/dalian-lubuli/bear-sign.jpg | 卢布里 간판을 든 곰 조각상
 
-우리는 여섯 명이 갔는데, 3층에 룸을 하나 내줘서 쾌적하게 먹었다.
+::photo /blog/dalian-lubuli/storefront.jpg | 곰 조각상이 서 있는 가게 입구
 
-가게 안은 벽에 큰 천 그림을 걸고 꽃으로 꾸며 놓았다.
+우리는 여섯 명이 갔는데, 3층에 룸을 하나 내줘서 쾌적하게 먹었다.
 
 ::photo /blog/dalian-lubuli/inside.jpg | 가게 안 장식과 테이블
 
@@ -30,17 +30,11 @@ places: [dalian/lubuli-restaurant]
 
 卢布里는 지점이 여러 곳이라 고덕지도에서는 '卢布里 星海广场'까지 넣고 검색하는 게 편하다.
 
-자리에는 무늬 접시와 종이 매트가 깔려 있었다.
-
-::photo /blog/dalian-lubuli/placemat.jpg | 무늬 접시와 종이 매트
+메뉴판 사진은 찍어 둔 게 없어서 [따종디엔핑](https://www.dianping.com/photos/8124369639)에서 찾았다.
 
 ::photo /blog/dalian-lubuli/menu-dianping.jpg | 卢布里西餐厅(星海广场店) 메뉴판 (2026년 4월에 올라온 사진)
 
-메뉴판 사진 출처: [따종디엔핑](https://www.dianping.com/photos/8124369639)
-
-| 메뉴 | 어떤 음식 | 가격 |
-|---|---|---|
-| 阿塞拜疆牛肉卷串(아싸이바이장 뉴러우쥐안촨) | 아제르바이잔식 소고기 말이 꼬치(샤슬릭) | 꼬치 하나(300g) 78위안 |
+아제르바이잔식 소고기 말이 꼬치(샤슬릭), **阿塞拜疆牛肉卷串(아싸이바이장 뉴러우쥐안촨)**은 꼬치 하나(300g)에 78위안(대략 15,600원)이다.
 
 ## 수프랑 샐러드
 
@@ -48,11 +42,9 @@ places: [dalian/lubuli-restaurant]
 
 ::photo /blog/dalian-lubuli/borscht.jpg | 보르시
 
-채소 샐러드도 하나 시켰다.
+채소 샐러드와 음료도 같이 시켰다.
 
 ::photo /blog/dalian-lubuli/salad.jpg | 채소 샐러드
-
-음료도 같이 시켰다.
 
 ::photo /blog/dalian-lubuli/drink.jpg | 같이 시킨 음료
 
@@ -77,3 +69,7 @@ places: [dalian/lubuli-restaurant]
 미트소스 스파게티도 시켰다.
 
 ::photo /blog/dalian-lubuli/spaghetti.jpg | 미트소스 스파게티
+
+점심을 먹고 바로 성해광장까지 걸어갔다.
+
+::photo /blog/dalian-lubuli/xinghai-square.jpg | 점심 먹고 걸어간 성해광장
