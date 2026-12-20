@@ -13,10 +13,7 @@ places: [shanghai/shanghai-ye-shanghai]
 
 ::photo /blog/shanghai-ye-shanghai/xintiandi.jpg | 신천지(新天地) 입구 표지석
 
-- 신천지 바로 옆 우셴지후이(无限极荟) 쇼핑몰 안에 있다.
-- 미쉐린 가이드에 2019년부터 2025년까지 매년 이름을 올렸다.
-- 우리는 예약을 하고 갔다.
-- 고덕지도에서 夜上海만 치면 이름이 같은 다른 가게도 같이 나와서, '夜上海 新天地'로 검색하는 게 편하다.
+예상하이는 신천지 바로 옆 우셴지후이(无限极荟) 쇼핑몰 3층에 있다. 미쉐린 가이드에 2019년부터 2025년까지 매년 이름을 올린 집이라 우리는 예약을 하고 갔다.
 
 ::info
 - 이름: 예상하이 夜上海
@@ -26,13 +23,13 @@ places: [shanghai/shanghai-ye-shanghai]
 
 ::place shanghai/shanghai-ye-shanghai
 
+고덕지도에서 夜上海만 치면 이름이 같은 다른 가게도 같이 나와서, '夜上海 新天地'로 검색하는 게 편하다.
+
 입구 간판 오른쪽 벽에 미쉐린 인증패가 줄줄이 걸려 있다.
 
 ::photo /blog/shanghai-ye-shanghai/sign.jpg | 입구 간판과 미쉐린 인증패
 
-메뉴판에는 딤섬 같은 작은 요리도 사진과 함께 실려 있다.
-
-메뉴판 사진은 찍어 둔 게 없어서 [따종디엔핑](https://www.dianping.com/photos/5440160037)에서 찾았다.
+메뉴판에는 딤섬 같은 작은 요리도 사진과 함께 실려 있다. 메뉴판 사진은 찍어 두지 못해서 [따종디엔핑](https://www.dianping.com/photos/5440160037)에서 찾았다. 지금은 가격이 달라졌을 수 있다. 다른 메뉴는 따종디엔핑 [예상하이 페이지](https://www.dianping.com/shop/k135H9w7fdjirj0Y)에서 볼 수 있다.
 
 ::photo /blog/shanghai-ye-shanghai/menu-dianping.jpg | 夜上海 메뉴판
 
@@ -45,7 +42,7 @@ places: [shanghai/shanghai-ye-shanghai]
 
 ## 베이징 오리구이
 
-**北京烤鸭(베이징카오야)**, 베이징 오리구이. 오리는 요리사가 테이블 옆 카트에서 바로 썰어 준다.
+**北京烤鸭(베이징카오야)**, 베이징 오리구이. 오리는 요리사가 테이블 옆 카트에서 바로 썰어 준다. 한 마리가 많으면 반 마리로도 주문할 수 있다.
 
 ::photo /blog/shanghai-ye-shanghai/duck-carving.jpg | 카트 위에서 오리를 써는 중
 
@@ -63,7 +60,7 @@ places: [shanghai/shanghai-ye-shanghai]
 
 ## 같이 먹은 것
 
-**小笼包(샤오롱바오)**, 작은 찐만두. 한 판에 네 개 나온다. 이것도 맛있었다.
+**小笼包(샤오롱바오)**, 얇은 피 안에 돼지고기 소와 육즙이 든 작은 찐만두. 한 판에 네 개 나온다. 이것도 맛있었다.
 
 ::photo /blog/shanghai-ye-shanghai/xiaolongbao.jpg | 샤오롱바오
 
@@ -82,7 +79,3 @@ places: [shanghai/shanghai-ye-shanghai]
 ::photo /blog/shanghai-ye-shanghai/beer.jpg | 칭다오 작은 병
 
 다 맛있었다. 넷이서 가서 1인 2만 원쯤 나왔다.
-
-## 메뉴판
-
-메뉴는 따종디엔핑 [예상하이 페이지](https://www.dianping.com/shop/k135H9w7fdjirj0Y)에서 볼 수 있다.

@@ -34,7 +34,7 @@ places: [shanghai/shanghai-hwlt-tea-house]
 
 ::photo /blog/shanghai-hwlt-tea-house/balcony-day.jpg | 테라스 자리
 
-테라스에 앉으면 난간의 금색 사자상 너머로 맞은편 예원 건물과 광장이 내려다보인다.
+테라스에 앉으면 난간의 금색 사자상 너머로 맞은편 예원 건물과 광장이 내려다보인다. 뷰가 좋아서 사진 찍는 사람이 많았다. 사진 스팟인가 보다.
 
 ::photo /blog/shanghai-hwlt-tea-house/view-day.jpg | 테라스에서 본 맞은편 건물
 
