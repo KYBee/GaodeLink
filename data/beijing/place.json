@@ -473,8 +473,8 @@
     "amap_search_keyword": "霸王茶姬",
     "amap_search_city": "110000",
     "status": "published",
-    "short_desc": "장원영이 선택한 밀크티 브랜드",
-    "long_desc": "장원영이 선택한 밀크티 브랜드",
+    "short_desc": "찻잎을 우린 차에 우유를 섞은 밀크티 체인",
+    "long_desc": "가루 대신 찻잎을 우려 우유를 섞은 밀크티를 파는 체인이다. 2017년 윈난에서 시작해 중국 여러 도시에 매장이 있다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=110000&view=list&callnative=1&src=gaodelink",
     "region_code": "110000"
   },
@@ -494,8 +494,8 @@
     "amap_search_keyword": "盒马鲜生",
     "amap_search_city": "110000",
     "status": "published",
-    "short_desc": "신선식품 마트",
-    "long_desc": "신선식품 마트",
+    "short_desc": "해산물을 고르면 바로 조리해 주는 신선식품 마트",
+    "long_desc": "매장에서 고른 게나 조개 같은 해산물을 그 자리에서 조리해 먹을 수 있는 신선식품 마트다. 알리바바가 운영한다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F&city=110000&view=list&callnative=1&src=gaodelink",
     "region_code": "110000"
   },
@@ -788,8 +788,8 @@
     "amap_search_keyword": "盒马鲜生",
     "amap_search_city": "110000",
     "status": "published",
-    "short_desc": "신선식품 마트",
-    "long_desc": "신선식품 마트",
+    "short_desc": "앱으로 주문하면 근처까지 배달해 주는 신선식품 마트",
+    "long_desc": "알리바바가 운영하는 신선식품 마트다. 매장에서 사는 것 말고도 앱으로 주문하면 가까운 곳까지 배달해 준다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F&city=110000&view=list&callnative=1&src=gaodelink",
     "region_code": "110000"
   },
