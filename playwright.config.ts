@@ -25,7 +25,7 @@ export default defineConfig({
       "rm -rf out-login-off",
       `NEXT_PUBLIC_ACCOUNT_PROVIDERS= ${build}`,
       "mv out out-login-off",
-      `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao ${build}`,
+      `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao NEXT_PUBLIC_OPERATOR_NAME=시험운영자 NEXT_PUBLIC_PRIVACY_CONTACT=시험연락처 ${build}`,
       `(OUT_DIR=out-login-off npm run preview -- -l ${loginOffURL.replace("http", "tcp")} & npm run preview -- -l ${baseURL.replace("http", "tcp")})`,
     ].join(" && "),
     url: baseURL,

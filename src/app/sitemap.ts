@@ -8,6 +8,8 @@ import {
   getPublishedRegions,
   publishedPlaces,
 } from "@/lib/data";
+import { ACCOUNT_ENABLED } from "@/lib/accountClient";
+import { PRIVACY_OPEN_ITEMS } from "@/lib/privacy";
 import { categoryPath, placeCanonicalPath, regionPath } from "@/lib/seo";
 import { SITE_URL } from "@/lib/site";
 
@@ -31,6 +33,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       : []),
     { url: `${SITE_URL}/arrival-card`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/phrases`, changeFrequency: "monthly", priority: 0.7 },
+    ...(ACCOUNT_ENABLED && PRIVACY_OPEN_ITEMS.length === 0
+      ? [{ url: `${SITE_URL}/privacy`, changeFrequency: "yearly" as const, priority: 0.2 }]
+      : []),
   ];
 
   const regions: MetadataRoute.Sitemap = getPublishedRegions().map((region) => ({

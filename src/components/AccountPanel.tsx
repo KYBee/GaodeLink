@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import Link from "next/link";
 import LoginButton from "@/components/LoginButton";
 import {
   ACCOUNT_ENABLED,
@@ -167,6 +168,9 @@ function SignUpCard({ account }: { account: AccountState }) {
         만 14세 이상이에요
       </label>
       <p className={NOTE}>만 14세 미만은 가입할 수 없어요. 담기와 지도 열기는 로그인 없이 쓸 수 있어요.</p>
+      <p className={NOTE}>
+        카카오 회원번호와 리스트만 저장해요. <PrivacyLink />
+      </p>
       <div className="flex flex-wrap gap-2.5">
         <button type="button" disabled={!age14 || busy} onClick={join} className={PRIMARY}>
           가입하고 저장하기
@@ -181,6 +185,14 @@ function SignUpCard({ account }: { account: AccountState }) {
         </p>
       )}
     </section>
+  );
+}
+
+function PrivacyLink() {
+  return (
+    <Link href="/privacy" className="font-bold underline underline-offset-4">
+      개인정보 처리방침
+    </Link>
   );
 }
 
@@ -206,7 +218,9 @@ export default function AccountPanel({ account }: { account: AccountState }) {
         // 여기서 누르면 하던 일이 없다. 예전에 적어 둔 것이 튀어나오지 않게 지운다.
         <LoginButton key={provider} provider={provider} onStart={takeLoginReturn} />
       ))}
-      <p className={NOTE}>이름과 이메일은 저장하지 않아요.</p>
+      <p className={NOTE}>
+        이름과 이메일은 저장하지 않아요. <PrivacyLink />
+      </p>
     </section>
   );
 }
