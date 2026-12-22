@@ -28,7 +28,14 @@ test("my list offers Kakao only, and a received list offers nothing", async ({ p
   await page.goto("/list");
   await expect(panel(page)).not.toContainText(/구글|Google/);
   const button = panel(page).getByRole("link", { name: "카카오 로그인" });
-  expect(await button.evaluate((el) => getComputedStyle(el).backgroundColor)).toBe("rgb(254, 229, 0)");
+  // 공식 버튼 그림이 비율 그대로 보인다.
+  const image = button.locator("img");
+  await expect.poll(() => image.evaluate((el: HTMLImageElement) => el.naturalWidth)).toBeGreaterThan(0);
+  const shape = await image.evaluate((el: HTMLImageElement) => ({
+    file: el.naturalWidth / el.naturalHeight,
+    screen: el.clientWidth / el.clientHeight,
+  }));
+  expect(Math.abs(shape.file - shape.screen)).toBeLessThan(0.2);
   await button.click();
   await expect(page).toHaveTitle("카카오 로그인 화면");
   expect(account.calls).toEqual(["GET /api/auth/kakao/start"]);
