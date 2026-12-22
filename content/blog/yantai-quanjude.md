@@ -6,7 +6,7 @@ visited: "2024-12"
 city: yantai
 type: "가 본 곳 후기"
 cover: /blog/yantai-quanjude/duck.jpg
-places: []
+places: [yantai/quanjude-yantai]
 ---
 
 베이징 오리구이 노포 전취덕(全聚德)은 연태(옌타이, 烟台)에도 있다. 오후에 장유 와인 박물관(张裕酒文化博物馆)을 보고 저녁을 먹으러 갔다. 박물관과 같은 다마루(大马路)에 있다.
@@ -19,6 +19,8 @@ places: []
 - 이름: 전취덕 全聚德(烟台店)
 - 주소: 山东省烟台市芝罘区大马路118号 虹口大酒店内
 - 한글 주소: 산둥성 옌타이시 즈푸구 다마루 118호 훙커우 호텔 안
+
+::place yantai/quanjude-yantai
 
 ## QR로 주문한다
 
