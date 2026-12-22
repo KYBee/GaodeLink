@@ -8,6 +8,8 @@ interface PhoneQrButtonProps {
   url?: string;
   /** url 대신 열 때마다 주소를 만들 함수 (예: 내 리스트 공유 링크) */
   getUrl?: () => string;
+  /** 창을 열기 전에 확인할 것. false 를 돌려주면 열지 않는다. */
+  onBeforeOpen?: () => boolean;
   label?: string;
   title?: string;
   description?: string;
@@ -21,6 +23,7 @@ const BUTTON =
 export default function PhoneQrButton({
   url,
   getUrl,
+  onBeforeOpen,
   label = "폰으로 보내기 (QR)",
   title = "폰으로 보내기",
   description = "폰 카메라로 찍으면 이 화면이 폰에서 열려요.",
@@ -33,7 +36,10 @@ export default function PhoneQrButton({
       <button
         type="button"
         className={className}
-        onClick={() => setOpenUrl(getUrl?.() ?? url ?? window.location.href)}
+        onClick={() => {
+          if (onBeforeOpen?.() === false) return;
+          setOpenUrl(getUrl?.() ?? url ?? window.location.href);
+        }}
       >
         {label}
       </button>

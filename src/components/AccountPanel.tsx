@@ -1,16 +1,16 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from "react";
-import type { AccountProvider } from "@/lib/account";
+import LoginButton from "@/components/LoginButton";
 import {
   ACCOUNT_ENABLED,
   ACCOUNT_LOGIN,
   callApi,
-  loginUrl,
   parseAccountRecord,
   PROVIDER_LABELS,
   readLoginResult,
   readRawAccount,
+  SAVE_REQUIRES_LOGIN,
   subscribeAccount,
   type AccountRecord,
 } from "@/lib/accountClient";
@@ -22,7 +22,8 @@ import {
   runSync,
   subscribeSync,
 } from "@/lib/accountSync";
-import { MY_LIST_MAX, writeList, writeListName } from "@/lib/mylist";
+import { takeLoginReturn, type LoginReturn } from "@/lib/loginReturn";
+import { addKeys, MY_LIST_MAX, writeList, writeListName } from "@/lib/mylist";
 import { hasUnsavedChanges, type SyncChoice, type SyncResult } from "@/lib/mylistSync";
 
 const CARD = "rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-5";
@@ -47,6 +48,9 @@ export interface AccountState {
   closeSignUp(): void;
   /** 방금 로그인했다. 계정과 맞추고 결과를 안내한다. */
   connect(greeting: string): Promise<void>;
+  /** 로그인하러 가기 전에 하던 일. 이어서 할 수 있게 화면에 띄운다. */
+  pending: LoginReturn | null;
+  closePending(): void;
 }
 
 /** 로그인한 적이 없는 사람의 브라우저는 서버를 부르지 않는다. */
@@ -56,6 +60,7 @@ export function useAccount(): AccountState {
   const sync = useSyncExternalStore(subscribeSync, readSyncResult, readSyncResultOnServer);
   const [signUp, setSignUp] = useState(false);
   const [notice, setNotice] = useState("");
+  const [pending, setPending] = useState<LoginReturn | null>(null);
 
   const connect = useCallback(async (greeting: string) => {
     // 맞추기 전에 연결이 끊기면 새로고침으로 이어 갈 수 있게, 끝날 때까지 주소에 남겨 둔다.
@@ -63,6 +68,14 @@ export function useAccount(): AccountState {
     const result = await runSync();
     if (result.status !== "later") window.history.replaceState(null, "", "/list");
     setNotice(connectNotice(greeting, result));
+    if (result.status === "signed_out") return;
+    // 맞추지 못했어도 하던 일은 이어서 할 수 있다. 공유 주소는 기기에 있는 값으로 만든다.
+    const before = takeLoginReturn();
+    if (before?.then === "save") {
+      const { name, keys } = browserStore.readList();
+      browserStore.writeList({ name, keys: addKeys(keys, before.keys) });
+    }
+    setPending(before);
   }, []);
 
   useEffect(() => {
@@ -75,6 +88,7 @@ export function useAccount(): AccountState {
     if (new URLSearchParams(window.location.search).has("login")) {
       window.history.replaceState(null, "", "/list");
     }
+    if (result.cancelled) takeLoginReturn();
     // 주소에서 한 번 읽어 화면에 옮기는 것이라 다시 그려도 된다.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setNotice(result.notice);
@@ -82,8 +96,9 @@ export function useAccount(): AccountState {
   }, [connect]);
 
   const closeSignUp = useCallback(() => setSignUp(false), []);
+  const closePending = useCallback(() => setPending(null), []);
   const saving = Boolean(record) && (sync === null || sync.status === "synced");
-  return { record, sync, saving, signUp, notice, setNotice, closeSignUp, connect };
+  return { record, sync, saving, signUp, notice, setNotice, closeSignUp, connect, pending, closePending };
 }
 
 function connectNotice(greeting: string, result: SyncResult): string {
@@ -133,6 +148,7 @@ function SignUpCard({ account }: { account: AccountState }) {
 
   const decline = async () => {
     setBusy(true);
+    takeLoginReturn();
     await callApi("POST", "/api/auth/signup/cancel", {});
     account.closeSignUp();
     account.setNotice("가입하지 않았어요. 리스트는 이 기기에 그대로 있어요.");
@@ -168,20 +184,6 @@ function SignUpCard({ account }: { account: AccountState }) {
   );
 }
 
-/** 카카오 버튼. 정해진 색과 문구를 쓰고, 화면 밝기에 따라 바꾸지 않는다. */
-export function LoginButton({ provider, onStart }: { provider: AccountProvider; onStart?: () => void }) {
-  return (
-    // 서버로 넘어가는 주소라 미리 읽어 두는 next/link 를 쓰지 않는다.
-    <a
-      href={loginUrl(provider)}
-      onClick={onStart}
-      className="inline-flex min-h-12 w-full max-w-xs items-center justify-center rounded-xl bg-[#FEE500] px-6 text-base font-bold text-black/85"
-    >
-      {PROVIDER_LABELS[provider]} 로그인
-    </a>
-  );
-}
-
 /** 내 리스트 아래의 계정 칸. */
 export default function AccountPanel({ account }: { account: AccountState }) {
   const { record, sync, signUp } = account;
@@ -196,10 +198,13 @@ export default function AccountPanel({ account }: { account: AccountState }) {
       <p className={NOTE}>
         {record
           ? "로그인이 끝났어요. 다시 로그인하면 이어서 저장돼요."
-          : "로그인하면 이 리스트가 계정에 저장돼요. 담기와 지도 열기는 로그인 없이도 돼요."}
+          : SAVE_REQUIRES_LOGIN
+            ? "담아 둔 곳은 그대로 있어요. 로그인하면 계정으로 옮겨져요. 새로 담거나 링크로 공유할 때는 로그인이 필요해요."
+            : "로그인하면 이 리스트가 계정에 저장돼요. 담기와 지도 열기는 로그인 없이도 돼요. 링크로 공유할 때는 로그인이 필요해요."}
       </p>
       {ACCOUNT_LOGIN.providers.map((provider) => (
-        <LoginButton key={provider} provider={provider} />
+        // 여기서 누르면 하던 일이 없다. 예전에 적어 둔 것이 튀어나오지 않게 지운다.
+        <LoginButton key={provider} provider={provider} onStart={takeLoginReturn} />
       ))}
       <p className={NOTE}>이름과 이메일은 저장하지 않아요.</p>
     </section>
