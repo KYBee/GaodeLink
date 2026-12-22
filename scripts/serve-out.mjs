@@ -4,7 +4,8 @@ import { createReadStream, existsSync, readFileSync, statSync } from "node:fs";
 import { createServer } from "node:http";
 import { extname, join, normalize } from "node:path";
 
-const root = join(process.cwd(), "out");
+// 시험에서 로그인을 끈 빌드와 켠 빌드를 함께 띄울 때만 OUT_DIR 로 폴더를 바꾼다.
+const root = join(process.cwd(), process.env.OUT_DIR ?? "out");
 const listenArg = process.argv[process.argv.indexOf("-l") + 1];
 const listen = new URL(process.argv.includes("-l") && listenArg ? listenArg : "tcp://127.0.0.1:3000");
 
