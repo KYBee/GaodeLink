@@ -1,0 +1,21 @@
+import { expect, test } from "@playwright/test";
+
+// 로그인을 공개하기 전의 빌드. 로그인에 관한 것이 보이지도, 움직이지도 않아야 한다.
+
+test("nothing about logging in is shown or requested before release", async ({ page }) => {
+  const apiCalls: string[] = [];
+  page.on("request", (request) => {
+    if (new URL(request.url()).pathname.startsWith("/api")) apiCalls.push(request.url());
+  });
+  await page.addInitScript(() => {
+    window.localStorage.setItem("gaodelink:mylist:v1", '["dalian/xi-ding"]');
+    window.localStorage.setItem("gaodelink:account:v1", '{"owner":"a","provider":"kakao","version":1,"base":null}');
+  });
+  for (const path of ["/", "/dalian/food", "/list", "/list?login=new", "/list?login=ok"]) {
+    await page.goto(path);
+    await expect(page.getByRole("heading").first()).toBeVisible();
+    await expect(page.getByText(/로그인|가입|탈퇴/)).toHaveCount(0);
+  }
+  await expect(page.getByRole("heading", { name: /내 리스트\s*1곳/ })).toBeVisible();
+  expect(apiCalls).toEqual([]);
+});

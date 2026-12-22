@@ -2,10 +2,12 @@
 
 import Link from "next/link";
 import { useMemo, useState, useSyncExternalStore } from "react";
+import AccountPanel, { AccountNotice, useAccount } from "@/components/AccountPanel";
 import AmapOpenButton from "@/components/AmapOpenButton";
 import { ChainNote, MapButtonLabel } from "@/components/MapButtonLabel";
 import PhoneQrButton from "@/components/PhoneQrButton";
 import { useMyList } from "@/components/useMyList";
+import { ACCOUNT_ENABLED } from "@/lib/accountClient";
 import { isMobileUserAgent } from "@/lib/amap";
 import { copyToClipboard } from "@/lib/clipboard";
 import { CATEGORY_LABELS } from "@/lib/constants";
@@ -66,6 +68,7 @@ export default function MyListClient({
   regions: RegionLabel[];
 }) {
   const { keys, toggle, addMany } = useMyList();
+  const account = useAccount();
   const [copied, setCopied] = useState(false);
   const [copyFailed, setCopyFailed] = useState(false);
   const [dismissed, setDismissed] = useState(false);
@@ -126,6 +129,7 @@ export default function MyListClient({
 
   return (
     <div className="space-y-6">
+      {ACCOUNT_ENABLED && !isShared && <AccountNotice account={account} />}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="min-w-0">
           {isShared && sharedName && (
@@ -340,6 +344,8 @@ export default function MyListClient({
           </>
         )
       )}
+
+      {ACCOUNT_ENABLED && !isShared && <AccountPanel account={account} />}
     </div>
   );
 }
