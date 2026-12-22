@@ -1,5 +1,5 @@
 // 로그인하러 가기 전에 하던 일. 서버로 넘기지 않고 이 기기에만 적어 둔다.
-import { normalizeKeys, normalizeListName } from "@/lib/mylist";
+import { normalizeKeys, normalizeListName } from "./mylist";
 
 const STORAGE_KEY = "gaodelink:login-return";
 const VALID_MS = 30 * 60 * 1000;
