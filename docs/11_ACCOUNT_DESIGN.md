@@ -1,21 +1,21 @@
 # 로그인과 책갈피 저장 설계
 
 > 상태: 설계만 있고 코드는 없다. 2026-12-22에 카카오, 구글, Cloudflare 공식 문서와 맞춰 보고 썼다.
-> 코드를 쓰는 사람은 1~10장만 보면 된다. 11장은 처리방침 초안, 12~14장은 운영자가 직접 할 일과 정할 것이다.
+> 코드를 쓰는 사람은 1~10장만 보면 된다. 11장은 처리방침 초안, 12장은 운영자가 직접 할 일, 13장은 정한 것이다.
 
 ## 1. 한눈에 보기
 
 | 항목 | 정한 것 |
 |---|---|
 | 목적 | "내 리스트"가 폰을 바꿔도 안 없어지고 여러 기기에서 같게 보인다. 로그인하지 않아도 담기와 지도 열기는 그대로 된다. 리스트를 공유하는 링크를 만들 때만 로그인을 받는다(4.9) |
-| 로그인 | 카카오, 구글. 둘 다 OpenID Connect 인가 코드 방식이고 서버에서 처리한다. SDK는 쓰지 않는다 |
+| 로그인 | **첫 공개는 카카오만.** 구글은 나중에 더할 수 있게 자리를 비워 둔다. 둘 다 OpenID Connect 인가 코드 방식이고 서버에서 처리한다. SDK는 쓰지 않는다 |
 | 서버 | 지금 쓰는 Cloudflare Pages에 `functions/`를 더한다. 사이트는 지금처럼 정적으로 내보낸다 |
 | 저장소 | D1 표 세 개: 회원, 로그인 상태, 리스트 |
 | 저장하는 것 | 제공사 회원번호, 리스트 이름, 담은 장소, 시각 몇 개. 이름·이메일·사진·카카오/구글 토큰은 저장하지 않는다 |
 | 공개 전 | 환경 변수 하나가 비어 있으면 화면에 안 보이고 로그인도 시작되지 않는다 |
-| 순서 | 카카오를 먼저 만들고 구글을 붙인다. 구글 공개에는 직접 가진 도메인이 필요하다 |
+| 순서 | 카카오를 지금 주소(`gaodelink.pages.dev`)에서 연다. 도메인과 구글은 날짜를 정하지 않은 나중 일이다. 구글 공개에는 직접 가진 도메인이 필요하다 |
 
-이번에 하지 않는 것: 리스트 여러 개, 저장되는 공유 링크, 카카오 계정과 구글 계정 합치기, 관리자 화면, 알림.
+첫 공개에서 하지 않는 것: 구글 로그인, 도메인 옮기기, 리스트 여러 개, 저장되는 공유 링크, 카카오 계정과 구글 계정 합치기, 관리자 화면, 알림.
 
 ### 로드맵에 적힌 것과 달라진 점
 
@@ -72,16 +72,17 @@ Cloudflare 화면의 Preview와 Production에 **따로** 넣는다. 바꾼 뒤�
 | 이름 | 종류 | Preview 값 | Production 값 |
 |---|---|---|---|
 | `DB` | D1 바인딩 | `gaodelink-account-preview` | `gaodelink-account` |
-| `NEXT_PUBLIC_ACCOUNT_PROVIDERS` | 일반 | `kakao` → 나중에 `kakao,google` | 공개 전까지 **없음** |
+| `NEXT_PUBLIC_ACCOUNT_PROVIDERS` | 일반 | `kakao` | 공개 전까지 **없음**, 공개할 때 `kakao` |
 | `NEXT_PUBLIC_SAVE_REQUIRES_LOGIN` | 일반 | **없음**. 시험할 때만 `1` | **없음**. 담기에도 로그인을 받을 때 `1`(4.9) |
-| `APP_ORIGIN` | 일반 | `https://main.gaodelink.pages.dev` | 실서비스 주소 |
+| `APP_ORIGIN` | 일반 | `https://main.gaodelink.pages.dev` | `https://gaodelink.pages.dev`, 도메인을 옮긴 뒤 새 주소 |
+| `NEXT_PUBLIC_OLD_ORIGIN` | 일반 | **없음** | 도메인을 옮긴 뒤 `https://gaodelink.pages.dev`(10.1) |
 | `ACCOUNT_SECRET` | 비밀 | 무작위 32바이트 | 다른 무작위 32바이트 |
 | `KAKAO_APP_ID` | 일반 | 시험 앱 | 실제 앱 |
 | `KAKAO_REST_API_KEY` | 일반 | 시험 앱 | 실제 앱 |
 | `KAKAO_CLIENT_SECRET` | 비밀 | 시험 앱 | 실제 앱 |
 | `KAKAO_ADMIN_KEY` | 비밀 | 시험 앱 | 실제 앱 |
-| `GOOGLE_CLIENT_ID` | 일반 | 시험 프로젝트 | 실제 프로젝트 |
-| `GOOGLE_CLIENT_SECRET` | 비밀 | 시험 프로젝트 | 실제 프로젝트 |
+| `GOOGLE_CLIENT_ID`(나중에) | 일반 | 시험 프로젝트 | 실제 프로젝트 |
+| `GOOGLE_CLIENT_SECRET`(나중에) | 비밀 | 시험 프로젝트 | 실제 프로젝트 |
 | `NEXT_PUBLIC_OPERATOR_NAME` | 일반 | `시험` | 처리방침에 보일 운영자 이름 |
 | `NEXT_PUBLIC_PRIVACY_CONTACT` | 일반 | `시험` | 처리방침에 보일 연락처 |
 
@@ -97,13 +98,16 @@ Cloudflare 화면의 Preview와 Production에 **따로** 넣는다. 바꾼 뒤�
 | 상태 | 화면 | 서버 |
 |---|---|---|
 | 비어 있음(공개 전) | 로그인 칸을 그리지 않고 계정 요청도 보내지 않는다. 공유는 로그인 없이 된다 | 로그인 시작과 가입은 404 |
-| `kakao` | 카카오 버튼만 | 카카오만 시작됨 |
+| `kakao`(첫 공개) | 카카오 버튼만. 구글이라는 말도 보이지 않음 | 카카오만 시작됨. 구글 주소는 404 |
+| `kakao,google`(나중) | 두 버튼 | 둘 다 시작됨 |
 | `paused`(공개한 뒤 멈출 때) | 로그인 버튼 대신 "지금은 로그인을 쉬고 있어요". 이미 로그인한 사람은 저장, 로그아웃, 탈퇴가 그대로 됨. 공유는 누구나 로그인 없이 됨 | 로그인 시작과 가입만 404 |
 | `DB`나 `APP_ORIGIN`이 없음 | | `/api/*` 전체가 404 |
 
 공개한 뒤에는 값을 비우지 말고 `paused`로 바꾼다. 이미 가입한 사람이 탈퇴할 길을 막으면 안 된다. 카카오 연결 해제 알림은 어떤 값이어도 `DB`만 있으면 동작한다.
 
 ## 4. 로그인
+
+이 장의 구글 부분(4.4, 4.7의 구글 안내, 4.8의 구글 버튼)은 PR 7에서 만든다. 그전에도 지킬 것은 하나다. 제공사마다 다른 값(주소, `scope`, `iss`, 열쇠 이름)을 `server/account/providers.ts`의 표 하나에 모으고, 표에는 카카오만 둔다. 구글은 이 표에 한 줄과 버튼 하나를 더하면 되고 데이터베이스는 고치지 않는다.
 
 ### 4.1 주소 목록
 
@@ -180,7 +184,7 @@ PKCE는 두 회사 모두 공개 설정 문서(`openid-configuration`)에 S256 �
 
 1. 미리보기에서 `openid`만 넣어 본다. 로그인이 되고 `sub`가 오면 그대로 쓴다.
 2. 구글이 거절하면 `openid profile`로 바꾼다. 이때는 이름과 사진 주소가 `id_token`에 실려 오므로, `sub`만 꺼내고 나머지는 버린다. 처리방침 초안의 `[구글 profile을 쓸 때만]` 문장을 살린다.
-3. 이메일은 어느 경우에도 요청하지 않는다(13장 1번에서 바꾸면 달라진다).
+3. 이메일은 어느 경우에도 요청하지 않는다. 구글이 `openid profile`마저 거절해 `email`이 있어야만 된다면 넣지 말고 운영자에게 묻는다.
 
 값은 `server/account/providers.ts`의 상수 하나로 둔다.
 
@@ -190,7 +194,12 @@ PKCE는 두 회사 모두 공개 설정 문서(`openid-configuration`)에 S256 �
 
 - 가입 쿠키 `__Host-gl_signup` = `base64url(JSON{제공사, sub, 만료})` + `.` + `HMAC-SHA256(ACCOUNT_SECRET, "signup.v1." + 앞부분)`. 10분. 서명이 있어야 남의 `sub`를 지어내지 못한다.
 - 화면: "처음 오셨네요. 리스트를 계정에 저장할까요?" 아래에 체크 칸 하나 **만 14세 이상이에요**, 처리방침 링크, `가입하고 저장하기`, `안 할래요`.
-- 체크 칸은 비워 둔 채로 보여 준다. 체크해야 버튼이 눌린다. 서버도 `age14 === true`가 아니면 400으로 막는다.
+- 만 14세 미만은 여기서 막는다.
+  - 체크 칸은 비워 둔 채로 보여 준다. 체크해야 버튼이 눌린다. 서버도 `age14 === true`가 아니면 400으로 답하고 회원을 만들지 않는다.
+  - 칸 아래에 "만 14세 미만은 가입할 수 없어요. 담기와 지도 열기는 로그인 없이 쓸 수 있어요"라고 적는다.
+  - **나이에 대해 저장하는 것은 없다.** 생년월일도 나이도 묻지 않는다. 체크하지 않으면 회원이 생기지 않으므로 `created_at`이 곧 확인한 시각이다. 가입하지 않은 사람의 기록도 남기지 않는다.
+  - 스스로 밝히는 방식이라 거짓으로 체크하는 것까지 막지는 못한다. 알게 되면 지운다(7.5).
+  - 이미 가입한 사람에게는 다시 묻지 않는다.
 - `가입하고 저장하기`: 쿠키 서명과 만료를 확인하고 회원, 빈 리스트, 로그인 상태를 `batch` 하나로 만든다. 두 번 눌러도 회원은 하나만 생긴다(5장 SQL).
 - `안 할래요`: 쿠키를 지운다. 카카오라면 연결 끊기도 부른다. 실패해도 저장한 것이 없으니 화면은 그대로 닫는다.
 
@@ -250,7 +259,7 @@ export function needsLogin(
 
 > **링크를 만들려면 로그인해 주세요**
 > 담아 둔 5곳은 그대로 있고, 로그인하면 계정에도 저장돼요. 링크를 받은 사람은 로그인 없이 볼 수 있어요.
-> [카카오 로그인] [Google로 로그인] 다음에 할게요
+> [카카오 로그인] 다음에 할게요
 
 #### 공유하려던 리스트를 잃지 않게
 
@@ -306,8 +315,6 @@ CREATE TABLE IF NOT EXISTS users (
   provider_user_id TEXT NOT NULL CHECK (length(provider_user_id) BETWEEN 1 AND 255),
   created_at       INTEGER NOT NULL,
   last_seen_at     INTEGER NOT NULL,
-  age14_at         INTEGER NOT NULL,
-  policy_version   TEXT NOT NULL,
   UNIQUE (provider, provider_user_id)
 );
 CREATE INDEX IF NOT EXISTS users_last_seen ON users (last_seen_at);
@@ -334,6 +341,7 @@ CREATE TABLE IF NOT EXISTS lists (
 ```
 
 - 시각은 모두 밀리초 정수(UTC)다. `users.id`와 `lists.id`는 `crypto.randomUUID()`다.
+- 나이 확인과 처리방침 확인은 칸을 따로 두지 않는다. 확인하지 않으면 회원이 생기지 않고, 어떤 처리방침이었는지는 `created_at`과 저장소 기록으로 안다.
 - 담은 장소를 한 줄에 하나씩 두지 않고 순서가 있는 JSON 하나로 둔다. 100곳을 저장해도 쓰기가 한 줄이고, 순서와 `version`이 함께 바뀐다. 누가 무엇을 담았는지 통계로 쓰지 않으니 줄로 나눌 이유가 없다.
 - `user_id`의 `UNIQUE`가 "한 사람에 리스트 하나"를 지킨다. 나중에 여러 개를 두려면 새 표로 옮겨야 한다.
 - 표를 고칠 때는 `0002_….sql`처럼 새 파일을 더하고, 예전 코드가 계속 돌 수 있게 칸을 더하기만 한다. 배포를 되돌려도 데이터베이스는 되돌아가지 않는다.
@@ -341,8 +349,8 @@ CREATE TABLE IF NOT EXISTS lists (
 가입(한 `batch`, 이미 있으면 그 회원을 쓴다):
 
 ```sql
-INSERT INTO users (id, provider, provider_user_id, created_at, last_seen_at, age14_at, policy_version)
-VALUES (?, ?, ?, ?, ?, ?, ?) ON CONFLICT (provider, provider_user_id) DO NOTHING;
+INSERT INTO users (id, provider, provider_user_id, created_at, last_seen_at)
+VALUES (?, ?, ?, ?, ?) ON CONFLICT (provider, provider_user_id) DO NOTHING;
 
 INSERT INTO lists (id, user_id, updated_at)
 SELECT ?, id, ? FROM users WHERE provider = ? AND provider_user_id = ?
@@ -493,6 +501,10 @@ Pages에는 예약 실행이 없다. 로그인에 성공할 때마다 응답을 
 
 D1은 지난 7일(유료는 30일) 상태로 되돌리는 기능이 항상 켜져 있고 끄는 방법이 문서에 없다. 탈퇴한 정보도 그동안 복구될 수 있다. 데이터베이스를 되돌렸다면, 되돌린 시점 뒤에 탈퇴한 사람을 다시 지워야 한다. 되돌리기 전에 `users`의 `id` 목록을 뽑아 두고, 되돌린 뒤 그 목록에 없는 회원을 지운다. 끝나면 뽑은 목록도 지운다. 회원이 잘못 지워져서 되돌리는 경우에는 이 목록을 그대로 믿을 수 없으니 누구를 지울지 먼저 따진다.
 
+### 7.5 만 14세 미만인 걸 알게 됐을 때
+
+보호자가 연락하면 아이의 기기에서 `탈퇴하기`를 누르도록 안내한다. 기기를 쓸 수 없으면 계정 칸 맨 아래에 보이는 **문의용 번호**(`users.id`의 앞 8자)를 받아 운영자가 7.1과 같은 순서로 지운다. 카카오라면 카카오 계정 화면에서 연결을 끊어도 지워진다. 확인하느라 아이나 보호자의 신분증을 받지 않는다. 문의용 번호는 다른 열람, 삭제 요청에도 쓴다.
+
 ## 8. 안전
 
 | 걱정 | 막는 방법 |
@@ -529,6 +541,7 @@ D1 대신 Node 22에 들어 있는 SQLite를 쓴다. 새 패키지가 필요 없
 - 탈퇴: 정상, 이미 끊김, 카카오 응답 없음이면 그대로 남음, 세 표가 모두 빔.
 - 알림: 정상, 틀린 키, 다른 앱, 없는 회원, `user_id` 없음.
 - 켜고 끄기: 값이 비거나 `paused`면 시작과 가입이 404, 탈퇴와 알림은 됨. 다른 주소로 온 요청은 404. `DB`가 없으면 모두 404.
+- 주소 옮기기: 담은 것이 없으면 경로와 물음표 뒤까지 지켜 넘김, 있으면 물어봄, 한 번 옮기면 다시 안 물음, 설정이 없거나 다른 주소면 아무 일도 없음.
 - 기록: 가짜 `console`에 `sub`나 토큰이 찍히지 않음.
 - 합치기: 6.3 표의 모든 줄과 무작위 시험.
 - 로그인을 받는 때: `needsLogin`의 모든 조합. 제공사가 비었거나 `paused`면 공유와 담기 모두 열려 있음. `login-return`은 30분 지난 것, 깨진 값, 밖으로 나가는 `back`을 버림.
@@ -537,7 +550,7 @@ D1 대신 Node 22에 들어 있는 SQLite를 쓴다. 새 패키지가 필요 없
 
 시험용 서버(`scripts/serve-out.mjs`)는 함수를 돌리지 않는다. `page.route("**/api/**")`로 흉내 낸다.
 
-- 빌드 명령에 `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao,google`을 넣는다. 지금 있는 시험은 PR #64의 공유 시험만 빼고 그대로 통과해야 한다. 공유 시험은 로그인한 상태를 넣어 돌린다.
+- 빌드 명령에 `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao`를 넣는다. PR 7에서 `kakao,google`로 바꾼다. 카카오만 켠 화면에 구글 버튼이 없는 것도 확인한다. 지금 있는 시험은 PR #64의 공유 시험만 빼고 그대로 통과해야 한다. 공유 시험은 로그인한 상태를 넣어 돌린다.
 - 로그인 안 한 사람이 첫 화면, 도시, 장소, `/list`를 열 때 `/api` 요청이 0건이다.
 - 처음 로그인하면 합쳐진다. 다른 기기에서 뺀 것이 빠진다. 끊겼다 이어지면 다시 저장된다. 100곳 초과, 다른 계정, 로그아웃, 탈퇴 화면.
 - 공유: 로그인 안 한 사람이 링크와 QR을 누르면 안내가 뜨고 주소가 만들어지지 않는다. 로그인하고 돌아오면 `아까 고른 5곳`이 그대로 나간다. 취소해도 리스트가 남는다. 받은 링크와 이름 없는 예전 링크는 로그인 없이 열리고 `모두 담기`가 된다.
@@ -567,23 +580,57 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 | 2. 계정 칸 | `/list`에 로그인, 가입 확인, 로그아웃, 탈퇴 | `src/components/AccountPanel.tsx`, `src/lib/account.ts`, `MyListClient.tsx`, `playwright.config.ts` | 미리보기에서 가입부터 탈퇴까지 됨 |
 | 3. 리스트 맞추기 | 6장 | `src/lib/mylistMerge.ts`, `src/lib/mylistSync.ts`, `src/components/AccountSync.tsx`, `src/app/layout.tsx` | 두 기기에서 같게 보임. 9.2 통과 |
 | 4. 공유할 때 로그인 | 4.9 | `src/lib/account.ts`, `src/lib/loginReturn.ts`, `useMyList.ts`, `MyListClient.tsx`, `AccountPanel.tsx`, `tests/mylist.e2e.ts` | 로그인하고 돌아와 아까 고른 리스트가 나감. 꺼진 빌드에서는 공유가 그대로 |
-| 5. 구글 | 4.4, 4.7 | `server/account/providers.ts`, `AccountPanel.tsx` | 같은 칸에서 구글로도 됨 |
-| 6. 처리방침 | 11장을 `/privacy`로 | `src/app/privacy/page.tsx`, `seo.ts`, `sitemap.ts`, 첫 화면 아래 링크 | 운영자가 글을 확인함 |
+| 5. 처리방침 | 11장을 `/privacy`로 | `src/app/privacy/page.tsx`, `seo.ts`, `sitemap.ts`, 첫 화면 아래 링크 | 운영자가 글을 확인함 |
+| 6. (나중에) 주소 옮기기 | 10.1 | `src/components/AddressMoved.tsx`, `src/app/layout.tsx` | 옛 주소 흉내에서 담은 리스트가 새 주소로 감. `NEXT_PUBLIC_OLD_ORIGIN`이 없으면 아무 일도 없음 |
+| 7. (나중에) 구글 | 4.4, 4.7 | `server/account/providers.ts`, `AccountPanel.tsx` | 같은 칸에서 구글로도 됨 |
 
 - 1번 안의 파일: `router.ts`(주소 나누기), `providers.ts`, `oauth.ts`, `cookies.ts`, `sessions.ts`, `lists.ts`, `deletion.ts`, `config.ts`(환경 변수 읽기), `schema/0001_account.sql`.
 - 2번과 3번 사이에는 로그인해도 리스트가 저장되지 않는다. 공개 환경에는 켜지 않는다.
 - 3번에서 `/list` 아래의 "이 기기에만 저장돼요" 문구를 로그인 상태에 맞게 바꾼다. 로그인했으면 "계정에 저장돼요. 다른 기기에서도 보여요."
-- 6번은 첫 화면이 바뀌므로 전후 사진을 넣는다. 제공사 값이 있는데 `NEXT_PUBLIC_OPERATOR_NAME`이나 `NEXT_PUBLIC_PRIVACY_CONTACT`가 비어 있으면 빌드를 실패시킨다.
+- **첫 공개는 1~5번이다.** 6번과 7번은 도메인을 사기로 한 뒤에 시작한다. 6번은 옮기기 전에 나가 있어야 하고, 7번은 옮긴 뒤 공개한다.
+- 5번은 첫 화면이 바뀌므로 전후 사진을 넣는다. 제공사 값이 있는데 `NEXT_PUBLIC_OPERATOR_NAME`이나 `NEXT_PUBLIC_PRIVACY_CONTACT`가 비어 있으면 빌드를 실패시킨다.
 - 켜고 끄기, 새 폴더, D1 이야기는 `docs/02_ARCHITECTURE.md`와 `docs/06_DEPLOYMENT.md`에도 1번 PR에서 짧게 더한다.
 
 계정 칸 문구:
 
 > **다른 기기에서도 보기**
 > 로그인하면 이 리스트가 계정에 저장돼요. 담기와 지도 열기는 로그인 없이도 돼요. 링크로 공유할 때는 로그인이 필요해요.
-> [카카오 로그인] [Google로 로그인]
-> 이름과 이메일은 저장하지 않아요. 카카오와 구글은 서로 다른 계정이 돼요. 개인정보 처리방침
+> [카카오 로그인]
+> 이름과 이메일은 저장하지 않아요. 개인정보 처리방침
 
-지난번에 쓴 방법을 `gaodelink:login-provider`에 기억해 버튼 옆에 "지난번에 썼어요"를 붙인다. 다른 방법으로 들어와 리스트가 비어 보이는 일을 줄인다.
+구글을 더할 때는 `Google로 로그인` 버튼과 "카카오와 구글은 서로 다른 계정이 돼요"를 함께 넣는다. 그때부터 지난번에 쓴 방법을 `gaodelink:login-provider`에 기억해 버튼 옆에 "지난번에 썼어요"를 붙인다. 다른 방법으로 들어와 리스트가 비어 보이는 일을 줄인다.
+
+### 10.1 주소를 `pages.dev`에서 도메인으로 옮길 때
+
+지금은 옮기지 않는다. 날짜도 정하지 않았다. 인스타그램 홍보를 먼저 시작하므로 옮길 때는 이미 쓰는 사람이 있을 수 있다. 그때 무엇이 바뀌는지 미리 적어 둔다. Pages는 도메인을 연결해도 옛 주소를 계속 함께 연다. 두 주소가 같은 배포를 보여 준다.
+
+| 바뀌는 것 | 할 일 |
+|---|---|
+| 카카오 로그인 | **같은 실제 앱**의 REST API 키에 새 주소의 리다이렉트 URI를 더한다. 키마다 10개까지 된다. 앱을 새로 만들지 않는다 |
+| 회원 | 회원번호는 "앱별 사용자 고유 ID"이고 같은 앱에서 키가 바뀌어도 그대로라고 카카오가 답했다. 주소를 바꾼 경우를 직접 적은 문서는 못 찾았다. 앱이 같으니 그대로일 것으로 본다. 옮긴 날 기존 계정으로 로그인해 리스트가 그대로인지, D1의 회원 수가 늘지 않았는지 확인한다 |
+| 로그인 상태 | 쿠키는 주소마다 따로라 모두 한 번 다시 로그인한다. 리스트는 계정에 있어 그대로다 |
+| 서버 | `APP_ORIGIN`을 새 주소로 바꾼다. 그때부터 옛 주소의 `/api`는 404다 |
+| 카카오 웹훅 | 앱에 하나뿐이라 `APP_ORIGIN`을 바꿔 배포한 **직후** 새 주소로 바꾼다. 그 사이 온 알림은 놓칠 수 있다 |
+| 검색 | `NEXT_PUBLIC_SITE_URL`을 바꾸면 대표 주소, 사이트맵, 공유 미리보기가 함께 바뀐다. 서치 콘솔에 새 주소를 등록한다 |
+| 이미 퍼진 링크 | 아래 순서대로 새 주소의 같은 페이지로 넘긴다. `?p=`와 `?n=`도 지킨다 |
+| 로그인 없이 담은 리스트 | 브라우저가 주소별로 따로 저장해서 저절로 따라오지 않는다. 아래처럼 하면 옮길 수 있다 |
+| 처리방침, 인스타그램 프로필 링크 | 새 주소로 고친다 |
+
+#### 로그인 없이 담은 리스트 옮기기
+
+**옮길 수 있다. 다만 옛 주소를 서버에서 바로 넘겨 버리면 못 옮긴다.** 옛 주소의 페이지가 한 번은 열려야 거기 저장된 리스트를 읽을 수 있기 때문이다. 그래서 두 단계로 한다.
+
+1. **옮기는 동안(6개월).** 옛 주소에서 페이지가 열리면 `src/components/AddressMoved.tsx`가 돈다. `NEXT_PUBLIC_OLD_ORIGIN`이 지금 주소와 같을 때만 움직인다.
+   - 담은 것이 없으면 새 주소의 같은 경로로 바로 넘긴다(`location.replace`, 물음표 뒤까지).
+   - 담은 것이 있으면 그 자리에 "고덕링크 주소가 바뀌었어요. 담아 둔 5곳을 옮길까요?"를 보인다. `옮기기`를 누르면 장소와 이름이 든 새 주소의 `/list?p=…&n=…`로 간다. 거기서 받은 리스트로 열리고 `모두 담기`를 누르면 끝난다. `그냥 가기`는 같은 경로로 넘긴다.
+   - 옮긴 뒤에도 옛 주소의 리스트는 지우지 않는다. `gaodelink:moved:v1`을 적어 다음부터 묻지 않는다. 옛 `/list`를 직접 열면 다시 물어본다.
+   - 새 주소가 저절로 담지 않고 한 번 누르게 하는 이유: 저절로 담으면 누구든 만든 링크로 남의 리스트를 바꿀 수 있다.
+   - 로그인은 묻지 않는다. 4.9의 규칙은 새 링크를 만들어 남에게 보낼 때의 것이다.
+2. **그 뒤.** Cloudflare의 Bulk Redirects로 옛 주소를 301로 넘긴다. Preserve query string, Subpath matching, Preserve path suffix를 켠다. Include subdomains는 **끈다.** 켜면 `main.gaodelink.pages.dev` 미리보기까지 넘어갈 수 있다. 문서에는 미리보기 이야기가 없으니 넘긴 뒤 미리보기를 열어 본다.
+
+못 옮기는 사람: 6개월 동안 한 번도 오지 않은 사람, 옮기기를 누르지 않은 사람. 1단계는 301보다 검색 주소가 늦게 바뀔 수 있다. 대표 주소 표시는 1단계부터 새 주소를 가리킨다. 쓰는 사람이 적을 때 옮길수록 둘 다 작아진다. 카카오로 로그인한 사람은 영향이 거의 없으므로, 옮기기 전에 로그인한 사람이 많을수록 안전하다.
+
+지금 지킬 것: 코드와 화면에 `gaodelink.pages.dev`를 새로 적지 않는다. 서버는 `APP_ORIGIN`, 화면은 `SITE_URL`이나 `window.location.origin`만 쓴다. 이미 인스타그램에 올린 그림 속 주소는 바꿀 수 없으니 그림에는 "프로필 링크"라고 쓴다.
 
 ---
 
@@ -591,6 +638,7 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 
 > **법률 검토를 받은 글이 아니다.** 공개 전에 개인정보 포털의 작성 도구나 전문가로 한 번 더 확인해야 한다.
 > `[ ]`는 공개할 때 채우는 자리다. 운영자 이름과 연락처는 저장소에 적지 않고 환경 변수로 넣는다.
+> 첫 공개는 카카오만이라 카카오만 적었다. 구글을 더할 때 1번과 9번의 "카카오"를 "카카오 또는 구글"로 바꾸고 `[구글 profile을 쓸 때만]` 문장을 정한다.
 > 바탕으로 삼은 법: 개인정보 보호법 제30조(2026년 9월 11일 시행본), 시행령 제31조, 제28조의8, 제22조의2.
 
 ### 고덕링크 개인정보 처리방침
@@ -601,9 +649,9 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 
 | 항목 | 목적 |
 |---|---|
-| 카카오 또는 구글이 준 회원번호, 어느 쪽으로 로그인했는지 | 같은 이용자인지 확인 |
+| 카카오가 준 회원번호, 로그인 방법 | 같은 이용자인지 확인 |
 | 리스트 이름, 담은 장소 | 여러 기기에서 같은 리스트 보기 |
-| 가입 시각, 마지막 이용 시각, 만 14세 이상 확인 시각, 확인한 처리방침 날짜 | 계정 관리, 오래 쓰지 않은 계정 삭제 |
+| 가입 시각, 마지막 이용 시각 | 계정 관리, 오래 쓰지 않은 계정 삭제 |
 | 로그인 상태를 확인하는 값 | 로그인 유지 |
 | 리스트를 저장한 횟수 | 지나친 요청 막기 |
 
@@ -620,7 +668,7 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 
 **3. 지우는 방법**
 
-내 리스트 화면의 "탈퇴하기"를 누르면 계정, 리스트, 로그인 상태가 데이터베이스에서 삭제됩니다. 카카오로 가입했다면 카카오와의 연결도 끊습니다. 카카오 계정 화면에서 연결을 끊어도 고덕링크의 정보가 삭제됩니다.
+내 리스트 화면의 "탈퇴하기"를 누르면 계정, 리스트, 로그인 상태가 데이터베이스에서 삭제됩니다. 카카오와의 연결도 함께 끊습니다. 카카오 계정 화면에서 연결을 끊어도 고덕링크의 정보가 삭제됩니다.
 
 **4. 다른 곳에 주는지**
 
@@ -641,7 +689,7 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 
 **6. 만 14세 미만**
 
-만 14세 미만은 가입할 수 없습니다. 만 14세 미만이 가입한 것을 알게 되면 그 계정을 바로 지웁니다.
+만 14세 미만은 가입할 수 없습니다. 가입할 때 만 14세 이상인지 확인하며, 생년월일이나 나이는 묻지도 저장하지도 않습니다. 만 14세 미만이 가입한 것을 알게 되면 그 계정을 바로 지웁니다. 보호자는 아래 연락처로 삭제를 요청할 수 있습니다.
 
 **7. 쿠키와 기기에 저장하는 것**
 
@@ -653,7 +701,7 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 
 **9. 안전하게 지키는 방법**
 
-통신을 암호화하고, 로그인 확인 값은 원래 값을 알 수 없게 바꿔 저장합니다. 카카오와 구글의 접속 토큰은 저장하지 않습니다. 데이터베이스에는 운영자만 접근합니다.
+통신을 암호화하고, 로그인 확인 값은 원래 값을 알 수 없게 바꿔 저장합니다. 카카오의 접속 토큰은 저장하지 않습니다. 데이터베이스에는 운영자만 접근합니다.
 
 **10. 책임자와 연락처**
 
@@ -685,7 +733,7 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 
 **카카오디벨로퍼스 (developers.kakao.com)**
 
-1. 로그인하고 앱을 만든다. 앱 이름 `고덕링크 시험`, 회사명과 카테고리를 넣는다. 약관이 나오면 읽고 직접 동의한다.
+1. 카카오계정으로 로그인한다. 처음이면 개발자 등록 화면과 약관이 나온다. 읽고 직접 동의한다. 이어서 앱을 만든다. 앱 이름 `고덕링크 시험`, 회사명과 카테고리를 넣는다. 사업자등록과 비즈 앱 전환은 하지 않는다.
 2. [앱] > [일반]에서 **앱 ID**를 적어 둔다.
 3. [앱] > [플랫폼 키] > [REST API 키]를 연다.
    - 카카오 로그인 리다이렉트 URI에 `https://main.gaodelink.pages.dev/api/auth/kakao/callback`을 넣고 저장한다. 끝에 `/`를 붙이지 않는다.
@@ -693,8 +741,17 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
    - 호출 허용 IP는 비워 둔다.
 4. [카카오 로그인] > [사용 설정]에서 상태를 **ON**으로 바꾼다.
 5. [카카오 로그인] > [OpenID Connect]에서 상태를 **ON**으로 바꾼다.
-6. [카카오 로그인] > [동의항목]은 아무것도 켜지 않는다.
+6. [카카오 로그인] > [동의항목]은 닉네임, 이메일을 포함해 아무것도 켜지 않는다.
 7. [앱] > [어드민 키]에서 키를 확인한다. 허용 API를 고를 수 있으면 **연결 끊기**만 남긴다. IP는 비워 둔다.
+
+네 값은 이렇게 옮긴다. 화면에서 복사해 Cloudflare에 바로 붙이고 다른 곳에 저장하지 않는다.
+
+| 카카오 화면 | Cloudflare 이름 | 비밀 |
+|---|---|---|
+| 앱 ID | `KAKAO_APP_ID` | |
+| REST API 키 | `KAKAO_REST_API_KEY` | |
+| 클라이언트 시크릿 | `KAKAO_CLIENT_SECRET` | 예 |
+| 어드민 키(대표 키) | `KAKAO_ADMIN_KEY` | 예 |
 
 **Cloudflare**
 
@@ -708,7 +765,33 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 
 13. 카카오 [앱] > [웹훅] > [연결 해제 웹훅]에 `https://main.gaodelink.pages.dev/api/webhooks/kakao/unlink`를 **POST**로 등록한다.
 
-### B. PR 5 전: 구글 시험
+### B. 카카오 공개 (지금 주소에서)
+
+1. PR 1~5가 실서비스에 나간 뒤 시작한다. 처리방침의 빈자리를 정하고 `/privacy`를 확인한다.
+2. 실제 카카오 앱 `고덕링크`를 만든다. 순서는 A의 1~7번과 같고 이것만 다르다.
+   - 앱 이름은 `고덕링크`. 앱 아이콘은 250KB보다 작게.
+   - 리다이렉트 URI는 `https://gaodelink.pages.dev/api/auth/kakao/callback`.
+   - 이 앱은 도메인을 옮긴 뒤에도 계속 쓴다. 오래 쓸 카카오계정으로 만든다. 앱을 만든 계정이 소유자가 되고, 관리자 키는 소유자만 볼 수 있다.
+3. D1 `gaodelink-account`를 만들고 SQL을 넣은 뒤 **Production**에 `DB`로 연결한다.
+4. **Production**에 3장 표의 카카오 값과 운영자 이름, 연락처를 넣는다. `APP_ORIGIN`은 `https://gaodelink.pages.dev`, `ACCOUNT_SECRET`은 새로 만든다. `NEXT_PUBLIC_ACCOUNT_PROVIDERS`는 아직 넣지 않는다.
+5. 다시 배포한 뒤 실제 앱의 연결 해제 웹훅에 `https://gaodelink.pages.dev/api/webhooks/kakao/unlink`를 POST로 등록한다.
+6. `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao`를 넣고 다시 배포한다. 가입, 다른 기기, 탈퇴를 한 번씩 해 본다. 문제가 있으면 이 값을 `paused`로 바꾸고 다시 배포한다.
+
+**여기까지가 첫 공개다.** 아래 C, D, E는 나중에 하기로 했고 날짜는 정하지 않았다. 인스타그램 홍보는 이것을 기다리지 않는다.
+
+### C. 나중에: 도메인 옮기기
+
+1. PR 6(주소 옮기기)이 실서비스에 나가 있는지 확인한다.
+2. 도메인을 산다. 결제와 등록은 직접 한다. `example.com`처럼 앞에 아무것도 없는 주소를 쓰려면 도메인의 네임서버를 Cloudflare로 둬야 한다.
+3. [Workers & Pages] > gaodelink > [Custom domains] > [Set up a custom domain]에 넣고 새 주소로 사이트가 열리는지 본다.
+4. 실제 카카오 앱의 [REST API 키]에 `https://새도메인/api/auth/kakao/callback`을 **더한다.** 옛 주소는 남겨 둔다. 앱 대표 도메인을 적었다면 함께 고친다.
+5. Production의 `APP_ORIGIN`과 `NEXT_PUBLIC_SITE_URL`을 새 주소로, `NEXT_PUBLIC_OLD_ORIGIN`을 `https://gaodelink.pages.dev`로 바꾸고 다시 배포한다.
+6. 바로 카카오 연결 해제 웹훅을 새 주소로 바꾼다.
+7. 확인한다. 전에 쓰던 카카오 계정으로 로그인해 리스트가 그대로인지, 옛 주소에서 담아 둔 리스트가 옮겨지는지, 예전 공유 링크가 새 주소로 열리는지.
+8. 카카오의 옛 리다이렉트 URI를 지운다. 인스타그램 프로필 링크를 새 주소로 바꾼다.
+9. 6개월 뒤 Bulk Redirects를 켠다(10.1).
+
+### D. 나중에: 구글 시험 (PR 7 전)
 
 1. Google Cloud Console에서 새 프로젝트 `gaodelink-test`를 만든다.
 2. Google Auth Platform에서 앱 이름 `고덕링크 시험`, 지원 이메일, 대상 **External**, 개발자 연락처를 넣는다. 약관은 직접 동의한다.
@@ -717,29 +800,26 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 5. 만든 직후 **클라이언트 ID**와 **시크릿**을 받는다. 시크릿 전체는 이때 한 번만 보인다.
 6. Cloudflare Preview 변수에 두 값을 넣고 `NEXT_PUBLIC_ACCOUNT_PROVIDERS`를 `kakao,google`로 바꾼다. 다음 배포부터 된다. 구글 쪽 적용에 몇 시간 걸릴 수도 있다.
 
-### C. 실제 공개
+### E. 나중에: 구글 공개 (도메인 뒤)
 
-1. 도메인을 사고 Pages 프로젝트에 연결한다. `NEXT_PUBLIC_SITE_URL`도 바꾼다.
-2. 처리방침 초안의 빈자리를 정하고 `/privacy`를 확인한다.
-3. 카카오 앱 `고덕링크`를 A의 1~7번대로 하나 더 만든다. 주소는 새 도메인, 앱 아이콘은 250KB보다 작게.
-4. D1 `gaodelink-account`를 만들고 SQL을 넣은 뒤 **Production**에 `DB`로 연결한다.
-5. Production에 3장 표의 실제 값을 넣는다. `ACCOUNT_SECRET`은 새로 만든다. `NEXT_PUBLIC_ACCOUNT_PROVIDERS`는 아직 넣지 않는다.
-6. 배포한 뒤 카카오 연결 해제 웹훅에 새 도메인 주소를 등록한다.
-7. `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao`를 넣고 다시 배포한다. 가입, 다른 기기, 탈퇴를 한 번씩 해 본다. 문제가 있으면 이 값을 `paused`로 바꾸고 다시 배포한다.
-8. 구글은 새 프로젝트를 만든다. 서치 콘솔에서 도메인 소유를 확인하고, 홈과 처리방침 주소를 넣고, 인증된 도메인을 더하고, 클라이언트를 만든다. [Publish app]과 [Verify Branding]을 누른다. 보통 몇 분, 사람이 보면 영업일로 2~3일이다. 통과하면 7일 안에 [Publish branding]을 누른다.
-9. 구글 값을 넣고 `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao,google`로 바꿔 다시 배포한다.
+1. Google Cloud Console에서 실제용 프로젝트를 새로 만든다. 서치 콘솔에서 새 도메인 소유를 확인한다.
+2. 앱 이름, 지원 이메일, 홈과 처리방침 주소, 인증된 도메인을 넣는다. 구글은 이 지원 이메일을 동의 화면에 보일 수 있으니 공개해도 되는 주소로 고른다.
+3. 클라이언트를 만든다. 돌아올 주소는 `https://새도메인/api/auth/google/callback` 하나만. 미리보기 주소를 섞지 않는다.
+4. [Publish app]과 [Verify Branding]을 누른다. 보통 몇 분, 사람이 보면 영업일로 2~3일이다. 통과하면 7일 안에 [Publish branding]을 누른다.
+5. Production에 구글 값을 넣고 `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao,google`로 바꿔 다시 배포한다.
 
-## 13. 정하실 것
+## 13. 정한 것
 
-| | 질문 | 추천 | 다르게 정하면 |
-|---|---|---|---|
-| 1 | 로그인할 때 이메일도 받을까요? | **안 받기.** 지금 기능에 쓸 데가 없다 | 카카오는 비즈 앱 전환과 추가 확인이 필요하고, 처리방침과 표에 이메일이 들어간다. 대신 정보가 새었을 때 한 사람씩 알릴 수 있다 |
-| 2 | 로그인을 공개하기 전에 도메인부터 살까요? | **도메인 먼저.** 구글 공개에 꼭 필요하고, 나중에 옮기면 로그인 안 한 사람의 기기 리스트가 안 보인다 | 지금 주소로 카카오만 먼저 연다. 구글은 도메인을 산 뒤에 붙인다 |
-| 3 | 만 14세 미만 가입을 막을까요? | **막기.** 받으려면 보호자 동의를 확인하는 절차가 필요하다 | 보호자 동의 화면과 본인 확인 수단을 따로 만들어야 한다 |
+운영자가 2026-12-22에 정했다. 남은 질문은 없다.
 
-이미 정하신 것(2026-12-22): 담기는 로그인 없이, 공유 링크를 만들 때만 로그인. 담기에도 로그인을 받는 것은 나중에 설정 하나로 바꿀 수 있다(4.9).
+| 정한 것 | 이 문서에서 |
+|---|---|
+| 이메일은 받지 않는다. 나중에 구글을 더해도 같다 | 4.2, 4.4. 요청하지 않고, 저장할 칸도 없다. 회원번호만으로 같은 사람인지 안다 |
+| 첫 공개는 카카오만, 지금 주소에서 한다. 인스타그램 홍보는 도메인을 기다리지 않는다. 구글과 도메인은 날짜 없이 나중으로 둔다 | 10장 PR 1~5, 12장 A와 B. 나중 일은 10.1과 12장 C, D, E |
+| 만 14세 미만은 가입을 막는다 | 4.5 |
+| 담기는 로그인 없이, 공유 링크를 만들 때만 로그인. 담기에도 로그인을 받는 것은 나중에 설정 하나로 바꾼다 | 4.9 |
 
-말씀이 없으면 이렇게 간다: 로그아웃하면 그 기기의 리스트를 비운다. 로그인은 90일 유지한다. 2년 안 쓴 계정은 지운다. 카카오와 구글 계정은 서로 합치지 않는다.
+따로 정하지 않으신 것은 이렇게 간다: 로그아웃하면 그 기기의 리스트를 비운다. 로그인은 90일 유지한다. 2년 안 쓴 계정은 지운다. 카카오와 구글 계정은 서로 합치지 않는다. PC의 "폰으로 보내기" QR도 공유 링크로 본다.
 
 저장소를 비공개로 돌리는 것은 로드맵에 이미 있는 질문이다. 이 설계는 공개 상태여도 안전하도록 썼다.
 
@@ -749,12 +829,14 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 
 | 내용 | 언제 확인하나 |
 |---|---|
-| 구글이 `openid`만으로 로그인을 받아 주는지. 문서는 `profile`이나 `email`을 함께 넣으라고 한다 | PR 5 미리보기 |
-| 두 회사의 PKCE. 공개 설정에는 있고 안내 문서의 요청 표에는 없다 | PR 1, PR 5 미리보기 |
-| 구글 시험 프로젝트에 `main.gaodelink.pages.dev`를 돌아올 주소로 넣을 수 있는지. 공용 도메인을 어떻게 다루는지 문서에 분명하지 않다 | B의 4번 |
-| 카카오 관리자 키의 허용 API 목록에 연결 끊기가 따로 있는지 | A의 7번 |
+| 구글이 `openid`만으로 로그인을 받아 주는지. 문서는 `profile`이나 `email`을 함께 넣으라고 한다 | PR 7 미리보기 |
+| 두 회사의 PKCE. 공개 설정에는 있고 안내 문서의 요청 표에는 없다 | PR 1, PR 7 미리보기 |
+| 구글 시험 프로젝트에 `main.gaodelink.pages.dev`를 돌아올 주소로 넣을 수 있는지. 공용 도메인을 어떻게 다루는지 문서에 분명하지 않다 | 12장 D의 4번 |
+| 카카오 관리자 키의 허용 API 목록에 연결 끊기가 따로 있는지 | 12장 A의 7번 |
 | 인스타그램과 카카오톡 앱 안에서 카카오 로그인이 같은 화면으로 돌아오는지, 그동안 담은 리스트가 그 앱 안에 남아 있는지 | 9.3의 폰 확인 |
 | 우리가 연결 끊기를 불렀을 때도 카카오가 알림을 보내는지. 와도 문제없게 설계했다 | PR 1 미리보기 |
+| 주소를 옮긴 뒤에도 카카오 회원번호가 그대로인지. 앱이 같으니 그대로일 것으로 봤다 | 12장 C의 7번 |
+| Bulk Redirects가 미리보기 주소까지 넘기는지 | 12장 C의 9번 |
 | 카카오 앱의 소유자가 바뀌면 회원번호가 그대로인지. 카카오가 답하지 않았다 | 앱을 넘길 일이 생기면 |
 | D1이 한국에 저장되는지. 아시아·태평양을 고를 수 있지만 보장은 아니다 | 데이터베이스를 만든 뒤 화면에서 |
 | 무료 요금제에도 Cloudflare 데이터 처리 부속서가 자동으로 적용되는지 | 공개 전 |
@@ -765,5 +847,5 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 - 카카오: [REST API](https://developers.kakao.com/docs/ko/kakaologin/rest-api), [활용하기](https://developers.kakao.com/docs/ko/kakaologin/utilize), [설정하기](https://developers.kakao.com/docs/ko/kakaologin/prerequisite), [앱](https://developers.kakao.com/docs/ko/app-setting/app), [웹훅](https://developers.kakao.com/docs/ko/kakaologin/callback), [보안 권장 사항](https://developers.kakao.com/docs/ko/getting-started/security-guideline), [디자인 가이드](https://developers.kakao.com/docs/ko/kakaologin/design-guide), [운영 정책](https://developers.kakao.com/terms/ko/site-policies), [에러 코드](https://developers.kakao.com/docs/latest/ko/rest-api/error-code)
 - 카카오 데브톡 답변: [`openid`만 요청하기와 시크릿 바꾸기](https://devtalk.kakao.com/t/oidc-scope-sub-jwks-client-secret/151179), [만 14세 설정](https://devtalk.kakao.com/t/topic/150868), [알림에 `user_id`가 없다는 글](https://devtalk.kakao.com/t/unlink-from-apps-user-id/151968)
 - 구글: [OpenID Connect](https://developers.google.com/identity/openid-connect/openid-connect), [참조](https://developers.google.com/identity/openid-connect/reference), [공개 앱 정책](https://developers.google.com/identity/verification/authentication-policy-compliance), [브랜드 확인](https://developers.google.com/identity/verification/authentication-verification), [대상 관리](https://support.google.com/cloud/answer/15549945?hl=en), [클라이언트 관리](https://support.google.com/cloud/answer/15549257?hl=en), [버튼 규정](https://developers.google.com/identity/branding-guidelines)
-- Cloudflare: [함수 주소 규칙](https://developers.cloudflare.com/pages/platform/functions/routing), [바인딩](https://developers.cloudflare.com/pages/functions/bindings/), [설정 파일](https://developers.cloudflare.com/pages/functions/wrangler-configuration/), [미리보기](https://developers.cloudflare.com/pages/configuration/preview-deployments/), [머리말](https://developers.cloudflare.com/pages/configuration/headers/), [함수 요금](https://developers.cloudflare.com/pages/functions/pricing/), [D1 한도](https://developers.cloudflare.com/d1/platform/limits/), [D1 요금](https://developers.cloudflare.com/d1/platform/pricing/), [D1 위치](https://developers.cloudflare.com/d1/configuration/data-location/), [D1 복구](https://developers.cloudflare.com/d1/reference/time-travel/)
+- Cloudflare: [함수 주소 규칙](https://developers.cloudflare.com/pages/platform/functions/routing), [바인딩](https://developers.cloudflare.com/pages/functions/bindings/), [설정 파일](https://developers.cloudflare.com/pages/functions/wrangler-configuration/), [미리보기](https://developers.cloudflare.com/pages/configuration/preview-deployments/), [머리말](https://developers.cloudflare.com/pages/configuration/headers/), [함수 요금](https://developers.cloudflare.com/pages/functions/pricing/), [D1 한도](https://developers.cloudflare.com/d1/platform/limits/), [D1 요금](https://developers.cloudflare.com/d1/platform/pricing/), [D1 위치](https://developers.cloudflare.com/d1/configuration/data-location/), [D1 복구](https://developers.cloudflare.com/d1/reference/time-travel/), [도메인 연결](https://developers.cloudflare.com/pages/configuration/custom-domains/), [옛 주소 넘기기](https://developers.cloudflare.com/pages/how-to/redirect-to-custom-domain/)
 - 법: [개인정보 보호법 제30조](https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&lsJoLnkSeq=900078922), [만 14세 미만 가입 안내](https://www.easylaw.go.kr/CSA/template/hwp/csm/659/2-1-1-11/parsed/content.view.html), [책임자 지정 안내](https://www.easylaw.go.kr/CSA/template/hwp/csm/1257/3-2-2-7/parsed/content.view.html), [처리방침 기재 항목 해설](https://datalaw.kr/posts/privacy-policy-checklist-2026/), [2026년 9월 개정 해설](https://www.lawtimes.co.kr/news/articleView.html?idxno=226177)
