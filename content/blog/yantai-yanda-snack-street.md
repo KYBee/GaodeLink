@@ -6,7 +6,7 @@ visited: "2024-12"
 city: yantai
 type: "가 본 곳 후기"
 cover: /blog/yantai-yanda-snack-street/gate.jpg
-places: []
+places: [yantai/yantai-university-food-alley]
 ---
 
 [전취덕에서 저녁을 먹고](/blog/yantai-quanjude) 라이산구(莱山区)의 연대 먹자골목(烟大小吃街, 옌다샤오츠제)에 갔다. 건물 안에 노점이 길게 늘어선 실내 먹자골목이다.
@@ -14,6 +14,8 @@ places: []
 자리는 샹룽 완샹청(祥隆万象城) 8구역 건물 1층이다. 2020년에 지금 자리로 옮겨 다시 열었고, 노점이 200곳 넘게 들어서 있다. 입구 앞 붉은 문루에 烟大小吃街라고 적혀 있다.
 
 ::photo /blog/yantai-yanda-snack-street/gate.jpg | 烟大小吃街 문루
+
+::place yantai/yantai-university-food-alley
 
 ## 둘러본 노점
 

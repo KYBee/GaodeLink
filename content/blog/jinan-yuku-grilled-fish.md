@@ -6,7 +6,7 @@ visited: "2026-09"
 city: jinan
 type: "가 본 곳 후기"
 cover: /blog/jinan-yuku-grilled-fish/fish.jpg
-places: []
+places: [jinan/yuku-shimao]
 ---
 
 지난(济南)에서 오후에 생선구이 카오위(烤鱼)를 먹으러 위쿠(鱼酷)에 갔다. 취안청루(泉城路)의 쇼핑몰 스마오 국제광장(世茂国际广场) 안에 있는 지점이다.
@@ -20,6 +20,8 @@ places: []
 - 주소: 山东省济南市历下区泉城路26号 世茂国际广场
 - 한글 주소: 산둥성 지난시 리샤구 취안청루 26호 스마오 국제광장
 - 따종디엔핑: [위쿠 스마오광장점 페이지](https://www.dianping.com/shop/15092729)
+
+::place jinan/yuku-shimao
 
 ## 생선과 맛을 고른다
 

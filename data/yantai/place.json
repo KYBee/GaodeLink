@@ -614,7 +614,7 @@
     "region": "yantai",
     "category": "food",
     "name_ko": "연태 대학교 먹자골목",
-    "name_zh": "烟台大学美食街",
+    "name_zh": "烟大小吃街",
     "tags": [
       "거리",
       "간식",
@@ -622,10 +622,10 @@
     ],
     "amap_poiid": "",
     "status": "published",
-    "short_desc": "대학생들이 찾는 먹거리 골목",
-    "long_desc": "대학생들이 찾는 먹거리 골목",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%83%9F%E5%8F%B0%E5%A4%A7%E5%AD%A6%E7%BE%8E%E9%A3%9F%E8%A1%97&city=370600&view=list&callnative=1&src=gaodelink",
-    "amap_search_keyword": "烟台大学美食街",
+    "short_desc": "노점 200여 곳이 모인 실내 먹자골목",
+    "long_desc": "라이산구 샹룽 완샹청(祥隆万象城) 8구역 건물 1층에 있는 실내 먹자골목이다. 2020년에 지금 자리로 옮겨 다시 열었고, 대학생 손님이 많다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%83%9F%E5%A4%A7%E5%B0%8F%E5%90%83%E8%A1%97+%E7%A5%A5%E9%9A%86%E4%B8%87%E8%B1%A1%E5%9F%8E&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "烟大小吃街 祥隆万象城",
     "amap_search_city": "370600",
     "region_code": "370600"
   },
@@ -1018,6 +1018,26 @@
     "long_desc": "육즙이 많은 관장바오(灌浆包)를 파는 아침 가게.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%9C%E5%8D%87%E7%81%8C%E6%B5%86%E5%8C%85+%E8%BE%9B%E5%BA%84%E8%A1%97&city=370600&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "东升灌浆包 辛庄街",
+    "amap_search_city": "370600",
+    "region_code": "370600"
+  },
+  {
+    "id": "ynt-0050",
+    "slug": "quanjude-yantai",
+    "region": "yantai",
+    "category": "food",
+    "name_ko": "취안쥐더(전취덕) 연태점 · 북경오리",
+    "name_zh": "全聚德(大马路店)",
+    "tags": [
+      "북경오리",
+      "저녁"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "훙커우 호텔 건물에 있는 베이징 오리구이집",
+    "long_desc": "다마루(大马路) 118호 훙커우 호텔(虹口大酒店) 건물에 있는 전취덕 지점이다. 요리사가 자리 옆에서 오리를 썰어 준다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%A8%E8%81%9A%E5%BE%B7+%E5%A4%A7%E9%A9%AC%E8%B7%AF%E5%BA%97&city=370600&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "全聚德 大马路店",
     "amap_search_city": "370600",
     "region_code": "370600"
   }
