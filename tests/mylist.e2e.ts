@@ -137,6 +137,33 @@ test.describe("sharing my list", () => {
     await expect(page.getByRole("button", { name: "링크로 공유" })).toBeVisible();
   });
 
+  test("the address given to the share sheet opens with the name intact on another phone", async ({ page, browser, isMobile }) => {
+    test.skip(!isMobile, "공유창은 폰에서만 연다");
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, "share", {
+        configurable: true,
+        value: async (data: ShareData) => {
+          document.documentElement.dataset.shared = data.url ?? "";
+        },
+      });
+    });
+    const name = "대련 3박 & 먹거리 🥟 #1 100%+";
+    await page.goto("/list");
+    await page.getByLabel("리스트 이름").fill(name);
+    await page.getByRole("button", { name: "링크로 공유" }).click();
+    await expect(page.locator("html")).toHaveAttribute("data-shared", /^http/);
+    const address = (await page.locator("html").getAttribute("data-shared")) ?? "";
+    // 메신저가 주소로 알아보도록 빈칸이나 한글이 그대로 들어가지 않아야 한다.
+    expect(address).toMatch(/^[\x21-\x7e]+$/);
+
+    // 저장된 것이 없는 새 브라우저에서 받은 주소를 연다.
+    const receiver = await browser.newContext();
+    const received = await receiver.newPage();
+    await received.goto(address);
+    await expect(received.getByRole("heading", { level: 1 })).toHaveText(`${name} 2곳`);
+    await receiver.close();
+  });
+
   test("closing the share sheet neither copies nor shows an error", async ({ page, isMobile }) => {
     test.skip(!isMobile, "공유창은 폰에서만 연다");
     await page.addInitScript(() => {
