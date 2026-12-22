@@ -1,5 +1,6 @@
 import Link from "next/link";
 import AmapOpenButton from "@/components/AmapOpenButton";
+import { ChainNote, MapButtonLabel } from "@/components/MapButtonLabel";
 import SaveButton from "@/components/SaveButton";
 import { getMapTarget } from "@/lib/mapTarget";
 import { placeKey } from "@/lib/mylist";
@@ -46,6 +47,7 @@ export default function PlaceCard({ place, wide = false, detailOnly = false, cur
           {place.name_zh}
         </span>
         <h3 className="break-words text-[17px] font-bold md:text-lg">{place.name_ko}</h3>
+        <ChainNote target={target} />
         {place.short_desc && (
           <span className="text-[13px] leading-normal text-[color:var(--muted)] md:text-sm md:leading-[1.55]">
             {place.short_desc}
@@ -68,7 +70,7 @@ export default function PlaceCard({ place, wide = false, detailOnly = false, cur
           place={target.place}
           className="min-h-12 flex-1 rounded-[14px] bg-[color:var(--point-strong)] px-4 text-base font-bold text-white transition hover:opacity-90"
         >
-          {target.label}
+          <MapButtonLabel target={target} />
         </AmapOpenButton>
         <SaveButton placeKey={placeKey(place)} placeName={place.name_ko} />
       </div>

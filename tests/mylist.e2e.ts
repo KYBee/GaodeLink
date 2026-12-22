@@ -22,7 +22,7 @@ test("the map opens straight from a list card without visiting the detail page",
   );
   await page.goto("/dalian/food");
   const card = page.locator("article").filter({ hasText: "시딩" });
-  await card.getByRole("button", { name: "지도에서 지점 선택", exact: true }).click();
+  await card.getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true }).click();
   // PC에서는 폰으로 넘기는 QR 창이 먼저 뜬다.
   const dialog = page.getByRole("dialog", { name: "폰으로 열기" });
   await expect(dialog).toBeVisible();
@@ -60,6 +60,166 @@ test("a shared link shows the sender's places and lets the receiver keep them", 
   await page.getByRole("button", { name: "내 리스트 보기" }).click();
   await expect(page.getByRole("heading", { name: /내 리스트\s*2곳/ })).toBeVisible();
   await expect(page.getByRole("link", { name: /外滩/ })).toBeVisible();
+});
+
+test("a named link shows the name as plain text and brings it along when kept", async ({ page }) => {
+  const name = "<b>대련</b> 3박 4일";
+  await page.goto(`/list?p=dalian/xi-ding&n=${encodeURIComponent(name)}`);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(`${name} 1곳`);
+  await expect(page.getByText("공유받은 리스트", { exact: true })).toBeVisible();
+
+  await page.getByRole("button", { name: "내 리스트에 모두 담기" }).click();
+  await page.getByRole("button", { name: "내 리스트 보기" }).click();
+  await expect(page.getByRole("heading", { name: /내 리스트\s*1곳/ })).toBeVisible();
+  await expect(page.getByLabel("리스트 이름")).toHaveValue(name);
+});
+
+test("a received name does not replace the name I already gave my list", async ({ page }) => {
+  await page.addInitScript(() => {
+    window.localStorage.setItem("gaodelink:mylist:v1", '["dalian/heytea"]');
+    window.localStorage.setItem("gaodelink:mylist:name:v1", "내 여행");
+  });
+  await page.goto(`/list?p=dalian/xi-ding&n=${encodeURIComponent("친구 여행")}`);
+  await page.getByRole("button", { name: "내 리스트에 모두 담기" }).click();
+  await page.getByRole("button", { name: "내 리스트 보기" }).click();
+  await expect(page.getByRole("heading", { name: /내 리스트\s*2곳/ })).toBeVisible();
+  await expect(page.getByLabel("리스트 이름")).toHaveValue("내 여행");
+});
+
+test("map buttons look the same whether or not a place has branches", async ({ page }) => {
+  await page.goto("/list?p=dalian/xi-ding,shanghai/shanghai-the-bund");
+  const chain = page.getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true });
+  const single = page.getByRole("button", { name: "지도 열기", exact: true });
+  await expect(chain).toBeVisible();
+  await expect(page.getByText("지점 여러 곳", { exact: true }).filter({ visible: true })).toHaveCount(1);
+  const [a, b] = [await chain.boundingBox(), await single.boundingBox()];
+  expect(Math.abs(a!.width - b!.width)).toBeLessThan(1);
+  expect(Math.abs(a!.height - b!.height)).toBeLessThan(1);
+});
+
+test.describe("sharing my list", () => {
+  test.beforeEach(async ({ page }) => {
+    // 이름 기능이 생기기 전에 저장된 목록에서 시작한다.
+    await page.addInitScript(() => {
+      window.localStorage.setItem("gaodelink:mylist:v1", '["dalian/xi-ding","shanghai/shanghai-the-bund"]');
+    });
+  });
+
+  test("the name I type survives a reload", async ({ page }) => {
+    await page.goto("/list");
+    const input = page.getByLabel("리스트 이름");
+    await input.pressSequentially("대련 3박 4일");
+    await expect(input).toHaveValue("대련 3박 4일");
+    await page.reload();
+    await expect(input).toHaveValue("대련 3박 4일");
+  });
+
+  test("a phone opens the system share sheet with the named link", async ({ page, isMobile }) => {
+    test.skip(!isMobile, "공유창은 폰에서만 연다");
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, "share", {
+        configurable: true,
+        value: async (data: ShareData) => {
+          document.documentElement.dataset.shared = JSON.stringify(data);
+        },
+      });
+    });
+    await page.goto("/list");
+    await page.getByLabel("리스트 이름").fill("대련 여행");
+    await page.getByRole("button", { name: "링크로 공유" }).click();
+    await expect(page.locator("html")).toHaveAttribute("data-shared", /대련 여행/);
+    const shared = JSON.parse((await page.locator("html").getAttribute("data-shared")) ?? "{}");
+    expect(shared.text).toBe("대련 여행 (2곳)");
+    const url = new URL(shared.url);
+    expect(url.pathname).toBe("/list");
+    expect(url.searchParams.get("p")).toBe("dalian/xi-ding,shanghai/shanghai-the-bund");
+    expect(url.searchParams.get("n")).toBe("대련 여행");
+    await expect(page.getByRole("button", { name: "링크로 공유" })).toBeVisible();
+  });
+
+  test("the address given to the share sheet opens with the name intact on another phone", async ({ page, browser, isMobile }) => {
+    test.skip(!isMobile, "공유창은 폰에서만 연다");
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, "share", {
+        configurable: true,
+        value: async (data: ShareData) => {
+          document.documentElement.dataset.shared = data.url ?? "";
+        },
+      });
+    });
+    const name = "대련 3박 & 먹거리 🥟 #1 100%+";
+    await page.goto("/list");
+    await page.getByLabel("리스트 이름").fill(name);
+    await page.getByRole("button", { name: "링크로 공유" }).click();
+    await expect(page.locator("html")).toHaveAttribute("data-shared", /^http/);
+    const address = (await page.locator("html").getAttribute("data-shared")) ?? "";
+    // 메신저가 주소로 알아보도록 빈칸이나 한글이 그대로 들어가지 않아야 한다.
+    expect(address).toMatch(/^[\x21-\x7e]+$/);
+
+    // 저장된 것이 없는 새 브라우저에서 받은 주소를 연다.
+    const receiver = await browser.newContext();
+    const received = await receiver.newPage();
+    await received.goto(address);
+    await expect(received.getByRole("heading", { level: 1 })).toHaveText(`${name} 2곳`);
+    await receiver.close();
+  });
+
+  test("closing the share sheet neither copies nor shows an error", async ({ page, isMobile }) => {
+    test.skip(!isMobile, "공유창은 폰에서만 연다");
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, "share", {
+        configurable: true,
+        value: async () => {
+          document.documentElement.dataset.shared = "opened";
+          throw new DOMException("closed", "AbortError");
+        },
+      });
+      Object.defineProperty(navigator, "clipboard", {
+        configurable: true,
+        value: {
+          writeText: async () => {
+            document.documentElement.dataset.copied = "yes";
+          },
+        },
+      });
+    });
+    await page.goto("/list");
+    await page.getByRole("button", { name: "링크로 공유" }).click();
+    await expect(page.locator("html")).toHaveAttribute("data-shared", "opened");
+    await expect(page.getByRole("button", { name: "링크로 공유" })).toBeVisible();
+    await expect(page.getByLabel("공유 주소")).toHaveCount(0);
+    expect(await page.locator("html").getAttribute("data-copied")).toBeNull();
+  });
+
+  test("without a share sheet the link is copied", async ({ page, context }) => {
+    await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, "share", { configurable: true, value: undefined });
+    });
+    await page.goto("/list");
+    await page.getByRole("button", { name: "링크로 공유" }).click();
+    await expect(page.getByRole("button", { name: "링크 복사됨" })).toBeVisible();
+    const url = new URL(await page.evaluate(() => navigator.clipboard.readText()));
+    expect(url.searchParams.get("p")).toBe("dalian/xi-ding,shanghai/shanghai-the-bund");
+    expect(url.searchParams.has("n")).toBe(false);
+  });
+
+  test("when copying fails the address is shown for copying by hand", async ({ page }) => {
+    await page.addInitScript(() => {
+      Object.defineProperty(navigator, "share", { configurable: true, value: undefined });
+      Object.defineProperty(navigator, "clipboard", {
+        configurable: true,
+        value: { writeText: () => Promise.reject(new DOMException("denied", "NotAllowedError")) },
+      });
+    });
+    await page.goto("/list");
+    await page.getByLabel("리스트 이름").fill("대련 여행");
+    await page.getByRole("button", { name: "링크로 공유" }).click();
+    await expect(page.getByText("링크를 복사하지 못했어요. 아래 주소를 직접 복사해 주세요.")).toBeVisible();
+    const url = new URL(await page.getByLabel("공유 주소").inputValue());
+    expect(url.searchParams.get("p")).toBe("dalian/xi-ding,shanghai/shanghai-the-bund");
+    expect(url.searchParams.get("n")).toBe("대련 여행");
+  });
 });
 
 test("on a phone the open-map button stays pinned to the bottom of the place page", async ({ page }, testInfo) => {

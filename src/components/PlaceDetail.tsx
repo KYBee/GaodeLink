@@ -1,5 +1,6 @@
 import Link from "next/link";
 import AmapOpenButton from "@/components/AmapOpenButton";
+import { MapButtonLabel } from "@/components/MapButtonLabel";
 import CopyButton from "@/components/CopyButton";
 import JsonLd from "@/components/JsonLd";
 import SaveButton from "@/components/SaveButton";
@@ -263,7 +264,7 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
           place={target.place}
           className={`block min-h-14 w-full text-lg ${PRIMARY_BUTTON}`}
         >
-          {target.label}
+          <MapButtonLabel target={target} />
         </AmapOpenButton>
         <p className="mt-2 text-center text-xs text-[color:var(--muted)]">
           고덕지도 앱에서 열려요. 앱이 없으면 설치 안내가 나와요

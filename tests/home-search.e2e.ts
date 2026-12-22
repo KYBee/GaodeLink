@@ -142,19 +142,21 @@ test("훠궈 finds hot pot places in several cities, each labelled with its city
   await expect(resultCards(page).filter({ hasText: "대련 · 맛집" }).first()).toBeVisible();
 });
 
-test("every result card has a map button labelled by place type", async ({ page }) => {
+test("every result card has the same map button, and places with branches say so under the name", async ({ page }) => {
   await page.goto("/search?q=" + encodeURIComponent("훠궈"));
   await expect(resultCards(page).first()).toBeVisible();
   const cards = resultCards(page);
   const count = await cards.count();
   for (let i = 0; i < count; i++) {
     const button = cards.nth(i).getByRole("button");
-    await expect(button).toHaveText(/^(지도 열기|지도에서 지점 선택)$/);
+    await expect(button).toHaveText(/^지도 열기( \(지도에서 지점 선택\))?$/);
     const box = await button.boundingBox();
     expect(box!.height).toBeGreaterThanOrEqual(44);
   }
-  // 체인은 지점 선택 문구
-  await expect(cards.filter({ hasText: "海底捞" }).first().getByRole("button")).toHaveText("지도에서 지점 선택");
+  // 지점부터 고르는 곳은 이름 아래에 알리고, 버튼에는 화면 낭독기용 설명만 덧붙인다.
+  const chain = cards.filter({ hasText: "海底捞" }).first();
+  await expect(chain.getByText("지점 여러 곳", { exact: true })).toBeVisible();
+  await expect(chain.getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true })).toBeVisible();
 });
 
 test("typing on the search page updates results and the address without reloading", async ({ page }) => {
