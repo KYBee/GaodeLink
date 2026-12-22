@@ -19,7 +19,7 @@ test.beforeEach(async ({ context, baseURL }) => {
 
 const details = [
   { path: "/place/sh-0001", label: "지도 열기", keyword: "外滩", city: "310000" },
-  { path: "/dalian/place/heytea", label: "지도에서 지점 선택", keyword: "喜茶", city: "210200" },
+  { path: "/dalian/place/heytea", label: "지도 열기 (지도에서 지점 선택)", keyword: "喜茶", city: "210200" },
 ];
 
 for (const { path, label, keyword, city } of details) {

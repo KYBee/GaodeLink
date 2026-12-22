@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { marked } from "marked";
+import { Marked } from "marked";
 
 export { BLOG_FILTERS, blogFilterOf, blogLabel, formatBlogDate, type BlogFilterId } from "./blogFormat";
 
@@ -49,6 +49,28 @@ export function parseFrontmatter(raw: string): { data: Record<string, string | s
   }
   return { data, body: raw.slice(match[0].length) };
 }
+
+// 마크다운 표준은 "**法排(파파이)**인"처럼 괄호로 끝난 굵은 글씨 바로 뒤에 글자가 붙으면 굵게 보지 않아 별표가 그대로 나온다.
+// 한국어는 조사가 바로 붙으므로 이 모양만 먼저 굵게 읽고, 나머지는 원래 규칙에 맡긴다.
+const BOLD_BEFORE_LETTER = /^\*\*(?=\S)([^*\n]*[^\s*])\*\*(?=[\p{L}\p{N}])/u;
+
+const marked = new Marked({
+  extensions: [
+    {
+      name: "boldBeforeLetter",
+      level: "inline",
+      start(src) {
+        const at = src.indexOf("**");
+        return at < 0 ? undefined : at;
+      },
+      tokenizer(src) {
+        const match = BOLD_BEFORE_LETTER.exec(src);
+        if (!match) return undefined;
+        return { type: "strong", raw: match[0], text: match[1], tokens: this.lexer.inlineTokens(match[1]) };
+      },
+    },
+  ],
+});
 
 /** 한자가 이어진 부분을 중국어 글꼴로 감싼다. 태그 안(속성)은 건드리지 않는다. */
 export function wrapHanzi(html: string): string {

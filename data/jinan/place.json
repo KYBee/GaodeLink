@@ -299,5 +299,27 @@
     "amap_search_keyword": "济南恒隆广场",
     "amap_search_city": "370100",
     "region_code": "370100"
+  },
+  {
+    "id": "jn-0016",
+    "slug": "yuku-shimao",
+    "region": "jinan",
+    "category": "food",
+    "name_ko": "위쿠 카오위(스마오광장점)",
+    "name_zh": "鱼酷活鱼烤鱼(世茂广场店)",
+    "tags": [
+      "카오위",
+      "생선",
+      "취안청루"
+    ],
+    "amap_poiid": "",
+    "status": "published",
+    "short_desc": "산 생선을 골라 바로 구워 먹는 생선구이집",
+    "long_desc": "취안청루 26호 쇼핑몰 스마오 국제광장(世茂国际广场)에 있다. 생선을 고르고 양념은 두 가지 맛을 반반으로 시킬 수 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%B1%BC%E9%85%B7+%E4%B8%96%E8%8C%82%E5%B9%BF%E5%9C%BA%E5%BA%97&city=370100&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "鱼酷 世茂广场店",
+    "amap_search_city": "370100",
+    "region_code": "370100",
+    "dianping_url": "https://www.dianping.com/shop/15092729"
   }
 ]

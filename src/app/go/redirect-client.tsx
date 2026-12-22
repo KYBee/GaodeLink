@@ -14,7 +14,6 @@ export default function RedirectClient({
   place: Place;
 }) {
   const isChainPlace = isLikelyChainPlace(place);
-  const mapButtonLabel = isChainPlace ? "지점 목록 보기" : "지도 열기";
   const mapPlace = useMemo(
     () => (isChainPlace ? { ...place, amap_search_keyword: place.name_zh } : place),
     [isChainPlace, place]
@@ -55,7 +54,7 @@ export default function RedirectClient({
 
       <ButtonGroup>
         <ActionButton as="a" href={target} variant="primary">
-          {mapButtonLabel}
+          지도 열기
         </ActionButton>
         <CopyButton label="중국어명 복사" value={place.name_zh} />
         <CopyButton label="링크 복사" value={defaultCopyUrl} />

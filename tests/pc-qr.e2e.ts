@@ -126,7 +126,7 @@ test.describe("desktop", () => {
   test("Esc closes the dialog without opening a map", async ({ page, context }) => {
     await page.goto("/dalian/food");
     const card = page.locator("article").filter({ hasText: "시딩" });
-    await card.getByRole("button", { name: "지도에서 지점 선택", exact: true }).click();
+    await card.getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true }).click();
     const dialog = page.getByRole("dialog", { name: "폰으로 열기" });
     await expect(dialog).toBeVisible();
     await page.keyboard.press("Escape");
@@ -137,7 +137,7 @@ test.describe("desktop", () => {
 
   test("the close button closes the dialog too", async ({ page }) => {
     await page.goto("/dalian/food");
-    await page.locator("article").filter({ hasText: "시딩" }).getByRole("button", { name: "지도에서 지점 선택", exact: true }).click();
+    await page.locator("article").filter({ hasText: "시딩" }).getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true }).click();
     const dialog = page.getByRole("dialog", { name: "폰으로 열기" });
     await dialog.getByRole("button", { name: "닫기" }).click();
     await expect(dialog).toBeHidden();
@@ -145,7 +145,7 @@ test.describe("desktop", () => {
 
   test("the web button inside the dialog opens AMap web and closes the dialog", async ({ page }) => {
     await page.goto("/dalian/food");
-    await page.locator("article").filter({ hasText: "시딩" }).getByRole("button", { name: "지도에서 지점 선택", exact: true }).click();
+    await page.locator("article").filter({ hasText: "시딩" }).getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true }).click();
     const dialog = page.getByRole("dialog", { name: "폰으로 열기" });
     const [popup] = await Promise.all([
       page.waitForEvent("popup"),
@@ -174,7 +174,7 @@ test.describe("phone", () => {
 
   test("'지도 열기' on a list page goes to the app without a QR dialog", async ({ page }) => {
     await page.goto("/dalian/food");
-    await page.locator("article").filter({ hasText: "시딩" }).getByRole("button", { name: "지도에서 지점 선택", exact: true }).click();
+    await page.locator("article").filter({ hasText: "시딩" }).getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true }).click();
     await expect(page).toHaveURL(/\/amap-app\?zh=/, { timeout: 8000 });
     await expect(page.getByRole("dialog")).toHaveCount(0);
   });

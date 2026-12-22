@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "shanghai-food-5",
+    "region": "shanghai",
+    "title": "상하이 직접 가 본 식당 5곳",
+    "eyebrow": "상하이 맛집",
+    "intro": "인스타 카드뉴스에서 본 그 목록이에요",
+    "places": [
+      "shanghai/shanghai-xinq-kaoba",
+      "shanghai/shanghai-ye-shanghai",
+      "shanghai/shanghai-wei-xiang-zhai",
+      "shanghai/shanghai-laowang-hotpot",
+      "shanghai/shanghai-waipojia"
+    ]
+  }
+]

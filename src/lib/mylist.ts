@@ -5,6 +5,10 @@ export const MY_LIST_STORAGE_KEY = "gaodelink:mylist:v1";
 export const MY_LIST_EVENT = "gaodelink:mylist";
 export const MY_LIST_MAX = 100;
 export const SHARE_PARAM = "p";
+// 리스트 이름은 장소 목록과 따로 저장해서, 이미 저장된 목록의 형식을 건드리지 않는다.
+export const MY_LIST_NAME_STORAGE_KEY = "gaodelink:mylist:name:v1";
+export const MY_LIST_NAME_MAX = 30;
+export const SHARE_NAME_PARAM = "n";
 
 const KEY_PATTERN = /^[a-z0-9-]+\/[a-z0-9-]+$/;
 
@@ -60,9 +64,27 @@ export function decodeShare(param: string | null | undefined): string[] {
   return normalizeKeys(param.split(","));
 }
 
-export function buildShareUrl(origin: string, keys: string[]): string {
+/**
+ * 리스트 이름을 한 줄, 30자까지로 다듬는다. 주소에서 온 값도 거치므로
+ * 줄바꿈 같은 제어 문자와 글자 방향을 뒤집는 문자는 버리고, 보이는 글자가 없으면 이름이 없는 것으로 본다.
+ */
+export function normalizeListName(value: unknown): string {
+  if (typeof value !== "string") return "";
+  const cleaned = value
+    .normalize("NFC")
+    .replace(/\s+/gu, " ")
+    .replace(/[\p{Cc}\u061c\u200b\u200e\u200f\u202a-\u202e\u2060-\u2069]/gu, "")
+    .trim();
+  if (!/[\p{L}\p{N}\p{P}\p{S}]/u.test(cleaned)) return "";
+  return Array.from(cleaned).slice(0, MY_LIST_NAME_MAX).join("").trim();
+}
+
+/** 이름이 없으면 예전과 똑같은 주소(/list?p=...)가 된다. */
+export function buildShareUrl(origin: string, keys: string[], name = ""): string {
   const url = new URL("/list", origin);
   url.searchParams.set(SHARE_PARAM, encodeShare(keys));
+  const listName = normalizeListName(name);
+  if (listName) url.searchParams.set(SHARE_NAME_PARAM, listName);
   return url.toString();
 }
 
@@ -85,6 +107,27 @@ export function readRawList(): string {
 export function writeList(keys: string[]): void {
   try {
     storage()?.setItem(MY_LIST_STORAGE_KEY, JSON.stringify(normalizeKeys(keys)));
+  } catch {
+    // 저장이 막힌 브라우저(사생활 보호 모드 등)에서는 조용히 넘어간다.
+  }
+  if (typeof window !== "undefined") {
+    window.dispatchEvent(new Event(MY_LIST_EVENT));
+  }
+}
+
+export function readListName(): string {
+  try {
+    return normalizeListName(storage()?.getItem(MY_LIST_NAME_STORAGE_KEY));
+  } catch {
+    return "";
+  }
+}
+
+export function writeListName(name: string): void {
+  try {
+    const listName = normalizeListName(name);
+    if (listName) storage()?.setItem(MY_LIST_NAME_STORAGE_KEY, listName);
+    else storage()?.removeItem(MY_LIST_NAME_STORAGE_KEY);
   } catch {
     // 저장이 막힌 브라우저(사생활 보호 모드 등)에서는 조용히 넘어간다.
   }

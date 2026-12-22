@@ -68,15 +68,14 @@
     "name_zh": "青岛啤酒博物馆",
     "tags": [
       "박물관",
-      "필수",
       "체험"
     ],
-    "short_desc": "칭다오 맥주 역사와 시음 체험 공간",
-    "long_desc": "칭다오 맥주의 제조 과정과 역사 전시를 볼 수 있는 대표 관광지로, 체험/시음 코스가 있어 일정에 넣기 좋은 실내 명소",
-    "amap_search_keyword": "青岛啤酒博물馆",
+    "short_desc": "공사로 휴관 중 · 2027년 2월 21일 일부 재개 예정",
+    "long_desc": "2026년 12월 1일부터 리뉴얼 공사로 휴관 중이다. 2027년 2월 21일 일부 구역, 2027년 6월 하순 전체 구역을 다시 열 예정이다. 일정이 바뀔 수 있으니 방문 전 박물관 공식 공지를 확인하는 게 좋다.",
+    "amap_search_keyword": "青岛啤酒博物馆",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%EB%AC%BC%E9%A6%86&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86&city=370200&view=list&callnative=1&src=gaodelink",
     "region_code": "370200"
   },
   {
@@ -393,10 +392,10 @@
     ],
     "short_desc": "중국식 매운 생선찜을 판매하는 식당",
     "long_desc": "중국식 매운 생선찜을 판매하는 식당",
-    "amap_search_keyword": "炉鱼 青岛 万象城",
+    "amap_search_keyword": "炉鱼 万象城",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%82%89%E9%B1%BC+%E9%9D%92%E5%B2%9B+%E4%B8%87%E8%B1%A1%E5%9F%8E&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%82%89%E9%B1%BC+%E4%B8%87%E8%B1%A1%E5%9F%8E&city=370200&view=list&callnative=1&src=gaodelink",
     "region_code": "370200"
   },
   {
@@ -413,10 +412,10 @@
     ],
     "short_desc": "중국식 생선구이 카오위를 판매하는 식당",
     "long_desc": "중국식 생선구이 카오위를 판매하는 식당",
-    "amap_search_keyword": "半天妖烤鱼 青岛",
+    "amap_search_keyword": "半天妖烤鱼",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%8A%E5%A4%A9%E5%A6%96%E7%83%A4%E9%B1%BC+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%8A%E5%A4%A9%E5%A6%96%E7%83%A4%E9%B1%BC&city=370200&view=list&callnative=1&src=gaodelink",
     "region_code": "370200"
   },
   {
@@ -433,10 +432,10 @@
     ],
     "short_desc": "중국식 물만두를 판매하는 식당",
     "long_desc": "중국식 물만두를 판매하는 식당",
-    "amap_search_keyword": "喜家德 青岛",
+    "amap_search_keyword": "喜家德",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E5%AE%B6%E5%BE%B7+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E5%AE%B6%E5%BE%B7&city=370200&view=list&callnative=1&src=gaodelink",
     "region_code": "370200"
   },
   {
@@ -453,10 +452,10 @@
     ],
     "short_desc": "중국식 가정식을 판매하는 식당",
     "long_desc": "중국식 가정식을 판매하는 식당",
-    "amap_search_keyword": "外婆家 青岛 MixC",
+    "amap_search_keyword": "外婆家 万象城",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6+%E9%9D%92%E5%B2%9B+MixC&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6+%E4%B8%87%E8%B1%A1%E5%9F%8E&city=370200&view=list&callnative=1&src=gaodelink",
     "region_code": "370200"
   },
   {
@@ -465,18 +464,18 @@
     "region": "qingdao",
     "category": "food",
     "name_ko": "메이다얼",
-    "name_zh": "美代尔",
+    "name_zh": "美达尔",
     "tags": [
       "로컬",
       "식사",
       "맛집"
     ],
-    "short_desc": "중국식 로컬 음식을 판매하는 식당",
-    "long_desc": "중국식 로컬 음식을 판매하는 식당",
-    "amap_search_keyword": "美代尔 青岛 中山路",
+    "short_desc": "중산로에서 꼬치와 해산물, 가정식을 파는 식당",
+    "long_desc": "중산로에 있는 식당으로 꼬치구이와 해산물, 중국 가정식을 함께 판다.",
+    "amap_search_keyword": "美达尔 中山路",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%BE%8E%E4%BB%A3%E5%B0%94+%E9%9D%92%E5%B2%9B+%E4%B8%AD%E5%B1%B1%E8%B7%AF&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%BE%8E%E8%BE%BE%E5%B0%94+%E4%B8%AD%E5%B1%B1%E8%B7%AF&city=370200&view=list&callnative=1&src=gaodelink",
     "region_code": "370200"
   },
   {
@@ -491,8 +490,8 @@
       "식사",
       "맛집"
     ],
-    "short_desc": "중국식 로컬 음식을 판매하는 식당",
-    "long_desc": "중국식 로컬 음식을 판매하는 식당",
+    "short_desc": "1891년에 문을 연 중산로의 산둥요리 노포",
+    "long_desc": "1891년에 문을 연 산둥요리 식당이다. 대표 메뉴는 바삭하게 익힌 닭 요리 샹쑤지(香酥鸡)이고 만두도 판다.",
     "amap_search_keyword": "春和楼 青岛 中山路",
     "amap_search_city": "370200",
     "status": "published",
@@ -545,7 +544,7 @@
     "region": "qingdao",
     "category": "food",
     "name_ko": "무예슬거",
-    "name_zh": "羊肉串",
+    "name_zh": "牧野石歌羊肉串",
     "tags": [
       "꼬치",
       "양꼬치",
@@ -553,10 +552,10 @@
     ],
     "short_desc": "양꼬치 등을 판매하는 식당",
     "long_desc": "양꼬치 등을 판매하는 식당",
-    "amap_search_keyword": "羊肉串 青岛",
+    "amap_search_keyword": "牧野石歌羊肉串",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%BE%8A%E8%82%89%E4%B8%B2+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E7%89%A7%E9%87%8E%E7%9F%B3%E6%AD%8C%E7%BE%8A%E8%82%89%E4%B8%B2&city=370200&view=list&callnative=1&src=gaodelink",
     "region_code": "370200"
   },
   {
@@ -565,7 +564,7 @@
     "region": "qingdao",
     "category": "food",
     "name_ko": "Chef Barbecue",
-    "name_zh": "Chef Barbecue",
+    "name_zh": "大厨烧烤",
     "tags": [
       "바베큐",
       "그릴",
@@ -573,10 +572,10 @@
     ],
     "short_desc": "바베큐 그릴 음식을 판매하는 식당",
     "long_desc": "바베큐 그릴 음식을 판매하는 식당",
-    "amap_search_keyword": "Chef Barbecue 青岛",
+    "amap_search_keyword": "大厨烧烤 万象城",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=Chef+Barbecue+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E5%8E%A8%E7%83%A7%E7%83%A4+%E4%B8%87%E8%B1%A1%E5%9F%8E&city=370200&view=list&callnative=1&src=gaodelink",
     "region_code": "370200"
   },
   {
@@ -771,8 +770,8 @@
       "마트",
       "먹거리"
     ],
-    "short_desc": "신선식품 마트",
-    "long_desc": "신선식품 마트",
+    "short_desc": "해산물 코너와 먹고 갈 자리가 있는 알리바바 마트",
+    "long_desc": "알리바바가 운영하는 신선식품 마트다. 장을 보면서 해산물을 골라 조리를 맡기고 매장에서 먹을 수 있다.",
     "amap_search_keyword": "盒马鲜生 青岛",
     "amap_search_city": "370200",
     "status": "published",
@@ -793,10 +792,10 @@
     ],
     "short_desc": "생활용품 캐릭터 굿즈 매장",
     "long_desc": "생활용품 캐릭터 굿즈 매장",
-    "amap_search_keyword": "名创优品 青岛",
+    "amap_search_keyword": "名创优品",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=370200&view=list&callnative=1&src=gaodelink",
     "region_code": "370200"
   },
   {
