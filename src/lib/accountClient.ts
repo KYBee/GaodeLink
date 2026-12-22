@@ -1,6 +1,6 @@
 // 화면에서 쓰는 로그인 도우미. 서버가 함께 쓰는 규칙은 account.ts 에 있다.
-import { isAccountProvider, parseAccountProviders, type AccountProvider } from "@/lib/account";
-import { normalizeKeys, normalizeListName } from "@/lib/mylist";
+import { isAccountProvider, parseAccountProviders, type AccountProvider } from "./account";
+import { normalizeKeys, normalizeListName } from "./mylist";
 
 /** 비어 있으면 로그인에 관한 것은 아무것도 그리지 않고 서버도 부르지 않는다. */
 export const ACCOUNT_ENABLED = Boolean(process.env.NEXT_PUBLIC_ACCOUNT_PROVIDERS);
