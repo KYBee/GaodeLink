@@ -333,7 +333,14 @@ export default function MyListClient({
           내 리스트 보기
         </button>
       ) : (
-        shown.length > 0 && (
+        shown.length > 0 &&
+        (ACCOUNT_ENABLED && account.record ? (
+          account.saving && (
+            <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:text-sm">
+              계정에 저장돼요. 다른 기기에서도 보여요.
+            </p>
+          )
+        ) : (
           <>
             <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:hidden">
               이 기기에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요.
@@ -342,7 +349,7 @@ export default function MyListClient({
               이 브라우저에만 저장돼요. 여행 중에는 &quot;폰으로 보내기&quot;로 폰에 옮겨 두세요.
             </p>
           </>
-        )
+        ))
       )}
 
       {ACCOUNT_ENABLED && !isShared && <AccountPanel account={account} />}
