@@ -5,10 +5,21 @@ import { useMemo, useState, useSyncExternalStore } from "react";
 import AmapOpenButton from "@/components/AmapOpenButton";
 import PhoneQrButton from "@/components/PhoneQrButton";
 import { useMyList } from "@/components/useMyList";
+import { isMobileUserAgent } from "@/lib/amap";
 import { copyToClipboard } from "@/lib/clipboard";
 import { CATEGORY_LABELS } from "@/lib/constants";
 import { getMapTarget, type MapTargetPlace } from "@/lib/mapTarget";
-import { SHARE_PARAM, buildShareUrl, decodeShare } from "@/lib/mylist";
+import {
+  MY_LIST_NAME_MAX,
+  SHARE_NAME_PARAM,
+  SHARE_PARAM,
+  buildShareUrl,
+  decodeShare,
+  normalizeListName,
+  readListName,
+  subscribeMyList,
+  writeListName,
+} from "@/lib/mylist";
 import type { CategoryId } from "@/lib/types";
 
 export interface MyListPlace extends MapTargetPlace {
@@ -31,6 +42,20 @@ const OUTLINE_PILL =
 const subscribeNothing = () => () => {};
 const readSearch = () => window.location.search;
 const readSearchOnServer = () => "";
+const readNameOnServer = () => "";
+
+/** 폰의 기본 공유창을 연다. 공유창이 없거나 열지 못했으면 false. 그냥 닫은 것은 실패로 보지 않는다. */
+async function openShareSheet(data: ShareData): Promise<boolean> {
+  if (typeof navigator.share !== "function" || !isMobileUserAgent(navigator.userAgent)) return false;
+  try {
+    await navigator.share(data);
+    return true;
+  } catch (error) {
+    // AbortError: 사용자가 닫음, InvalidStateError: 공유창이 이미 떠 있음
+    const name = error instanceof DOMException ? error.name : "";
+    return name === "AbortError" || name === "InvalidStateError";
+  }
+}
 
 export default function MyListClient({
   places,
@@ -41,13 +66,23 @@ export default function MyListClient({
 }) {
   const { keys, toggle, addMany } = useMyList();
   const [copied, setCopied] = useState(false);
+  const [copyFailed, setCopyFailed] = useState(false);
   const [dismissed, setDismissed] = useState(false);
+
+  // 입력 중에는 친 그대로 보여 주고(띄어쓰기, 한글 조합), 저장과 공유에는 다듬은 이름을 쓴다.
+  const savedName = useSyncExternalStore(subscribeMyList, readListName, readNameOnServer);
+  const [nameDraft, setNameDraft] = useState<string | null>(null);
+  const listName = nameDraft === null ? savedName : normalizeListName(nameDraft);
 
   // 공유 링크(/list?p=...)로 들어오면 받은 목록을 먼저 보여 준다.
   const search = useSyncExternalStore(subscribeNothing, readSearch, readSearchOnServer);
   const sharedKeys = useMemo(
     () => (dismissed ? [] : decodeShare(new URLSearchParams(search).get(SHARE_PARAM))),
     [dismissed, search]
+  );
+  const sharedName = useMemo(
+    () => normalizeListName(new URLSearchParams(search).get(SHARE_NAME_PARAM)),
+    [search]
   );
 
   const byKey = useMemo(() => new Map(places.map((place) => [place.key, place])), [places]);
@@ -65,29 +100,47 @@ export default function MyListClient({
   const notSavedYet = shown.filter((place) => !keys.includes(place.key));
 
   const regionLabel = (id: string) => regions.find((region) => region.id === id)?.label_ko ?? id;
-  const shareUrl = () => buildShareUrl(window.location.origin, shown.map((p) => p.key));
+  const shareUrl = () => buildShareUrl(window.location.origin, shown.map((p) => p.key), listName);
 
   const handleShare = async () => {
-    const ok = await copyToClipboard(shareUrl());
+    const url = shareUrl();
+    const title = listName || "내 리스트";
+    if (await openShareSheet({ title, text: `${title} (${shown.length}곳)`, url })) {
+      setCopyFailed(false);
+      return;
+    }
+    const ok = await copyToClipboard(url);
+    setCopyFailed(!ok);
     if (ok) {
       setCopied(true);
       setTimeout(() => setCopied(false), 1600);
     }
   };
 
+  const handleSaveAll = () => {
+    // 비어 있던 리스트에 통째로 담을 때만 받은 이름도 가져온다 (PC에서 폰으로 옮길 때).
+    if (keys.length === 0 && !savedName && sharedName) writeListName(sharedName);
+    addMany(shown.map((place) => place.key));
+  };
+
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-[28px] font-black tracking-tight md:text-[40px]">
-          {isShared ? "공유받은 리스트" : "내 리스트"}{" "}
-          <span className="text-base text-[color:var(--muted)] md:text-xl">{shown.length}곳</span>
-        </h1>
+        <div className="min-w-0">
+          {isShared && sharedName && (
+            <p className="text-sm font-bold text-[color:var(--accent-text)]">공유받은 리스트</p>
+          )}
+          <h1 className="break-words text-[28px] font-black tracking-tight md:text-[40px]">
+            {isShared ? sharedName || "공유받은 리스트" : "내 리스트"}{" "}
+            <span className="text-base text-[color:var(--muted)] md:text-xl">{shown.length}곳</span>
+          </h1>
+        </div>
         {shown.length > 0 &&
           (isShared ? (
             <button
               type="button"
               disabled={notSavedYet.length === 0}
-              onClick={() => addMany(shown.map((place) => place.key))}
+              onClick={handleSaveAll}
               className="min-h-11 rounded-full border-[1.5px] border-[color:var(--ink)] bg-[color:var(--ink)] px-4 text-sm font-bold text-[color:var(--card)] disabled:opacity-60"
             >
               {notSavedYet.length === 0 ? "모두 담았어요" : "내 리스트에 모두 담기"}
@@ -110,6 +163,44 @@ export default function MyListClient({
             </div>
           ))}
       </div>
+
+      {!isShared && shown.length > 0 && (
+        <div className="space-y-3">
+          <label className="flex max-w-md flex-col gap-1.5 text-sm font-bold">
+            리스트 이름
+            <input
+              type="text"
+              value={nameDraft ?? savedName}
+              maxLength={MY_LIST_NAME_MAX}
+              placeholder="예: 대련 3박 4일"
+              autoComplete="off"
+              enterKeyHint="done"
+              onChange={(event) => {
+                setNameDraft(event.target.value);
+                writeListName(event.target.value);
+              }}
+              onBlur={() => setNameDraft(null)}
+              className="min-h-11 w-full rounded-xl border-[1.5px] border-[color:var(--ring)]/30 bg-[color:var(--field)] px-3.5 text-base font-medium outline-none placeholder:text-[color:var(--muted)] focus:border-[color:var(--point-strong)]"
+            />
+          </label>
+          {copyFailed && (
+            <div
+              role="alert"
+              className="max-w-md rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-4"
+            >
+              <p className="text-sm font-bold">링크를 복사하지 못했어요. 아래 주소를 직접 복사해 주세요.</p>
+              <textarea
+                readOnly
+                rows={3}
+                aria-label="공유 주소"
+                value={shareUrl()}
+                onFocus={(event) => event.currentTarget.select()}
+                className="mt-2 w-full resize-none break-all rounded-xl border-[1.5px] border-[color:var(--ring)]/30 bg-[color:var(--field)] p-3 text-base outline-none focus:border-[color:var(--point-strong)]"
+              />
+            </div>
+          )}
+        </div>
+      )}
 
       {shown.length === 0 && (
         <div className="rounded-[20px] border border-dashed border-[color:var(--ring)]/30 p-8 text-center">
