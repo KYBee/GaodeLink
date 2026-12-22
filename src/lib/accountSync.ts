@@ -1,7 +1,7 @@
 // 브라우저에서 mylistSync 를 돌리는 곳. 탭이 여러 개여도 한 번에 하나만 돌고, 마지막 결과를 화면에 알려 준다.
-import { callApi, parseAccountRecord, readRawAccount, writeAccount, type Me } from "@/lib/accountClient";
-import { parseStoredList, readListName, readRawList, writeList, writeListName } from "@/lib/mylist";
-import { syncList, type SyncApi, type SyncChoice, type SyncResult, type SyncStore } from "@/lib/mylistSync";
+import { callApi, parseAccountRecord, readRawAccount, writeAccount, type Me } from "./accountClient";
+import { parseStoredList, readListName, readRawList, writeList, writeListName } from "./mylist";
+import { syncList, type SyncApi, type SyncChoice, type SyncResult, type SyncStore } from "./mylistSync";
 
 export const browserStore: SyncStore = {
   readList: () => ({ name: readListName(), keys: parseStoredList(readRawList()) }),

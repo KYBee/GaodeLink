@@ -1,8 +1,8 @@
 // 기기 리스트를 계정 리스트와 맞추는 순서. docs/11_ACCOUNT_DESIGN.md 6.4~6.6.
 // 화면은 늘 기기의 리스트를 읽고 쓰고, 여기서는 뒤에서 맞추기만 한다. 실패하면 기기 리스트를 건드리지 않는다.
-import type { AccountRecord, ApiResult, ListContent, Me } from "@/lib/accountClient";
-import { MY_LIST_MAX } from "@/lib/mylist";
-import { mergeKeys, mergeName } from "@/lib/mylistMerge";
+import type { AccountRecord, ApiResult, ListContent, Me } from "./accountClient";
+import { MY_LIST_MAX } from "./mylist";
+import { mergeKeys, mergeName } from "./mylistMerge";
 
 export interface SyncStore {
   readList(): ListContent;
