@@ -10,6 +10,8 @@ test("the arrival card guide reads a booking screenshot inside the browser and f
     if (!local || !["GET", "HEAD"].includes(req.method())) outside.push(`${req.method()} ${url}`);
   });
 
+  // 캡처 속 날짜는 12월 20일과 24일이다. 화면은 오늘보다 앞선 날짜를 버리므로, 그날이 지나도 같은 결과가 나오게 브라우저 시계를 여행 전으로 고정한다.
+  await page.clock.setFixedTime(new Date("2026-12-13T03:00:00Z"));
   await page.goto("/arrival-card");
   await expect(page.getByRole("heading", { level: 1 })).toContainText("입국신고서");
   await expect(page.getByTestId("privacy-note")).toContainText("서버로 보내지 않아요");
