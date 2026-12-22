@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   buildPageMetadata,
@@ -8,6 +10,8 @@ import {
   placeJsonLd,
   placeTitle,
   regionDescription,
+  SHARE_IMAGE,
+  SITE_ICONS,
 } from "./seo";
 
 const bund = {
@@ -54,6 +58,31 @@ describe("seo helpers", () => {
     });
     expect(meta.alternates?.canonical).toBe("/place/x");
     expect(meta.openGraph?.url).toBe("/place/x");
+  });
+
+  it("uses the shared picture unless the page brings its own", () => {
+    const base = { title: "t", description: "d", path: "/x" };
+    const shared = buildPageMetadata(base);
+    expect(shared.openGraph?.images).toEqual([SHARE_IMAGE]);
+    expect(shared.twitter?.images).toEqual([SHARE_IMAGE]);
+
+    const cover = { url: "/blog/x/cover.jpg", alt: "t" };
+    const own = buildPageMetadata({ ...base, image: cover });
+    expect(own.openGraph?.images).toEqual([cover]);
+    expect(own.twitter?.images).toEqual([cover]);
+  });
+
+  it("ships the shared picture and light icons at the declared size", () => {
+    const readPng = (url: string) => {
+      const file = fs.readFileSync(path.join(process.cwd(), "public", url));
+      return { bytes: file.length, size: `${file.readUInt32BE(16)}x${file.readUInt32BE(20)}` };
+    };
+    expect(readPng(SHARE_IMAGE.url).size).toBe(`${SHARE_IMAGE.width}x${SHARE_IMAGE.height}`);
+    for (const icon of [...SITE_ICONS.icon, ...SITE_ICONS.apple]) {
+      const { bytes, size } = readPng(icon.url);
+      expect(size).toBe(icon.sizes);
+      expect(bytes).toBeLessThan(100 * 1024);
+    }
   });
 
   it("emits schema.org data pointing at the canonical URL", () => {

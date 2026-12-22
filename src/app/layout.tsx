@@ -1,5 +1,6 @@
 import "./globals.css";
 import type { Metadata } from "next";
+import { SHARE_IMAGE, SITE_ICONS } from "@/lib/seo";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -21,15 +22,15 @@ export const metadata: Metadata = {
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
     url: "/",
+    images: [SHARE_IMAGE],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
+    images: [SHARE_IMAGE],
   },
-  icons: {
-    icon: "/gaodelink.png",
-  },
+  icons: SITE_ICONS,
 };
 
 const THEME_BOOT = `try{var t=localStorage.getItem("gaodelink:theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}`;

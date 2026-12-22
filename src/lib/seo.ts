@@ -4,6 +4,27 @@ import type { CategoryId, Place } from "./types";
 
 const DESCRIPTION_LIMIT = 155;
 
+export interface ShareImage {
+  url: string;
+  width?: number;
+  height?: number;
+  alt: string;
+}
+
+// 링크를 보낼 때 뜨는 공통 그림. 페이지에 맞는 그림이 따로 없으면 이 그림을 쓴다.
+export const SHARE_IMAGE: ShareImage = {
+  url: "/share.png",
+  width: 1200,
+  height: 630,
+  alt: "고덕링크 - 한자 입력 없이 고덕지도 열기",
+};
+
+// 원본 로고(gaodelink.png)는 4.9MB라 줄인 파일을 아이콘으로 쓴다.
+export const SITE_ICONS = {
+  icon: [{ url: "/icon-192.png", sizes: "192x192", type: "image/png" }],
+  apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+};
+
 const CATEGORY_SEO_LABELS: Record<CategoryId, string> = {
   travel: "여행지",
   food: "맛집",
@@ -96,7 +117,9 @@ export function buildPageMetadata(input: {
   title: string;
   description: string;
   path: string;
+  image?: ShareImage;
 }): Metadata {
+  const image = input.image ?? SHARE_IMAGE;
   return {
     title: input.title,
     description: input.description,
@@ -108,11 +131,13 @@ export function buildPageMetadata(input: {
       title: input.title,
       description: input.description,
       url: input.path,
+      images: [image],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title: input.title,
       description: input.description,
+      images: [image],
     },
   };
 }
