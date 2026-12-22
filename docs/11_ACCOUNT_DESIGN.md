@@ -1,6 +1,6 @@
 # 로그인과 책갈피 저장 설계
 
-> 상태: 설계만 있고 코드는 없다. 2026-12-22에 카카오, 구글, Cloudflare 공식 문서와 맞춰 보고 썼다.
+> 상태: 10장의 PR 1~5를 만들었다. 실제 카카오와 D1에서는 아직 시험하지 않았다(9.3). 2026-12-22에 카카오, 구글, Cloudflare 공식 문서와 맞춰 보고 썼고, 코드를 쓰며 달라진 점은 해당 장에 고쳐 적었다.
 > 코드를 쓰는 사람은 1~10장만 보면 된다. 11장은 처리방침 초안, 12장은 운영자가 직접 할 일, 13장은 정한 것이다.
 
 ## 1. 한눈에 보기
@@ -49,7 +49,7 @@ export interface Statement {
   bind(...values: unknown[]): Statement;
   first<T>(): Promise<T | null>;
   all<T>(): Promise<{ results: T[] }>;
-  run(): Promise<unknown>;
+  run(): Promise<{ meta: { changes: number } }>;
 }
 export interface Db {
   prepare(sql: string): Statement;
@@ -131,7 +131,7 @@ Cloudflare 화면의 Preview와 Production에 **따로** 넣는다. 바꾼 뒤�
   "list": { "name": "대련 3박 4일", "keys": ["dalian/xi-ding"], "version": 3 } }
 ```
 
-실패는 `{"error":"코드"}`로 답한다. 400 `bad_request`, 401 `signed_out`, 403 `bad_origin`, 404 `not_found`, 409 `conflict`(지금 `list`를 함께 보냄), 413 `too_large`, 429 `too_many_writes`, 502 `provider_failed`.
+실패는 `{"error":"코드"}`로 답한다. 400 `bad_request`, 401 `signed_out`, 401 `signup_expired`(가입 쿠키가 없거나 10분이 지남), 403 `bad_origin`, 404 `not_found`, 409 `conflict`(지금 `list`를 함께 보냄), 413 `too_large`, 429 `too_many_writes`, 500 `server_error`(데이터베이스 오류 등), 502 `provider_failed`.
 
 요청 주소의 출처가 `APP_ORIGIN`과 다르면 `start` 말고는 모두 404다. PR 미리보기나 배포마다 생기는 옛 주소에서 데이터를 만지지 못하게 한다.
 
@@ -155,6 +155,8 @@ Cloudflare 화면의 Preview와 Production에 **따로** 넣는다. 바꾼 뒤�
 
 공통 값: `response_type=code`, `client_id`, `redirect_uri=APP_ORIGIN/api/auth/{제공사}/callback`, `state`, `nonce`, `code_challenge`(verifier의 SHA-256), `code_challenge_method=S256`. 구글에 `access_type=offline`을 넣지 않는다. 오래 쓰는 토큰이 필요 없다.
 
+로그인에 필요한 값(카카오 키 네 개와 `ACCOUNT_SECRET`) 중 하나라도 비어 있으면 카카오로 보내지 않고 `/list?login=error`로 돌려보내며, 비어 있는 값의 **이름만** 기록한다. 관리자 키가 없는 채로 가입을 받으면 탈퇴를 시킬 수 없기 때문이다.
+
 PKCE는 두 회사 모두 공개 설정 문서(`openid-configuration`)에 S256 지원으로 나오지만, 안내 문서의 요청 표에는 없다. 클라이언트 시크릿과 `state`가 이미 있으니, 미리보기에서 PKCE 때문에 막히면 빼고 이 문서에 적는다.
 
 ### 4.3 돌아옴
@@ -165,6 +167,8 @@ PKCE는 두 회사 모두 공개 설정 문서(`openid-configuration`)에 S256 �
 4. `id_token`의 가운데 조각을 읽어 `iss`, `aud`, `exp`(지금보다 뒤), `nonce`를 확인하고 `sub`를 꺼낸다. `sub`는 1~255자 글자여야 한다. 하나라도 틀리면 `/list?login=error`.
 5. 받은 토큰은 여기서 모두 버린다. 저장하지도, 기록에 남기지도 않는다.
 6. `(제공사, sub)`인 회원이 있으면 로그인 상태를 만들고 `/list?login=ok`. 없으면 **아직 아무것도 저장하지 않고** 가입 쿠키를 만들어 `/list?login=new`.
+
+로그인하러 간 사이에 `paused`로 바뀌었으면 `/list?login=error`로 돌려보낸다.
 
 서명 검사를 따로 하지 않는 이유: `id_token`을 브라우저를 거치지 않고 토큰 주소에서 HTTPS와 시크릿으로 직접 받는다. 구글 문서도 이 경우 토큰이 구글에서 왔다고 믿어도 된다고 한다. 앞으로 브라우저가 보낸 `id_token`을 받게 된다면 반드시 서명까지 확인해야 한다.
 
@@ -201,7 +205,7 @@ PKCE는 두 회사 모두 공개 설정 문서(`openid-configuration`)에 S256 �
   - 스스로 밝히는 방식이라 거짓으로 체크하는 것까지 막지는 못한다. 알게 되면 지운다(7.5).
   - 이미 가입한 사람에게는 다시 묻지 않는다.
 - `가입하고 저장하기`: 쿠키 서명과 만료를 확인하고 회원, 빈 리스트, 로그인 상태를 `batch` 하나로 만든다. 두 번 눌러도 회원은 하나만 생긴다(5장 SQL).
-- `안 할래요`: 쿠키를 지운다. 카카오라면 연결 끊기도 부른다. 실패해도 저장한 것이 없으니 화면은 그대로 닫는다.
+- `안 할래요`: 쿠키를 지운다. 카카오라면 연결 끊기도 부른다. 실패해도 저장한 것이 없으니 화면은 그대로 닫는다. 다른 탭에서 이미 가입했다면 연결을 끊지 않는다.
 
 ### 4.6 로그인 상태
 
@@ -219,7 +223,7 @@ PKCE는 두 회사 모두 공개 설정 문서(`openid-configuration`)에 S256 �
 
 ### 4.8 버튼 모양
 
-- 카카오: 배경 `#FEE500`, 말풍선 심볼 `#000000`, 글자 `#000000` 85%, 모서리 12px, 문구 "카카오 로그인". 심볼은 콘솔의 [도구] > [리소스 다운로드]에서 받은 것을 쓴다.
+- 카카오: 배경 `#FEE500`, 말풍선 심볼 `#000000`, 글자 `#000000` 85%, 모서리 12px, 문구 "카카오 로그인". 심볼은 콘솔의 [도구] > [리소스 다운로드]에서 받은 것을 쓴다. **지금 버튼에는 글자만 있다.** 심볼은 비슷하게 그리지 않고, 운영자가 받은 파일을 공개 전에 넣는다.
 - 구글: 밝은 화면 배경 `#FFFFFF`, 테두리 `#747775` 1px, 글자 `#1F1F1F`. 어두운 화면 배경 `#131314`, 테두리 `#8E918F`, 글자 `#E3E3E3`. 표준 색 G 로고, 문구 "Google로 로그인".
 
 ### 4.9 언제 로그인을 받나
@@ -278,16 +282,15 @@ export function needsLogin(
 | `then` | 언제 | 돌아온 뒤 |
 |---|---|---|
 | `share` | 위와 같음 | 위와 같음 |
-| `view` | 받은 리스트를 보다가 로그인 | 적어 둔 `keys`와 `name`으로 받은 리스트를 다시 보여 준다 |
 | `save` | 담기에 로그인을 받기로 바꾼 뒤, 담으려다가 로그인 | `keys`를 담고 "담았어요"와 `보던 곳으로 돌아가기`를 보인다. 돌아갈 주소 `back`은 `/`로 시작하고 `//`나 `/\`로 시작하지 않을 때만 쓴다 |
 
-읽은 `keys`와 `name`은 `normalizeKeys`, `normalizeListName`을 거친다.
+받은 리스트를 보는 화면에는 로그인 버튼을 두지 않으므로 그 화면으로 돌아오는 경우는 만들지 않았다. 읽은 `keys`와 `name`은 `normalizeKeys`, `normalizeListName`을 거친다.
 
 **인스타그램 앱 안에서.** 인스타그램 화면은 크롬이나 사파리와 저장 공간이 다르다.
 
 - 카카오 로그인이 인스타그램 화면 안에서 끝나면 위의 순서가 그대로 된다.
 - 카카오톡 앱을 거쳐 크롬이나 사파리로 돌아오면 로그인 쿠키도 리스트도 거기에 없다. `expired` 안내에 "처음에 열었던 앱으로 돌아가면 담아 둔 리스트가 그대로 있어요"를 덧붙인다. 인스타그램 쪽의 리스트와 기록은 지우지 않는다.
-- 그래도 로그인이 안 되는 사람을 위해 안내 아래에 `크롬이나 사파리에서 이어서 하기`를 둔다. 담은 장소와 이름이 든 `/list?p=…&n=…` 주소를 복사해 준다. 다른 브라우저에 붙이면 받은 리스트로 열리고, `모두 담기`를 누른 뒤 거기서 로그인하고 공유한다. 앱 안의 브라우저에서 리스트를 잃지 않게 하려는 단 하나의 예외다. 구글 안내의 주소 복사(4.7)도 이 주소를 쓴다.
+- 그래도 로그인이 안 되는 사람을 위해, 앱 안의 브라우저로 보일 때만(4.7의 User-Agent) 안내 아래에 `크롬이나 사파리에서 이어서 하기`를 둔다. 담은 장소와 이름이 든 `/list?p=…&n=…` 주소를 복사해 준다. 다른 브라우저에 붙이면 받은 리스트로 열리고, `모두 담기`를 누른 뒤 거기서 로그인하고 공유한다. 앱 안의 브라우저에서 리스트를 잃지 않게 하려는 단 하나의 예외다. 구글 안내의 주소 복사(4.7)도 이 주소를 쓴다.
 
 **예전 링크.** 로그인이 생기기 전에 만든 `/list?p=…`와 `/list?p=…&n=…`는 형식이 그대로라 계속 열린다. 받은 사람에게 로그인을 묻지 않고, 언제 만든 링크인지 따지지 않는다. 새로 만드는 링크도 같은 형식이다.
 
@@ -360,7 +363,7 @@ INSERT INTO sessions (token_hash, user_id, created_at, expires_at)
 SELECT ?, id, ?, ? FROM users WHERE provider = ? AND provider_user_id = ?;
 ```
 
-리스트 저장(한 줄도 안 바뀌면 다시 읽어 `version`이 다르면 409, 같으면 429):
+리스트 저장(한 줄도 안 바뀌면 다시 읽어 `version`이 다르면 409, 같으면 429). D1 문서가 쓰기 결과의 `results`는 비어 있다고 적어서 `RETURNING`을 쓰지 않고 `meta.changes`로 바뀐 줄 수를 본다:
 
 ```sql
 UPDATE lists
@@ -368,8 +371,7 @@ SET name = ?1, place_keys = ?2, version = version + 1, updated_at = ?3,
     write_count = CASE WHEN write_day = ?4 THEN write_count + 1 ELSE 1 END,
     write_day = ?4
 WHERE user_id = ?5 AND version = ?6
-  AND NOT (write_day = ?4 AND write_count >= ?7)
-RETURNING version;
+  AND NOT (write_day = ?4 AND write_count >= ?7);
 ```
 
 `?4`는 UTC 날짜(`2026-12-22`), `?7`은 300이다. 한 사람이 하루 쓰기 한도를 다 써 버리지 못하게 한다.
@@ -436,7 +438,7 @@ export function mergeName(base: string | null, local: string, remote: string): s
 6. 답을 기다리는 사이 이 기기에서 바뀐 것을 살린다. `mergeKeys(sent, 지금 기기 값, 저장된 값)`을 기기에 쓴다. 이름도 같다.
 7. `base`와 `version`을 **저장된 값**으로 바꾼다. 기기 값이 그 사이 달라졌다면 다시 3번으로 간다.
 
-- 언제: 페이지를 열 때, 화면으로 돌아올 때, 리스트가 바뀌고 2초 뒤. 이름은 글자마다 저장되므로 2초를 기다려 묶는다.
+- 언제: 페이지를 열 때, 화면으로 돌아올 때, 끊긴 연결이 돌아올 때, 리스트가 바뀌고 2초 뒤. 이름은 글자마다 저장되므로 2초를 기다려 묶는다.
 - 탭이 여러 개면 `navigator.locks`로 하나만 돌린다. 없는 브라우저에서는 그냥 돌린다. 겹쳐도 409로 다시 합쳐진다.
 - 실패하면 바로 되풀이하지 않는다. 다음에 페이지를 열거나 돌아올 때 다시 한다.
 - 서버는 받은 `keys`를 `normalizeKeys`에 넣은 결과와 똑같을 때만 받는다. 이름은 `normalizeListName`을 거쳐 저장한다. 본문은 20KB까지다. 장소가 실제로 있는지는 보지 않는다. 화면이 모르는 장소를 이미 걸러 준다.
@@ -486,7 +488,7 @@ export function mergeName(base: string | null, local: string, remote: string): s
 2. `app_id`가 `KAKAO_APP_ID`인지, `user_id`가 숫자인지 확인한다. 아니면 아무것도 지우지 않고 200. 데브톡에 `user_id`가 빠져 왔다는 글이 있었고 카카오는 그런 일이 없다고 답했다. 빠졌다는 사실만 기록한다.
 3. `DELETE FROM users WHERE provider = 'kakao' AND provider_user_id = ?`. 없는 회원이어도 200.
 
-본문은 폼 형식으로 읽는다. 알림을 놓치면 데이터가 남고, 2년 동안 안 쓰면 7.3의 정리에서 지워진다.
+본문은 폼 형식으로 읽는다. 지우다가 데이터베이스가 실패해도 200으로 답하고 실패했다는 사실만 기록한다. 카카오 문서가 오류가 나도 200으로 답하라고 하고, 응답 실패가 되풀이되면 알림을 멈춘다. 우리가 탈퇴로 연결을 끊을 때는 이 알림이 오지 않는다고 문서에 적혀 있다. 알림을 놓치면 데이터가 남고, 2년 동안 안 쓰면 7.3의 정리에서 지워진다.
 
 ### 7.3 오래된 것 정리
 
@@ -550,12 +552,12 @@ D1 대신 Node 22에 들어 있는 SQLite를 쓴다. 새 패키지가 필요 없
 
 시험용 서버(`scripts/serve-out.mjs`)는 함수를 돌리지 않는다. `page.route("**/api/**")`로 흉내 낸다.
 
-- 빌드 명령에 `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao`를 넣는다. PR 7에서 `kakao,google`로 바꾼다. 카카오만 켠 화면에 구글 버튼이 없는 것도 확인한다. 지금 있는 시험은 PR #64의 공유 시험만 빼고 그대로 통과해야 한다. 공유 시험은 로그인한 상태를 넣어 돌린다.
+- `playwright.config.ts`가 로그인을 끈 빌드와 `kakao`를 켠 빌드를 함께 띄운다. PR 7에서 `kakao,google`로 바꾼다. 카카오만 켠 화면에 구글 버튼이 없는 것도 확인한다. 공유와 QR 시험은 로그인한 기록을 넣어 돌린다.
 - 로그인 안 한 사람이 첫 화면, 도시, 장소, `/list`를 열 때 `/api` 요청이 0건이다.
 - 처음 로그인하면 합쳐진다. 다른 기기에서 뺀 것이 빠진다. 끊겼다 이어지면 다시 저장된다. 100곳 초과, 다른 계정, 로그아웃, 탈퇴 화면.
 - 공유: 로그인 안 한 사람이 링크와 QR을 누르면 안내가 뜨고 주소가 만들어지지 않는다. 로그인하고 돌아오면 `아까 고른 5곳`이 그대로 나간다. 취소해도 리스트가 남는다. 받은 링크와 이름 없는 예전 링크는 로그인 없이 열리고 `모두 담기`가 된다.
 - 담기에 로그인을 받는 설정은 켠 빌드가 따로 필요하다. 브라우저 시험은 하지 않고 단위 시험과 미리보기(9.3)로 확인한다.
-- 꺼진 상태는 CI에서 값 없이 한 번 더 빌드해 `out/`에 `/api/auth/`가 없는지 찾는 단계로 확인한다. 끈 코드가 빌드에서 빠지도록 조건은 `process.env.NEXT_PUBLIC_ACCOUNT_PROVIDERS`를 직접 읽는 상수로 둔다. 다른 코드가 남아 이 확인이 안 맞으면, 꺼진 빌드를 열어 로그인 칸이 없는지 보는 시험으로 바꾼다. 이 꺼진 빌드에서 PR #64의 공유 시험을 고치지 않은 채로 돌려, 공개 전에는 공유가 그대로인지 확인한다.
+- 꺼진 상태는 `login-off` 프로젝트가 끈 빌드를 열어 확인한다. 로그인에 관한 글자와 `/api` 요청이 없고, `/privacy`가 없고, 공유가 로그인 없이 되는지 본다.
 
 ### 9.3 미리보기에서 손으로
 
@@ -584,11 +586,11 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 | 6. (나중에) 주소 옮기기 | 10.1 | `src/components/AddressMoved.tsx`, `src/app/layout.tsx` | 옛 주소 흉내에서 담은 리스트가 새 주소로 감. `NEXT_PUBLIC_OLD_ORIGIN`이 없으면 아무 일도 없음 |
 | 7. (나중에) 구글 | 4.4, 4.7 | `server/account/providers.ts`, `AccountPanel.tsx` | 같은 칸에서 구글로도 됨 |
 
-- 1번 안의 파일: `router.ts`(주소 나누기), `providers.ts`, `oauth.ts`, `cookies.ts`, `sessions.ts`, `lists.ts`, `deletion.ts`, `config.ts`(환경 변수 읽기), `schema/0001_account.sql`.
+- 1번 안의 파일: `router.ts`(주소 나누기), `providers.ts`, `kakao.ts`(연결 끊기와 알림), `oauth.ts`, `cookies.ts`, `sessions.ts`, `lists.ts`, `deletion.ts`, `config.ts`(환경 변수 읽기), `http.ts`, `crypto.ts`, `db.ts`, `schema/0001_account.sql`. 시험 도우미는 `testing.ts`다. 켜고 끄는 값을 읽는 규칙은 화면과 함께 쓰도록 `src/lib/account.ts`에 둔다.
 - 2번과 3번 사이에는 로그인해도 리스트가 저장되지 않는다. 공개 환경에는 켜지 않는다.
 - 3번에서 `/list` 아래의 "이 기기에만 저장돼요" 문구를 로그인 상태에 맞게 바꾼다. 로그인했으면 "계정에 저장돼요. 다른 기기에서도 보여요."
 - **첫 공개는 1~5번이다.** 6번과 7번은 도메인을 사기로 한 뒤에 시작한다. 6번은 옮기기 전에 나가 있어야 하고, 7번은 옮긴 뒤 공개한다.
-- 5번은 첫 화면이 바뀌므로 전후 사진을 넣는다. 제공사 값이 있는데 `NEXT_PUBLIC_OPERATOR_NAME`이나 `NEXT_PUBLIC_PRIVACY_CONTACT`가 비어 있으면 빌드를 실패시킨다.
+- 5번은 첫 화면이 바뀌므로 전후 사진을 넣는다. 제공사 값이 있는데 `NEXT_PUBLIC_OPERATOR_NAME`이나 `NEXT_PUBLIC_PRIVACY_CONTACT`가 비어 있으면 빌드를 실패시킨다. 처리방침에 정하지 않은 것(`src/lib/privacy.ts`의 `PRIVACY_OPEN_ITEMS`)이 남아 있으면 `release` 배포에서도 실패시키고, 그동안 화면에 초안이라고 적는다.
 - 켜고 끄기, 새 폴더, D1 이야기는 `docs/02_ARCHITECTURE.md`와 `docs/06_DEPLOYMENT.md`에도 1번 PR에서 짧게 더한다.
 
 계정 칸 문구:
@@ -731,10 +733,12 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 
 ### A. PR 1이 합쳐지기 전: 카카오 시험
 
+Cloudflare에 넣은 값은 그다음 배포부터 적용된다. 12번까지 먼저 하고 PR 1을 합치면 따로 다시 배포하지 않아도 된다.
+
 **카카오디벨로퍼스 (developers.kakao.com)**
 
-1. 카카오계정으로 로그인한다. 처음이면 개발자 등록 화면과 약관이 나온다. 읽고 직접 동의한다. 이어서 앱을 만든다. 앱 이름 `고덕링크 시험`, 회사명과 카테고리를 넣는다. 사업자등록과 비즈 앱 전환은 하지 않는다.
-2. [앱] > [일반]에서 **앱 ID**를 적어 둔다.
+1. 카카오계정으로 로그인한다. 처음이면 개발자 등록 화면과 약관이 나온다. 읽고 직접 동의한다. 앱 목록에서 [앱 생성]을 누르고 앱 이름 `고덕링크 시험`, 회사명(개인이면 본인을 나타내는 이름), 카테고리를 넣는다. 앱 대표 도메인을 물으면 `https://main.gaodelink.pages.dev`. 운영 정책 확인은 읽고 직접 체크한 뒤 [저장]. 사업자등록과 비즈 앱 전환은 하지 않는다.
+2. 앱 관리 화면 위쪽에 보이는 **앱 ID**(숫자)를 확인한다.
 3. [앱] > [플랫폼 키] > [REST API 키]를 연다.
    - 카카오 로그인 리다이렉트 URI에 `https://main.gaodelink.pages.dev/api/auth/kakao/callback`을 넣고 저장한다. 끝에 `/`를 붙이지 않는다.
    - **REST API 키**와 **클라이언트 시크릿**을 확인한다. 시크릿은 켜진 상태 그대로 둔다.
@@ -742,7 +746,7 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 4. [카카오 로그인] > [사용 설정]에서 상태를 **ON**으로 바꾼다.
 5. [카카오 로그인] > [OpenID Connect]에서 상태를 **ON**으로 바꾼다.
 6. [카카오 로그인] > [동의항목]은 닉네임, 이메일을 포함해 아무것도 켜지 않는다.
-7. [앱] > [어드민 키]에서 키를 확인한다. 허용 API를 고를 수 있으면 **연결 끊기**만 남긴다. IP는 비워 둔다.
+7. [앱] > [어드민 키]에서 키를 확인한다. [사용 가능 API]에서 [특정 API 사용 가능]을 고르고 **연결 끊기**만 남긴다. 목록에 없으면 [모든 API 사용 가능]으로 둔다. [호출 허용 IP 주소]는 비워 둔다. 이 메뉴는 앱을 만든 계정만 볼 수 있다.
 
 네 값은 이렇게 옮긴다. 화면에서 복사해 Cloudflare에 바로 붙이고 다른 곳에 저장하지 않는다.
 
@@ -755,7 +759,7 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 
 **Cloudflare**
 
-8. D1 SQL database 화면에서 [Create Database]. 이름 `gaodelink-account-preview`, Location은 **Asia-Pacific**. 나중에 위치를 바꿀 수 있는지는 문서에 없으니 처음에 고른다.
+8. D1 SQL database 화면에서 [Create Database]. 이름 `gaodelink-account-preview`, Location은 **Asia-Pacific**, [Create]. 나중에 위치를 바꿀 수 있는지는 문서에 없으니 처음에 고른다.
 9. 만든 데이터베이스의 [Console]에 `server/account/schema/0001_account.sql` 내용을 붙이고 [Execute]. [Tables]에 `users`, `sessions`, `lists`가 보이면 된다. SQL은 5장 첫 상자와 같다.
 10. [Workers & Pages] > gaodelink > [Settings] > [Bindings] > [Add] > [D1 database bindings]. **Preview** 환경에 이름 `DB`, 데이터베이스는 8번 것.
 11. [Settings] > [Variables and Secrets]의 **Preview**에 3장 표의 카카오 값, `APP_ORIGIN`, `ACCOUNT_SECRET`, `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao`, 운영자 이름과 연락처 자리의 `시험`을 넣는다. 표에서 "비밀"인 것은 [Encrypt]를 누른다. `ACCOUNT_SECRET`은 맥 터미널에서 `openssl rand -base64 32`로 만든다.
@@ -763,7 +767,9 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 
 **PR 1이 `main`에 합쳐진 뒤**
 
-13. 카카오 [앱] > [웹훅] > [연결 해제 웹훅]에 `https://main.gaodelink.pages.dev/api/webhooks/kakao/unlink`를 **POST**로 등록한다.
+13. `https://main.gaodelink.pages.dev/api/me`를 연다. `{"user":null}`이 보이면 데이터베이스 연결이 맞다. `not_found`면 10~11번 값이 Preview에 없거나 아직 배포 전이고, `server_error`면 9번의 표가 없다.
+14. `https://main.gaodelink.pages.dev/api/auth/kakao/start`를 연다. 카카오 로그인 뒤 주소가 `/list?login=new`로 끝나면 키가 모두 맞다. 아직 가입 화면이 없어 아무것도 저장되지 않는다.
+15. 카카오 [앱] > [웹훅] > [연결 해제 웹훅] > [웹훅 등록]에 `https://main.gaodelink.pages.dev/api/webhooks/kakao/unlink`를 **POST**로 등록한다.
 
 ### B. 카카오 공개 (지금 주소에서)
 
@@ -832,9 +838,8 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 | 구글이 `openid`만으로 로그인을 받아 주는지. 문서는 `profile`이나 `email`을 함께 넣으라고 한다 | PR 7 미리보기 |
 | 두 회사의 PKCE. 공개 설정에는 있고 안내 문서의 요청 표에는 없다 | PR 1, PR 7 미리보기 |
 | 구글 시험 프로젝트에 `main.gaodelink.pages.dev`를 돌아올 주소로 넣을 수 있는지. 공용 도메인을 어떻게 다루는지 문서에 분명하지 않다 | 12장 D의 4번 |
-| 카카오 관리자 키의 허용 API 목록에 연결 끊기가 따로 있는지 | 12장 A의 7번 |
+| 카카오 어드민 키의 [사용 가능 API] 목록에 연결 끊기가 따로 있는지. 고르는 칸이 있는 것까지는 문서에서 봤다 | 12장 A의 7번 |
 | 인스타그램과 카카오톡 앱 안에서 카카오 로그인이 같은 화면으로 돌아오는지, 그동안 담은 리스트가 그 앱 안에 남아 있는지 | 9.3의 폰 확인 |
-| 우리가 연결 끊기를 불렀을 때도 카카오가 알림을 보내는지. 와도 문제없게 설계했다 | PR 1 미리보기 |
 | 주소를 옮긴 뒤에도 카카오 회원번호가 그대로인지. 앱이 같으니 그대로일 것으로 봤다 | 12장 C의 7번 |
 | Bulk Redirects가 미리보기 주소까지 넘기는지 | 12장 C의 9번 |
 | 카카오 앱의 소유자가 바뀌면 회원번호가 그대로인지. 카카오가 답하지 않았다 | 앱을 넘길 일이 생기면 |

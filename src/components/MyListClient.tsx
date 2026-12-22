@@ -2,19 +2,19 @@
 
 import Link from "next/link";
 import { useMemo, useState, useSyncExternalStore } from "react";
+import AccountPanel, { AccountNotice, useAccount } from "@/components/AccountPanel";
 import AmapOpenButton from "@/components/AmapOpenButton";
 import { ChainNote, MapButtonLabel } from "@/components/MapButtonLabel";
 import PhoneQrButton from "@/components/PhoneQrButton";
+import { AfterLoginCard, CopyByHand, shareList, ShareLoginCard, shareUrlOf } from "@/components/ShareList";
 import { useMyList } from "@/components/useMyList";
-import { isMobileUserAgent } from "@/lib/amap";
-import { copyToClipboard } from "@/lib/clipboard";
+import { ACCOUNT_ENABLED, mustLogIn } from "@/lib/accountClient";
 import { CATEGORY_LABELS } from "@/lib/constants";
 import { getMapTarget, type MapTargetPlace } from "@/lib/mapTarget";
 import {
   MY_LIST_NAME_MAX,
   SHARE_NAME_PARAM,
   SHARE_PARAM,
-  buildShareUrl,
   decodeShare,
   normalizeListName,
   readListName,
@@ -45,19 +45,6 @@ const readSearch = () => window.location.search;
 const readSearchOnServer = () => "";
 const readNameOnServer = () => "";
 
-/** 폰의 기본 공유창을 연다. 공유창이 없거나 열지 못했으면 false. 그냥 닫은 것은 실패로 보지 않는다. */
-async function openShareSheet(data: ShareData): Promise<boolean> {
-  if (typeof navigator.share !== "function" || !isMobileUserAgent(navigator.userAgent)) return false;
-  try {
-    await navigator.share(data);
-    return true;
-  } catch (error) {
-    // AbortError: 사용자가 닫음, InvalidStateError: 공유창이 이미 떠 있음
-    const name = error instanceof DOMException ? error.name : "";
-    return name === "AbortError" || name === "InvalidStateError";
-  }
-}
-
 export default function MyListClient({
   places,
   regions,
@@ -66,8 +53,10 @@ export default function MyListClient({
   regions: RegionLabel[];
 }) {
   const { keys, toggle, addMany } = useMyList();
+  const account = useAccount();
   const [copied, setCopied] = useState(false);
   const [copyFailed, setCopyFailed] = useState(false);
+  const [askingLogin, setAskingLogin] = useState(false);
   const [dismissed, setDismissed] = useState(false);
 
   // 입력 중에는 친 그대로 보여 주고(띄어쓰기, 한글 조합), 저장과 공유에는 다듬은 이름을 쓴다.
@@ -101,18 +90,20 @@ export default function MyListClient({
   const notSavedYet = shown.filter((place) => !keys.includes(place.key));
 
   const regionLabel = (id: string) => regions.find((region) => region.id === id)?.label_ko ?? id;
-  const shareUrl = () => buildShareUrl(window.location.origin, shown.map((p) => p.key), listName);
+  const current = { name: listName, keys: shown.map((place) => place.key) };
+  const shareUrl = () => shareUrlOf(current);
+  /** 링크도 QR도 같은 주소를 담고 있어서 똑같이 로그인을 받는다. */
+  const askLoginFirst = () => {
+    const ask = mustLogIn("share");
+    setAskingLogin(ask);
+    return ask;
+  };
 
   const handleShare = async () => {
-    const url = shareUrl();
-    const title = listName || "내 리스트";
-    if (await openShareSheet({ title, text: `${title} (${shown.length}곳)`, url })) {
-      setCopyFailed(false);
-      return;
-    }
-    const ok = await copyToClipboard(url);
-    setCopyFailed(!ok);
-    if (ok) {
+    if (askLoginFirst()) return;
+    const result = await shareList(current);
+    setCopyFailed(result === "failed");
+    if (result === "copied") {
       setCopied(true);
       setTimeout(() => setCopied(false), 1600);
     }
@@ -120,12 +111,13 @@ export default function MyListClient({
 
   const handleSaveAll = () => {
     // 비어 있던 리스트에 통째로 담을 때만 받은 이름도 가져온다 (PC에서 폰으로 옮길 때).
-    if (keys.length === 0 && !savedName && sharedName) writeListName(sharedName);
+    if (keys.length === 0 && !savedName && sharedName && !mustLogIn("save")) writeListName(sharedName);
     addMany(shown.map((place) => place.key));
   };
 
   return (
     <div className="space-y-6">
+      {ACCOUNT_ENABLED && !isShared && <AccountNotice account={account} />}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="min-w-0">
           {isShared && sharedName && (
@@ -151,6 +143,7 @@ export default function MyListClient({
               {/* PC에서 담은 목록을 폰으로 옮긴다. */}
               <PhoneQrButton
                 getUrl={shareUrl}
+                onBeforeOpen={() => !askLoginFirst()}
                 description="폰 카메라로 찍으면 이 리스트가 폰에서 열려요. 폰에서 ‘내 리스트에 모두 담기’를 누르세요."
                 className={`hidden items-center border-[color:var(--ring)]/30 bg-transparent md:inline-flex ${OUTLINE_PILL}`}
               />
@@ -164,6 +157,13 @@ export default function MyListClient({
             </div>
           ))}
       </div>
+
+      {!isShared && account.pending && (
+        <AfterLoginCard pending={account.pending} current={current} onClose={account.closePending} />
+      )}
+      {!isShared && shown.length > 0 && askingLogin && !account.record && (
+        <ShareLoginCard list={current} onClose={() => setAskingLogin(false)} />
+      )}
 
       {!isShared && shown.length > 0 && (
         <div className="space-y-3">
@@ -184,22 +184,7 @@ export default function MyListClient({
               className="min-h-11 w-full rounded-xl border-[1.5px] border-[color:var(--ring)]/30 bg-[color:var(--field)] px-3.5 text-base font-medium outline-none placeholder:text-[color:var(--muted)] focus:border-[color:var(--point-strong)]"
             />
           </label>
-          {copyFailed && (
-            <div
-              role="alert"
-              className="max-w-md rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-4"
-            >
-              <p className="text-sm font-bold">링크를 복사하지 못했어요. 아래 주소를 직접 복사해 주세요.</p>
-              <textarea
-                readOnly
-                rows={3}
-                aria-label="공유 주소"
-                value={shareUrl()}
-                onFocus={(event) => event.currentTarget.select()}
-                className="mt-2 w-full resize-none break-all rounded-xl border-[1.5px] border-[color:var(--ring)]/30 bg-[color:var(--field)] p-3 text-base outline-none focus:border-[color:var(--point-strong)]"
-              />
-            </div>
-          )}
+          {copyFailed && <CopyByHand url={shareUrl()} />}
         </div>
       )}
 
@@ -329,7 +314,14 @@ export default function MyListClient({
           내 리스트 보기
         </button>
       ) : (
-        shown.length > 0 && (
+        shown.length > 0 &&
+        (ACCOUNT_ENABLED && account.record ? (
+          account.saving && (
+            <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:text-sm">
+              계정에 저장돼요. 다른 기기에서도 보여요.
+            </p>
+          )
+        ) : (
           <>
             <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:hidden">
               이 기기에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요.
@@ -338,8 +330,10 @@ export default function MyListClient({
               이 브라우저에만 저장돼요. 여행 중에는 &quot;폰으로 보내기&quot;로 폰에 옮겨 두세요.
             </p>
           </>
-        )
+        ))
       )}
+
+      {ACCOUNT_ENABLED && !isShared && <AccountPanel account={account} />}
     </div>
   );
 }

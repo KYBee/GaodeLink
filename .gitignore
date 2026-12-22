@@ -4,11 +4,16 @@ node_modules/
 # Next.js
 .next/
 out/
+out-login-off/
 tsconfig.tsbuildinfo
 
 # env files
 .env
 .env.*
+
+# Cloudflare 로컬 시험용 비밀 값
+.dev.vars*
+.wrangler/
 
 # logs
 npm-debug.log*
