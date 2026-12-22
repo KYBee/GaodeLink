@@ -8,12 +8,7 @@ export interface PrivacySettings {
  * 아직 정하지 않은 것. 하나라도 남아 있으면 처리방침에 "초안"이라고 보이고, 실제 사이트에서는 로그인을 켤 수 없다.
  * 정하면 여기서 지우고 src/app/privacy/page.tsx 의 [ ] 자리를 채운다.
  */
-export const PRIVACY_OPEN_ITEMS: string[] = [
-  "Cloudflare 연락처",
-  "데이터베이스가 있는 나라",
-  "시행 날짜",
-  "법률 검토",
-];
+export const PRIVACY_OPEN_ITEMS: string[] = [];
 
 /** 로그인을 켠 채로 빠진 값이 있으면 배포를 멈춘다. 로그인이 꺼져 있으면 null 이고 처리방침 페이지도 없다. */
 export function readPrivacySettings(
