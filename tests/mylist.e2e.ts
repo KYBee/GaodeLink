@@ -22,7 +22,7 @@ test("the map opens straight from a list card without visiting the detail page",
   );
   await page.goto("/dalian/food");
   const card = page.locator("article").filter({ hasText: "시딩" });
-  await card.getByRole("button", { name: "지도에서 지점 선택", exact: true }).click();
+  await card.getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true }).click();
   // PC에서는 폰으로 넘기는 QR 창이 먼저 뜬다.
   const dialog = page.getByRole("dialog", { name: "폰으로 열기" });
   await expect(dialog).toBeVisible();
@@ -84,6 +84,17 @@ test("a received name does not replace the name I already gave my list", async (
   await page.getByRole("button", { name: "내 리스트 보기" }).click();
   await expect(page.getByRole("heading", { name: /내 리스트\s*2곳/ })).toBeVisible();
   await expect(page.getByLabel("리스트 이름")).toHaveValue("내 여행");
+});
+
+test("map buttons look the same whether or not a place has branches", async ({ page }) => {
+  await page.goto("/list?p=dalian/xi-ding,shanghai/shanghai-the-bund");
+  const chain = page.getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true });
+  const single = page.getByRole("button", { name: "지도 열기", exact: true });
+  await expect(chain).toBeVisible();
+  await expect(page.getByText("지점 여러 곳", { exact: true }).filter({ visible: true })).toHaveCount(1);
+  const [a, b] = [await chain.boundingBox(), await single.boundingBox()];
+  expect(Math.abs(a!.width - b!.width)).toBeLessThan(1);
+  expect(Math.abs(a!.height - b!.height)).toBeLessThan(1);
 });
 
 test.describe("sharing my list", () => {

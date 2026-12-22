@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AmapOpenButton from "@/components/AmapOpenButton";
+import { ChainNote, MapButtonLabel } from "@/components/MapButtonLabel";
 import BundleSaveAll from "@/components/BundleSaveAll";
 import PhoneQrButton from "@/components/PhoneQrButton";
 import SiteHeader from "@/components/SiteHeader";
@@ -93,6 +94,7 @@ export default async function BundlePage({
                     {place.name_zh}
                   </span>
                   <span className="text-sm font-bold md:text-lg">{place.name_ko}</span>
+                  <ChainNote target={target} />
                   {place.short_desc && (
                     <span className="text-xs text-[color:var(--muted)] md:text-sm">{place.short_desc}</span>
                   )}
@@ -101,7 +103,7 @@ export default async function BundlePage({
                   place={target.place}
                   className="min-h-11 shrink-0 whitespace-nowrap rounded-xl bg-[color:var(--point-strong)] px-4 text-[15px] font-bold text-white transition hover:opacity-90 md:min-h-12 md:rounded-[14px] md:px-5"
                 >
-                  {target.label}
+                  <MapButtonLabel target={target} />
                 </AmapOpenButton>
               </li>
             );

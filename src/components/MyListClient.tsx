@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState, useSyncExternalStore } from "react";
 import AmapOpenButton from "@/components/AmapOpenButton";
+import { ChainNote, MapButtonLabel } from "@/components/MapButtonLabel";
 import PhoneQrButton from "@/components/PhoneQrButton";
 import { useMyList } from "@/components/useMyList";
 import { isMobileUserAgent } from "@/lib/amap";
@@ -236,11 +237,12 @@ export default function MyListClient({
                       {place.name_zh}
                     </span>
                     <span className="break-words text-base font-bold">{place.name_ko}</span>
+                    <ChainNote target={target} />
                   </Link>
                 </div>
                 <div className="flex shrink-0 gap-2">
                   <AmapOpenButton place={target.place} className={MAP_BUTTON}>
-                    {target.label}
+                    <MapButtonLabel target={target} />
                   </AmapOpenButton>
                   {!isShared && (
                     <button
@@ -288,12 +290,13 @@ export default function MyListClient({
                       {place.name_zh}
                     </span>
                     <span className="break-words text-[15px] font-bold">{place.name_ko}</span>
+                    <ChainNote target={target} />
                   </Link>
                   <AmapOpenButton
                     place={target.place}
                     className="min-h-11 shrink-0 rounded-xl bg-[color:var(--point-strong)] px-4 text-[15px] font-bold text-white"
                   >
-                    {target.label}
+                    <MapButtonLabel target={target} />
                   </AmapOpenButton>
                   {!isShared && (
                     <button

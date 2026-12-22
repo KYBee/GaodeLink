@@ -1,5 +1,6 @@
 import Link from "next/link";
 import AmapOpenButton from "@/components/AmapOpenButton";
+import { ChainNote, MapButtonLabel } from "@/components/MapButtonLabel";
 import { getMapTarget, type MapTargetPlace } from "@/lib/mapTarget";
 import type { SearchItem } from "@/lib/search";
 
@@ -15,6 +16,7 @@ export default function SearchResultCard({ item }: { item: SearchItem }) {
           {item.name_zh}
         </span>
         <h2 className="break-words text-[15px] font-bold">{item.name_ko}</h2>
+        <ChainNote target={target} />
         {item.short_desc && (
           <span className="text-xs leading-normal text-[color:var(--muted)]">{item.short_desc}</span>
         )}
@@ -23,7 +25,7 @@ export default function SearchResultCard({ item }: { item: SearchItem }) {
         place={target.place}
         className="min-h-11 max-w-[7.5rem] shrink-0 break-keep rounded-[14px] bg-[color:var(--point-strong)] px-4 py-2 text-[15px] font-bold leading-tight text-white transition hover:opacity-90"
       >
-        {target.label}
+        <MapButtonLabel target={target} />
       </AmapOpenButton>
     </article>
   );
