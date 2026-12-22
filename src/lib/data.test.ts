@@ -13,8 +13,11 @@ describe("bundles in data/bundles.json", () => {
     }
   });
 
-  it("the live site ships no example bundle (KYBee fills bundles from places actually visited)", () => {
-    expect(data.bundles).toEqual([]);
+  it("live bundles only hold places KYBee actually visited (each has a 가 본 후기 post)", async () => {
+    const { getPostsForPlace } = await import("./placePosts");
+    for (const bundle of data.bundles) {
+      for (const key of bundle.places) expect(getPostsForPlace(key).length, `${bundle.id}: ${key}`).toBeGreaterThan(0);
+    }
   });
 });
 
