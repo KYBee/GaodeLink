@@ -47,7 +47,8 @@ test("a newcomer joins only after ticking the age box", async ({ page, context }
   await card.getByLabel("만 14세 이상이에요").check();
   await join.click();
 
-  await expect(page.getByRole("status")).toHaveText("가입했어요.");
+  await expect(page.getByRole("status")).toHaveText("가입했어요. 이 기기에 있던 1곳을 계정에 더했어요.");
+  expect(account.list.keys).toEqual(["dalian/xi-ding"]);
   await expect(panel(page)).toContainText("카카오로 로그인했어요");
   await expect(panel(page)).toContainText("문의용 번호: 11111111");
   await expect(page.getByRole("heading", { name: /내 리스트\s*1곳/ })).toBeVisible();
@@ -81,7 +82,7 @@ test("logging out empties this device", async ({ page, context }) => {
   await account.attach(context);
   await saveOnThisDevice(page, ["dalian/xi-ding"]);
   await page.goto("/list?login=ok");
-  await expect(page.getByRole("status")).toHaveText("로그인했어요.");
+  await expect(page.getByRole("status")).toHaveText("로그인했어요. 이 기기에 있던 1곳을 계정에 더했어요.");
   await panel(page).getByRole("button", { name: "로그아웃" }).click();
   await expect(page.getByRole("status")).toHaveText("로그아웃했어요.");
   await expect(page.getByText("아직 담은 장소가 없어요")).toBeVisible();

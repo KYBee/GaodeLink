@@ -1,5 +1,7 @@
 import "./globals.css";
 import type { Metadata } from "next";
+import AccountSync from "@/components/AccountSync";
+import { ACCOUNT_ENABLED } from "@/lib/accountClient";
 import { SHARE_IMAGE, SITE_ICONS } from "@/lib/seo";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_TITLE, SITE_URL } from "@/lib/site";
 
@@ -46,7 +48,10 @@ export default function RootLayout({
         {/* 저장해 둔 화면 모드를 첫 그리기 전에 적용해 깜빡임을 막는다. */}
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} />
       </head>
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        {children}
+        {ACCOUNT_ENABLED && <AccountSync />}
+      </body>
     </html>
   );
 }
