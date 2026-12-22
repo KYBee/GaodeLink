@@ -1,10 +1,18 @@
 // 화면에서 쓰는 로그인 도우미. 서버가 함께 쓰는 규칙은 account.ts 에 있다.
-import { isAccountProvider, parseAccountProviders, type AccountProvider } from "./account";
+import {
+  isAccountProvider,
+  needsLogin,
+  parseAccountProviders,
+  type AccountProvider,
+  type GatedAction,
+} from "./account";
 import { normalizeKeys, normalizeListName } from "./mylist";
 
 /** 비어 있으면 로그인에 관한 것은 아무것도 그리지 않고 서버도 부르지 않는다. */
 export const ACCOUNT_ENABLED = Boolean(process.env.NEXT_PUBLIC_ACCOUNT_PROVIDERS);
 export const ACCOUNT_LOGIN = parseAccountProviders(process.env.NEXT_PUBLIC_ACCOUNT_PROVIDERS);
+/** 담기에도 로그인을 받을지. 공개할 때는 켜지 않는다. */
+export const SAVE_REQUIRES_LOGIN = process.env.NEXT_PUBLIC_SAVE_REQUIRES_LOGIN === "1";
 
 export const ACCOUNT_STORAGE_KEY = "gaodelink:account:v1";
 const ACCOUNT_EVENT = "gaodelink:account";
@@ -80,6 +88,23 @@ export function subscribeAccount(onChange: () => void): () => void {
   };
 }
 
+/**
+ * 지금 로그인을 받아야 하는지. 서버에 묻지 않고 기기의 기록으로 본다.
+ * 폰의 공유창은 누른 바로 그때 열어야 하고, 신호가 약해도 담기와 공유는 되어야 한다.
+ */
+export function mustLogIn(action: GatedAction): boolean {
+  return needsLogin(action, {
+    providers: ACCOUNT_LOGIN.providers,
+    saveRequiresLogin: SAVE_REQUIRES_LOGIN,
+    hasAccount: parseAccountRecord(readRawAccount()) !== null,
+  });
+}
+
+/** 인스타그램, 카카오톡처럼 앱 안에서 열린 화면. 크롬이나 사파리와 저장 공간이 다르다. */
+export function isInAppBrowser(userAgent: string): boolean {
+  return /Instagram|FBAN|FBAV|KAKAOTALK|NAVER\(inapp|Line\/|; wv\)/.test(userAgent);
+}
+
 export type ApiResult<T> = { ok: true; data: T } | { ok: false; error: string; list?: RemoteList };
 
 /** 서버가 답하지 않거나 답을 읽을 수 없으면 error 는 "offline". */
@@ -111,11 +136,17 @@ const LOGIN_NOTICES: Record<string, string> = {
 };
 
 /** 카카오에서 돌아온 주소(/list?login=...)를 읽는다. 모르는 값은 무시한다. */
-export function readLoginResult(search: string): { signUp: boolean; signedIn: boolean; notice: string } {
+export function readLoginResult(search: string): {
+  signUp: boolean;
+  signedIn: boolean;
+  cancelled: boolean;
+  notice: string;
+} {
   const value = new URLSearchParams(search).get("login") ?? "";
   return {
     signUp: value === "new",
     signedIn: value === "ok",
+    cancelled: value === "cancel",
     notice: Object.hasOwn(LOGIN_NOTICES, value) ? LOGIN_NOTICES[value] : "",
   };
 }

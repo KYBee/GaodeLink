@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { callApi, parseAccountRecord, readLoginResult } from "./accountClient";
+import { callApi, isInAppBrowser, parseAccountRecord, readLoginResult } from "./accountClient";
 
 describe("기기에 적어 둔 로그인 기록", () => {
   it("적은 그대로 읽는다", () => {
@@ -32,17 +32,25 @@ describe("기기에 적어 둔 로그인 기록", () => {
 
 describe("로그인하고 돌아온 주소", () => {
   it("값마다 안내가 다르다", () => {
-    expect(readLoginResult("?login=ok")).toEqual({ signUp: false, signedIn: true, notice: "로그인했어요." });
-    expect(readLoginResult("?login=new")).toEqual({ signUp: true, signedIn: false, notice: "" });
+    expect(readLoginResult("?login=ok")).toEqual({ signUp: false, signedIn: true, cancelled: false, notice: "로그인했어요." });
+    expect(readLoginResult("?login=new")).toEqual({ signUp: true, signedIn: false, cancelled: false, notice: "" });
     expect(readLoginResult("?login=cancel").notice).toBe("로그인을 취소했어요.");
     expect(readLoginResult("?login=expired").notice).toContain("다시 눌러 주세요");
   });
 
   it("모르는 값은 무시한다", () => {
     for (const search of ["", "?login=", "?login=toString", "?login=<b>x</b>"]) {
-      expect(readLoginResult(search)).toEqual({ signUp: false, signedIn: false, notice: "" });
+      expect(readLoginResult(search)).toEqual({ signUp: false, signedIn: false, cancelled: false, notice: "" });
     }
   });
+});
+
+it("앱 안에서 열린 화면을 알아본다", () => {
+  const chrome = "Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36";
+  expect(isInAppBrowser(chrome)).toBe(false);
+  expect(isInAppBrowser(`${chrome} Instagram 400.0.0.0`)).toBe(true);
+  expect(isInAppBrowser(`${chrome};KAKAOTALK 2511000`)).toBe(true);
+  expect(isInAppBrowser(chrome.replace("Pixel 9", "Pixel 9; wv"))).toBe(true);
 });
 
 describe("서버 부르기", () => {

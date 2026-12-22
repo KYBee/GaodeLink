@@ -102,6 +102,8 @@ test.describe("sharing my list", () => {
     // 이름 기능이 생기기 전에 저장된 목록에서 시작한다.
     await page.addInitScript(() => {
       window.localStorage.setItem("gaodelink:mylist:v1", '["dalian/xi-ding","shanghai/shanghai-the-bund"]');
+      // 공유는 로그인한 사람만 한다. 로그인을 끈 빌드에서는 이 값이 있어도 아무 일이 없다.
+      window.localStorage.setItem("gaodelink:account:v1", '{"owner":"tester","provider":"kakao","version":0,"base":null}');
     });
   });
 

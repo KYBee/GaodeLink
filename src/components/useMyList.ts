@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useMemo, useSyncExternalStore } from "react";
+import { mustLogIn } from "@/lib/accountClient";
 import {
   addKeys,
   parseStoredList,
@@ -9,6 +10,7 @@ import {
   toggleKey,
   writeList,
 } from "@/lib/mylist";
+import { askLoginToSave } from "@/lib/saveLogin";
 
 const getServerSnapshot = () => "";
 
@@ -18,9 +20,13 @@ export function useMyList() {
   const keys = useMemo(() => parseStoredList(raw), [raw]);
 
   const toggle = useCallback((key: string) => {
-    writeList(toggleKey(parseStoredList(readRawList()), key));
+    const current = parseStoredList(readRawList());
+    // 빼는 것은 언제나 로그인 없이 된다.
+    if (!current.includes(key) && mustLogIn("save")) return askLoginToSave([key]);
+    writeList(toggleKey(current, key));
   }, []);
   const addMany = useCallback((extra: string[]) => {
+    if (mustLogIn("save")) return askLoginToSave(extra);
     writeList(addKeys(parseStoredList(readRawList()), extra));
   }, []);
   const has = useCallback((key: string) => keys.includes(key), [keys]);

@@ -10,6 +10,13 @@ function searchParams(value: string | null) {
   return url.searchParams;
 }
 
+/** 폰으로 보내기 QR은 공유 주소라 로그인한 사람만 연다. */
+const signIn = (page: Page) =>
+  page.evaluate(() => {
+    window.localStorage.setItem("gaodelink:account:v1", '{"owner":"tester","provider":"kakao","version":0,"base":null}');
+    window.dispatchEvent(new Event("gaodelink:account"));
+  });
+
 const asideOf = (page: Page) => page.getByRole("complementary", { name: "폰으로 열기" });
 
 test.beforeEach(async ({ context, baseURL }) => {
@@ -214,6 +221,7 @@ test.describe("my list on desktop", () => {
   });
 
   test("'폰으로 보내기 (QR)' encodes a share link with the saved places", async ({ page, baseURL }) => {
+    await signIn(page);
     await page.getByRole("button", { name: "폰으로 보내기 (QR)" }).click();
     const dialog = page.getByRole("dialog", { name: "폰으로 보내기" });
     await expect(dialog).toBeVisible();
@@ -226,6 +234,7 @@ test.describe("my list on desktop", () => {
   });
 
   test("the QR link opens the same list as a shared list", async ({ page }) => {
+    await signIn(page);
     await page.getByRole("button", { name: "폰으로 보내기 (QR)" }).click();
     const shared = await page.getByRole("img", { name: "폰으로 보내기 QR 코드" }).getAttribute("data-qr-url");
     await page.goto(shared ?? "");

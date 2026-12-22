@@ -21,3 +21,18 @@ test("nothing about logging in is shown or requested before release", async ({ p
   await expect(page.getByRole("heading", { name: /내 리스트\s*1곳/ })).toBeVisible();
   expect(apiCalls).toEqual([]);
 });
+
+test("sharing works without an account before release", async ({ page }) => {
+  await page.addInitScript(() => {
+    window.localStorage.setItem("gaodelink:mylist:v1", '["dalian/xi-ding"]');
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: async (data: ShareData) => {
+        document.documentElement.dataset.shared = data.url ?? "";
+      },
+    });
+  });
+  await page.goto("/list");
+  await page.getByRole("button", { name: "링크로 공유" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-shared", /\/list\?p=dalian%2Fxi-ding$/);
+});
