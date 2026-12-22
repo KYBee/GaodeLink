@@ -32,8 +32,9 @@ describe("getMapTarget", () => {
   });
 
   // 블로그 글에 적은 고덕지도 검색어와 장소 카드가 같은 곳을 찾는다.
-  it("uses the search words the blog posts recommend for a single place", () => {
+  it("uses the search words the blog posts recommend", () => {
     expect(openedKeyword("sh-0104")).toBe("夜上海 新天地");
+    expect(openedKeyword("sh-0106")).toBe("外婆家 静安大悦城店");
     expect(openedKeyword("sh-0114")).toBe("新Q烤吧 斜土路");
     expect(openedKeyword("dln-0038")).toBe("卢布里 星海广场");
   });

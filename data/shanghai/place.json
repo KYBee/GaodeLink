@@ -566,12 +566,12 @@
       "현지"
     ],
     "amap_poiid": "",
-    "amap_search_keyword": "外婆家",
+    "amap_search_keyword": "外婆家 静安大悦城店",
     "amap_search_city": "310000",
     "status": "published",
     "short_desc": "가격 부담이 적은 항저우 가정식 체인",
-    "long_desc": "항저우 요리를 파는 체인이다. 값싼 마파두부처럼 부담 없는 메뉴가 많다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6&city=310000&view=list&callnative=1&src=gaodelink",
+    "long_desc": "항저우 요리를 파는 체인이다. 값싼 마파두부처럼 부담 없는 메뉴가 많다. 취푸루(曲阜路)역 앞 징안 다웨청(静安大悦城)점은 쇼핑몰 남관 7층에 있다.",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6+%E9%9D%99%E5%AE%89%E5%A4%A7%E6%82%A6%E5%9F%8E%E5%BA%97&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000"
   },
   {
@@ -611,8 +611,8 @@
     "amap_search_keyword": "味香斋",
     "amap_search_city": "310000",
     "status": "published",
-    "short_desc": "마장면을 판매하는 식당.",
-    "long_desc": "마장면을 판매하는 식당.",
+    "short_desc": "고소한 깨장 비빔국수로 유명한 80년 넘은 국숫집",
+    "long_desc": "깨장을 듬뿍 얹은 비빔국수 마장면(麻酱面)이 대표 메뉴인 80년 넘은 국숫집이다. 미쉐린 가이드 상하이에도 실려 있다. 본점은 옌당루(雁荡路)에 있고 지점도 여러 곳이다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%91%B3%E9%A6%99%E6%96%8B&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000"
   },
