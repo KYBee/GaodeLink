@@ -9,9 +9,11 @@ cover: /blog/harbin-zhangliang-malatang/malatang.jpg
 places: [harbin/zhangliang-malatang-jinjue]
 ---
 
-중국에서 마라탕은 정말 흔하고, 장량마라탕은 지점도 많아서 큰 기대 없이 갔다. 그런데 이 집은 달랐다. 건물이 3층이고, 재료가 엄청 많고, 직원들이 아주 친절했다.
+중국에서 마라탕은 정말 흔하고, 장량마라탕은 지점도 많아서 큰 기대 없이 갔다. 그런데 이 집은 달랐다. 건물이 3층이고, 재료가 엄청 많고, 직원들이 아주 친절했다. 식당은 1층과 2층이다.
 
-장량마라탕은 2008년 하얼빈에서 시작한 체인이다([바이두 백과](https://baike.baidu.com/item/%E5%BC%A0%E4%BA%AE%E9%BA%BB%E8%BE%A3%E7%83%AB/970), [위키백과](https://zh.wikipedia.org/zh-hans/%E5%BC%A0%E4%BA%AE%E9%BA%BB%E8%BE%A3%E7%83%AB), [공식 사이트](https://www.zlmlt.com/About.html)). 이 매장은 2021년 2월에 문을 연 플래그십으로, 3층 건물에 약 1,500㎡다([지후](https://zhuanlan.zhihu.com/p/359026293), [윈상](https://news.winshang.com/html/068/1622.html), [소후](https://www.sohu.com/a/452824221_103830)).
+장량마라탕은 2008년 하얼빈에서 시작한 체인이다. 이 매장은 2021년에 문을 연 플래그십이다.
+
+장량마라탕 국물은 빨간 기름 국물이 아니다. 뼈 육수에 참깨장을 푼 동북식이라 국물까지 마실 수 있다.
 
 ::photo /blog/harbin-zhangliang-malatang/building.jpg | 건물 한쪽 벽을 다 덮은 장량마라탕 광고
 
@@ -29,11 +31,11 @@ places: [harbin/zhangliang-malatang-jinjue]
 
 ::place harbin/zhangliang-malatang-jinjue
 
-고덕지도에서는 '张亮麻辣烫 金爵万象店'으로 검색하면 이 매장이 나온다. 구글 지도에서는 가게가 안 나와서 바로 옆 진줴완샹 쇼핑몰 동문을 찍고 가면 된다.
+고덕지도에서는 '张亮麻辣烫 金爵万象店'으로 검색하면 이 매장이 나온다. 구글 지도에서는 가게가 안 나와서 바로 옆 진줴완샹(金爵万象) 쇼핑몰 동문을 찍고 가면 된다.
 
 ## 1층부터 천장이 높다
 
-1층과 2층이 식당이다. 1층 천장이 2층 높이까지 뚫려 있고, 안쪽 계단으로 2층에 올라간다. 인테리어를 꽤 신경 써서 사진 찍는 손님이 많았다.
+1층 천장이 2층 높이까지 뚫려 있고, 안쪽 계단으로 2층에 올라간다. 인테리어를 꽤 신경 써서 사진 찍는 손님이 많았다.
 
 ::photo /blog/harbin-zhangliang-malatang/hall.jpg | 위에서 내려다본 1층 식당
 
@@ -45,7 +47,7 @@ places: [harbin/zhangliang-malatang-jinjue]
 
 ::photo /blog/harbin-zhangliang-malatang/seafood-tank.jpg | 해산물 코너
 
-마라탕집에 랍스터가 있다. 가격표는 158위안이었다(2025년 2월). 주문하면 마라탕에 넣는 게 아니라 따로 차려서 나온다. 나는 시키지 않았고, 옆 테이블에서 먹는 걸 봤다.
+마라탕집에 랍스터가 있다. 랍스터 가격표에는 158위안(대략 31,600원)이 적혀 있었다. 주문하면 마라탕에 넣는 게 아니라 따로 차려져서 나온다. 나는 시키지 않았고, 옆 테이블에서 먹는 걸 봤다.
 
 ::photo /blog/harbin-zhangliang-malatang/lobster.jpg | 랍스터. 龙虾仅供堂食(매장 안에서만 먹을 수 있음)
 
@@ -53,7 +55,7 @@ places: [harbin/zhangliang-malatang-jinjue]
 
 ::photo /blog/harbin-zhangliang-malatang/abalone.jpg | 얼음 위에 올린 전복
 
-다른 집이라면 카운터에서 따로 주문하는 고기도 여기서는 포장된 채로 진열되어 있다.
+다른 집이라면 카운터에서 따로 주문하는 고기도 여기서는 포장된 채로 진열되어 있다. 위생이 괜찮아 보였다. 사진 왼쪽이 양고기, 오른쪽이 소고기다. 둘 다 한 팩에 10위안(대략 2,000원)이었다.
 
 ::photo /blog/harbin-zhangliang-malatang/packed-meat.jpg | 포장해서 진열한 양고기·소고기 말이
 
@@ -75,7 +77,7 @@ places: [harbin/zhangliang-malatang-jinjue]
 
 ::photo /blog/harbin-zhangliang-malatang/potato.jpg | 얇게 썬 감자
 
-손질한 새우와 전복을 하나씩 담고, 소고기도 골랐다. 사진 왼쪽이 양고기, 오른쪽이 소고기다. 여기는 달걀 프라이도 깔끔하게 부쳐져 있어서 하나 담았다.
+손질한 새우와 전복을 하나씩 담고, 소고기도 골랐다. 여기는 달걀 프라이도 깔끔하게 부쳐져 있어서 하나 담았다.
 
 ::photo /blog/harbin-zhangliang-malatang/meat-egg.jpg | 달걀 프라이와 고기 칸
 
@@ -97,24 +99,24 @@ places: [harbin/zhangliang-malatang-jinjue]
 
 ::photo /blog/harbin-zhangliang-malatang/sauce-bar.jpg | 소스 바
 
-내 마라탕은 50위안이었다(2025년 2월). 양은 한국 마라탕의 두 배쯤 된다. 새우살과 전복도 잘 익어서 나왔고, 정말 맛있게 먹었다.
+내 마라탕은 50위안(대략 10,000원)이었다. 양은 한국 마라탕의 두 배쯤 된다. 새우살과 전복도 잘 익어서 나왔고, 정말 맛있게 먹었다.
 
 ::photo /blog/harbin-zhangliang-malatang/malatang.jpg | 내가 담은 마라탕
 
 ## 직원들이 친절하다
 
-중국 식당은 보통 손님이 먹고 나가도 자리를 바로 치우지 않는다. 여기는 치우는 직원이 계속 돌면서 빈자리를 정리해서, 자리가 없어도 조금만 기다리면 금방 난다. 카운터 직원도 친절했고, 소스 바에도 직원이 있어서 흘린 소스를 계속 닦고 있었다. 중국에서 이런 식당은 처음이었다.
+여기는 치우는 직원이 계속 돌면서 빈자리를 정리해서, 자리가 없어도 조금만 기다리면 금방 난다. 카운터 직원도 친절했고, 소스 바에도 직원이 있어서 흘린 소스를 계속 닦고 있었다. 중국에서 이런 식당은 처음이었다.
 
-화장실도 아주 깨끗하다. 꽃 장식에 빗까지 놓여 있었고, 직원이 자주 청소한다. 남녀 공용이다.
+화장실도 아주 깨끗하다. 꽃 장식에 빗까지 놓여 있었고, 직원이 자주 청소한다. 화장실은 남녀 공용이었다.
 
 ::photo /blog/harbin-zhangliang-malatang/restroom.jpg | 꽃으로 꾸민 화장실 입구
 
 ## 가는 법
 
-여행객이 많이 묵는 성 소피아 성당 쪽과는 거리가 좀 있다. 둘 이상이면 지하철과 택시 값이 비슷해서 택시를 추천한다. 디디로 불렀을 때 20위안쯤 나왔다(2025년 2월). 근처에 지하철역도 있어서 걸어갈 수 있다.
+여행객이 많이 묵는 성 소피아 성당(圣索菲亚教堂) 쪽과는 거리가 좀 있다. 둘 이상이면 지하철과 택시 값이 비슷해서 택시를 추천한다. 디디로 불렀을 때 20위안(대략 4,000원)쯤 나왔다. 근처에 지하철 3호선 카이성위안광장(凯盛源广场)역이 있어서 걸어갈 수 있다. 3번 출구로 나온다.
 
 ::photo /blog/harbin-zhangliang-malatang/subway.jpg | 근처 지하철역 입구
 
-다 먹고 나오면 근처에 완다 플라자도 있어서 같이 구경하기 좋다.
+다 먹고 나오면 근처에 완다 플라자(万达广场)도 있어서 같이 구경하기 좋다.
 
 ::photo /blog/harbin-zhangliang-malatang/wanda.jpg | 근처 완다 플라자

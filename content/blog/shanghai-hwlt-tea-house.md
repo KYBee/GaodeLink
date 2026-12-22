@@ -34,23 +34,17 @@ places: [shanghai/shanghai-hwlt-tea-house]
 
 ::photo /blog/shanghai-hwlt-tea-house/balcony-day.jpg | 테라스 자리
 
-테라스 난간에 금색 사자상이 줄지어 있고, 그 너머로 맞은편 예원 건물이 보인다.
+테라스에 앉으면 난간의 금색 사자상 너머로 맞은편 예원 건물과 광장이 내려다보인다. 뷰가 좋아서 사진 찍는 사람이 많았다. 사진 스팟인가 보다.
 
 ::photo /blog/shanghai-hwlt-tea-house/view-day.jpg | 테라스에서 본 맞은편 건물
 
-차 한 잔을 들고 광장 쪽을 내려다보면 이런 풍경이다.
-
 ::photo /blog/shanghai-hwlt-tea-house/cheers.jpg | 차 한 잔과 광장 쪽 풍경
 
-해가 지면 처마 밑 등에 불이 들어온다.
+해가 지면 처마 밑에 줄지어 매달린 등에 불이 들어온다.
 
 ::photo /blog/shanghai-hwlt-tea-house/balcony.jpg | 불 켜진 등과 테라스
 
-처마 밑에 등이 줄지어 매달려 있다.
-
 ::photo /blog/shanghai-hwlt-tea-house/lanterns.jpg | 처마 밑 등
-
-실내 자리 벽에는 산수화와 글씨가 걸려 있다.
 
 ::photo /blog/shanghai-hwlt-tea-house/inside.jpg | 실내 자리
 
@@ -64,11 +58,9 @@ places: [shanghai/shanghai-hwlt-tea-house]
 
 | 메뉴판 이름 | 뜻 | 가격 |
 |---|---|---|
-| 凤凰单枞(펑황단충) | 광둥 펑황산 우롱차 | 1인 88위안 |
-| 白牡丹(바이무단) | '흰 모란'. 백차 | 1인 68위안 |
-| 月光美人(위에광메이런) | '달빛 미인'. 윈난 백차 | 1인 88위안 |
-
-1인 88위안이면 한국 돈으로 1만 7천 원 정도다(1위안 약 190원).
+| 凤凰单枞(펑황단충) | 광둥 펑황산 우롱차 | 1인 88위안(대략 17,600원) |
+| 白牡丹(바이무단) | '흰 모란'. 백차 | 1인 68위안(대략 13,600원) |
+| 月光美人(위에광메이런) | '달빛 미인'. 윈난 백차 | 1인 88위안(대략 17,600원) |
 
 ## 차는 직접 우려 마신다
 
@@ -82,11 +74,9 @@ places: [shanghai/shanghai-hwlt-tea-house]
 
 ::photo /blog/shanghai-hwlt-tea-house/tea-set2.jpg | 청자색 주전자와 유리 숙우
 
-갈색 자사호 주전자에 담겨 나온 차도 있었다.
+::photo /blog/shanghai-hwlt-tea-house/teapot.jpg | 갈색 자사호 주전자에 담겨 나온 차
 
-::photo /blog/shanghai-hwlt-tea-house/teapot.jpg | 갈색 자사호 주전자
-
-나는 백차를 골랐다. 백차는 찻잎을 덖지 않고 시들려서 말린 차라 색이 연하다. 쓴맛 없이 순하고 은은하게 단맛이 돈다. 펑황단충 같은 우롱차는 그보다 꽃향이 진하고, 우이산 바위차인 톄뤄한(铁罗汉)은 구수하고 묵직한 쪽이다.
+나는 백차를 골랐다. 백차는 찻잎을 덖지 않고 시들려서 말린 차라 색이 연하다. 쓴맛 없이 순하고 은은하게 단맛이 돈다. 펑황단충 같은 우롱차는 그보다 꽃향이 진하고, 우이산(武夷山) 바위차인 톄뤄한(铁罗汉)은 구수하고 묵직한 쪽이다.
 
 예원 지붕을 보면서 천천히 차를 우려 마시니 고즈넉하고 여유로워서 정말 좋았다.
 

@@ -44,10 +44,15 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   if (!post) notFound();
   const placeByKey = new Map(publishedPlaces.map((place) => [placeKey(place), place]));
 
-  // 대표 사진은 제목 아래에 한 번만 보인다. 본문에 같은 사진이 있으면 그 설명을 가져오고 본문에서는 뺀다.
-  const coverInBody = post.blocks.find(
-    (block): block is Extract<BlogBlock, { kind: "photo" }> => block.kind === "photo" && block.src === post.cover,
-  );
+  // 대표 사진이 소제목(##) 아래 설명 자리에 있는 사진이면 그 자리에만 보이고 제목 아래에는 다시 넣지 않는다.
+  // 첫 소제목보다 앞에 있거나 본문에 없는 사진일 때만 제목 아래에 크게 보인다. 어느 쪽이든 한 번만 나온다.
+  const coverIndex = post.blocks.findIndex((block) => block.kind === "photo" && block.src === post.cover);
+  const coverBlock = coverIndex >= 0 ? post.blocks[coverIndex] : undefined;
+  const coverInBody = coverBlock?.kind === "photo" ? coverBlock : undefined;
+  const coverInSection = post.blocks
+    .slice(0, Math.max(coverIndex, 0))
+    .some((block) => block.kind === "html" && /<h2[\s>]/.test(block.html));
+  const coverOnTop = Boolean(post.cover) && !coverInSection;
   const label = blogLabel(post);
 
   return (
@@ -75,14 +80,16 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             <time dateTime={post.date}>{formatBlogDate(post.date)}</time> 작성
           </p>
         </header>
-        {post.cover && <Photo src={post.cover} caption={coverInBody?.caption ?? ""} cover />}
+        {post.cover && coverOnTop && <Photo src={post.cover} caption={coverInBody?.caption ?? ""} cover />}
         {post.blocks.map((block, index) => {
           if (block.kind === "place") {
             const place = placeByKey.get(block.key);
             return place ? <PlaceCard key={index} place={place} wide currentPostSlug={post.slug} /> : null;
           }
           if (block.kind === "photo") {
-            return block === coverInBody ? null : <Photo key={index} src={block.src} caption={block.caption} />;
+            return coverOnTop && block === coverInBody ? null : (
+              <Photo key={index} src={block.src} caption={block.caption} />
+            );
           }
           if (block.kind === "info") {
             return (

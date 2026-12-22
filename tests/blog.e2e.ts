@@ -24,8 +24,25 @@ test("a visited-place post shows the info table above the place card", async ({ 
   const tableBox = await table.boundingBox();
   const cardBox = await page.locator("article article").first().boundingBox();
   expect(tableBox!.y).toBeLessThan(cardBox!.y);
-  // 대표 사진은 한 번만 나온다
-  await expect(page.locator('img[src="/blog/harbin-laochujia/guobaorou.jpg"]')).toHaveCount(1);
+  // 소제목 아래 사진이 대표 사진이면 제목 아래가 아니라 그 음식 설명 자리에 한 번만 나온다
+  const cover = page.locator('img[src="/blog/harbin-laochujia/guobaorou.jpg"]');
+  await expect(cover).toHaveCount(1);
+  await expect(cover).toHaveAttribute("loading", "lazy");
+  await expect(page.locator("article > figure").first().locator("img")).toHaveAttribute(
+    "src",
+    "/blog/harbin-laochujia/storefront.jpg",
+  );
+});
+
+test("a cover placed before the first section heading stays under the title once", async ({ page }) => {
+  await page.goto("/blog/harbin-tatoc");
+  const cover = page.locator('img[src="/blog/harbin-tatoc/storefront.jpg"]');
+  await expect(cover).toHaveCount(1);
+  await expect(cover).toHaveAttribute("loading", "eager");
+  await expect(page.locator("article > figure").first().locator("img")).toHaveAttribute(
+    "src",
+    "/blog/harbin-tatoc/storefront.jpg",
+  );
 });
 
 test("the header links to the blog on phones and PCs", async ({ page }) => {
