@@ -22,6 +22,14 @@ Cloudflare CDN
 - Git이 곧 데이터베이스
 - 데이터 변경 = PR
 
+장소 데이터 이야기다. 로그인한 사람의 리스트만 예외로 D1에 둔다.
+
+### 로그인과 리스트 저장 (공개 전, 꺼져 있음)
+- 사이트는 그대로 정적이고 `/api/*`만 Cloudflare Pages Functions가 받는다(`public/_routes.json`).
+- `functions/api/[[path]].ts`는 입구일 뿐이고 코드와 시험은 `server/account/`에 있다. `functions/`에 다른 파일을 넣으면 그대로 주소가 된다.
+- 필요한 값이 Cloudflare에 없으면 `/api/*`는 모두 404이고 화면은 지금과 같다.
+- 설계는 `docs/11_ACCOUNT_DESIGN.md`.
+
 ## 4. 리다이렉트 전략
 - /go/[slug]에서 환경 판단
   - 모바일: `uri.amap.com` + `callnative=1`
