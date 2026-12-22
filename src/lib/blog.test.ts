@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
-import { getAllPosts, parsePost } from "./blog";
+import { getAllPosts, parsePost, splitBlocks } from "./blog";
 
 // data.ts 는 서버 전용이라 테스트에서는 장소 파일을 직접 읽는다.
 function publishedPlaceKeys(): Set<string> {
@@ -107,5 +107,35 @@ describe("기본 정보 표와 한자 글꼴", () => {
     expect(blogLabel({ type: "여행 준비" })).toBe("여행 준비");
     expect(formatBlogDate("2025-06")).toBe("2025년 6월");
     expect(formatBlogDate("2026-12-13")).toBe("2026년 12월 13일");
+  });
+});
+
+describe("굵은 글씨 뒤에 붙는 조사", () => {
+  const html = (body: string) =>
+    splitBlocks(body)
+      .map((block) => (block.kind === "html" ? block.html.replace(/<\/?span[^>]*>/g, "") : ""))
+      .join("");
+
+  it("괄호로 끝난 굵은 글씨 바로 뒤에 한글이 와도 굵게 나온다", () => {
+    expect(html("이름표가 **法排(파파이)**인 칸")).toContain("<strong>法排(파파이)</strong>인 칸");
+    expect(html("**小牛汤(샤오니우탕)**은 맑은 국이다.")).toContain("<strong>小牛汤(샤오니우탕)</strong>은");
+    expect(html("**火燎鸭心(훠랴오야신)**과 **芥末鸭掌(제모야장)**도")).toContain(
+      "<strong>火燎鸭心(훠랴오야신)</strong>과 <strong>芥末鸭掌(제모야장)</strong>도",
+    );
+  });
+
+  it("원래 되던 굵은 글씨, 코드, 곱셈 기호는 그대로 둔다", () => {
+    expect(html("**내가 코드를 보여 준다**: 결제")).toContain("<strong>내가 코드를 보여 준다</strong>: 결제");
+    expect(html("`**a(b)**가`")).toContain("<code>**a(b)**가</code>");
+    expect(html("2 ** 3 ** 4가")).toContain("2 ** 3 ** 4가");
+  });
+
+  it("올라간 글 본문에 별표가 그대로 보이는 곳이 없다", () => {
+    for (const post of getAllPosts()) {
+      for (const block of post.blocks) {
+        if (block.kind !== "html") continue;
+        expect(block.html.replace(/<(code|pre)[\s\S]*?<\/\1>/g, ""), post.slug).not.toContain("**");
+      }
+    }
   });
 });
