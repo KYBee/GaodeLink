@@ -5,8 +5,8 @@ import {
   parseAccountProviders,
   type AccountProvider,
   type GatedAction,
-} from "@/lib/account";
-import { normalizeKeys, normalizeListName } from "@/lib/mylist";
+} from "./account";
+import { normalizeKeys, normalizeListName } from "./mylist";
 
 /** 비어 있으면 로그인에 관한 것은 아무것도 그리지 않고 서버도 부르지 않는다. */
 export const ACCOUNT_ENABLED = Boolean(process.env.NEXT_PUBLIC_ACCOUNT_PROVIDERS);
