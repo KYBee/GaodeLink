@@ -1,6 +1,7 @@
 import Link from "next/link";
 import HeaderSearch from "@/components/HeaderSearch";
 import SiteHeader from "@/components/SiteHeader";
+import { ACCOUNT_ENABLED } from "@/lib/accountClient";
 import { getRegionDirectoryCards, publishedPlaces } from "@/lib/data";
 import { countByRegion } from "@/lib/searchView";
 
@@ -85,6 +86,11 @@ export default function Home() {
           <Link href="/phrases" className="inline-flex min-h-11 items-center underline underline-offset-4">
             급할 때 쓰는 중국어
           </Link>
+          {ACCOUNT_ENABLED && (
+            <Link href="/privacy" className="inline-flex min-h-11 items-center underline underline-offset-4">
+              개인정보 처리방침
+            </Link>
+          )}
         </p>
       </section>
     </main>

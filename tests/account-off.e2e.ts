@@ -22,6 +22,12 @@ test("nothing about logging in is shown or requested before release", async ({ p
   expect(apiCalls).toEqual([]);
 });
 
+test("the privacy page is not there before release", async ({ page, request }) => {
+  await page.goto("/privacy");
+  await expect(page.getByText("개인정보 처리방침")).toHaveCount(0);
+  expect(await (await request.get("/sitemap.xml")).text()).not.toContain("/privacy");
+});
+
 test("sharing works without an account before release", async ({ page }) => {
   await page.addInitScript(() => {
     window.localStorage.setItem("gaodelink:mylist:v1", '["dalian/xi-ding"]');
