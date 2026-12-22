@@ -42,7 +42,9 @@ export function runSync(choice?: SyncChoice): Promise<SyncResult> {
     return result;
   };
   // navigator.locks 가 없는 브라우저에서도 이 탭 안에서는 차례로 돈다. 다른 탭과 겹치면 서버가 409 로 알려 준다.
-  const next = queue.then(() => (navigator.locks ? navigator.locks.request("gaodelink:sync", work) : work()));
+  const next = queue.then(async (): Promise<SyncResult> => {
+    return navigator.locks ? await navigator.locks.request("gaodelink:sync", work) : await work();
+  });
   queue = next.catch(() => {});
   return next;
 }
