@@ -32,7 +32,7 @@ export function createFakeAccount(start: Partial<FakeAccount> = {}) {
 
       switch (call) {
         case "GET /api/auth/kakao/start":
-          return route.fulfill({ contentType: "text/html", body: "<title>카카오 로그인 화면</title>" });
+          return route.fulfill({ contentType: "text/html; charset=utf-8", body: "<title>카카오 로그인 화면</title>" });
         case "GET /api/me":
           return answer(
             200,
