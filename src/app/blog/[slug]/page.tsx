@@ -21,7 +21,12 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const post = getPost((await params).slug);
   if (!post) return {};
-  return buildPageMetadata({ title: post.title, description: post.description, path: `/blog/${post.slug}` });
+  return buildPageMetadata({
+    title: post.title,
+    description: post.description,
+    path: `/blog/${post.slug}`,
+    image: post.cover ? { url: post.cover, alt: post.title } : undefined,
+  });
 }
 
 function Photo({ src, caption, cover = false }: { src: string; caption: string; cover?: boolean }) {

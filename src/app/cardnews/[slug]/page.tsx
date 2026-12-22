@@ -15,7 +15,13 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const item = getCardNews((await params).slug);
   if (!item) return {};
-  return buildPageMetadata({ title: item.title, description: item.description, path: `/cardnews/${item.slug}` });
+  const [first] = item.slides;
+  return buildPageMetadata({
+    title: item.title,
+    description: item.description,
+    path: `/cardnews/${item.slug}`,
+    image: { url: first.src, width: 1080, height: 1350, alt: first.alt },
+  });
 }
 
 export default async function CardNewsPage({ params }: { params: Promise<{ slug: string }> }) {
