@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-test("the privacy page is reachable from the home page and the login panel, and has no blanks left", async ({ page }) => {
+test("the privacy page is reachable from the home page and the login sheet, and has no blanks left", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("link", { name: "개인정보 처리방침" }).click();
   await expect(page.getByRole("heading", { level: 1, name: "개인정보 처리방침" })).toBeVisible();
@@ -14,8 +14,6 @@ test("the privacy page is reachable from the home page and the login panel, and 
   expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
 
   await page.goto("/list");
-  await expect(page.getByRole("region", { name: "계정" }).getByRole("link", { name: "개인정보 처리방침" })).toHaveAttribute(
-    "href",
-    "/privacy"
-  );
+  await page.getByRole("region", { name: "계정" }).getByRole("button").click();
+  await expect(page.getByRole("dialog").getByRole("link", { name: "개인정보 처리방침" })).toHaveAttribute("href", "/privacy");
 });

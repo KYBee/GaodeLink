@@ -2,8 +2,8 @@ import { expect, test, type Page } from "@playwright/test";
 import { createFakeAccount } from "./fixtures/fakeAccount";
 
 const SAVED = ["dalian/xi-ding", "shanghai/shanghai-the-bund"];
-const askCard = (page: Page) => page.getByRole("region", { name: "링크를 만들려면 로그인해 주세요" });
-const readyCard = (page: Page) => page.getByRole("region", { name: "이제 링크를 보낼 수 있어요" });
+const askCard = (page: Page) => page.getByRole("dialog", { name: "로그인하고 링크로 공유하기" });
+const readyCard = (page: Page) => page.getByRole("dialog", { name: "이제 링크를 보낼 수 있어요" });
 const returnNote = (page: Page) => page.evaluate(() => window.localStorage.getItem("gaodelink:login-return"));
 
 /** 폰 공유창이든 PC 복사든, 밖으로 나간 주소를 html 의 data-out 에 적는다. */
@@ -37,7 +37,7 @@ test("sharing asks for a login first and makes no link", async ({ page, context,
   await account.attach(context);
   await openList(page);
   await page.getByRole("button", { name: "링크로 공유" }).click();
-  await expect(askCard(page)).toContainText("담아 둔 2곳은 그대로 있고");
+  await expect(askCard(page)).toContainText("담아 둔 2곳을 링크 하나로 보내요.");
   expect(await page.locator("html").getAttribute("data-out")).toBeNull();
   await askCard(page).getByRole("button", { name: "다음에 할게요" }).click();
   await expect(askCard(page)).toHaveCount(0);
@@ -45,7 +45,7 @@ test("sharing asks for a login first and makes no link", async ({ page, context,
   if (!isMobile) {
     await page.getByRole("button", { name: "폰으로 보내기 (QR)" }).click();
     await expect(askCard(page)).toBeVisible();
-    await expect(page.getByRole("dialog")).toHaveCount(0);
+    await expect(page.getByRole("dialog")).toHaveCount(1);
   }
   expect(account.calls).toEqual([]);
 });
@@ -60,7 +60,8 @@ test("after logging in, the list I was about to share is ready to send", async (
 
   await page.goto("/list?login=new");
   await page.getByLabel("만 14세 이상이에요").check();
-  await page.getByRole("button", { name: "가입하고 저장하기" }).click();
+  await page.getByRole("button", { name: "시작하기" }).click();
+  await expect(readyCard(page)).toContainText("가입했어요.");
   await expect(readyCard(page).getByRole("button")).toHaveCount(2);
   expect(await page.locator("html").getAttribute("data-out")).toBeNull();
   await readyCard(page).getByRole("button", { name: "링크로 공유" }).click();
@@ -73,6 +74,18 @@ test("after logging in, the list I was about to share is ready to send", async (
   await page.getByRole("button", { name: "링크로 공유" }).click();
   await sentPlaces(page);
   await expect(askCard(page)).toHaveCount(0);
+});
+
+test("a login that ran out can be tried again without losing the share", async ({ page, context }) => {
+  await createFakeAccount({ signedIn: true }).attach(context);
+  await openList(page);
+  await page.getByRole("button", { name: "링크로 공유" }).click();
+  await askCard(page).getByRole("link", { name: "카카오 로그인" }).click();
+  await page.goto("/list?login=expired");
+  await page.getByRole("dialog", { name: "한 번만 다시 로그인해 주세요" }).getByRole("link", { name: "카카오 로그인" }).click();
+  await expect(page).toHaveTitle("카카오 로그인 화면");
+  await page.goto("/list?login=ok");
+  await expect(readyCard(page).getByRole("button", { name: "링크로 공유" })).toBeVisible();
 });
 
 test("places already in the account are not sent along unnoticed", async ({ page, context }) => {
