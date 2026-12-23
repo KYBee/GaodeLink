@@ -32,7 +32,7 @@ export default function AccountPanel({ account }: { account: AccountState }) {
   // 미리 만들어 둔 화면은 로그인했는지 모른다. 로그인한 사람에게 로그인하라는 말이 비치지 않게 자리만 잡아 둔다.
   const ready = useSyncExternalStore(subscribeNothing, () => true, () => false);
   if (sync?.status === "other_account") return <OtherAccountCard />;
-  if (record && sync?.status !== "signed_out") return <SignedIn key={record.owner} record={record} account={account} />;
+  // 다 맞추기 전에는 저장됐다고 말하지 않는다.
   if (connecting) {
     return (
       <section aria-label="계정" className={CARD}>
@@ -40,6 +40,7 @@ export default function AccountPanel({ account }: { account: AccountState }) {
       </section>
     );
   }
+  if (record && sync?.status !== "signed_out") return <SignedIn key={record.owner} record={record} account={account} />;
   if (ACCOUNT_LOGIN.paused) return <p className={`${CARD} p-4 ${NOTE}`}>지금은 로그인을 쉬고 있어요.</p>;
   if (ACCOUNT_LOGIN.providers.length === 0) return null;
   return (
