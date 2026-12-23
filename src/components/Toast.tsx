@@ -18,7 +18,7 @@ export default function Toast({ text, onDone }: { text: string; onDone: () => vo
       className="pointer-events-none fixed inset-x-0 bottom-[max(1.5rem,env(safe-area-inset-bottom))] z-50 flex justify-center px-5"
     >
       {text && (
-        <p className="max-w-md rounded-2xl bg-[color:var(--ink)] px-5 py-3.5 text-[15px] font-bold leading-snug text-[color:var(--card)] shadow-lg">
+        <p className="max-w-md break-keep rounded-2xl bg-[color:var(--ink)] px-5 py-3.5 text-[15px] font-bold leading-snug text-[color:var(--card)] shadow-lg">
           {text}
         </p>
       )}

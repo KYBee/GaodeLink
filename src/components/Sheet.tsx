@@ -52,7 +52,7 @@ export default function Sheet({ label, title, onClose, closeButton, stay, locked
       onClick={(event) => {
         if (event.target === ref.current && !stay && !locked) onClose();
       }}
-      className="sheet mx-0 mb-0 mt-auto max-h-[90dvh] w-full max-w-none overflow-y-auto overscroll-contain rounded-t-[28px] border-t border-[color:var(--ring)]/12 bg-[color:var(--card)] p-0 text-[color:var(--ink)] outline-none backdrop:bg-black/45 md:m-auto md:w-[min(400px,92vw)] md:rounded-3xl md:border"
+      className="sheet mx-0 break-keep mb-0 mt-auto max-h-[90dvh] w-full max-w-none overflow-y-auto overscroll-contain rounded-t-[28px] border-t border-[color:var(--ring)]/12 bg-[color:var(--card)] p-0 text-[color:var(--ink)] outline-none backdrop:bg-black/45 md:m-auto md:w-[min(400px,92vw)] md:rounded-3xl md:border"
     >
       <div className="space-y-5 px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] pt-7 md:p-7">
         <div className="flex items-start justify-between gap-3">
