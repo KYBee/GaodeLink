@@ -38,6 +38,14 @@ const AFTER_MAP_BUTTONS = [
   { zh: "打车", ko: "택시 부르기" },
 ];
 
+/** 폰에서 중국어 이름 글자 크기. 지점명까지 붙은 긴 이름이 네 줄로 늘어져 버튼을 밀어내지 않게 줄인다. */
+function zhMobileSize(nameZh: string): string {
+  const length = Array.from(nameZh).length;
+  if (length <= 5) return "text-[64px]";
+  if (length <= 8) return "text-[48px]";
+  return "text-[40px]";
+}
+
 // 장소 상세 화면은 이 컴포넌트 한 벌만 쓴다. (/place/[slug], /[region]/place/[slug] 공용)
 export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
   const regionLabel = REGION_LABELS[place.region] ?? place.region;
@@ -71,7 +79,9 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
               aria-label="위치"
               className="flex flex-wrap items-center gap-x-1.5 text-sm font-bold text-[color:var(--muted)]"
             >
+              {/* 위치 링크는 도시·분류 목록 전체를 미리 받게 해서(각 70KB쯤) 누를 때만 받는다. */}
               <Link
+                prefetch={false}
                 href={`/${place.region}`}
                 className="inline-flex min-h-11 items-center !underline underline-offset-4 md:min-h-0"
               >
@@ -79,6 +89,7 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
               </Link>
               <span aria-hidden="true">·</span>
               <Link
+                prefetch={false}
                 href={`/${place.region}/${place.category}`}
                 className="inline-flex min-h-11 items-center !underline underline-offset-4 md:min-h-0"
               >
@@ -87,7 +98,7 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
             </nav>
             <p
               lang="zh-CN"
-              className="zh break-words text-[64px] font-black leading-none tracking-tight sm:text-[92px] md:text-[128px] lg:text-[168px]"
+              className={`zh break-words font-black leading-none tracking-tight sm:text-[92px] md:text-[128px] lg:text-[168px] ${zhMobileSize(place.name_zh)}`}
             >
               {place.name_zh}
             </p>
@@ -149,7 +160,8 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
             </section>
           )}
 
-          <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center">
+          {/* 폰에서는 두 줄 두 칸으로 놓아 '지도를 연 다음' 안내까지 첫 화면에 들어오게 한다. 홀수면 마지막 버튼이 한 줄을 다 쓴다. */}
+          <div className="grid grid-cols-2 gap-2.5 [&>*:last-child:nth-child(odd)]:col-span-2 sm:flex sm:flex-row sm:flex-wrap sm:items-center">
             <span className={COPY_WRAP}>
               <CopyButton label="중국어명 복사" value={place.name_zh} />
             </span>
@@ -209,7 +221,7 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
               ))}
             </ul>
             <p>
-              <Link href="/guide" className="text-[13px] font-bold text-[color:var(--ink)] !underline underline-offset-4">
+              <Link prefetch={false} href="/guide" className="text-[13px] font-bold text-[color:var(--ink)] !underline underline-offset-4">
                 고덕지도 사용법: 지도를 연 다음 누를 버튼
               </Link>
             </p>
