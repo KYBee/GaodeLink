@@ -15,7 +15,7 @@ test("nothing about logging in is shown or requested before release", async ({ p
     await page.goto(path);
     await expect(page.getByRole("heading").first()).toBeVisible();
     // 장소 설명에도 "로그인", "가입"이라는 말이 있어서 글자 대신 계정 칸과 링크를 찾는다.
-    const login = '[href^="/api"], [href="/privacy"], [aria-label="계정"], [aria-label="가입 확인"]';
+    const login = '[href^="/api"], [href="/privacy"], [aria-label="계정"], dialog.sheet';
     await expect(page.locator(login)).toHaveCount(0);
   }
   await expect(page.getByRole("heading", { name: /내 리스트\s*1곳/ })).toBeVisible();

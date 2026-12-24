@@ -130,16 +130,17 @@ export function loginUrl(provider: AccountProvider): string {
 const LOGIN_NOTICES: Record<string, string> = {
   ok: "로그인했어요.",
   cancel: "로그인을 취소했어요.",
-  expired:
-    "로그인 시간이 지났거나 다른 브라우저로 돌아왔어요. 다시 눌러 주세요. 처음에 열었던 앱으로 돌아가면 담아 둔 리스트가 그대로 있어요.",
-  error: "지금은 로그인이 안 돼요. 리스트는 이 기기에 그대로 있어요.",
 };
+
+/** 다시 눌러야 하는 까닭. expired: 시간이 지났거나 다른 브라우저로 돌아옴, error: 서버나 카카오의 문제 */
+export type LoginFailure = "expired" | "error";
 
 /** 카카오에서 돌아온 주소(/list?login=...)를 읽는다. 모르는 값은 무시한다. */
 export function readLoginResult(search: string): {
   signUp: boolean;
   signedIn: boolean;
   cancelled: boolean;
+  failed: LoginFailure | null;
   notice: string;
 } {
   const value = new URLSearchParams(search).get("login") ?? "";
@@ -147,6 +148,7 @@ export function readLoginResult(search: string): {
     signUp: value === "new",
     signedIn: value === "ok",
     cancelled: value === "cancel",
+    failed: value === "expired" || value === "error" ? value : null,
     notice: Object.hasOwn(LOGIN_NOTICES, value) ? LOGIN_NOTICES[value] : "",
   };
 }
