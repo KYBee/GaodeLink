@@ -10,4 +10,9 @@ describe("showPath", () => {
     const url = new URL(showPath({ name_zh: "外婆家", name_ko: "와이포지아", address_zh: "上海市静安区西藏北路166号" }), "https://x.test");
     expect(url.searchParams.get("addr")).toBe("上海市静安区西藏北路166号");
   });
+
+  it("marks a brand card so the screen asks to pick a branch first", () => {
+    const url = new URL(showPath({ name_zh: "喜茶", name_ko: "헤이티" }, true), "https://x.test");
+    expect(url.searchParams.get("chain")).toBe("1");
+  });
 });

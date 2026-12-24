@@ -34,6 +34,10 @@ const OUTLINE_BUTTON =
 const COPY_WRAP =
   "contents [&>button]:inline-flex [&>button]:min-h-12 [&>button]:items-center [&>button]:justify-center [&>button]:rounded-[14px] [&>button]:border-[1.5px] [&>button]:bg-[color:var(--card)] [&>button]:px-[18px] [&>button]:py-0 [&>button]:text-[15px] [&>button]:font-bold";
 
+// 주소 옆 '주소 복사'는 작은 칩. CopyButton의 기본 모양(폰에서 가로 전체)을 덮어쓴다.
+const ADDRESS_COPY_WRAP =
+  "contents [&>button]:w-auto [&>button]:min-h-9 [&>button]:rounded-full [&>button]:px-3 [&>button]:py-1 [&>button]:text-[13px] [&>button]:font-bold";
+
 const AFTER_MAP_BUTTONS = [
   { zh: "路线", ko: "길찾기" },
   { zh: "打车", ko: "택시 부르기" },
@@ -107,18 +111,16 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
               {place.name_ko}
             </h1>
             {place.address_zh && (
-              // 주소는 출처 3곳으로 확인한 곳만 있다. 택시 앱이나 고덕지도에 붙여 넣을 수 있게 복사 버튼을 옆에 둔다.
-              <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center">
-                <p className="text-[15px] leading-relaxed md:text-[17px]">
-                  <span className="mr-1.5 text-sm font-bold text-[color:var(--muted)]">주소</span>
-                  <span lang="zh-CN" className="zh break-all font-bold">
-                    {place.address_zh}
-                  </span>
-                </p>
-                <span className={COPY_WRAP}>
+              // 주소는 출처 3곳으로 확인한 곳만 있다. 복사 버튼은 주소 옆 작은 칩으로 두어, 아래 버튼과 '지도를 연 다음' 안내를 밀어내지 않는다.
+              <p className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[15px] leading-relaxed md:text-[17px]">
+                <span className="text-sm font-bold text-[color:var(--muted)]">주소</span>
+                <span lang="zh-CN" className="zh break-all font-bold">
+                  {place.address_zh}
+                </span>
+                <span className={ADDRESS_COPY_WRAP}>
                   <CopyButton label="주소 복사" value={place.address_zh} />
                 </span>
-              </div>
+              </p>
             )}
             {place.long_desc && (
               <p className="max-w-[560px] text-[15px] leading-relaxed text-[color:var(--body-text)] md:text-[17px] md:leading-[1.7]">
@@ -181,7 +183,7 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
               <CopyButton label="중국어명 복사" value={place.name_zh} />
             </span>
             <Link
-              href={showPath(place)}
+              href={showPath(place, target.isChain)}
               className={OUTLINE_BUTTON}
             >
               보여주기

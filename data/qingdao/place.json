@@ -437,7 +437,12 @@
     "amap_search_city": "370200",
     "status": "published",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E5%AE%B6%E5%BE%B7&city=370200&view=list&callnative=1&src=gaodelink",
-    "region_code": "370200"
+    "region_code": "370200",
+    "search_aliases": [
+      "시자더",
+      "시지아더",
+      "xijiade"
+    ]
   },
   {
     "id": "qd-0104",
@@ -674,11 +679,12 @@
     ],
     "short_desc": "대형마트",
     "long_desc": "대형마트",
-    "amap_search_keyword": "大润发 青岛",
+    "amap_search_keyword": "大润发",
     "amap_search_city": "370200",
     "status": "published",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%B6%A6%E5%8F%91+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
-    "region_code": "370200"
+    "region_code": "370200",
+    "is_chain": true
   },
   {
     "id": "qd-0202",
@@ -765,7 +771,7 @@
     "slug": "hema-fresh",
     "region": "qingdao",
     "category": "mart",
-    "name_ko": "하마선생",
+    "name_ko": "허마셴성",
     "name_zh": "盒马鲜生",
     "tags": [
       "신선식품",
@@ -774,11 +780,19 @@
     ],
     "short_desc": "해산물 코너와 먹고 갈 자리가 있는 알리바바 마트",
     "long_desc": "알리바바가 운영하는 신선식품 마트다. 장을 보면서 해산물을 골라 조리를 맡기고 매장에서 먹을 수 있다.",
-    "amap_search_keyword": "盒马鲜生 青岛",
+    "amap_search_keyword": "盒马鲜生",
     "amap_search_city": "370200",
     "status": "published",
     "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
-    "region_code": "370200"
+    "region_code": "370200",
+    "is_chain": true,
+    "search_aliases": [
+      "허마센셩",
+      "하마선생",
+      "허마",
+      "허마 마트",
+      "hema"
+    ]
   },
   {
     "id": "qd-0207",
@@ -798,7 +812,11 @@
     "amap_search_city": "370200",
     "status": "published",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=370200&view=list&callnative=1&src=gaodelink",
-    "region_code": "370200"
+    "region_code": "370200",
+    "search_aliases": [
+      "명창우품",
+      "miniso"
+    ]
   },
   {
     "id": "qd-0208",
@@ -814,11 +832,16 @@
     ],
     "short_desc": "피규어 굿즈 전문 매장",
     "long_desc": "피규어 굿즈 전문 매장",
-    "amap_search_keyword": "泡泡玛特 青岛",
+    "amap_search_keyword": "泡泡玛特",
     "amap_search_city": "370200",
     "status": "published",
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9+%E9%9D%92%E5%B2%9B&city=370200&view=list&callnative=1&src=gaodelink",
-    "region_code": "370200"
+    "region_code": "370200",
+    "is_chain": true,
+    "search_aliases": [
+      "포포마트",
+      "pop mart"
+    ]
   },
   {
     "id": "qd-0209",

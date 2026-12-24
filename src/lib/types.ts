@@ -28,6 +28,8 @@ export interface Place {
    */
   address_zh?: string;
   is_chain?: boolean;
+  /** 화면에는 안 보이고 검색에만 쓰는 다른 이름. 합친 장소의 예전 이름, 한국에서 갈리는 표기(허마셴성·하마선생) 등 */
+  search_aliases?: string[];
   brand_id?: string;
   source_ids?: string[];
 }
