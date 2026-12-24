@@ -144,38 +144,6 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
             </div>
           </header>
 
-          {posts.length > 0 && (
-            <section aria-labelledby="place-posts" className="flex flex-col gap-2.5">
-              <h2 id="place-posts" className="text-sm font-bold text-[color:var(--muted)] md:text-[15px]">
-                가 본 후기
-              </h2>
-              <ul className="flex flex-col gap-2.5">
-                {posts.map((post) => (
-                  <li key={post.slug}>
-                    <Link
-                      href={`/blog/${post.slug}`}
-                      className="flex items-center gap-3 rounded-[18px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-2.5 pr-4 transition hover:border-[color:var(--ring)]/30"
-                    >
-                      {post.cover && (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img src={post.cover} alt="" loading="lazy" className="size-16 shrink-0 rounded-xl object-cover" />
-                      )}
-                      <span className="flex min-w-0 flex-col gap-0.5">
-                        <span className="text-[15px] font-bold leading-snug">{post.title}</span>
-                        <span className="text-xs text-[color:var(--muted)]">
-                          {post.visited ? `${formatBlogDate(post.visited)} 방문` : formatBlogDate(post.date)}
-                        </span>
-                      </span>
-                      <span aria-hidden="true" className="ml-auto text-lg text-[color:var(--muted)]">›</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-              {target.isChain && (
-                <p className="text-xs text-[color:var(--muted)]">후기는 글에 적힌 지점 기준이에요. 다른 지점은 메뉴나 분위기가 다를 수 있어요.</p>
-              )}
-            </section>
-          )}
 
           {/* 폰에서는 두 줄 두 칸으로 놓아 '지도를 연 다음' 안내까지 첫 화면에 들어오게 한다. 홀수면 마지막 버튼이 한 줄을 다 쓴다. */}
           <div className="grid grid-cols-2 gap-2.5 [&>*:last-child:nth-child(odd)]:col-span-2 sm:flex sm:flex-row sm:flex-wrap sm:items-center">
@@ -219,6 +187,40 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
               </AmapOpenButton>
             )}
           </div>
+
+          {/* 가 본 후기는 버튼 아래에 둔다. 주소와 후기가 둘 다 있는 곳에서 '담기'가 폰 하단 지도 버튼 뒤로 밀리지 않게. */}
+          {posts.length > 0 && (
+            <section aria-labelledby="place-posts" className="flex flex-col gap-2.5">
+              <h2 id="place-posts" className="text-sm font-bold text-[color:var(--muted)] md:text-[15px]">
+                가 본 후기
+              </h2>
+              <ul className="flex flex-col gap-2.5">
+                {posts.map((post) => (
+                  <li key={post.slug}>
+                    <Link
+                      href={`/blog/${post.slug}`}
+                      className="flex items-center gap-3 rounded-[18px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-2.5 pr-4 transition hover:border-[color:var(--ring)]/30"
+                    >
+                      {post.cover && (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={post.cover} alt="" loading="lazy" className="size-16 shrink-0 rounded-xl object-cover" />
+                      )}
+                      <span className="flex min-w-0 flex-col gap-0.5">
+                        <span className="text-[15px] font-bold leading-snug">{post.title}</span>
+                        <span className="text-xs text-[color:var(--muted)]">
+                          {post.visited ? `${formatBlogDate(post.visited)} 방문` : formatBlogDate(post.date)}
+                        </span>
+                      </span>
+                      <span aria-hidden="true" className="ml-auto text-lg text-[color:var(--muted)]">›</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              {target.isChain && (
+                <p className="text-xs text-[color:var(--muted)]">후기는 글에 적힌 지점 기준이에요. 다른 지점은 메뉴나 분위기가 다를 수 있어요.</p>
+              )}
+            </section>
+          )}
 
           <section aria-labelledby="after-map" className="flex flex-col gap-2 md:mt-3 md:gap-[18px]">
             <h2 id="after-map" className="text-sm font-bold text-[color:var(--muted)] md:text-[15px]">
