@@ -659,27 +659,6 @@
     "region_code": "310000"
   },
   {
-    "id": "sh-0111",
-    "slug": "shanghai-yangs-dumpling",
-    "region": "shanghai",
-    "category": "food",
-    "name_ko": "양스 덤플링",
-    "name_zh": "小杨生煎",
-    "tags": [
-      "셩젠바오",
-      "간식",
-      "체인"
-    ],
-    "amap_poiid": "",
-    "amap_search_keyword": "小杨生煎",
-    "amap_search_city": "310000",
-    "status": "published",
-    "short_desc": "1994년 상하이에서 시작한 성지엔바오 체인",
-    "long_desc": "1994년 상하이에서 시작한 성지엔바오(生煎包) 체인이다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B0%8F%E6%9D%A8%E7%94%9F%E7%85%8E&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
-  },
-  {
     "id": "sh-0112",
     "slug": "shanghai-xijiade-dumplings",
     "region": "shanghai",

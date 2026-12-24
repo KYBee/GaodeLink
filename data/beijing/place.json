@@ -483,12 +483,13 @@
     "slug": "hema-fresh",
     "region": "beijing",
     "category": "mart",
-    "name_ko": "허마셴성(盒马鲜生) 마트",
+    "name_ko": "허마셴성 마트",
     "name_zh": "盒马鲜生",
     "tags": [
       "대형마트",
       "쇼핑",
-      "기념품"
+      "기념품",
+      "체인"
     ],
     "amap_poiid": "",
     "amap_search_keyword": "盒马鲜生",
@@ -497,7 +498,8 @@
     "short_desc": "해산물을 고르면 바로 조리해 주는 신선식품 마트",
     "long_desc": "매장에서 고른 게나 조개 같은 해산물을 그 자리에서 조리해 먹을 수 있는 신선식품 마트다. 알리바바가 운영한다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "is_chain": true
   },
   {
     "id": "bj-0106",
@@ -770,27 +772,6 @@
     "short_desc": "글로벌 대형마트",
     "long_desc": "글로벌 대형마트",
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%B2%83%E5%B0%94%E7%8E%9B&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
-  },
-  {
-    "id": "bj-0119",
-    "slug": "hema-xiansheng",
-    "region": "beijing",
-    "category": "mart",
-    "name_ko": "허마센셩",
-    "name_zh": "盒马鲜生",
-    "tags": [
-      "신선식품",
-      "마트",
-      "체인"
-    ],
-    "amap_poiid": "",
-    "amap_search_keyword": "盒马鲜生",
-    "amap_search_city": "110000",
-    "status": "published",
-    "short_desc": "앱으로 주문하면 근처까지 배달해 주는 신선식품 마트",
-    "long_desc": "알리바바가 운영하는 신선식품 마트다. 매장에서 사는 것 말고도 앱으로 주문하면 가까운 곳까지 배달해 준다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F&city=110000&view=list&callnative=1&src=gaodelink",
     "region_code": "110000"
   },
   {
