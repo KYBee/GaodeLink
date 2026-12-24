@@ -213,6 +213,8 @@ test.describe("sharing my list", () => {
         configurable: true,
         value: { writeText: () => Promise.reject(new DOMException("denied", "NotAllowedError")) },
       });
+      // 앱 안 브라우저처럼 옛 복사 방식도 막힌 경우
+      document.execCommand = () => false;
     });
     await page.goto("/list");
     await page.getByLabel("리스트 이름").fill("대련 여행");

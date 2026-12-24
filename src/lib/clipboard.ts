@@ -4,7 +4,7 @@ export async function copyToClipboard(text: string): Promise<boolean> {
       await navigator.clipboard.writeText(text);
       return true;
     } catch {
-      return false;
+      // 앱 안 브라우저처럼 클립보드 권한을 막은 곳에서는 옛 방식으로 한 번 더 해 본다.
     }
   }
 
