@@ -2,8 +2,8 @@ import { expect, test } from "@playwright/test";
 
 test("a place saved from the list shows up in my list and survives a reload", async ({ page }) => {
   await page.goto("/dalian/food");
-  await page.getByRole("button", { name: "시딩 내 리스트에 담기" }).click();
-  await expect(page.getByRole("button", { name: "시딩 내 리스트에서 빼기" })).toHaveAttribute("aria-pressed", "true");
+  await page.getByRole("button", { name: "시딩(성해만 1호점) 내 리스트에 담기" }).click();
+  await expect(page.getByRole("button", { name: "시딩(성해만 1호점) 내 리스트에서 빼기" })).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByRole("link", { name: /내 리스트\s*1/ })).toBeVisible();
 
   await page.goto("/list");
@@ -22,14 +22,14 @@ test("the map opens straight from a list card without visiting the detail page",
   );
   await page.goto("/dalian/food");
   const card = page.locator("article").filter({ hasText: "시딩" });
-  await card.getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true }).click();
+  await card.getByRole("button", { name: "지도 열기", exact: true }).click();
   // PC에서는 폰으로 넘기는 QR 창이 먼저 뜬다.
   const dialog = page.getByRole("dialog", { name: "폰으로 열기" });
   await expect(dialog).toBeVisible();
   const phoneUrl = new URL((await dialog.getByRole("img", { name: "폰으로 열기 QR 코드" }).getAttribute("data-qr-url")) ?? "");
   expect(phoneUrl.origin + phoneUrl.pathname).toBe("https://uri.amap.com/search");
   expect(phoneUrl.searchParams.get("callnative")).toBe("1");
-  expect(phoneUrl.searchParams.get("keyword")).toBe("喜鼎海胆水饺");
+  expect(phoneUrl.searchParams.get("keyword")).toBe("喜鼎 星海湾壹号店");
   const [popup] = await Promise.all([
     page.waitForEvent("popup"),
     dialog.getByRole("button", { name: "이 PC에서 웹으로 열기", exact: true }).click(),
@@ -37,7 +37,7 @@ test("the map opens straight from a list card without visiting the detail page",
   await popup.waitForLoadState("domcontentloaded");
   const url = new URL(popup.url());
   expect(url.origin).toBe("https://uri.amap.com");
-  expect(url.searchParams.get("keyword")).toBe("喜鼎海胆水饺");
+  expect(url.searchParams.get("keyword")).toBe("喜鼎 星海湾壹号店");
   expect(url.searchParams.get("city")).toBe("210200");
   expect(url.searchParams.get("callnative")).toBe("0");
   await expect(page).toHaveURL(/\/dalian\/food$/);
@@ -45,9 +45,9 @@ test("the map opens straight from a list card without visiting the detail page",
 
 test("removing a place empties my list", async ({ page }) => {
   await page.goto("/dalian/place/xi-ding");
-  await page.getByRole("button", { name: "시딩 내 리스트에 담기" }).click();
+  await page.getByRole("button", { name: "시딩(성해만 1호점) 내 리스트에 담기" }).click();
   await page.goto("/list");
-  await page.getByRole("button", { name: "시딩 내 리스트에서 빼기" }).click();
+  await page.getByRole("button", { name: "시딩(성해만 1호점) 내 리스트에서 빼기" }).click();
   await expect(page.getByText("아직 담은 장소가 없어요")).toBeVisible();
 });
 
@@ -87,7 +87,7 @@ test("a received name does not replace the name I already gave my list", async (
 });
 
 test("map buttons look the same whether or not a place has branches", async ({ page }) => {
-  await page.goto("/list?p=dalian/xi-ding,shanghai/shanghai-the-bund");
+  await page.goto("/list?p=dalian/heytea,shanghai/shanghai-the-bund");
   const chain = page.getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true });
   const single = page.getByRole("button", { name: "지도 열기", exact: true });
   await expect(chain).toBeVisible();

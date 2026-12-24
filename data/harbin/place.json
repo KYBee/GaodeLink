@@ -355,8 +355,7 @@
     "name_zh": "老昌春饼(中央大街店)",
     "tags": [
       "동북요리",
-      "현지",
-      "체인"
+      "현지"
     ],
     "amap_poiid": "B01C305ADI",
     "status": "published",
@@ -365,7 +364,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%80%81%E6%98%8C%E6%98%A5%E9%A5%BC%28%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97%E5%BA%97%29&city=230100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "老昌春饼(中央大街店)",
     "amap_search_city": "230100",
-    "region_code": "230100"
+    "region_code": "230100",
+    "is_chain": false
   },
   {
     "id": "hrb-0102",
@@ -456,8 +456,8 @@
     "slug": "zhangbaopu",
     "region": "harbin",
     "category": "food",
-    "name_ko": "장바오푸(만두집)",
-    "name_zh": "张包铺",
+    "name_ko": "장바오푸 만두집(다오와이점)",
+    "name_zh": "张包铺(道外店)",
     "tags": [
       "만두",
       "노포",
@@ -467,7 +467,7 @@
     "short_desc": "갈비만두와 다양한 소를 넣은 찐빵을 파는 백년 노포",
     "long_desc": "갈비만두와 다양한 소를 넣은 찐빵을 파는 백년 노포",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%BC%A0%E5%8C%85%E9%93%BA&city=230100&view=list&callnative=1&src=gaodelink",
-    "amap_search_keyword": "张包铺",
+    "amap_search_keyword": "张包铺 道外店",
     "amap_search_city": "230100",
     "region_code": "230100"
   },
@@ -905,7 +905,6 @@
     "name_zh": "张亮麻辣烫(哈尔滨金爵万象店)",
     "tags": [
       "마라탕",
-      "체인",
       "플래그십"
     ],
     "amap_poiid": "B0H69UJ2GX",
@@ -915,6 +914,7 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%BC%A0%E4%BA%AE%E9%BA%BB%E8%BE%A3%E7%83%AB%20%E9%87%91%E7%88%B5%E4%B8%87%E8%B1%A1%E5%BA%97&city=230100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "张亮麻辣烫 金爵万象店",
     "amap_search_city": "230100",
-    "region_code": "230100"
+    "region_code": "230100",
+    "is_chain": false
   }
 ]

@@ -634,7 +634,7 @@
     "slug": "fangcun-tucai",
     "region": "nanjing",
     "category": "food",
-    "name_ko": "芳村土菜硏究所",
+    "name_ko": "팡춘 투차이 연구소",
     "name_zh": "芳村土菜研究所",
     "tags": [
       "가정식",
@@ -655,7 +655,7 @@
     "slug": "liji-halal",
     "region": "nanjing",
     "category": "food",
-    "name_ko": "李记清真馆",
+    "name_ko": "리지칭전관",
     "name_zh": "李记清真馆",
     "tags": [
       "할랄",
@@ -739,7 +739,7 @@
     "slug": "metro",
     "region": "nanjing",
     "category": "mart",
-    "name_ko": "METRO",
+    "name_ko": "메트로(METRO) 마트",
     "name_zh": "麦德龙",
     "tags": [
       "대형마트",
@@ -781,7 +781,7 @@
     "slug": "deji-plaza",
     "region": "nanjing",
     "category": "mart",
-    "name_ko": "Techi Plaza",
+    "name_ko": "더지광장",
     "name_zh": "德基广场",
     "tags": [
       "백화점",
@@ -802,7 +802,7 @@
     "slug": "miniso",
     "region": "nanjing",
     "category": "mart",
-    "name_ko": "MINISO",
+    "name_ko": "미니소(MINISO)",
     "name_zh": "名创优品",
     "tags": [
       "생활용품",
@@ -823,7 +823,7 @@
     "slug": "pop-mart",
     "region": "nanjing",
     "category": "mart",
-    "name_ko": "POP MART",
+    "name_ko": "팝마트(POP MART)",
     "name_zh": "泡泡玛特",
     "tags": [
       "캐릭터",

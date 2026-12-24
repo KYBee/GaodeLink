@@ -527,7 +527,7 @@
     "slug": "xijiade-dumpling",
     "region": "beijing",
     "category": "food",
-    "name_ko": "XiJiaDe",
+    "name_ko": "희가덕",
     "name_zh": "喜家德虾仁水饺",
     "tags": [
       "만두",
@@ -737,7 +737,7 @@
     "slug": "wu-mart",
     "region": "beijing",
     "category": "mart",
-    "name_ko": "Wu Mart",
+    "name_ko": "우마트(Wumart)",
     "name_zh": "物美超市",
     "tags": [
       "대형마트",
@@ -800,7 +800,7 @@
     "slug": "miniso-beijing",
     "region": "beijing",
     "category": "mart",
-    "name_ko": "MINISO",
+    "name_ko": "미니소(MINISO)",
     "name_zh": "名创优品",
     "tags": [
       "생활용품",
@@ -821,7 +821,7 @@
     "slug": "pop-mart",
     "region": "beijing",
     "category": "mart",
-    "name_ko": "POP MART",
+    "name_ko": "팝마트(POP MART)",
     "name_zh": "泡泡玛特",
     "tags": [
       "캐릭터",

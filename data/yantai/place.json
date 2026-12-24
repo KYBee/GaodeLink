@@ -571,7 +571,7 @@
     "slug": "sanbei",
     "region": "yantai",
     "category": "food",
-    "name_ko": "SanBei",
+    "name_ko": "싼베이",
     "name_zh": "三倍",
     "tags": [
       "중식",
@@ -634,7 +634,7 @@
     "slug": "more-yogurt",
     "region": "yantai",
     "category": "food",
-    "name_ko": "More Yogurt",
+    "name_ko": "모쏸나이(More Yogurt)",
     "name_zh": "茉酸奶",
     "tags": [
       "요거트",
@@ -739,7 +739,7 @@
     "slug": "miniso-yantai",
     "region": "yantai",
     "category": "mart",
-    "name_ko": "MINISO",
+    "name_ko": "미니소(MINISO)",
     "name_zh": "名创优品",
     "tags": [
       "생활용품",
@@ -760,7 +760,7 @@
     "slug": "pop-mart",
     "region": "yantai",
     "category": "mart",
-    "name_ko": "POP MART",
+    "name_ko": "팝마트(POP MART)",
     "name_zh": "泡泡玛特",
     "tags": [
       "캐릭터굿즈",

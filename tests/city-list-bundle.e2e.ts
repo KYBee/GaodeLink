@@ -154,7 +154,7 @@ test("list shows every place as a card linking to its place page", async ({ page
   const placeLink = first.locator('a[href="/dalian/place/xi-ding"]');
   await expect(placeLink).toBeVisible();
   await expect(first.getByRole("button", { name: /지도/ })).toBeVisible();
-  await expect(first.getByRole("button", { name: "시딩 내 리스트에 담기" })).toBeVisible();
+  await expect(first.getByRole("button", { name: "시딩(성해만 1호점) 내 리스트에 담기" })).toBeVisible();
   await placeLink.click();
   await expect(page).toHaveURL(/\/dalian\/place\/xi-ding$/);
 });
@@ -265,7 +265,7 @@ test("save-all adds all five places and then shows the done state", async ({ pag
 
 test("save-all keeps places saved earlier and does not double them", async ({ page }) => {
   await page.goto("/dalian/place/xi-ding");
-  await page.getByRole("button", { name: "시딩 내 리스트에 담기" }).click();
+  await page.getByRole("button", { name: "시딩(성해만 1호점) 내 리스트에 담기" }).click();
   await page.goto("/qingdao/travel");
   await page.locator("main article").first().getByRole("button", { name: /내 리스트에 담기/ }).click();
   await expect(page.getByRole("link", { name: /내 리스트\s*2/ })).toBeVisible();

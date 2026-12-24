@@ -72,7 +72,7 @@ test.describe("desktop", () => {
       asideOf(page).getByRole("button", { name: "이 PC에서 웹으로 열기", exact: true }).click(),
     ]);
     const params = searchParams(popup.url());
-    expect(params.get("keyword")).toBe("喜鼎海胆水饺");
+    expect(params.get("keyword")).toBe("喜鼎 星海湾壹号店");
     expect(params.get("city")).toBe("210200");
     expect(params.get("callnative")).toBe("0");
     await expect(page.getByRole("dialog")).toHaveCount(0);
@@ -133,7 +133,7 @@ test.describe("desktop", () => {
   test("Esc closes the dialog without opening a map", async ({ page, context }) => {
     await page.goto("/dalian/food");
     const card = page.locator("article").filter({ hasText: "시딩" });
-    await card.getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true }).click();
+    await card.getByRole("button", { name: "지도 열기", exact: true }).click();
     const dialog = page.getByRole("dialog", { name: "폰으로 열기" });
     await expect(dialog).toBeVisible();
     await page.keyboard.press("Escape");
@@ -144,7 +144,7 @@ test.describe("desktop", () => {
 
   test("the close button closes the dialog too", async ({ page }) => {
     await page.goto("/dalian/food");
-    await page.locator("article").filter({ hasText: "시딩" }).getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true }).click();
+    await page.locator("article").filter({ hasText: "시딩" }).getByRole("button", { name: "지도 열기", exact: true }).click();
     const dialog = page.getByRole("dialog", { name: "폰으로 열기" });
     await dialog.getByRole("button", { name: "닫기" }).click();
     await expect(dialog).toBeHidden();
@@ -152,14 +152,14 @@ test.describe("desktop", () => {
 
   test("the web button inside the dialog opens AMap web and closes the dialog", async ({ page }) => {
     await page.goto("/dalian/food");
-    await page.locator("article").filter({ hasText: "시딩" }).getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true }).click();
+    await page.locator("article").filter({ hasText: "시딩" }).getByRole("button", { name: "지도 열기", exact: true }).click();
     const dialog = page.getByRole("dialog", { name: "폰으로 열기" });
     const [popup] = await Promise.all([
       page.waitForEvent("popup"),
       dialog.getByRole("button", { name: "이 PC에서 웹으로 열기", exact: true }).click(),
     ]);
     const params = searchParams(popup.url());
-    expect(params.get("keyword")).toBe("喜鼎海胆水饺");
+    expect(params.get("keyword")).toBe("喜鼎 星海湾壹号店");
     expect(params.get("callnative")).toBe("0");
     await expect(dialog).toBeHidden();
   });
@@ -181,7 +181,7 @@ test.describe("phone", () => {
 
   test("'지도 열기' on a list page goes to the app without a QR dialog", async ({ page }) => {
     await page.goto("/dalian/food");
-    await page.locator("article").filter({ hasText: "시딩" }).getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true }).click();
+    await page.locator("article").filter({ hasText: "시딩" }).getByRole("button", { name: "지도 열기", exact: true }).click();
     await expect(page).toHaveURL(/\/amap-app\?zh=/, { timeout: 8000 });
     await expect(page.getByRole("dialog")).toHaveCount(0);
   });
@@ -244,7 +244,7 @@ test.describe("my list on desktop", () => {
   });
 
   test("빼기 removes a card", async ({ page }) => {
-    await page.getByRole("button", { name: "시딩 내 리스트에서 빼기" }).click();
+    await page.getByRole("button", { name: "시딩(성해만 1호점) 내 리스트에서 빼기" }).click();
     await expect(page.getByRole("heading", { name: /내 리스트\s*1곳/ })).toBeVisible();
     await expect(page.getByText("喜鼎海胆水饺")).toHaveCount(0);
     await page.getByRole("button", { name: "와이탄(번드) 내 리스트에서 빼기" }).click();
