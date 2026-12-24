@@ -167,7 +167,7 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
               <CopyButton label="중국어명 복사" value={place.name_zh} />
             </span>
             <Link
-              href={showPath(place)}
+              href={showPath(place, target.isChain)}
               className={OUTLINE_BUTTON}
             >
               보여주기
