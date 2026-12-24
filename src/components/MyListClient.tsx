@@ -3,12 +3,15 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Suspense, useMemo, useState, useSyncExternalStore } from "react";
-import AccountPanel, { AccountNotice, useAccount } from "@/components/AccountPanel";
+import AccountPanel, { SignUpSheet } from "@/components/AccountPanel";
 import AmapOpenButton from "@/components/AmapOpenButton";
+import LoginSheet from "@/components/LoginSheet";
 import { ChainNote, MapButtonLabel } from "@/components/MapButtonLabel";
 import PhoneQrButton from "@/components/PhoneQrButton";
 import SaveButton, { BookmarkIcon } from "@/components/SaveButton";
-import { AfterLoginCard, CopyByHand, shareList, ShareLoginCard, shareUrlOf } from "@/components/ShareList";
+import { AfterLoginSheet, CopyByHand, shareList, shareUrlOf } from "@/components/ShareList";
+import Toast from "@/components/Toast";
+import { useAccount } from "@/components/useAccount";
 import { useMyList } from "@/components/useMyList";
 import { ACCOUNT_ENABLED, mustLogIn } from "@/lib/accountClient";
 import { CATEGORY_LABELS } from "@/lib/constants";
@@ -83,7 +86,6 @@ function MyListView({ places, regions, search }: MyListProps & { search: string 
   const account = useAccount();
   const [copied, setCopied] = useState(false);
   const [copyFailed, setCopyFailed] = useState(false);
-  const [askingLogin, setAskingLogin] = useState(false);
   const [dismissed, setDismissed] = useState(false);
 
   // 입력 중에는 친 그대로 보여 주고(띄어쓰기, 한글 조합), 저장과 공유에는 다듬은 이름을 쓴다.
@@ -121,7 +123,7 @@ function MyListView({ places, regions, search }: MyListProps & { search: string 
   /** 링크도 QR도 같은 주소를 담고 있어서 똑같이 로그인을 받는다. */
   const askLoginFirst = () => {
     const ask = mustLogIn("share");
-    setAskingLogin(ask);
+    if (ask) account.setAsk("share");
     return ask;
   };
 
@@ -143,7 +145,6 @@ function MyListView({ places, regions, search }: MyListProps & { search: string 
 
   return (
     <div className="space-y-6">
-      {ACCOUNT_ENABLED && !isShared && <AccountNotice account={account} />}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="min-w-0">
           {isShared && sharedName && (
@@ -184,11 +185,22 @@ function MyListView({ places, regions, search }: MyListProps & { search: string 
           ))}
       </div>
 
-      {!isShared && account.pending && (
-        <AfterLoginCard pending={account.pending} current={current} onClose={account.closePending} />
-      )}
-      {!isShared && shown.length > 0 && askingLogin && !account.record && (
-        <ShareLoginCard list={current} onClose={() => setAskingLogin(false)} />
+      {ACCOUNT_ENABLED && !isShared && (
+        <>
+          <AccountPanel account={account} />
+          {account.signUp && <SignUpSheet account={account} />}
+          {account.ask && <LoginSheet ask={account.ask} list={current} onClose={() => account.setAsk(null)} />}
+          {account.pending && (
+            <AfterLoginSheet
+              greeting={account.notice}
+              pending={account.pending}
+              current={current}
+              onClose={account.closePending}
+            />
+          )}
+          {/* 이어서 할 일이 있으면 인사말은 그 창 안에 나온다. */}
+          <Toast text={account.pending ? "" : account.notice} onDone={account.clearNotice} />
+        </>
       )}
 
       {!isShared && shown.length > 0 && (
@@ -369,13 +381,8 @@ function MyListView({ places, regions, search }: MyListProps & { search: string 
         </button>
       ) : (
         shown.length > 0 &&
-        (ACCOUNT_ENABLED && account.record ? (
-          account.saving && (
-            <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:text-sm">
-              계정에 저장돼요. 다른 기기에서도 보여요.
-            </p>
-          )
-        ) : (
+        // 로그인했으면 어디에 저장되는지 위의 계정 칸이 알려 준다.
+        !(ACCOUNT_ENABLED && account.record) && (
           <>
             <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:hidden">
               이 기기에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요.
@@ -384,10 +391,8 @@ function MyListView({ places, regions, search }: MyListProps & { search: string 
               이 브라우저에만 저장돼요. 여행 중에는 &quot;폰으로 보내기&quot;로 폰에 옮겨 두세요.
             </p>
           </>
-        ))
+        )
       )}
-
-      {ACCOUNT_ENABLED && !isShared && <AccountPanel account={account} />}
     </div>
   );
 }

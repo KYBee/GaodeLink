@@ -32,15 +32,16 @@ describe("기기에 적어 둔 로그인 기록", () => {
 
 describe("로그인하고 돌아온 주소", () => {
   it("값마다 안내가 다르다", () => {
-    expect(readLoginResult("?login=ok")).toEqual({ signUp: false, signedIn: true, cancelled: false, notice: "로그인했어요." });
-    expect(readLoginResult("?login=new")).toEqual({ signUp: true, signedIn: false, cancelled: false, notice: "" });
+    expect(readLoginResult("?login=ok")).toEqual({ signUp: false, signedIn: true, cancelled: false, failed: null, notice: "로그인했어요." });
+    expect(readLoginResult("?login=new")).toEqual({ signUp: true, signedIn: false, cancelled: false, failed: null, notice: "" });
     expect(readLoginResult("?login=cancel").notice).toBe("로그인을 취소했어요.");
-    expect(readLoginResult("?login=expired").notice).toContain("다시 눌러 주세요");
+    expect(readLoginResult("?login=expired")).toMatchObject({ failed: "expired", notice: "" });
+    expect(readLoginResult("?login=error")).toMatchObject({ failed: "error", notice: "" });
   });
 
   it("모르는 값은 무시한다", () => {
     for (const search of ["", "?login=", "?login=toString", "?login=<b>x</b>"]) {
-      expect(readLoginResult(search)).toEqual({ signUp: false, signedIn: false, cancelled: false, notice: "" });
+      expect(readLoginResult(search)).toEqual({ signUp: false, signedIn: false, cancelled: false, failed: null, notice: "" });
     }
   });
 });

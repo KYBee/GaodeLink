@@ -156,3 +156,15 @@ main {
   .blog-info th, .blog-info td { padding: 13px 18px; font-size: 16px; }
   .blog-info th { width: 26%; }
 }
+
+/* 아래에서 올라오는 창 (Sheet.tsx) */
+@keyframes sheet-up {
+  from { transform: translateY(24px); opacity: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sheet[open] { animation: sheet-up 0.2s ease-out; }
+}
+/* 창이 떠 있는 동안 뒤의 화면이 따라 움직이지 않게 한다. */
+@media (max-width: 767px) {
+  html:has(.sheet[open]) { overflow: hidden; }
+}

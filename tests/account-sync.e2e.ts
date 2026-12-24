@@ -2,6 +2,8 @@ import { expect, test, type Page } from "@playwright/test";
 import { createFakeAccount } from "./fixtures/fakeAccount";
 
 const panel = (page: Page) => page.getByRole("region", { name: "계정" });
+const accountSheet = (page: Page) => page.getByRole("dialog", { name: "내 계정" });
+const openPanel = (page: Page) => panel(page).getByRole("button").first().click();
 const count = (page: Page, places: number) =>
   expect(page.getByRole("heading", { name: new RegExp(`내 리스트\\s*${places}곳`) })).toBeVisible();
 
@@ -68,7 +70,7 @@ test("a login that loses the connection picks up again after a reload", async ({
   await expect(page.getByRole("status")).toContainText("새로고침하면 다시 맞춰요");
   account.offline = false;
   await page.reload();
-  await expect(page.getByRole("status")).toContainText("1곳을 계정에 더했어요");
+  await expect(page.getByRole("status")).toContainText("1곳도 계정에 저장했어요");
   await expect(page).toHaveURL(/\/list$/);
 });
 
@@ -100,7 +102,10 @@ test("another account's list is not mixed in without asking", async ({ page, con
   await expect(panel(page)).toContainText("이 기기에 다른 계정에서 쓰던 리스트가 있어요");
   expect(account.list.version).toBe(5);
   await panel(page).getByRole("button", { name: "계정 리스트만 보기" }).click();
-  await expect(panel(page)).toContainText("문의용 번호: 99999999");
+  await expect(panel(page)).toContainText("카카오로 로그인했어요");
+  await openPanel(page);
+  await expect(accountSheet(page)).toContainText("문의용 번호: 99999999");
+  await accountSheet(page).getByRole("button", { name: "닫기" }).click();
   await expect(page.getByRole("button", { name: "시딩 내 리스트에서 빼기" })).toHaveCount(0);
   await count(page, 1);
 });
@@ -112,9 +117,11 @@ test("logging out with unsaved changes asks first", async ({ page, context }) =>
   await expect.poll(() => account.list.keys.length).toBe(2);
   account.failWith["PUT /api/list"] = [500, "server_error"];
   await page.getByRole("button", { name: "시딩 내 리스트에서 빼기" }).click();
-  await panel(page).getByRole("button", { name: "로그아웃" }).click();
-  await expect(panel(page)).toContainText("아직 저장 안 된 변경이 있어요. 그래도 로그아웃할까요?");
+  await openPanel(page);
+  await accountSheet(page).getByRole("button", { name: "로그아웃" }).click();
+  await accountSheet(page).getByRole("button", { name: "로그아웃하기" }).click();
+  await expect(accountSheet(page)).toContainText("저장하지 못한 변경은 사라져요.");
   await count(page, 1);
-  await panel(page).getByRole("button", { name: "그래도 로그아웃" }).click();
+  await accountSheet(page).getByRole("button", { name: "그래도 로그아웃" }).click();
   await expect(page.getByText("아직 담은 장소가 없어요")).toBeVisible();
 });
