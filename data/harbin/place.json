@@ -365,7 +365,8 @@
     "amap_search_keyword": "老昌春饼(中央大街店)",
     "amap_search_city": "230100",
     "region_code": "230100",
-    "is_chain": false
+    "is_chain": false,
+    "address_zh": "黑龙江省哈尔滨市道里区中央大街180号"
   },
   {
     "id": "hrb-0102",
@@ -469,7 +470,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%BC%A0%E5%8C%85%E9%93%BA&city=230100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "张包铺 道外店",
     "amap_search_city": "230100",
-    "region_code": "230100"
+    "region_code": "230100",
+    "address_zh": "黑龙江省哈尔滨市道外区南勋街303号"
   },
   {
     "id": "hrb-0107",
@@ -489,7 +491,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A1%94%E9%81%93%E6%96%AF%E8%A5%BF%E9%A4%90%E5%8E%85&city=230100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "塔道斯西餐厅",
     "amap_search_city": "230100",
-    "region_code": "230100"
+    "region_code": "230100",
+    "address_zh": "黑龙江省哈尔滨市道里区中央大街127号"
   },
   {
     "id": "hrb-0108",
@@ -626,7 +629,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E7%BA%A2%E4%B8%93%E6%97%A9%E5%B8%82&city=230100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "红专早市",
     "amap_search_city": "230100",
-    "region_code": "230100"
+    "region_code": "230100",
+    "address_zh": "黑龙江省哈尔滨市道里区红专街(通江街至经纬街段)"
   },
   {
     "id": "hrb-0115",
@@ -666,7 +670,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E5%A4%9C%E5%B8%82&city=230100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "哈尔滨师范大学夜市",
     "amap_search_city": "230100",
-    "region_code": "230100"
+    "region_code": "230100",
+    "address_zh": "黑龙江省哈尔滨市南岗区文兴街"
   },
   {
     "id": "hrb-0117",
@@ -833,7 +838,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%80%81%E5%91%B3%E7%83%A7%E7%83%A4+%E6%80%BB%E5%BA%97&city=230100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "老味烧烤 总店",
     "amap_search_city": "230100",
-    "region_code": "230100"
+    "region_code": "230100",
+    "address_zh": "黑龙江省哈尔滨市道里区安达街34号"
   },
   {
     "id": "hrb-0125",
