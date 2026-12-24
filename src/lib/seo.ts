@@ -152,6 +152,7 @@ export function placeJsonLd(
     | "category"
     | "short_desc"
     | "long_desc"
+    | "address_zh"
   >,
   regionLabel: string,
   siteUrl: string
@@ -172,6 +173,7 @@ export function placeJsonLd(
     url: `${siteUrl}${placeCanonicalPath(place)}`,
     address: {
       "@type": "PostalAddress",
+      ...(place.address_zh ? { streetAddress: place.address_zh } : {}),
       addressLocality: regionLabel,
       addressCountry: "CN",
     },
