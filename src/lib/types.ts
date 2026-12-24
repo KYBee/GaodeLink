@@ -22,6 +22,11 @@ export interface Place {
   amap_search_hint?: string;
   /** 따종디엔핑 가게 주소. null = 디엔핑에 없음 확인, 생략 = 아직 안 찾아봄 */
   dianping_url?: string | null;
+  /**
+   * 중국어 주소. 택시 기사에게 보여 주고 고덕지도에 붙여 넣을 수 있게 출처에 적힌 그대로 적는다.
+   * 출처 3곳 이상이 같은 값일 때만 넣는다(docs/research/2026-12-24-place-addresses.md). 체인 대표 카드는 비운다.
+   */
+  address_zh?: string;
   is_chain?: boolean;
   brand_id?: string;
   source_ids?: string[];
