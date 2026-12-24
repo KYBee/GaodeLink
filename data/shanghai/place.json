@@ -487,7 +487,8 @@
     "long_desc": "베이징에서 시작한 양꼬치 체인이다. 이 카드는 난징시루 818광장 지하 1층 지점이다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%BE%88%E4%B9%85%E4%BB%A5%E5%89%8D%E7%BE%8A%E8%82%89%E4%B8%B2&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000",
-    "is_chain": false
+    "is_chain": false,
+    "address_zh": "上海市静安区南京西路818号818广场B1层"
   },
   {
     "id": "sh-0102",
@@ -563,7 +564,8 @@
     "long_desc": "신천지(新天地) 옆 쇼핑몰 우셴지후이(无限极荟) 3층에 있는 상하이 요리 식당이다. 미쉐린 가이드에 실려 있다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%9C%E4%B8%8A%E6%B5%B7+%E6%96%B0%E5%A4%A9%E5%9C%B0&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000",
-    "dianping_url": "https://www.dianping.com/shop/k135H9w7fdjirj0Y"
+    "dianping_url": "https://www.dianping.com/shop/k135H9w7fdjirj0Y",
+    "address_zh": "上海市黄浦区湖滨路168号无限极荟3楼"
   },
   {
     "id": "sh-0106",
@@ -584,7 +586,8 @@
     "long_desc": "항저우 요리를 파는 체인이다. 값싼 마파두부처럼 부담 없는 메뉴가 많다. 취푸루(曲阜路)역 앞 징안 다웨청(静安大悦城)점은 쇼핑몰 남관 7층에 있다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6+%E9%9D%99%E5%AE%89%E5%A4%A7%E6%82%A6%E5%9F%8E%E5%BA%97&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000",
-    "is_chain": false
+    "is_chain": false,
+    "address_zh": "上海市静安区西藏北路166号静安大悦城南座7楼"
   },
   {
     "id": "sh-0107",
@@ -627,7 +630,8 @@
     "long_desc": "깨장을 듬뿍 얹은 비빔국수 마장면(麻酱面)이 대표 메뉴인 80년 넘은 국숫집이다. 미쉐린 가이드 상하이에도 실려 있다. 본점은 옌당루(雁荡路)에 있고 지점도 여러 곳이다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%91%B3%E9%A6%99%E6%96%8B&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000",
-    "is_chain": false
+    "is_chain": false,
+    "address_zh": "上海市黄浦区河南南路489号香港名都1楼"
   },
   {
     "id": "sh-0109",
@@ -742,7 +746,8 @@
       "신Q카오바",
       "신큐카오바",
       "신Q烤吧"
-    ]
+    ],
+    "address_zh": "上海市黄浦区斜土路688号"
   },
   {
     "id": "sh-0115",
@@ -852,7 +857,8 @@
     "short_desc": "예원 구곡교 옆의 100년 넘은 샤오롱바오 가게",
     "long_desc": "예원 구곡교(九曲桥) 옆에 있는 100년 넘은 샤오롱바오 가게다. 고기 소와 게살 소가 있다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E7%BF%94%E9%A6%92%E5%A4%B4%E5%BA%97+%E8%B1%AB%E5%9B%AD&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "address_zh": "上海市黄浦区豫园路85号"
   },
   {
     "id": "sh-0201",
@@ -1189,7 +1195,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E8%80%81%E9%A5%AD%E5%BA%97+%E8%B1%AB%E5%9B%AD%E5%BA%97&city=310000&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "上海老饭店 豫园店",
     "amap_search_city": "310000",
-    "region_code": "310000"
+    "region_code": "310000",
+    "address_zh": "上海市黄浦区福佑路242号"
   },
   {
     "id": "sh-0217",
@@ -1517,6 +1524,7 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%98%9F%E5%B7%B4%E5%85%8B%E8%87%BB%E9%80%89%E4%B8%8A%E6%B5%B7%E7%83%98%E7%84%99%E5%B7%A5%E5%9D%8A&city=310000&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "星巴克臻选上海烘焙工坊",
     "amap_search_city": "310000",
-    "region_code": "310000"
+    "region_code": "310000",
+    "address_zh": "上海市静安区南京西路789号兴业太古汇N110-N201号"
   }
 ]

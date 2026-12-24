@@ -60,7 +60,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%E8%B7%AF%E5%A4%9C%E5%B8%82&city=210200&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "长兴里小吃街西安路夜市",
     "amap_search_city": "210200",
-    "region_code": "210200"
+    "region_code": "210200",
+    "address_zh": "辽宁省大连市沙河口区西安路107号中央大道旅游文化购物中心地下一层"
   },
   {
     "id": "dln-0024",
@@ -166,7 +167,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E9%BC%8E%E6%B5%B7%E8%83%86%E6%B0%B4%E9%A5%BA&city=210200&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "喜鼎 星海湾壹号店",
     "amap_search_city": "210200",
-    "region_code": "210200"
+    "region_code": "210200",
+    "address_zh": "辽宁省大连市沙河口区星海广场C3区31号2层"
   },
   {
     "id": "dln-0029",
@@ -272,7 +274,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%B5%B7%E6%B4%BE%E5%B0%8F%E5%8E%A8&city=210200&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "海派小厨",
     "amap_search_city": "210200",
-    "region_code": "210200"
+    "region_code": "210200",
+    "address_zh": "辽宁省大连市中山区武汉街46-2号"
   },
   {
     "id": "dln-0034",
@@ -377,7 +380,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%A2%E5%B8%83%E9%87%8C+%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA&city=210200&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "卢布里 星海广场",
     "amap_search_city": "210200",
-    "region_code": "210200"
+    "region_code": "210200",
+    "address_zh": "辽宁省大连市沙河口区滨海西路555号"
   },
   {
     "id": "dln-0039",

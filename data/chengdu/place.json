@@ -380,7 +380,8 @@
     "amap_search_keyword": "夫妻肺片总店",
     "amap_search_city": "510100",
     "region_code": "510100",
-    "is_chain": false
+    "is_chain": false,
+    "address_zh": "四川省成都市锦江区总府路23号"
   },
   {
     "id": "ctu-0019",
