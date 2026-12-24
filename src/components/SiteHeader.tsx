@@ -12,6 +12,8 @@ export interface HeaderBack {
 interface SiteHeaderProps {
   /** 폰 화면 왼쪽 위에 로고 대신 보일 '뒤로' 링크. 예: { href: "/", label: "도시 고르기" } */
   back?: HeaderBack;
+  /** 검색 화면처럼 본문에 큰 검색창이 있으면 PC 머리말 검색창을 숨긴다(같은 검색창이 두 개 보이지 않게). */
+  hideSearch?: boolean;
 }
 
 export function BackChevron() {
@@ -34,7 +36,9 @@ function BlogIcon() {
 const NAV_LINK = "inline-flex min-h-11 items-center text-[15px] font-bold transition hover:text-[color:var(--accent-text)]";
 
 // 폰: 로고(또는 뒤로) + 블로그 + 중국어 + 화면 모드 + 내 리스트. PC: 위쪽 띠에 메뉴와 전체 검색까지.
-export default function SiteHeader({ back }: SiteHeaderProps) {
+// 머리말 링크는 모든 화면에 있어서 미리 받아 두지 않는다(prefetch={false}). 미리 받으면 화면마다
+// 내 리스트(장소 전체 목록)와 도시 화면까지 수백 KB를 더 받아 느린 로밍에서 화면이 늦게 뜬다.
+export default function SiteHeader({ back, hideSearch = false }: SiteHeaderProps) {
   const showBlog = hasBlogPosts();
   return (
     <header className="md:border-b md:border-[color:var(--ring)]/12 md:bg-[color:var(--card)]">
@@ -44,40 +48,43 @@ export default function SiteHeader({ back }: SiteHeaderProps) {
       >
         {back ? (
           <>
-            <Link href={back.href} className="flex min-h-11 items-center gap-1.5 whitespace-nowrap text-[15px] font-bold md:hidden">
+            <Link prefetch={false} href={back.href} className="flex min-h-11 items-center gap-1.5 whitespace-nowrap text-[15px] font-bold md:hidden">
               <BackChevron />
               {back.label}
             </Link>
-            <Link href="/" className="hidden min-h-11 items-center text-[22px] font-black tracking-tight md:flex">
+            <Link prefetch={false} href="/" className="hidden min-h-11 items-center text-[22px] font-black tracking-tight md:flex">
               고덕링크
             </Link>
           </>
         ) : (
-          <Link href="/" className="flex min-h-11 items-center text-xl font-black tracking-tight md:text-[22px]">
+          <Link prefetch={false} href="/" className="flex min-h-11 items-center text-xl font-black tracking-tight md:text-[22px]">
             고덕링크
           </Link>
         )}
         <div className="hidden gap-6 md:flex">
-          <Link href="/#regions" className={NAV_LINK}>
+          <Link prefetch={false} href="/#regions" className={NAV_LINK}>
             도시
           </Link>
           {showBlog && (
-            <Link href="/blog" className={NAV_LINK}>
+            <Link prefetch={false} href="/blog" className={NAV_LINK}>
               블로그
             </Link>
           )}
-          <Link href="/guide" className={NAV_LINK}>
+          <Link prefetch={false} href="/guide" className={NAV_LINK}>
             고덕지도 안내
           </Link>
-          <Link href="/phrases" className={NAV_LINK}>
+          <Link prefetch={false} href="/phrases" className={NAV_LINK}>
             급할 때 중국어
           </Link>
         </div>
         <div className="flex items-center gap-1.5 md:flex-[1_1_240px] md:justify-end md:gap-2.5">
-          <HeaderSearch className="hidden max-w-80 flex-[1_1_200px] md:block" inputClassName="h-11 text-sm" />
+          {!hideSearch && (
+            <HeaderSearch className="hidden max-w-80 flex-[1_1_200px] md:block" inputClassName="h-11 text-sm" />
+          )}
           {/* 폰에는 메뉴 줄이 없어서 블로그로 가는 작은 버튼을 둔다. */}
           {showBlog && (
             <Link
+              prefetch={false}
               href="/blog"
               aria-label="블로그"
               className="flex size-11 shrink-0 items-center justify-center rounded-full border-[1.5px] border-[color:var(--ring)]/30 transition hover:border-[color:var(--ring)]/60 md:hidden"
@@ -87,6 +94,7 @@ export default function SiteHeader({ back }: SiteHeaderProps) {
           )}
           {/* 폰에는 메뉴 줄이 없어서 급할 때 쓰는 중국어로 바로 가는 작은 버튼을 둔다. */}
           <Link
+            prefetch={false}
             href="/phrases"
             aria-label="급할 때 쓰는 중국어"
             className="flex size-11 shrink-0 items-center justify-center rounded-full border-[1.5px] border-[color:var(--ring)]/30 text-[17px] font-black transition hover:border-[color:var(--ring)]/60 md:hidden"

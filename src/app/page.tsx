@@ -8,7 +8,7 @@ import { countByRegion } from "@/lib/searchView";
 const STEPS = [
   { title: "도시와 장소 고르기", body: "여행지·맛집·마트에서 찾거나 바로 검색" },
   { title: "‘지도 열기’ 누르기", body: "한자를 입력할 필요가 없어요" },
-  { title: "고덕지도에서 확인", body: "앱이 없으면 웹에서 열려요" },
+  { title: "고덕지도에서 확인", body: "폰은 앱으로, PC는 웹으로 열려요" },
 ];
 
 const CARD = "rounded-[18px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] md:rounded-[20px]";
@@ -59,8 +59,10 @@ export default function Home() {
 
         <div id="regions" className="grid scroll-mt-6 grid-cols-2 gap-2.5 md:grid-cols-4 md:gap-4">
           {regions.map((region) => (
+            // 도시 15곳을 모두 미리 받으면 홈에서만 1MB 가까이 더 받는다. 누를 때 받는다.
             <Link
               key={region.id}
+              prefetch={false}
               href={`/${region.id}`}
               className={`${CARD} flex min-w-0 flex-col gap-0.5 px-3.5 py-3 transition hover:border-[color:var(--ring)]/40 md:gap-1 md:p-5`}
             >

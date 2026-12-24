@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 export default function SearchPage() {
   return (
     <main className="grid-overlay min-h-screen">
-      <SiteHeader back={{ href: "/", label: "홈" }} />
+      <SiteHeader back={{ href: "/", label: "홈" }} hideSearch />
       <section className="container flex flex-col gap-3.5 pb-12 pt-3.5 md:pb-16 md:pt-8">
         <h1 className="sr-only">장소 검색</h1>
         <SearchResults items={getSearchItems()} />
