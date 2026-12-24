@@ -24,6 +24,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   });
 }
 
+const CTA =
+  "flex min-h-12 items-center justify-center rounded-2xl bg-[color:var(--point-strong)] px-5 text-base font-bold text-white";
+
 export default async function CardNewsPage({ params }: { params: Promise<{ slug: string }> }) {
   const item = getCardNews((await params).slug);
   if (!item) notFound();
@@ -35,6 +38,12 @@ export default async function CardNewsPage({ params }: { params: Promise<{ slug:
           <p className="text-sm font-bold text-[color:var(--accent-text)]">카드뉴스</p>
           <h1 className="text-[26px] font-black leading-tight tracking-tight md:text-[34px]">{item.title}</h1>
           <p className="text-[15px] leading-relaxed text-[color:var(--muted)]">{item.description}</p>
+          {/* 인스타에서 카드를 이미 보고 온 사람이 장소부터 받을 수 있게 맨 위에도 둔다. */}
+          {item.link && (
+            <Link href={item.link.href} className={CTA}>
+              {item.link.label}
+            </Link>
+          )}
         </header>
         <ol className="space-y-4">
           {item.slides.map((slide, index) => (
@@ -52,13 +61,15 @@ export default async function CardNewsPage({ params }: { params: Promise<{ slug:
           ))}
         </ol>
         {item.link && (
-          <Link
-            href={item.link.href}
-            className="flex min-h-12 items-center justify-center rounded-2xl bg-[color:var(--point-strong)] px-5 text-base font-bold text-white"
-          >
+          <Link href={item.link.href} className={CTA}>
             {item.link.label}
           </Link>
         )}
+        <p className="text-center">
+          <Link href="/" className="inline-flex min-h-11 items-center text-sm font-bold underline underline-offset-4">
+            다른 도시 장소도 보기
+          </Link>
+        </p>
       </article>
     </main>
   );

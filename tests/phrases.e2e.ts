@@ -32,7 +32,10 @@ test("a shared link opens the phrase directly and the close button returns to th
 
 test("the coriander card news links to its phrase screen", async ({ page }) => {
   await page.goto("/cardnews/coriander");
-  await page.getByRole("link", { name: "점원에게 보여 줄 화면 열기" }).click();
+  // 같은 버튼이 카드 위와 아래에 하나씩 있다.
+  const links = page.getByRole("link", { name: "점원에게 보여 줄 화면 열기" });
+  await expect(links).toHaveCount(2);
+  await links.first().click();
   await expect(page.getByTestId("phrase-zh")).toHaveText("不要香菜");
 });
 
