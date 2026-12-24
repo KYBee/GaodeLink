@@ -271,3 +271,15 @@ test("night mode follows the phone setting and the header button overrides and r
   expect(await ink()).toBe("#1f1a17");
   await expect(page.getByRole("button", { name: /어두운 화면으로 바꾸기 \(지금: 밝은 화면\)/ })).toBeVisible();
 });
+
+test("a received list draws without a React error, and its bookmark icons are full size on a phone", async ({ page, isMobile }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (error) => errors.push(String(error)));
+  await page.goto("/list?p=dalian/xi-ding,shanghai/shanghai-the-bund");
+  await expect(page.getByRole("heading", { name: /공유받은 리스트\s*2곳/ })).toBeVisible();
+  expect(errors).toEqual([]);
+  test.skip(!isMobile, "글자 없는 책갈피 버튼은 폰 화면에만 있다");
+  const icon = page.getByRole("button", { name: "와이탄(번드) 내 리스트에 담기" }).filter({ visible: true }).locator("svg");
+  const box = await icon.boundingBox();
+  expect(box!.width).toBeGreaterThanOrEqual(18);
+});

@@ -12,12 +12,13 @@ interface SaveButtonProps {
   iconOnly?: boolean;
 }
 
-export function BookmarkIcon({ filled }: { filled: boolean }) {
+export function BookmarkIcon({ filled, size = 18 }: { filled: boolean; size?: number }) {
   return (
     <svg
       aria-hidden="true"
-      width="18"
-      height="18"
+      width={size}
+      height={size}
+      className="shrink-0"
       viewBox="0 0 24 24"
       fill={filled ? "currentColor" : "none"}
       stroke="currentColor"
@@ -50,13 +51,14 @@ export default function SaveButton({ placeKey, placeName, className = "", iconOn
           setToast(!saved);
           toggle(placeKey);
         }}
-        className={`inline-flex min-h-12 items-center justify-center gap-1.5 rounded-[14px] border-[1.5px] px-4 text-[15px] font-bold transition ${
+        // 글자 없는 버튼은 좌우 여백을 두지 않는다. 여백(px-4)이 남으면 44px 버튼 안에서 그림이 9px로 줄어든다.
+        className={`inline-flex min-h-12 items-center justify-center gap-1.5 rounded-[14px] border-[1.5px] ${iconOnly ? "px-0" : "px-4"} text-[15px] font-bold transition ${
           saved
             ? "border-[color:var(--ink)] bg-[color:var(--ink)] text-[color:var(--card)]"
             : "border-[color:var(--ring)]/30 bg-transparent text-[color:var(--ink)] hover:border-[color:var(--ring)]/60"
         } ${className}`}
       >
-        <BookmarkIcon filled={saved} />
+        <BookmarkIcon filled={saved} size={iconOnly ? 20 : 18} />
         {!iconOnly && (saved ? "담김" : "담기")}
       </button>
       {toast && (

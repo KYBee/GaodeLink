@@ -55,7 +55,7 @@ function SavedMark({ iconOnly = false }: { iconOnly?: boolean }) {
         iconOnly ? "size-11 rounded-xl" : "min-h-12 px-4 text-[15px]"
       }`}
     >
-      <BookmarkIcon filled />
+      <BookmarkIcon filled size={iconOnly ? 20 : 18} />
       {iconOnly ? <span className="sr-only">내 리스트에 있음</span> : "담김"}
     </span>
   );
@@ -67,9 +67,14 @@ interface MyListProps {
 }
 
 /** 주소의 ?p=… 를 라우터에서 읽는다. 머리말 ‘내 리스트’로 /list 에 다시 오면 공유 화면에서 내 리스트로 바뀐다. */
+const subscribeNothing = () => () => {};
+
 function MyListWithSearch(props: MyListProps) {
   const params = useSearchParams();
-  return <MyListView {...props} search={params.toString()} />;
+  // 첫 화면은 미리 만든 HTML(주소 없음)과 똑같이 그리고, 그다음에 주소를 읽는다.
+  // 바로 읽으면 공유받은 리스트 제목이 HTML과 달라 React가 화면을 버리고 다시 그린다(오류 #418).
+  const hydrated = useSyncExternalStore(subscribeNothing, () => true, () => false);
+  return <MyListView {...props} search={hydrated ? params.toString() : ""} />;
 }
 
 /** 미리 만든 HTML에는 주소의 ?p=… 가 없으니, 그동안은 내 리스트(빈 주소)로 그린다. */
@@ -346,7 +351,7 @@ function MyListView({ places, regions, search }: MyListProps & { search: string 
                         placeKey={place.key}
                         placeName={place.name_ko}
                         iconOnly
-                        className="size-11 min-h-11 shrink-0 rounded-xl px-0"
+                        className="size-11 min-h-11 shrink-0 rounded-xl"
                       />
                     ))}
                   {!isShared && (
