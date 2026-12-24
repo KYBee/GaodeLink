@@ -28,7 +28,7 @@ export const SITE_ICONS = {
 const CATEGORY_SEO_LABELS: Record<CategoryId, string> = {
   travel: "여행지",
   food: "맛집",
-  mart: "마트",
+  mart: "마트·쇼핑",
 };
 
 function clamp(text: string, limit = DESCRIPTION_LIMIT): string {
@@ -81,7 +81,7 @@ export function regionDescription(
 ): string {
   const lead = tagline ? `${tagline}. ` : "";
   return clamp(
-    `${lead}${regionLabel} 여행지·맛집·마트 ${placeCount}곳을 한자 입력 없이 고덕지도에서 원클릭으로 엽니다.`
+    `${lead}${regionLabel} 여행지·맛집·마트·쇼핑 ${placeCount}곳을 한자 입력 없이 고덕지도에서 원클릭으로 엽니다.`
   );
 }
 

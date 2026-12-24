@@ -111,7 +111,7 @@ test("list tabs show counts and mark the active tab", async ({ page }) => {
   await expect(active).toHaveAttribute("aria-current", "page");
   const travel = nav.getByRole("link", { name: `여행지 ${countOf("dalian", "travel")}`, exact: true });
   await expect(travel).not.toHaveAttribute("aria-current", "page");
-  await expect(nav.getByRole("link", { name: `마트 ${countOf("dalian", "mart")}`, exact: true })).toBeVisible();
+  await expect(nav.getByRole("link", { name: `마트·쇼핑 ${countOf("dalian", "mart")}`, exact: true })).toBeVisible();
   await expect(nav.locator('[aria-current="page"]')).toHaveCount(1);
 
   // 진한 알약: 배경이 글자색(--ink)

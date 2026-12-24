@@ -30,7 +30,9 @@ type ChainCheckPlaceInput = Pick<
 >;
 
 export function isLikelyChainPlace(place: ChainCheckPlaceInput): boolean {
+  // 데이터에 적은 값이 먼저다. 체인 브랜드라도 한 지점을 가리키는 카드는 is_chain: false 로 둔다.
   if (place.is_chain === true) return true;
+  if (place.is_chain === false) return false;
 
   if (place.tags.some((tag) => toText(tag) === "체인")) {
     return true;
