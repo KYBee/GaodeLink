@@ -1,12 +1,14 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState, useSyncExternalStore } from "react";
+import { useSearchParams } from "next/navigation";
+import { Suspense, useMemo, useState, useSyncExternalStore } from "react";
 import AccountPanel, { SignUpSheet } from "@/components/AccountPanel";
 import AmapOpenButton from "@/components/AmapOpenButton";
 import LoginSheet from "@/components/LoginSheet";
 import { ChainNote, MapButtonLabel } from "@/components/MapButtonLabel";
 import PhoneQrButton from "@/components/PhoneQrButton";
+import SaveButton, { BookmarkIcon } from "@/components/SaveButton";
 import { AfterLoginSheet, CopyByHand, shareList, shareUrlOf } from "@/components/ShareList";
 import Toast from "@/components/Toast";
 import { useAccount } from "@/components/useAccount";
@@ -43,18 +45,43 @@ const MAP_BUTTON =
 const OUTLINE_PILL =
   "min-h-12 rounded-full border-[1.5px] px-5 text-[15px] font-bold";
 
-const subscribeNothing = () => () => {};
-const readSearch = () => window.location.search;
-const readSearchOnServer = () => "";
 const readNameOnServer = () => "";
 
-export default function MyListClient({
-  places,
-  regions,
-}: {
+/** 공유받은 리스트에서 이미 내 리스트에 있는 장소. 여기서 눌러 빼지 않도록 표시만 한다. */
+function SavedMark({ iconOnly = false }: { iconOnly?: boolean }) {
+  return (
+    <span
+      className={`inline-flex shrink-0 items-center justify-center gap-1.5 rounded-[14px] border-[1.5px] border-[color:var(--ink)] bg-[color:var(--ink)] font-bold text-[color:var(--card)] ${
+        iconOnly ? "size-11 rounded-xl" : "min-h-12 px-4 text-[15px]"
+      }`}
+    >
+      <BookmarkIcon filled />
+      {iconOnly ? <span className="sr-only">내 리스트에 있음</span> : "담김"}
+    </span>
+  );
+}
+
+interface MyListProps {
   places: MyListPlace[];
   regions: RegionLabel[];
-}) {
+}
+
+/** 주소의 ?p=… 를 라우터에서 읽는다. 머리말 ‘내 리스트’로 /list 에 다시 오면 공유 화면에서 내 리스트로 바뀐다. */
+function MyListWithSearch(props: MyListProps) {
+  const params = useSearchParams();
+  return <MyListView {...props} search={params.toString()} />;
+}
+
+/** 미리 만든 HTML에는 주소의 ?p=… 가 없으니, 그동안은 내 리스트(빈 주소)로 그린다. */
+export default function MyListClient(props: MyListProps) {
+  return (
+    <Suspense fallback={<MyListView {...props} search="" />}>
+      <MyListWithSearch {...props} />
+    </Suspense>
+  );
+}
+
+function MyListView({ places, regions, search }: MyListProps & { search: string }) {
   const { keys, toggle, addMany } = useMyList();
   const account = useAccount();
   const [copied, setCopied] = useState(false);
@@ -67,7 +94,6 @@ export default function MyListClient({
   const listName = nameDraft === null ? savedName : normalizeListName(nameDraft);
 
   // 공유 링크(/list?p=...)로 들어오면 받은 목록을 먼저 보여 준다.
-  const search = useSyncExternalStore(subscribeNothing, readSearch, readSearchOnServer);
   const sharedKeys = useMemo(
     () => (dismissed ? [] : decodeShare(new URLSearchParams(search).get(SHARE_PARAM))),
     [dismissed, search]
@@ -202,10 +228,21 @@ export default function MyListClient({
 
       {shown.length === 0 && (
         <div className="rounded-[20px] border border-dashed border-[color:var(--ring)]/30 p-8 text-center">
-          <p className="text-base font-bold">아직 담은 장소가 없어요</p>
-          <p className="mt-2 text-sm text-[color:var(--muted)]">
-            장소 카드의 ‘담기’를 누르면 여기에 모여요.
-          </p>
+          {isShared ? (
+            <>
+              <p className="text-base font-bold">이 링크의 장소를 찾지 못했어요</p>
+              <p className="mt-2 text-sm text-[color:var(--muted)]">
+                링크가 잘렸거나 장소가 바뀌었을 수 있어요. 보낸 사람에게 링크를 다시 받아 주세요.
+              </p>
+            </>
+          ) : (
+            <>
+              <p className="text-base font-bold">아직 담은 장소가 없어요</p>
+              <p className="mt-2 text-sm text-[color:var(--muted)]">
+                장소 카드의 ‘담기’를 누르면 여기에 모여요.
+              </p>
+            </>
+          )}
           <Link
             href="/#regions"
             className="mt-4 inline-flex min-h-11 items-center rounded-full border-[1.5px] border-[color:var(--ring)]/30 px-4 text-sm font-bold"
@@ -241,7 +278,13 @@ export default function MyListClient({
                   <AmapOpenButton place={target.place} className={MAP_BUTTON}>
                     <MapButtonLabel target={target} />
                   </AmapOpenButton>
-                  {!isShared && (
+                  {isShared ? (
+                    keys.includes(place.key) ? (
+                      <SavedMark />
+                    ) : (
+                      <SaveButton placeKey={place.key} placeName={place.name_ko} />
+                    )
+                  ) : (
                     <button
                       type="button"
                       aria-label={`${place.name_ko} 내 리스트에서 빼기`}
@@ -295,6 +338,17 @@ export default function MyListClient({
                   >
                     <MapButtonLabel target={target} />
                   </AmapOpenButton>
+                  {isShared &&
+                    (keys.includes(place.key) ? (
+                      <SavedMark iconOnly />
+                    ) : (
+                      <SaveButton
+                        placeKey={place.key}
+                        placeName={place.name_ko}
+                        iconOnly
+                        className="size-11 min-h-11 shrink-0 rounded-xl px-0"
+                      />
+                    ))}
                   {!isShared && (
                     <button
                       type="button"

@@ -47,7 +47,7 @@ for (const { path, label, keyword, city } of details) {
     await page.getByRole("button", { name: label, exact: true }).click();
     await expect(page).toHaveURL(/\/amap-app\?zh=/, { timeout: 8000 });
     expect(new URL(page.url()).searchParams.get("zh")).toBe(keyword);
-    await expect(page.getByRole("heading", { name: "고덕지도 앱이 필요해요" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "고덕지도가 열리지 않았어요" })).toBeVisible();
     await expect(page.getByText(keyword, { exact: true })).toBeVisible();
   });
 }

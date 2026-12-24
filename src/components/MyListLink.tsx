@@ -7,7 +7,9 @@ import { useMyList } from "@/components/useMyList";
 export default function MyListLink() {
   const { keys } = useMyList();
   return (
+    // 내 리스트 화면은 장소 전체 목록을 품고 있어서(약 200KB) 화면마다 미리 받지 않는다.
     <Link
+      prefetch={false}
       href="/list"
       className="inline-flex min-h-11 items-center gap-1.5 whitespace-nowrap rounded-full border-[1.5px] border-[color:var(--ring)]/30 bg-[color:var(--card)] px-3 text-sm md:px-3.5 font-bold transition hover:border-[color:var(--ring)]/60"
     >
