@@ -30,7 +30,7 @@ describe("getMapTarget", () => {
     expect(openedKeyword("hrb-0128")).toBe("张亮麻辣烫 金爵万象店");
     expect(openedKeyword("qd-0101")).toBe("炉鱼 青岛万象城店");
     expect(openedKeyword("qd-0104")).toBe("外婆家 青岛万象城店");
-    for (const id of ["sh-0101", "sh-0106", "hrb-0101", "hrb-0128", "qd-0101", "qd-0104", "dln-0028", "ctu-0018"]) {
+    for (const id of ["sh-0101", "sh-0106", "sh-0108", "sh-0202", "hrb-0101", "hrb-0128", "qd-0101", "qd-0104", "dln-0028", "ctu-0018"]) {
       expect(getMapTarget(placeById(id)), id).toMatchObject({ isChain: false, label: "지도 열기" });
     }
   });
@@ -40,6 +40,7 @@ describe("getMapTarget", () => {
     expect(openedKeyword("dln-0028")).toBe("喜鼎 星海湾壹号店");
     expect(openedKeyword("hrb-0106")).toBe("张包铺 道外店");
     expect(openedKeyword("dln-0023")).toBe("长兴里小吃街西安路夜市");
+    expect(openedKeyword("sh-0108")).toBe("味香斋 豫园店");
   });
 
   // 블로그 글에 적은 고덕지도 검색어와 장소 카드가 같은 곳을 찾는다.

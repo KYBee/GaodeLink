@@ -476,14 +476,20 @@
     "short_desc": "찻잎을 우린 차에 우유를 섞은 밀크티 체인",
     "long_desc": "찻잎을 우린 차에 우유를 섞은 밀크티를 파는 체인이다. 2017년 윈난에서 시작했다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "search_aliases": [
+      "차지",
+      "바왕차지",
+      "패왕차희",
+      "chagee"
+    ]
   },
   {
     "id": "bj-0105",
     "slug": "hema-fresh",
     "region": "beijing",
     "category": "mart",
-    "name_ko": "허마셴성 마트",
+    "name_ko": "허마셴성",
     "name_zh": "盒马鲜生",
     "tags": [
       "대형마트",
@@ -499,7 +505,14 @@
     "long_desc": "매장에서 고른 게나 조개 같은 해산물을 그 자리에서 조리해 먹을 수 있는 신선식품 마트다. 알리바바가 운영한다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F&city=110000&view=list&callnative=1&src=gaodelink",
     "region_code": "110000",
-    "is_chain": true
+    "is_chain": true,
+    "search_aliases": [
+      "허마센셩",
+      "하마선생",
+      "허마",
+      "허마 마트",
+      "hema"
+    ]
   },
   {
     "id": "bj-0106",
@@ -604,7 +617,8 @@
     "short_desc": "중국식 가정식",
     "long_desc": "중국식 가정식",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "is_chain": true
   },
   {
     "id": "bj-0111",
@@ -688,7 +702,11 @@
     "short_desc": "치즈폼 과일차",
     "long_desc": "치즈폼 과일차",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "search_aliases": [
+      "희차",
+      "heytea"
+    ]
   },
   {
     "id": "bj-0115",
@@ -793,7 +811,8 @@
     "short_desc": "대형 할인마트",
     "long_desc": "대형 할인마트",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%B6%A6%E5%8F%91&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "is_chain": true
   },
   {
     "id": "bj-0121",
@@ -814,7 +833,11 @@
     "short_desc": "생활용품 편집샵",
     "long_desc": "생활용품 편집샵",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "search_aliases": [
+      "명창우품",
+      "miniso"
+    ]
   },
   {
     "id": "bj-0122",
@@ -835,7 +858,12 @@
     "short_desc": "캐릭터 굿즈 매장",
     "long_desc": "캐릭터 굿즈 매장",
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "is_chain": true,
+    "search_aliases": [
+      "포포마트",
+      "pop mart"
+    ]
   },
   {
     "id": "bj-0123",

@@ -509,7 +509,13 @@
     "long_desc": "아이브 장원영이 라이브 방송에서 마셔 한국에도 알려진 밀크티 브랜드다. 찻잎을 우린 차에 우유를 섞는다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000",
-    "is_chain": true
+    "is_chain": true,
+    "search_aliases": [
+      "차지",
+      "바왕차지",
+      "패왕차희",
+      "chagee"
+    ]
   },
   {
     "id": "sh-0103",
@@ -531,7 +537,11 @@
     "long_desc": "2012년 광둥성 장먼의 작은 가게에서 시작한 음료 체인이다. 차 위에 짭짤한 치즈폼을 올린 메뉴로 이름을 알렸다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000",
-    "is_chain": true
+    "is_chain": true,
+    "search_aliases": [
+      "희차",
+      "heytea"
+    ]
   },
   {
     "id": "sh-0104",
@@ -602,21 +612,22 @@
     "slug": "shanghai-wei-xiang-zhai",
     "region": "shanghai",
     "category": "food",
-    "name_ko": "웨이샹자이(마장면)",
-    "name_zh": "味香斋",
+    "name_ko": "웨이샹자이(예원점)",
+    "name_zh": "味香斋(豫园店)",
     "tags": [
       "면",
       "전통",
       "로컬"
     ],
     "amap_poiid": "",
-    "amap_search_keyword": "味香斋",
+    "amap_search_keyword": "味香斋 豫园店",
     "amap_search_city": "310000",
     "status": "published",
     "short_desc": "고소한 깨장 비빔국수로 유명한 80년 넘은 국숫집",
     "long_desc": "깨장을 듬뿍 얹은 비빔국수 마장면(麻酱面)이 대표 메뉴인 80년 넘은 국숫집이다. 미쉐린 가이드 상하이에도 실려 있다. 본점은 옌당루(雁荡路)에 있고 지점도 여러 곳이다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%91%B3%E9%A6%99%E6%96%8B&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "is_chain": false
   },
   {
     "id": "sh-0109",
@@ -665,7 +676,7 @@
     "slug": "shanghai-xijiade-dumplings",
     "region": "shanghai",
     "category": "food",
-    "name_ko": "XiJiaDe(희가덕)",
+    "name_ko": "희가덕",
     "name_zh": "喜家德",
     "tags": [
       "만두",
@@ -679,7 +690,12 @@
     "short_desc": "매장에서 바로 빚는 물만두 체인",
     "long_desc": "2002년 헤이룽장성 허강에서 시작한 물만두 체인이다. 매장에서 만두를 바로 빚어 삶고, 새우가 든 만두가 대표 메뉴다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E5%AE%B6%E5%BE%B7&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "search_aliases": [
+      "시자더",
+      "시지아더",
+      "xijiade"
+    ]
   },
   {
     "id": "sh-0113",
@@ -707,7 +723,7 @@
     "slug": "shanghai-xinq-kaoba",
     "region": "shanghai",
     "category": "food",
-    "name_ko": "신Q烤吧",
+    "name_ko": "신큐 카오바",
     "name_zh": "新Q烤吧",
     "tags": [
       "양꼬치",
@@ -721,7 +737,12 @@
     "short_desc": "셰투루에서 양꼬치와 구운 난이 인기인 꼬치집",
     "long_desc": "셰투루(斜土路) 688호에 있는 꼬치집이다. 양꼬치와 함께 구운 난을 많이 시킨다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B0Q%E7%83%A4%E5%90%A7+%E6%96%9C%E5%9C%9F%E8%B7%AF&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "search_aliases": [
+      "신Q카오바",
+      "신큐카오바",
+      "신Q烤吧"
+    ]
   },
   {
     "id": "sh-0115",
@@ -742,7 +763,12 @@
     "short_desc": "싼값의 레몬수와 아이스크림으로 유명한 체인",
     "long_desc": "레몬수와 소프트아이스크림을 싸게 파는 음료 체인이다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "search_aliases": [
+      "미쉐빙청",
+      "미설빙성",
+      "mixue"
+    ]
   },
   {
     "id": "sh-0116",
@@ -868,14 +894,15 @@
     "short_desc": "미니소의 첫 글로벌 플래그십 매장",
     "long_desc": "난징동루에 있는 미니소의 대형 플래그십 매장으로, 산리오, 치이카와, 해리포터 등 캐릭터 상품을 층마다 모아 판다.",
     "amap_uri": "https://uri.amap.com/search?keyword=MINISO+LAND+%E5%85%A8%E7%90%83%E5%A3%B9%E5%8F%B7%E5%BA%97&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "is_chain": false
   },
   {
     "id": "sh-0203",
     "slug": "shanghai-lianhua-supermarket",
     "region": "shanghai",
     "category": "mart",
-    "name_ko": "연화마트(福州路店)",
+    "name_ko": "롄화 마트(푸저우루점)",
     "name_zh": "联华超市(福州路店)",
     "tags": [
       "대형마트",
@@ -1287,7 +1314,12 @@
     "amap_search_keyword": "小杨生煎",
     "amap_search_city": "310000",
     "region_code": "310000",
-    "is_chain": true
+    "is_chain": true,
+    "search_aliases": [
+      "양스 덤플링",
+      "yangs dumpling",
+      "샤오양 성젠"
+    ]
   },
   {
     "id": "sh-0223",
@@ -1357,7 +1389,7 @@
     "slug": "hema-shanghai",
     "region": "shanghai",
     "category": "mart",
-    "name_ko": "허마셴셩",
+    "name_ko": "허마셴성",
     "name_zh": "盒马鲜生",
     "tags": [
       "마트",
@@ -1372,7 +1404,14 @@
     "amap_search_keyword": "盒马鲜生",
     "amap_search_city": "310000",
     "region_code": "310000",
-    "is_chain": true
+    "is_chain": true,
+    "search_aliases": [
+      "허마센셩",
+      "하마선생",
+      "허마",
+      "허마 마트",
+      "hema"
+    ]
   },
   {
     "id": "sh-0227",
