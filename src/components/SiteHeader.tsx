@@ -1,6 +1,5 @@
 import Link from "next/link";
 import HeaderSearch from "@/components/HeaderSearch";
-import HeaderSearchButton from "@/components/HeaderSearchButton";
 import MyListLink from "@/components/MyListLink";
 import ThemeToggle from "@/components/ThemeToggle";
 import { hasBlogPosts } from "@/lib/data";
@@ -82,7 +81,6 @@ export default function SiteHeader({ back, hideSearch = false }: SiteHeaderProps
           {!hideSearch && (
             <HeaderSearch className="hidden max-w-80 flex-[1_1_200px] md:block" inputClassName="h-11 text-sm" />
           )}
-          <HeaderSearchButton />
           {/* 폰에는 메뉴 줄이 없어서 블로그로 가는 작은 버튼을 둔다. */}
           {showBlog && (
             <Link
@@ -105,10 +103,7 @@ export default function SiteHeader({ back, hideSearch = false }: SiteHeaderProps
               中
             </span>
           </Link>
-          {/* 360px 같은 좁은 폰에서는 검색·블로그·중국어·내 리스트가 한 줄에 들어가도록 화면 모드 버튼을 뺀다. 화면 모드는 폰 설정을 따른다. */}
-          <span className="contents max-[389px]:hidden">
-            <ThemeToggle />
-          </span>
+          <ThemeToggle />
           <MyListLink />
         </div>
       </nav>
