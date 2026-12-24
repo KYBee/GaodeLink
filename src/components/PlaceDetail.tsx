@@ -106,6 +106,20 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
             <h1 className="break-words text-[26px] font-black leading-tight tracking-tight md:text-[40px]">
               {place.name_ko}
             </h1>
+            {place.address_zh && (
+              // 주소는 출처 3곳으로 확인한 곳만 있다. 택시 앱이나 고덕지도에 붙여 넣을 수 있게 복사 버튼을 옆에 둔다.
+              <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center">
+                <p className="text-[15px] leading-relaxed md:text-[17px]">
+                  <span className="mr-1.5 text-sm font-bold text-[color:var(--muted)]">주소</span>
+                  <span lang="zh-CN" className="zh break-all font-bold">
+                    {place.address_zh}
+                  </span>
+                </p>
+                <span className={COPY_WRAP}>
+                  <CopyButton label="주소 복사" value={place.address_zh} />
+                </span>
+              </div>
+            )}
             {place.long_desc && (
               <p className="max-w-[560px] text-[15px] leading-relaxed text-[color:var(--body-text)] md:text-[17px] md:leading-[1.7]">
                 {place.long_desc}
