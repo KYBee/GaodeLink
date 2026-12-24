@@ -252,6 +252,7 @@ test("save-all adds all five places and then shows the done state", async ({ pag
   const done = page.getByRole("button", { name: "모두 담았어요" });
   await expect(done).toBeDisabled();
   await expect(page.getByRole("link", { name: /내 리스트\s*5/ })).toBeVisible();
+  await expect(page.getByRole("status")).toContainText("5곳 담았어요");
 
   await page.reload();
   await expect(page.getByRole("button", { name: "모두 담았어요" })).toBeDisabled();

@@ -74,19 +74,19 @@ function MyListWithSearch(props: MyListProps) {
   // 첫 화면은 미리 만든 HTML(주소 없음)과 똑같이 그리고, 그다음에 주소를 읽는다.
   // 바로 읽으면 공유받은 리스트 제목이 HTML과 달라 React가 화면을 버리고 다시 그린다(오류 #418).
   const hydrated = useSyncExternalStore(subscribeNothing, () => true, () => false);
-  return <MyListView {...props} search={hydrated ? params.toString() : ""} />;
+  return <MyListView {...props} search={hydrated ? params.toString() : ""} ready={hydrated} />;
 }
 
 /** 미리 만든 HTML에는 주소의 ?p=… 가 없으니, 그동안은 내 리스트(빈 주소)로 그린다. */
 export default function MyListClient(props: MyListProps) {
   return (
-    <Suspense fallback={<MyListView {...props} search="" />}>
+    <Suspense fallback={<MyListView {...props} search="" ready={false} />}>
       <MyListWithSearch {...props} />
     </Suspense>
   );
 }
 
-function MyListView({ places, regions, search }: MyListProps & { search: string }) {
+function MyListView({ places, regions, search, ready }: MyListProps & { search: string; ready: boolean }) {
   const { keys, toggle, addMany } = useMyList();
   const account = useAccount();
   const [copied, setCopied] = useState(false);
@@ -147,6 +147,20 @@ function MyListView({ places, regions, search }: MyListProps & { search: string 
     if (keys.length === 0 && !savedName && sharedName && !mustLogIn("save")) writeListName(sharedName);
     addMany(shown.map((place) => place.key));
   };
+
+  // 미리 만든 HTML에는 이 기기의 리스트도, 주소의 공유 목록도 없다. 그동안 '0곳·아직 담은 장소가 없어요'를 보이면
+  // 친구가 보낸 링크가 빈 줄 알고 닫을 수 있어서, 화면을 그릴 때까지는 불러오는 중이라고만 적는다.
+  if (!ready) {
+    return (
+      <div className="space-y-6">
+        <h1 className="text-[28px] font-black tracking-tight md:text-[40px]">내 리스트</h1>
+        <p role="status" className="rounded-[20px] border border-dashed border-[color:var(--ring)]/30 p-8 text-center text-sm text-[color:var(--muted)]">
+          리스트를 불러오는 중이에요
+        </p>
+      </div>
+    );
+  }
+  const missingCount = isShared ? sharedKeys.length - shown.length : 0;
 
   return (
     <div className="space-y-6">
@@ -231,6 +245,13 @@ function MyListView({ places, regions, search }: MyListProps & { search: string 
         </div>
       )}
 
+      {/* 보낸 장소 중 일부만 찾았을 때. 합친 장소의 옛 이름은 이미 남긴 장소로 바뀌어서 빠진 것으로 세지 않는다. */}
+      {isShared && shown.length > 0 && missingCount > 0 && (
+        <p role="status" className="rounded-2xl bg-[color:var(--tag-bg)] px-4 py-3 text-sm leading-relaxed">
+          보낸 리스트의 {missingCount}곳은 찾지 못했어요. 장소가 바뀌었거나 링크가 잘렸을 수 있어요.
+        </p>
+      )}
+
       {shown.length === 0 && (
         <div className="rounded-[20px] border border-dashed border-[color:var(--ring)]/30 p-8 text-center">
           {isShared ? (
@@ -267,7 +288,7 @@ function MyListView({ places, regions, search }: MyListProps & { search: string 
                 key={place.key}
                 className="flex flex-wrap items-center justify-between gap-3 rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] px-5 py-[18px]"
               >
-                <div className="flex min-w-0 flex-[1_1_6rem] flex-col gap-0.5">
+                <div className="flex min-w-0 flex-[1_1_12rem] flex-col gap-0.5">
                   <span className="text-xs font-bold text-[color:var(--accent-text)]">
                     {regionLabel(place.region)} · {CATEGORY_LABELS[place.category]}
                   </span>
