@@ -259,7 +259,7 @@ test("save-all adds all five places and then shows the done state", async ({ pag
   await page.goto("/list");
   await expect(page.getByRole("heading", { name: /내 리스트\s*5곳/ })).toBeVisible();
   for (const slug of BUNDLE_SLUGS) {
-    await expect(page.getByRole("link", { name: new RegExp(dalianBySlug.get(slug)!.name_zh) }).first()).toBeVisible();
+    await expect(page.getByRole("link", { name: new RegExp(dalianBySlug.get(slug)!.name_zh.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")) }).first()).toBeVisible();
   }
 });
 
