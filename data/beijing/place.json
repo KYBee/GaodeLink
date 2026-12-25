@@ -646,21 +646,25 @@
     "slug": "fangzhuanchang-69-noodles",
     "region": "beijing",
     "category": "food",
-    "name_ko": "팡좐창 69호 자장면",
-    "name_zh": "方砖厂69号炸酱面",
+    "name_ko": "방전창 69호 짜장면(이화원 싱웨후이점)",
+    "name_zh": "方砖厂69号炸酱面(颐和园星悦荟店)",
     "tags": [
       "자장면",
       "현지",
       "점심"
     ],
     "amap_poiid": "",
-    "amap_search_keyword": "方砖厂69号炸酱面",
+    "amap_search_keyword": "方砖厂69号炸酱面 颐和园",
     "amap_search_city": "110000",
     "status": "published",
-    "short_desc": "전통 자장면",
-    "long_desc": "전통 자장면",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B9%E7%A0%96%E5%8E%8269%E5%8F%B7%E7%82%B8%E9%85%B1%E9%9D%A2&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "short_desc": "이화원 앞 쇼핑몰에 있는 베이징식 짜장면 지점",
+    "long_desc": "방전창 골목(方砖厂胡同)에서 시작한 베이징식 짜장면집의 이화원 앞 지점. 면과 짜장 소스, 고명 접시가 따로 나와 직접 비벼 먹는다. 이화원 구경 뒤 점심으로 들르기 좋다",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B9%E7%A0%96%E5%8E%8269%E5%8F%B7%E7%82%B8%E9%85%B1%E9%9D%A2%20%E9%A2%90%E5%92%8C%E5%9B%AD&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000",
+    "is_chain": false,
+    "search_aliases": [
+      "팡좐창 69호 자장면"
+    ]
   },
   {
     "id": "bj-0113",
