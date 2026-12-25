@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it, vi } from "vitest";
-import { buildLegacyRedirects } from "./legacyRedirects";
+import { BLOG_SLUG_ALIASES, buildLegacyRedirects } from "./legacyRedirects";
 
 vi.mock("server-only", () => ({}));
 
@@ -33,6 +33,15 @@ describe("public/_redirects (예전 /place, /go 주소)", () => {
       const [, to, status] = line.split(" ");
       expect(canonical.has(to), line).toBe(true);
       expect(status).toBe("301");
+    }
+  });
+
+  it("sends a merged blog post's old address to the post that remains", () => {
+    expect(rules).toContain("/blog/beijing-waipojia-solana /blog/shanghai-waipojia 301");
+    const blogDir = path.join(process.cwd(), "content", "blog");
+    for (const [oldSlug, slug] of Object.entries(BLOG_SLUG_ALIASES)) {
+      expect(fs.existsSync(path.join(blogDir, `${oldSlug}.md`)), oldSlug).toBe(false);
+      expect(fs.existsSync(path.join(blogDir, `${slug}.md`)), slug).toBe(true);
     }
   });
 
