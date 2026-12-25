@@ -15,6 +15,8 @@ export interface SearchItem {
   amap_search_keyword?: string;
   amap_search_city?: string;
   amap_search_hint?: string;
+  /** 화면에 안 보이는 검색용 이름 */
+  search_aliases?: string[];
   /** 예: "대련 · 맛집" */
   context: string;
 }
@@ -32,7 +34,7 @@ function slugWords(href: string): string {
 }
 
 function haystack(item: SearchItem): string {
-  return [item.name_ko, item.name_zh, item.short_desc ?? "", item.tags.join(" "), item.context, slugWords(item.href)]
+  return [item.name_ko, item.name_zh, item.short_desc ?? "", item.tags.join(" "), (item.search_aliases ?? []).join(" "), item.context, slugWords(item.href)]
     .join(" ")
     .toLowerCase();
 }

@@ -120,7 +120,7 @@ export const CATEGORIES: Array<{
   },
   {
     id: "mart",
-    label_ko: "마트",
+    label_ko: "마트·쇼핑",
     label_zh: "超市",
     blurb: "장 보기와 기념품",
   },
@@ -134,7 +134,7 @@ export const CATEGORY_LABELS = CATEGORIES.reduce<Record<CategoryId, string>>(
   {
     travel: "여행지",
     food: "맛집",
-    mart: "마트",
+    mart: "마트·쇼핑",
   }
 );
 

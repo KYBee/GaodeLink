@@ -606,7 +606,8 @@
     "short_desc": "중국식 가정식 요리 체인",
     "long_desc": "중국식 가정식 요리 체인",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6&city=320100&view=list&callnative=1&src=gaodelink",
-    "region_code": "320100"
+    "region_code": "320100",
+    "is_chain": true
   },
   {
     "id": "nkg-0030",
@@ -634,7 +635,7 @@
     "slug": "fangcun-tucai",
     "region": "nanjing",
     "category": "food",
-    "name_ko": "芳村土菜硏究所",
+    "name_ko": "팡춘 투차이 연구소",
     "name_zh": "芳村土菜研究所",
     "tags": [
       "가정식",
@@ -655,7 +656,7 @@
     "slug": "liji-halal",
     "region": "nanjing",
     "category": "food",
-    "name_ko": "李记清真馆",
+    "name_ko": "리지칭전관",
     "name_zh": "李记清真馆",
     "tags": [
       "할랄",
@@ -690,7 +691,11 @@
     "short_desc": "치즈폼과 과일차 전문 티 브랜드",
     "long_desc": "치즈폼과 과일차 전문 티 브랜드",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=320100&view=list&callnative=1&src=gaodelink",
-    "region_code": "320100"
+    "region_code": "320100",
+    "search_aliases": [
+      "희차",
+      "heytea"
+    ]
   },
   {
     "id": "nkg-0034",
@@ -711,7 +716,13 @@
     "short_desc": "경극 패왕별희에서 이름을 따온 밀크티 체인",
     "long_desc": "중국어 이름 패왕차희(霸王茶姬)는 경극 패왕별희(霸王别姬)에서 따왔다. 2017년 윈난에서 시작한 밀크티 체인이다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=320100&view=list&callnative=1&src=gaodelink",
-    "region_code": "320100"
+    "region_code": "320100",
+    "search_aliases": [
+      "차지",
+      "바왕차지",
+      "패왕차희",
+      "chagee"
+    ]
   },
   {
     "id": "nkg-0035",
@@ -732,14 +743,15 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%B6%A6%E5%8F%91&city=320100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "大润发",
     "amap_search_city": "320100",
-    "region_code": "320100"
+    "region_code": "320100",
+    "is_chain": true
   },
   {
     "id": "nkg-0036",
     "slug": "metro",
     "region": "nanjing",
     "category": "mart",
-    "name_ko": "METRO",
+    "name_ko": "메트로(METRO) 마트",
     "name_zh": "麦德龙",
     "tags": [
       "대형마트",
@@ -781,7 +793,7 @@
     "slug": "deji-plaza",
     "region": "nanjing",
     "category": "mart",
-    "name_ko": "Techi Plaza",
+    "name_ko": "더지광장",
     "name_zh": "德基广场",
     "tags": [
       "백화점",
@@ -802,7 +814,7 @@
     "slug": "miniso",
     "region": "nanjing",
     "category": "mart",
-    "name_ko": "MINISO",
+    "name_ko": "미니소(MINISO)",
     "name_zh": "名创优品",
     "tags": [
       "생활용품",
@@ -816,14 +828,18 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=320100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "名创优品",
     "amap_search_city": "320100",
-    "region_code": "320100"
+    "region_code": "320100",
+    "search_aliases": [
+      "명창우품",
+      "miniso"
+    ]
   },
   {
     "id": "nkg-0040",
     "slug": "pop-mart",
     "region": "nanjing",
     "category": "mart",
-    "name_ko": "POP MART",
+    "name_ko": "팝마트(POP MART)",
     "name_zh": "泡泡玛特",
     "tags": [
       "캐릭터",
@@ -837,7 +853,12 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9&city=320100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "泡泡玛特",
     "amap_search_city": "320100",
-    "region_code": "320100"
+    "region_code": "320100",
+    "is_chain": true,
+    "search_aliases": [
+      "포포마트",
+      "pop mart"
+    ]
   },
   {
     "id": "nkg-0041",

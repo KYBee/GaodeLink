@@ -58,7 +58,7 @@
     "short_desc": "지하층에 위치한 실내 대형 야시장",
     "long_desc": "서안로 지하층에 자리한 대형 실내 야시장으로 의류·애완동물·식품 등 다양한 상점이 입점해 있으며 빅유마트와 미니소도 들어서 있다. 현지 먹거리와 쇼핑을 한 번에 즐길 수 있는 야시장",
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%E8%B7%AF%E5%A4%9C%E5%B8%82&city=210200&view=list&callnative=1&src=gaodelink",
-    "amap_search_keyword": "西安路夜市",
+    "amap_search_keyword": "长兴里小吃街",
     "amap_search_city": "210200",
     "region_code": "210200"
   },
@@ -151,9 +151,9 @@
     "slug": "xi-ding",
     "region": "dalian",
     "category": "food",
-    "name_ko": "시딩",
-    "name_zh": "喜鼎海胆水饺",
-    "is_chain": true,
+    "name_ko": "시딩(성해만 1호점)",
+    "name_zh": "喜鼎海胆水饺(星海湾壹号店)",
+    "is_chain": false,
     "tags": [
       "성게알만두",
       "해산물",
@@ -164,7 +164,7 @@
     "short_desc": "신선한 성게알을 넣은 만두로 유명한 해산물 식당",
     "long_desc": "신선한 성게알을 넣은 만두로 유명한 해산물 식당",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E9%BC%8E%E6%B5%B7%E8%83%86%E6%B0%B4%E9%A5%BA&city=210200&view=list&callnative=1&src=gaodelink",
-    "amap_search_keyword": "喜鼎海胆水饺",
+    "amap_search_keyword": "喜鼎 星海湾壹号店",
     "amap_search_city": "210200",
     "region_code": "210200"
   },
@@ -187,7 +187,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6&city=210200&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "外婆家",
     "amap_search_city": "210200",
-    "region_code": "210200"
+    "region_code": "210200",
+    "is_chain": true
   },
   {
     "id": "dln-0030",
@@ -341,8 +342,8 @@
     "slug": "zhenghuangqi-seafood-barbecue",
     "region": "dalian",
     "category": "food",
-    "name_ko": "Zhenghuangqi Seafood Barbecue",
-    "name_zh": "正皇旗海鲜烧烤",
+    "name_ko": "정황치 해산물구이",
+    "name_zh": "正黄旗海鲜烧烤",
     "tags": [
       "해산물",
       "바베큐",
@@ -352,10 +353,11 @@
     "status": "published",
     "short_desc": "신선한 해산물과 고기를 숯불에 구워 먹는 해산물 바베큐 레스토랑",
     "long_desc": "신선한 해산물과 고기를 숯불에 구워 먹는 해산물 바베큐 레스토랑",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%AD%A3%E7%9A%87%E6%97%97%E6%B5%B7%E9%B2%9C%E7%83%A7%E7%83%A4&city=210200&view=list&callnative=1&src=gaodelink",
-    "amap_search_keyword": "正皇旗海鲜烧烤",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%AD%A3%E9%BB%84%E6%97%97%E6%B5%B7%E9%B2%9C%E7%83%A7%E7%83%A4&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "正黄旗海鲜烧烤",
     "amap_search_city": "210200",
-    "region_code": "210200"
+    "region_code": "210200",
+    "is_chain": true
   },
   {
     "id": "dln-0038",
@@ -397,14 +399,18 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=210200&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "喜茶",
     "amap_search_city": "210200",
-    "region_code": "210200"
+    "region_code": "210200",
+    "search_aliases": [
+      "희차",
+      "heytea"
+    ]
   },
   {
     "id": "dln-0040",
     "slug": "mixue",
     "region": "dalian",
     "category": "food",
-    "name_ko": "MiXue",
+    "name_ko": "미쉐(MIXUE)",
     "name_zh": "蜜雪冰城",
     "tags": [
       "빙수",
@@ -418,7 +424,12 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E&city=210200&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "蜜雪冰城",
     "amap_search_city": "210200",
-    "region_code": "210200"
+    "region_code": "210200",
+    "search_aliases": [
+      "미쉐빙청",
+      "미설빙성",
+      "mixue"
+    ]
   },
   {
     "id": "dln-0041",
@@ -439,7 +450,13 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=210200&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "霸王茶姬",
     "amap_search_city": "210200",
-    "region_code": "210200"
+    "region_code": "210200",
+    "search_aliases": [
+      "차지",
+      "바왕차지",
+      "패왕차희",
+      "chagee"
+    ]
   },
   {
     "id": "dln-0042",
@@ -509,7 +526,7 @@
     "slug": "miniso",
     "region": "dalian",
     "category": "mart",
-    "name_ko": "MINISO",
+    "name_ko": "미니소(MINISO)",
     "name_zh": "名创优品",
     "tags": [
       "생활용품",
@@ -523,14 +540,18 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=210200&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "名创优品",
     "amap_search_city": "210200",
-    "region_code": "210200"
+    "region_code": "210200",
+    "search_aliases": [
+      "명창우품",
+      "miniso"
+    ]
   },
   {
     "id": "dln-0046",
     "slug": "pop-mart",
     "region": "dalian",
     "category": "mart",
-    "name_ko": "POP MART",
+    "name_ko": "팝마트(POP MART)",
     "name_zh": "泡泡玛特",
     "tags": [
       "캐릭터굿즈",
@@ -544,7 +565,12 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9&city=210200&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "泡泡玛特",
     "amap_search_city": "210200",
-    "region_code": "210200"
+    "region_code": "210200",
+    "is_chain": true,
+    "search_aliases": [
+      "포포마트",
+      "pop mart"
+    ]
   },
   {
     "id": "dln-0047",
