@@ -30,7 +30,7 @@ describe("getMapTarget", () => {
     expect(openedKeyword("hrb-0128")).toBe("张亮麻辣烫 金爵万象店");
     expect(openedKeyword("qd-0101")).toBe("炉鱼 青岛万象城店");
     expect(openedKeyword("qd-0104")).toBe("外婆家 青岛万象城店");
-    for (const id of ["sh-0101", "sh-0106", "sh-0108", "sh-0202", "hrb-0101", "hrb-0128", "qd-0101", "qd-0104", "dln-0028", "ctu-0018"]) {
+    for (const id of ["sh-0101", "sh-0106", "sh-0108", "sh-0202", "hrb-0101", "hrb-0128", "qd-0101", "qd-0104", "dln-0028", "ctu-0018", "bj-0112"]) {
       expect(getMapTarget(placeById(id)), id).toMatchObject({ isChain: false, label: "지도 열기" });
     }
   });
@@ -49,6 +49,7 @@ describe("getMapTarget", () => {
     expect(openedKeyword("sh-0106")).toBe("外婆家 静安大悦城店");
     expect(openedKeyword("sh-0114")).toBe("新Q烤吧 斜土路");
     expect(openedKeyword("dln-0038")).toBe("卢布里 星海广场");
+    expect(openedKeyword("bj-0112")).toBe("方砖厂69号炸酱面 颐和园");
   });
 
   it("still labels chains and single places differently", () => {
