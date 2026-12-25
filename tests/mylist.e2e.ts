@@ -2,8 +2,8 @@ import { expect, test } from "@playwright/test";
 
 test("a place saved from the list shows up in my list and survives a reload", async ({ page }) => {
   await page.goto("/dalian/food");
-  await page.getByRole("button", { name: "시딩 내 리스트에 담기" }).click();
-  await expect(page.getByRole("button", { name: "시딩 내 리스트에서 빼기" })).toHaveAttribute("aria-pressed", "true");
+  await page.getByRole("button", { name: "시딩(성해만 1호점) 내 리스트에 담기" }).click();
+  await expect(page.getByRole("button", { name: "시딩(성해만 1호점) 내 리스트에서 빼기" })).toHaveAttribute("aria-pressed", "true");
   await expect(page.getByRole("link", { name: /내 리스트\s*1/ })).toBeVisible();
 
   await page.goto("/list");
@@ -22,14 +22,14 @@ test("the map opens straight from a list card without visiting the detail page",
   );
   await page.goto("/dalian/food");
   const card = page.locator("article").filter({ hasText: "시딩" });
-  await card.getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true }).click();
+  await card.getByRole("button", { name: "지도 열기", exact: true }).click();
   // PC에서는 폰으로 넘기는 QR 창이 먼저 뜬다.
   const dialog = page.getByRole("dialog", { name: "폰으로 열기" });
   await expect(dialog).toBeVisible();
   const phoneUrl = new URL((await dialog.getByRole("img", { name: "폰으로 열기 QR 코드" }).getAttribute("data-qr-url")) ?? "");
   expect(phoneUrl.origin + phoneUrl.pathname).toBe("https://uri.amap.com/search");
   expect(phoneUrl.searchParams.get("callnative")).toBe("1");
-  expect(phoneUrl.searchParams.get("keyword")).toBe("喜鼎海胆水饺");
+  expect(phoneUrl.searchParams.get("keyword")).toBe("喜鼎 星海湾壹号店");
   const [popup] = await Promise.all([
     page.waitForEvent("popup"),
     dialog.getByRole("button", { name: "이 PC에서 웹으로 열기", exact: true }).click(),
@@ -37,7 +37,7 @@ test("the map opens straight from a list card without visiting the detail page",
   await popup.waitForLoadState("domcontentloaded");
   const url = new URL(popup.url());
   expect(url.origin).toBe("https://uri.amap.com");
-  expect(url.searchParams.get("keyword")).toBe("喜鼎海胆水饺");
+  expect(url.searchParams.get("keyword")).toBe("喜鼎 星海湾壹号店");
   expect(url.searchParams.get("city")).toBe("210200");
   expect(url.searchParams.get("callnative")).toBe("0");
   await expect(page).toHaveURL(/\/dalian\/food$/);
@@ -45,9 +45,9 @@ test("the map opens straight from a list card without visiting the detail page",
 
 test("removing a place empties my list", async ({ page }) => {
   await page.goto("/dalian/place/xi-ding");
-  await page.getByRole("button", { name: "시딩 내 리스트에 담기" }).click();
+  await page.getByRole("button", { name: "시딩(성해만 1호점) 내 리스트에 담기" }).click();
   await page.goto("/list");
-  await page.getByRole("button", { name: "시딩 내 리스트에서 빼기" }).click();
+  await page.getByRole("button", { name: "시딩(성해만 1호점) 내 리스트에서 빼기" }).click();
   await expect(page.getByText("아직 담은 장소가 없어요")).toBeVisible();
 });
 
@@ -87,7 +87,7 @@ test("a received name does not replace the name I already gave my list", async (
 });
 
 test("map buttons look the same whether or not a place has branches", async ({ page }) => {
-  await page.goto("/list?p=dalian/xi-ding,shanghai/shanghai-the-bund");
+  await page.goto("/list?p=dalian/heytea,shanghai/shanghai-the-bund");
   const chain = page.getByRole("button", { name: "지도 열기 (지도에서 지점 선택)", exact: true });
   const single = page.getByRole("button", { name: "지도 열기", exact: true });
   await expect(chain).toBeVisible();
@@ -270,4 +270,40 @@ test("night mode follows the phone setting and the header button overrides and r
   await page.reload();
   expect(await ink()).toBe("#1f1a17");
   await expect(page.getByRole("button", { name: /어두운 화면으로 바꾸기 \(지금: 밝은 화면\)/ })).toBeVisible();
+});
+
+test("a received list draws without a React error, and its bookmark icons are full size on a phone", async ({ page, isMobile }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (error) => errors.push(String(error)));
+  await page.goto("/list?p=dalian/xi-ding,shanghai/shanghai-the-bund");
+  await expect(page.getByRole("heading", { name: /공유받은 리스트\s*2곳/ })).toBeVisible();
+  expect(errors).toEqual([]);
+  test.skip(!isMobile, "글자 없는 책갈피 버튼은 폰 화면에만 있다");
+  const icon = page.getByRole("button", { name: "와이탄(번드) 내 리스트에 담기" }).filter({ visible: true }).locator("svg");
+  const box = await icon.boundingBox();
+  expect(box!.width).toBeGreaterThanOrEqual(18);
+});
+
+test("a received list says when some of the places could not be found", async ({ page }) => {
+  await page.goto("/list?p=shanghai/shanghai-the-bund,dalian/deleted-999");
+  await expect(page.getByRole("heading", { name: /공유받은 리스트\s*1곳/ })).toBeVisible();
+  await expect(page.getByText("보낸 리스트의 1곳은 찾지 못했어요. 장소가 바뀌었거나 링크가 잘렸을 수 있어요.")).toBeVisible();
+});
+
+test("a full list does not claim a place was saved", async ({ page }) => {
+  await page.goto("/");
+  await page.evaluate(() => localStorage.setItem("gaodelink:mylist:v1", JSON.stringify(Array.from({ length: 100 }, (_, i) => `shanghai/fake-${i}`))));
+  await page.goto("/shanghai/place/shanghai-the-bund");
+  await page.getByRole("button", { name: "와이탄(번드) 내 리스트에 담기" }).first().click();
+  await expect(page.getByRole("status")).toHaveText(/100곳까지 담을 수 있어요/);
+  expect(await page.evaluate(() => localStorage.getItem("gaodelink:mylist:v1"))).not.toContain("shanghai-the-bund");
+});
+
+test("closing the show screen goes back to the place it was opened from", async ({ page }) => {
+  await page.goto("/shanghai");
+  await page.goto("/shanghai/place/shanghai-yu-garden");
+  await page.getByRole("link", { name: "보여주기" }).click();
+  await expect(page).toHaveURL(/\/show\?/);
+  await page.getByRole("button", { name: "닫기" }).click();
+  await expect(page).toHaveURL(/\/shanghai\/place\/shanghai-yu-garden$/);
 });

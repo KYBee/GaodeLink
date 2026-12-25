@@ -413,7 +413,8 @@
     "short_desc": "전통 북경오리 전문점",
     "long_desc": "전통 북경오리 전문점",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%A8%E8%81%9A%E5%BE%B7+%E5%89%8D%E9%97%A8%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "address_zh": "北京市东城区前门大街30号"
   },
   {
     "id": "bj-0102",
@@ -476,19 +477,26 @@
     "short_desc": "찻잎을 우린 차에 우유를 섞은 밀크티 체인",
     "long_desc": "찻잎을 우린 차에 우유를 섞은 밀크티를 파는 체인이다. 2017년 윈난에서 시작했다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "search_aliases": [
+      "차지",
+      "바왕차지",
+      "패왕차희",
+      "chagee"
+    ]
   },
   {
     "id": "bj-0105",
     "slug": "hema-fresh",
     "region": "beijing",
     "category": "mart",
-    "name_ko": "허마셴성(盒马鲜生) 마트",
+    "name_ko": "허마셴성",
     "name_zh": "盒马鲜生",
     "tags": [
       "대형마트",
       "쇼핑",
-      "기념품"
+      "기념품",
+      "체인"
     ],
     "amap_poiid": "",
     "amap_search_keyword": "盒马鲜生",
@@ -497,7 +505,15 @@
     "short_desc": "해산물을 고르면 바로 조리해 주는 신선식품 마트",
     "long_desc": "매장에서 고른 게나 조개 같은 해산물을 그 자리에서 조리해 먹을 수 있는 신선식품 마트다. 알리바바가 운영한다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "is_chain": true,
+    "search_aliases": [
+      "허마센셩",
+      "하마선생",
+      "허마",
+      "허마 마트",
+      "hema"
+    ]
   },
   {
     "id": "bj-0106",
@@ -525,7 +541,7 @@
     "slug": "xijiade-dumpling",
     "region": "beijing",
     "category": "food",
-    "name_ko": "XiJiaDe",
+    "name_ko": "희가덕",
     "name_zh": "喜家德虾仁水饺",
     "tags": [
       "만두",
@@ -602,7 +618,8 @@
     "short_desc": "중국식 가정식",
     "long_desc": "중국식 가정식",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "is_chain": true
   },
   {
     "id": "bj-0111",
@@ -630,21 +647,25 @@
     "slug": "fangzhuanchang-69-noodles",
     "region": "beijing",
     "category": "food",
-    "name_ko": "팡좐창 69호 자장면",
-    "name_zh": "方砖厂69号炸酱面",
+    "name_ko": "방전창 69호 짜장면(이화원 싱웨후이점)",
+    "name_zh": "方砖厂69号炸酱面(颐和园星悦荟店)",
     "tags": [
       "자장면",
       "현지",
       "점심"
     ],
     "amap_poiid": "",
-    "amap_search_keyword": "方砖厂69号炸酱面",
+    "amap_search_keyword": "方砖厂69号炸酱面 颐和园",
     "amap_search_city": "110000",
     "status": "published",
-    "short_desc": "전통 자장면",
-    "long_desc": "전통 자장면",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B9%E7%A0%96%E5%8E%8269%E5%8F%B7%E7%82%B8%E9%85%B1%E9%9D%A2&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "short_desc": "이화원 앞 쇼핑몰에 있는 베이징식 짜장면 지점",
+    "long_desc": "방전창 골목(方砖厂胡同)에서 시작한 베이징식 짜장면집의 이화원 앞 지점. 면과 짜장 소스, 고명 접시가 따로 나와 직접 비벼 먹는다. 이화원 구경 뒤 점심으로 들르기 좋다",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B9%E7%A0%96%E5%8E%8269%E5%8F%B7%E7%82%B8%E9%85%B1%E9%9D%A2%20%E9%A2%90%E5%92%8C%E5%9B%AD&city=110000&view=list&callnative=1&src=gaodelink",
+    "region_code": "110000",
+    "is_chain": false,
+    "search_aliases": [
+      "팡좐창 69호 자장면"
+    ]
   },
   {
     "id": "bj-0113",
@@ -686,7 +707,11 @@
     "short_desc": "치즈폼 과일차",
     "long_desc": "치즈폼 과일차",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "search_aliases": [
+      "희차",
+      "heytea"
+    ]
   },
   {
     "id": "bj-0115",
@@ -735,7 +760,7 @@
     "slug": "wu-mart",
     "region": "beijing",
     "category": "mart",
-    "name_ko": "Wu Mart",
+    "name_ko": "우마트(Wumart)",
     "name_zh": "物美超市",
     "tags": [
       "대형마트",
@@ -773,27 +798,6 @@
     "region_code": "110000"
   },
   {
-    "id": "bj-0119",
-    "slug": "hema-xiansheng",
-    "region": "beijing",
-    "category": "mart",
-    "name_ko": "허마센셩",
-    "name_zh": "盒马鲜生",
-    "tags": [
-      "신선식품",
-      "마트",
-      "체인"
-    ],
-    "amap_poiid": "",
-    "amap_search_keyword": "盒马鲜生",
-    "amap_search_city": "110000",
-    "status": "published",
-    "short_desc": "앱으로 주문하면 근처까지 배달해 주는 신선식품 마트",
-    "long_desc": "알리바바가 운영하는 신선식품 마트다. 매장에서 사는 것 말고도 앱으로 주문하면 가까운 곳까지 배달해 준다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%9B%92%E9%A9%AC%E9%B2%9C%E7%94%9F&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
-  },
-  {
     "id": "bj-0120",
     "slug": "rt-mart",
     "region": "beijing",
@@ -812,14 +816,15 @@
     "short_desc": "대형 할인마트",
     "long_desc": "대형 할인마트",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%A7%E6%B6%A6%E5%8F%91&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "is_chain": true
   },
   {
     "id": "bj-0121",
     "slug": "miniso-beijing",
     "region": "beijing",
     "category": "mart",
-    "name_ko": "MINISO",
+    "name_ko": "미니소(MINISO)",
     "name_zh": "名创优品",
     "tags": [
       "생활용품",
@@ -833,14 +838,18 @@
     "short_desc": "생활용품 편집샵",
     "long_desc": "생활용품 편집샵",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "search_aliases": [
+      "명창우품",
+      "miniso"
+    ]
   },
   {
     "id": "bj-0122",
     "slug": "pop-mart",
     "region": "beijing",
     "category": "mart",
-    "name_ko": "POP MART",
+    "name_ko": "팝마트(POP MART)",
     "name_zh": "泡泡玛特",
     "tags": [
       "캐릭터",
@@ -854,7 +863,12 @@
     "short_desc": "캐릭터 굿즈 매장",
     "long_desc": "캐릭터 굿즈 매장",
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "is_chain": true,
+    "search_aliases": [
+      "포포마트",
+      "pop mart"
+    ]
   },
   {
     "id": "bj-0123",
@@ -1063,7 +1077,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%8A%B1%E5%AE%B6%E6%80%A1%E5%9B%AD+%E5%9B%9B%E5%90%88%E9%99%A2%E6%80%BB%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "花家怡园 四合院总店",
     "amap_search_city": "110000",
-    "region_code": "110000"
+    "region_code": "110000",
+    "address_zh": "北京市东城区东直门内大街235号"
   },
   {
     "id": "bj-0133",
@@ -1106,7 +1121,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E4%BE%BF%E5%AE%9C%E5%9D%8A%E7%83%A4%E9%B8%AD+%E9%B2%9C%E9%B1%BC%E5%8F%A3%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "便宜坊烤鸭 鲜鱼口店",
     "amap_search_city": "110000",
-    "region_code": "110000"
+    "region_code": "110000",
+    "address_zh": "北京市东城区鲜鱼口街65-77号"
   },
   {
     "id": "bj-0135",
@@ -1127,7 +1143,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E9%83%BD%E4%B8%80%E5%A4%84%E7%83%A7%E9%BA%A6%E9%A6%86+%E5%89%8D%E9%97%A8%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "都一处烧麦馆 前门店",
     "amap_search_city": "110000",
-    "region_code": "110000"
+    "region_code": "110000",
+    "address_zh": "北京市东城区前门大街38号"
   },
   {
     "id": "bj-0136",
@@ -1169,7 +1186,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%8A%A4%E5%9B%BD%E5%AF%BA%E5%B0%8F%E5%90%83+%E6%8A%A4%E5%9B%BD%E5%AF%BA%E6%80%BB%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "护国寺小吃 护国寺总店",
     "amap_search_city": "110000",
-    "region_code": "110000"
+    "region_code": "110000",
+    "address_zh": "北京市西城区护国寺街93号"
   },
   {
     "id": "bj-0138",
@@ -1295,6 +1313,7 @@
     "short_desc": "왕푸징 쪽 전취덕. 테이블 옆에서 오리를 썰어 주는 베이징 오리구이 노포 지점.",
     "long_desc": "왕푸징 쪽 전취덕. 테이블 옆에서 오리를 썰어 주는 베이징 오리구이 노포 지점. 주소 北京市东城区帅府园胡同9号.",
     "region_code": "110000",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%A8%E8%81%9A%E5%BE%B7%20%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%A8%E8%81%9A%E5%BE%B7%20%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
+    "address_zh": "北京市东城区帅府园胡同9号"
   }
 ]

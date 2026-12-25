@@ -106,3 +106,19 @@ describe("list name", () => {
     expect(emoji).toBe("🥟".repeat(MY_LIST_NAME_MAX));
   });
 });
+
+describe("합친 장소의 옛 키", () => {
+  it("공유 링크와 기기 저장값의 옛 키를 남긴 장소로 바꾸고, 둘 다 있으면 하나만 남긴다", () => {
+    expect(decodeShare("shanghai/shanghai-yangs-dumpling,dalian/xi-ding")).toEqual(["shanghai/xiaoyang-shengjian", "dalian/xi-ding"]);
+    expect(parseStoredList(JSON.stringify(["beijing/hema-xiansheng", "beijing/hema-fresh"]))).toEqual(["beijing/hema-fresh"]);
+  });
+
+  it("옛 키로 담기를 눌러도 남긴 장소를 담고 뺀다", () => {
+    expect(toggleKey([], "beijing/hema-xiansheng")).toEqual(["beijing/hema-fresh"]);
+    expect(toggleKey(["beijing/hema-fresh"], "beijing/hema-xiansheng")).toEqual([]);
+  });
+
+  it("형식만 볼 때는 옛 키를 그대로 둔다", () => {
+    expect(normalizeKeys(["beijing/hema-xiansheng", "beijing/hema-fresh"], { resolveAliases: false })).toHaveLength(2);
+  });
+});

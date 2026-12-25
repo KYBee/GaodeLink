@@ -44,8 +44,21 @@ describe("public/_redirects (예전 /place, /go 주소)", () => {
 
   it("covers every old key that was public before 2026-12-14", () => {
     // 예전 키 중 지금 공개 장소에 없는 키는 없어야 한다(있다면 장소가 지워졌거나 slug 가 바뀐 것).
+    // 합쳐서 없앤 장소의 옛 id·slug 는 남긴 장소로 이어진다(data/place-aliases.json).
     const live = new Set(data.publishedPlaces.flatMap((place) => [place.id, place.slug]));
-    const missing = Array.from(data.legacyPlaceKeySet).filter((key) => !live.has(key));
+    const targets = data.getLegacyKeyTargets();
+    const missing = Array.from(data.legacyPlaceKeySet).filter((key) => !live.has(key) && !targets.has(key));
     expect(missing).toEqual([]);
+  });
+
+  it("sends the old addresses of merged places to the place that was kept", () => {
+    expect(rules).toContain("/place/sh-0111 /shanghai/place/xiaoyang-shengjian 301");
+    expect(rules).toContain("/place/shanghai-yangs-dumpling /shanghai/place/xiaoyang-shengjian 301");
+    expect(rules).toContain("/go/sh-0111 /go?key=sh-0111 302");
+    expect(rules).toContain("/place/bj-0119 /beijing/place/hema-fresh 301");
+    expect(rules).toContain("/place/hema-xiansheng /beijing/place/hema-fresh 301");
+    expect(rules).toContain("/shanghai/place/shanghai-yangs-dumpling /shanghai/place/xiaoyang-shengjian 301");
+    expect(rules).toContain("/beijing/place/hema-xiansheng /beijing/place/hema-fresh 301");
+    expect(data.getLegacyKeyTargets().get("bj-0119")?.slug).toBe("hema-fresh");
   });
 });

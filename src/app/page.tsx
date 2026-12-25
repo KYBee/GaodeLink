@@ -6,7 +6,7 @@ import { getRegionDirectoryCards, publishedPlaces } from "@/lib/data";
 import { countByRegion } from "@/lib/searchView";
 
 const STEPS = [
-  { title: "도시와 장소 고르기", body: "여행지·맛집·마트에서 찾거나 바로 검색" },
+  { title: "도시와 장소 고르기", body: "여행지·맛집·마트·쇼핑에서 찾거나 바로 검색" },
   { title: "‘지도 열기’ 누르기", body: "한자를 입력할 필요가 없어요" },
   { title: "고덕지도에서 확인", body: "폰은 앱으로, PC는 웹으로 열려요" },
 ];

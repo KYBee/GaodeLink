@@ -46,7 +46,7 @@ describe("categoryTabs", () => {
     expect(categoryTabs({ mart: 5, travel: 6, food: 16 })).toEqual([
       { id: "travel", label: "여행지", count: 6 },
       { id: "food", label: "맛집", count: 16 },
-      { id: "mart", label: "마트", count: 5 },
+      { id: "mart", label: "마트·쇼핑", count: 5 },
     ]);
   });
 

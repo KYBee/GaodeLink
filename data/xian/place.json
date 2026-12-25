@@ -550,7 +550,7 @@
     "slug": "century-jinhua-mall",
     "region": "xian",
     "category": "mart",
-    "name_ko": "Century Jinhua Mall",
+    "name_ko": "스지진화 쇼핑센터",
     "name_zh": "世纪金花购物中心",
     "tags": [
       "쇼핑몰",
@@ -711,7 +711,11 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=610100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "喜茶",
     "amap_search_city": "610100",
-    "region_code": "610100"
+    "region_code": "610100",
+    "search_aliases": [
+      "희차",
+      "heytea"
+    ]
   },
   {
     "id": "xan-0108",
@@ -732,7 +736,13 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=610100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "霸王茶姬",
     "amap_search_city": "610100",
-    "region_code": "610100"
+    "region_code": "610100",
+    "search_aliases": [
+      "차지",
+      "바왕차지",
+      "패왕차희",
+      "chagee"
+    ]
   },
   {
     "id": "xan-0109",

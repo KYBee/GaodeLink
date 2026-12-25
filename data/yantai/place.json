@@ -228,7 +228,8 @@
     "short_desc": "이연복 쉐프가 선택한 맛집",
     "long_desc": "해산물과 산둥요리를 맛볼 수 있는 현지 식당",
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%93%AC%E8%8E%B1%E6%98%A5%E9%A5%AD%E5%BA%97&city=370600&view=list&callnative=1&src=gaodelink",
-    "region_code": "370600"
+    "region_code": "370600",
+    "address_zh": "山东省烟台市芝罘区毓璜顶西路13号"
   },
   {
     "id": "ynt-0012",
@@ -571,7 +572,7 @@
     "slug": "sanbei",
     "region": "yantai",
     "category": "food",
-    "name_ko": "SanBei",
+    "name_ko": "싼베이",
     "name_zh": "三倍",
     "tags": [
       "중식",
@@ -634,7 +635,7 @@
     "slug": "more-yogurt",
     "region": "yantai",
     "category": "food",
-    "name_ko": "More Yogurt",
+    "name_ko": "모쏸나이(More Yogurt)",
     "name_zh": "茉酸奶",
     "tags": [
       "요거트",
@@ -669,7 +670,11 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=370600&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "喜茶",
     "amap_search_city": "370600",
-    "region_code": "370600"
+    "region_code": "370600",
+    "search_aliases": [
+      "희차",
+      "heytea"
+    ]
   },
   {
     "id": "ynt-0033",
@@ -690,7 +695,13 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=370600&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "霸王茶姬",
     "amap_search_city": "370600",
-    "region_code": "370600"
+    "region_code": "370600",
+    "search_aliases": [
+      "차지",
+      "바왕차지",
+      "패왕차희",
+      "chagee"
+    ]
   },
   {
     "id": "ynt-0034",
@@ -739,7 +750,7 @@
     "slug": "miniso-yantai",
     "region": "yantai",
     "category": "mart",
-    "name_ko": "MINISO",
+    "name_ko": "미니소(MINISO)",
     "name_zh": "名创优品",
     "tags": [
       "생활용품",
@@ -753,14 +764,18 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%90%8D%E5%88%9B%E4%BC%98%E5%93%81&city=370600&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "名创优品",
     "amap_search_city": "370600",
-    "region_code": "370600"
+    "region_code": "370600",
+    "search_aliases": [
+      "명창우품",
+      "miniso"
+    ]
   },
   {
     "id": "ynt-0037",
     "slug": "pop-mart",
     "region": "yantai",
     "category": "mart",
-    "name_ko": "POP MART",
+    "name_ko": "팝마트(POP MART)",
     "name_zh": "泡泡玛特",
     "tags": [
       "캐릭터굿즈",
@@ -774,7 +789,12 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9&city=370600&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "泡泡玛特",
     "amap_search_city": "370600",
-    "region_code": "370600"
+    "region_code": "370600",
+    "is_chain": true,
+    "search_aliases": [
+      "포포마트",
+      "pop mart"
+    ]
   },
   {
     "id": "ynt-0038",
@@ -1039,6 +1059,7 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%A8%E8%81%9A%E5%BE%B7+%E5%A4%A7%E9%A9%AC%E8%B7%AF%E5%BA%97&city=370600&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "全聚德 大马路店",
     "amap_search_city": "370600",
-    "region_code": "370600"
+    "region_code": "370600",
+    "address_zh": "山东省烟台市芝罘区大马路118号虹口大酒店内"
   }
 ]

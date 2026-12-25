@@ -17,18 +17,30 @@ function openedKeyword(id: string) {
 }
 
 describe("getMapTarget", () => {
-  it("searches a chain by its stored keyword, not by a name that carries one branch", () => {
-    expect(placeById("sh-0103").name_zh).toBe("喜茶(上海来福士广场店)");
+  it("searches a brand card by the brand, without a branch", () => {
+    expect(placeById("sh-0103").name_zh).toBe("喜茶");
     expect(openedKeyword("sh-0103")).toBe("喜茶");
-    expect(openedKeyword("sh-0101")).toBe("很久以前羊肉串");
     expect(openedKeyword("sh-0102")).toBe("霸王茶姬");
-    expect(openedKeyword("dln-0028")).toBe("喜鼎海胆水饺");
+    expect(getMapTarget(placeById("sh-0102")).isChain).toBe(true);
   });
 
-  it("keeps the branch when the stored keyword names one", () => {
+  it("opens a branch card at that branch and does not call it a chain", () => {
+    expect(openedKeyword("sh-0101")).toBe("很久以前羊肉串 南京西路818广场店");
     expect(openedKeyword("hrb-0122")).toBe("东方饺子王 中央大街店");
     expect(openedKeyword("hrb-0128")).toBe("张亮麻辣烫 金爵万象店");
-    expect(openedKeyword("qd-0104")).toBe("外婆家 万象城");
+    expect(openedKeyword("qd-0101")).toBe("炉鱼 青岛万象城店");
+    expect(openedKeyword("qd-0104")).toBe("外婆家 青岛万象城店");
+    for (const id of ["sh-0101", "sh-0106", "sh-0108", "sh-0202", "hrb-0101", "hrb-0128", "qd-0101", "qd-0104", "dln-0028", "ctu-0018", "bj-0112"]) {
+      expect(getMapTarget(placeById(id)), id).toMatchObject({ isChain: false, label: "지도 열기" });
+    }
+  });
+
+  // 카드뉴스에 적은 검색어와 장소 카드가 같은 곳을 찾는다.
+  it("uses the search words the card news shows", () => {
+    expect(openedKeyword("dln-0028")).toBe("喜鼎 星海湾壹号店");
+    expect(openedKeyword("hrb-0106")).toBe("张包铺 道外店");
+    expect(openedKeyword("dln-0023")).toBe("长兴里小吃街");
+    expect(openedKeyword("sh-0108")).toBe("味香斋 豫园店");
   });
 
   // 블로그 글에 적은 고덕지도 검색어와 장소 카드가 같은 곳을 찾는다.
@@ -37,10 +49,12 @@ describe("getMapTarget", () => {
     expect(openedKeyword("sh-0106")).toBe("外婆家 静安大悦城店");
     expect(openedKeyword("sh-0114")).toBe("新Q烤吧 斜土路");
     expect(openedKeyword("dln-0038")).toBe("卢布里 星海广场");
+    expect(openedKeyword("bj-0112")).toBe("方砖厂69号炸酱面 颐和园");
   });
 
   it("still labels chains and single places differently", () => {
     expect(getMapTarget(placeById("sh-0103"))).toMatchObject({ isChain: true, label: "지도에서 지점 선택" });
+    expect(getMapTarget(placeById("dln-0037"))).toMatchObject({ isChain: true, label: "지도에서 지점 선택" });
     expect(getMapTarget(placeById("sh-0001"))).toMatchObject({ isChain: false, label: "지도 열기" });
   });
 

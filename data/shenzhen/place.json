@@ -800,7 +800,7 @@
     "slug": "chagee",
     "region": "shenzhen",
     "category": "food",
-    "name_ko": "차지(바왕차지) 밀크티",
+    "name_ko": "패왕차히(Chagee)",
     "name_zh": "霸王茶姬",
     "tags": [
       "밀크티",
@@ -814,7 +814,13 @@
     "amap_search_keyword": "霸王茶姬",
     "amap_search_city": "440300",
     "region_code": "440300",
-    "is_chain": true
+    "is_chain": true,
+    "search_aliases": [
+      "차지",
+      "바왕차지",
+      "패왕차희",
+      "chagee"
+    ]
   },
   {
     "id": "szx-0041",
