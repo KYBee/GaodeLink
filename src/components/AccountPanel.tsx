@@ -1,33 +1,22 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from "react";
-import Link from "next/link";
-import LoginButton from "@/components/LoginButton";
-import {
-  ACCOUNT_ENABLED,
-  ACCOUNT_LOGIN,
-  callApi,
-  parseAccountRecord,
-  PROVIDER_LABELS,
-  readLoginResult,
-  readRawAccount,
-  SAVE_REQUIRES_LOGIN,
-  subscribeAccount,
-  type AccountRecord,
-} from "@/lib/accountClient";
-import {
-  browserStore,
-  forgetAccount,
-  readSyncResult,
-  readSyncResultOnServer,
-  runSync,
-  subscribeSync,
-} from "@/lib/accountSync";
-import { takeLoginReturn, type LoginReturn } from "@/lib/loginReturn";
-import { addKeys, MY_LIST_MAX, writeList, writeListName } from "@/lib/mylist";
+import { useState, useSyncExternalStore, type ReactNode } from "react";
+import { PrivacyLink } from "@/components/LoginSheet";
+import Sheet, {
+  SHEET_BODY,
+  SHEET_NOTE,
+  SHEET_OUTLINE,
+  SHEET_PRIMARY,
+  SHEET_TEXT_BUTTON,
+} from "@/components/Sheet";
+import type { AccountState } from "@/components/useAccount";
+import { ACCOUNT_LOGIN, callApi, PROVIDER_LABELS, type AccountRecord } from "@/lib/accountClient";
+import { browserStore, forgetAccount, runSync } from "@/lib/accountSync";
+import { takeLoginReturn } from "@/lib/loginReturn";
+import { MY_LIST_MAX, writeList, writeListName } from "@/lib/mylist";
 import { hasUnsavedChanges, type SyncChoice, type SyncResult } from "@/lib/mylistSync";
 
-const CARD = "rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-5";
+const CARD = "max-w-xl rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)]";
 const PILL =
   "inline-flex min-h-11 items-center justify-center rounded-full border-[1.5px] px-4 text-sm font-bold disabled:opacity-60";
 const PRIMARY = `${PILL} border-[color:var(--ink)] bg-[color:var(--ink)] text-[color:var(--card)]`;
@@ -35,210 +24,105 @@ const OUTLINE = `${PILL} border-[color:var(--ring)]/30`;
 const TEXT_BUTTON = "inline-flex min-h-11 items-center text-sm font-bold underline underline-offset-4";
 const NOTE = "text-sm leading-relaxed text-[color:var(--muted)]";
 
-const readRawOnServer = () => "";
+const subscribeNothing = () => () => {};
 
-export interface AccountState {
-  record: AccountRecord | null;
-  /** 마지막으로 맞춘 결과. 아직 맞춰 보지 않았으면 null */
-  sync: SyncResult | null;
-  /** 이 기기의 리스트가 계정에 저장되고 있다. */
-  saving: boolean;
-  signUp: boolean;
-  notice: string;
-  setNotice(notice: string): void;
-  closeSignUp(): void;
-  /** 방금 로그인했다. 계정과 맞추고 결과를 안내한다. */
-  connect(greeting: string): Promise<void>;
-  /** 로그인하러 가기 전에 하던 일. 이어서 할 수 있게 화면에 띄운다. */
-  pending: LoginReturn | null;
-  closePending(): void;
-}
-
-/** 로그인한 적이 없는 사람의 브라우저는 서버를 부르지 않는다. */
-export function useAccount(): AccountState {
-  const raw = useSyncExternalStore(subscribeAccount, readRawAccount, readRawOnServer);
-  const record = useMemo(() => parseAccountRecord(raw), [raw]);
-  const sync = useSyncExternalStore(subscribeSync, readSyncResult, readSyncResultOnServer);
-  const [signUp, setSignUp] = useState(false);
-  const [notice, setNotice] = useState("");
-  const [pending, setPending] = useState<LoginReturn | null>(null);
-
-  const connect = useCallback(async (greeting: string) => {
-    // 맞추기 전에 연결이 끊기면 새로고침으로 이어 갈 수 있게, 끝날 때까지 주소에 남겨 둔다.
-    window.history.replaceState(null, "", "/list?login=ok");
-    const result = await runSync();
-    if (result.status !== "later") window.history.replaceState(null, "", "/list");
-    setNotice(connectNotice(greeting, result));
-    if (result.status === "signed_out") return;
-    // 맞추지 못했어도 하던 일은 이어서 할 수 있다. 공유 주소는 기기에 있는 값으로 만든다.
-    const before = takeLoginReturn();
-    if (before?.then === "save") {
-      const { name, keys } = browserStore.readList();
-      browserStore.writeList({ name, keys: addKeys(keys, before.keys) });
-    }
-    setPending(before);
-  }, []);
-
-  useEffect(() => {
-    if (!ACCOUNT_ENABLED) return;
-    const result = readLoginResult(window.location.search);
-    if (result.signedIn) {
-      void connect(result.notice);
-      return;
-    }
-    if (new URLSearchParams(window.location.search).has("login")) {
-      window.history.replaceState(null, "", "/list");
-    }
-    if (result.cancelled) takeLoginReturn();
-    // 주소에서 한 번 읽어 화면에 옮기는 것이라 다시 그려도 된다.
-    // eslint-disable-next-line react-hooks/set-state-in-effect
-    setNotice(result.notice);
-    setSignUp(result.signUp);
-  }, [connect]);
-
-  const closeSignUp = useCallback(() => setSignUp(false), []);
-  const closePending = useCallback(() => setPending(null), []);
-  const saving = Boolean(record) && (sync === null || sync.status === "synced");
-  return { record, sync, saving, signUp, notice, setNotice, closeSignUp, connect, pending, closePending };
-}
-
-function connectNotice(greeting: string, result: SyncResult): string {
-  if (result.status === "synced" && result.added > 0) {
-    return `${greeting} 이 기기에 있던 ${result.added}곳을 계정에 더했어요.`;
-  }
-  if (result.status === "later") {
-    return `${greeting} 연결이 불안정해서 리스트는 아직 못 맞췄어요. 새로고침하면 다시 맞춰요.`;
-  }
-  // 로그인 쿠키가 저장되지 않는 브라우저
-  if (result.status === "signed_out") return "로그인이 유지되지 않았어요. 크롬이나 사파리에서 열어 다시 눌러 주세요.";
-  return greeting;
-}
-
-/** 로그인하고 돌아왔을 때의 안내와 가입 확인. 화면 맨 위에 둔다. */
-export function AccountNotice({ account }: { account: AccountState }) {
-  if (account.signUp) return <SignUpCard account={account} />;
-  if (!account.notice) return null;
-  return (
-    <p role="status" className={`${CARD} text-[15px] font-bold leading-relaxed`}>
-      {account.notice}
-    </p>
-  );
-}
-
-function SignUpCard({ account }: { account: AccountState }) {
-  const [age14, setAge14] = useState(false);
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState("");
-
-  const join = async () => {
-    setBusy(true);
-    setError("");
-    const result = await callApi("POST", "/api/auth/signup", { age14 });
-    if (result.ok) {
-      account.closeSignUp();
-      await account.connect("가입했어요.");
-      return;
-    }
-    setBusy(false);
-    setError(
-      result.error === "signup_expired" || result.error === "not_found"
-        ? "확인할 시간이 지났어요. 카카오 로그인을 다시 눌러 주세요."
-        : "지금은 가입이 안 돼요. 잠시 뒤 다시 눌러 주세요."
-    );
-  };
-
-  const decline = async () => {
-    setBusy(true);
-    takeLoginReturn();
-    await callApi("POST", "/api/auth/signup/cancel", {});
-    account.closeSignUp();
-    account.setNotice("가입하지 않았어요. 리스트는 이 기기에 그대로 있어요.");
-  };
-
-  return (
-    <section aria-label="가입 확인" className={`${CARD} space-y-3`}>
-      <h2 className="text-lg font-black">처음 오셨네요. 리스트를 계정에 저장할까요?</h2>
-      <label className="flex min-h-11 cursor-pointer items-center gap-2.5 text-base font-bold">
-        <input
-          type="checkbox"
-          checked={age14}
-          onChange={(event) => setAge14(event.target.checked)}
-          className="size-5 accent-[color:var(--point-strong)]"
-        />
-        만 14세 이상이에요
-      </label>
-      <p className={NOTE}>만 14세 미만은 가입할 수 없어요. 담기와 지도 열기는 로그인 없이 쓸 수 있어요.</p>
-      <p className={NOTE}>
-        카카오 회원번호와 리스트만 저장해요. <PrivacyLink />
-      </p>
-      <div className="flex flex-wrap gap-2.5">
-        <button type="button" disabled={!age14 || busy} onClick={join} className={PRIMARY}>
-          가입하고 저장하기
-        </button>
-        <button type="button" disabled={busy} onClick={decline} className={OUTLINE}>
-          안 할래요
-        </button>
-      </div>
-      {error && (
-        <p role="alert" className="text-sm font-bold">
-          {error}
-        </p>
-      )}
-    </section>
-  );
-}
-
-function PrivacyLink() {
-  return (
-    <Link href="/privacy" className="font-bold underline underline-offset-4">
-      개인정보 처리방침
-    </Link>
-  );
-}
-
-/** 내 리스트 아래의 계정 칸. */
+/** 내 리스트 제목 아래의 계정 칸. 로그인 전에도 뒤에도 같은 자리에 한 줄로 있다. */
 export default function AccountPanel({ account }: { account: AccountState }) {
-  const { record, sync, signUp } = account;
-  if (signUp) return null;
+  const { record, sync, connecting } = account;
+  // 미리 만들어 둔 화면은 로그인했는지 모른다. 로그인한 사람에게 로그인하라는 말이 비치지 않게 자리만 잡아 둔다.
+  const ready = useSyncExternalStore(subscribeNothing, () => true, () => false);
   if (sync?.status === "other_account") return <OtherAccountCard />;
-  if (record && sync?.status !== "signed_out") return <SignedInCard key={record.owner} record={record} account={account} />;
-  if (ACCOUNT_LOGIN.paused) return <p className={`${CARD} ${NOTE}`}>지금은 로그인을 쉬고 있어요.</p>;
+  // 다 맞추기 전에는 저장됐다고 말하지 않는다.
+  if (connecting) {
+    return (
+      <section aria-label="계정" className={CARD}>
+        <AccountRow title="로그인하는 중이에요" text="담아 둔 리스트를 계정과 맞추고 있어요." />
+      </section>
+    );
+  }
+  if (record && sync?.status !== "signed_out") return <SignedIn key={record.owner} record={record} account={account} />;
+  if (ACCOUNT_LOGIN.paused) return <p className={`${CARD} p-4 ${NOTE}`}>지금은 로그인을 쉬고 있어요.</p>;
   if (ACCOUNT_LOGIN.providers.length === 0) return null;
   return (
-    <section aria-label="계정" className={`${CARD} space-y-3`}>
-      <h2 className="text-lg font-black">다른 기기에서도 보기</h2>
-      <p className={NOTE}>
-        {record
-          ? "로그인이 끝났어요. 다시 로그인하면 이어서 저장돼요."
-          : SAVE_REQUIRES_LOGIN
-            ? "담아 둔 곳은 그대로 있어요. 로그인하면 계정으로 옮겨져요. 새로 담거나 링크로 공유할 때는 로그인이 필요해요."
-            : "로그인하면 이 리스트가 계정에 저장돼요. 담기와 지도 열기는 로그인 없이도 돼요. 링크로 공유할 때는 로그인이 필요해요."}
-      </p>
-      {ACCOUNT_LOGIN.providers.map((provider) => (
-        // 여기서 누르면 하던 일이 없다. 예전에 적어 둔 것이 튀어나오지 않게 지운다.
-        <LoginButton key={provider} provider={provider} onStart={takeLoginReturn} />
-      ))}
-      <p className={NOTE}>
-        이름과 이메일은 저장하지 않아요. <PrivacyLink />
-      </p>
+    <section aria-label="계정" className={`${CARD} ${ready ? "" : "invisible"}`}>
+      <AccountRow
+        title={record ? "로그인이 끝났어요" : "로그인하고 리스트 저장하기"}
+        text={record ? "다시 로그인하면 이어서 저장돼요." : "폰을 바꾸거나 PC에서 열어도 그대로 보여요."}
+        onClick={() => account.setAsk("save")}
+      />
     </section>
   );
 }
 
-function SignedInCard({ record, account }: { record: AccountRecord; account: AccountState }) {
-  const [asking, setAsking] = useState(false);
-  const [askingLogout, setAskingLogout] = useState(false);
+function AccountRow({ title, text, signedIn, onClick }: { title: string; text: string; signedIn?: boolean; onClick?: () => void }) {
+  return (
+    <button type="button" disabled={!onClick} onClick={onClick} className="flex w-full items-center gap-3 rounded-[20px] px-4 py-3 text-left">
+      <span
+        aria-hidden="true"
+        className={`flex size-10 shrink-0 items-center justify-center rounded-full ${
+          signedIn ? "bg-[color:var(--ink)] text-[color:var(--card)]" : "bg-[color:var(--tag-bg)]"
+        }`}
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M4.5 20.5c1-4 4-6 7.5-6s6.5 2 7.5 6" />
+        </svg>
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="block text-[15px] font-bold leading-snug">{title}</span>
+        <span className="mt-0.5 block text-[13px] leading-snug text-[color:var(--muted)]">{text}</span>
+      </span>
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 text-[color:var(--muted)]">
+        <path d="M9 5l7 7-7 7" />
+      </svg>
+    </button>
+  );
+}
+
+function SignedIn({ record, account }: { record: AccountRecord; account: AccountState }) {
+  const [open, setOpen] = useState(false);
+  const { sync } = account;
+  const text =
+    sync === null || sync.status === "synced"
+      ? "계정에 저장돼요. 다른 기기에서도 보여요."
+      : sync.status === "later"
+        ? "아직 계정과 맞추지 못했어요. 연결되면 다시 맞춰요."
+        : "아직 계정에 저장하지 못했어요.";
+  return (
+    <section aria-label="계정" className={CARD}>
+      <AccountRow
+        title={`${PROVIDER_LABELS[record.provider]}로 로그인했어요`}
+        text={text}
+        signedIn
+        onClick={() => setOpen(true)}
+      />
+      {sync?.status === "too_many" && <TooManyNote sync={sync} />}
+      {open && <AccountSheet record={record} account={account} onClose={() => setOpen(false)} />}
+    </section>
+  );
+}
+
+type Step = "menu" | "logout" | "logout_unsaved" | "leave";
+
+/** 로그아웃과 탈퇴. 자주 쓰지 않는 일이라 리스트 화면에 늘어놓지 않고 여기에 모은다. */
+function AccountSheet({ record, account, onClose }: { record: AccountRecord; account: AccountState; onClose: () => void }) {
+  const [step, setStep] = useState<Step>("menu");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
-  const logout = async (sure: boolean) => {
+  const go = (next: Step) => {
+    setError("");
+    setStep(next);
+  };
+
+  const logout = async () => {
     setBusy(true);
     setError("");
-    if (!sure) {
+    if (step !== "logout_unsaved") {
       await runSync();
       if (hasUnsavedChanges(browserStore)) {
         setBusy(false);
-        setAskingLogout(true);
+        setStep("logout_unsaved");
         return;
       }
     }
@@ -276,70 +160,148 @@ function SignedInCard({ record, account }: { record: AccountRecord; account: Acc
     );
   };
 
-  return (
-    <section aria-label="계정" className={`${CARD} space-y-3`}>
-      <h2 className="text-lg font-black">{PROVIDER_LABELS[record.provider]}로 로그인했어요</h2>
-      <SyncNote sync={account.sync} />
-      {askingLogout ? (
-        <div role="group" aria-label="로그아웃 확인" className="space-y-3">
-          <p className="text-[15px] font-bold leading-relaxed">
-            아직 저장 안 된 변경이 있어요. 그래도 로그아웃할까요? 이 기기에서는 리스트가 비워져요.
-          </p>
-          <div className="flex flex-wrap gap-2.5">
-            <button type="button" disabled={busy} onClick={() => logout(true)} className={PRIMARY}>
-              그래도 로그아웃
-            </button>
-            <button type="button" disabled={busy} onClick={() => setAskingLogout(false)} className={OUTLINE}>
-              그만두기
-            </button>
-          </div>
-        </div>
-      ) : (
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-          <button type="button" disabled={busy} onClick={() => logout(false)} className={OUTLINE}>
-            로그아웃
-          </button>
-          <span className={NOTE}>이 기기에서는 리스트가 비워져요.</span>
-        </div>
+  const frame = (title: string, children: ReactNode) => (
+    <Sheet label="내 계정" title={title} onClose={onClose} closeButton locked={busy}>
+      {children}
+      {error && (
+        <p role="alert" className="text-sm font-bold leading-relaxed">
+          {error}
+        </p>
       )}
-      {asking ? (
-        <div role="group" aria-label="탈퇴 확인" className="space-y-3 border-t border-[color:var(--ring)]/12 pt-3">
-          <p className="text-[15px] font-bold leading-relaxed">
-            계정에 저장된 리스트가 지워지고 되돌릴 수 없어요. 이 기기에 있는 리스트는 남아요.
-          </p>
-          <div className="flex flex-wrap gap-2.5">
-            <button type="button" disabled={busy} onClick={leave} className={PRIMARY}>
-              탈퇴하고 지우기
-            </button>
-            <button type="button" disabled={busy} onClick={() => setAsking(false)} className={OUTLINE}>
-              그만두기
-            </button>
-          </div>
-        </div>
-      ) : (
-        <button type="button" disabled={busy} onClick={() => setAsking(true)} className={TEXT_BUTTON}>
+    </Sheet>
+  );
+  const confirm = (body: string, action: string, onConfirm: () => void) => (
+    <>
+      <p className={SHEET_BODY}>{body}</p>
+      <div className="space-y-2.5">
+        <button type="button" disabled={busy} onClick={onConfirm} className={SHEET_PRIMARY}>
+          {action}
+        </button>
+        <button type="button" disabled={busy} onClick={() => go("menu")} className={SHEET_OUTLINE}>
+          그만두기
+        </button>
+      </div>
+    </>
+  );
+
+  if (step === "logout") {
+    return frame(
+      "로그아웃할까요?",
+      confirm("이 기기에서는 리스트가 비워져요. 계정에 저장돼 있어서 다시 로그인하면 돌아와요.", "로그아웃하기", logout)
+    );
+  }
+  if (step === "logout_unsaved") {
+    return frame(
+      "저장 안 된 변경이 있어요",
+      confirm("지금 로그아웃하면 아직 계정에 저장하지 못한 변경은 사라져요.", "그래도 로그아웃", logout)
+    );
+  }
+  if (step === "leave") {
+    return frame(
+      "정말 탈퇴할까요?",
+      confirm(
+        "계정에 저장된 리스트가 지워지고 되돌릴 수 없어요. 이 기기에 있는 리스트는 남아요.",
+        "탈퇴하고 지우기",
+        leave
+      )
+    );
+  }
+  return frame(
+    "내 계정",
+    <>
+      <p className={SHEET_BODY}>{PROVIDER_LABELS[record.provider]}로 로그인했어요. 이름과 이메일은 저장하지 않았어요.</p>
+      <button type="button" onClick={() => go("logout")} className={SHEET_OUTLINE}>
+        로그아웃
+      </button>
+      <div className={`flex flex-wrap items-center gap-x-4 border-t border-[color:var(--ring)]/12 pt-3 ${SHEET_NOTE}`}>
+        <span className="w-full py-1">문의용 번호: {record.owner.slice(0, 8)}</span>
+        <span className="inline-flex min-h-11 items-center">
+          <PrivacyLink />
+        </span>
+        <button type="button" onClick={() => go("leave")} className="inline-flex min-h-11 items-center underline underline-offset-4">
           탈퇴하기
         </button>
-      )}
+      </div>
+    </>
+  );
+}
+
+/** 카카오 로그인을 마친 처음 온 사람에게 만 14세 이상인지만 묻는다. */
+export function SignUpSheet({ account }: { account: AccountState }) {
+  const [age14, setAge14] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+
+  const join = async () => {
+    setBusy(true);
+    setError("");
+    const result = await callApi("POST", "/api/auth/signup", { age14 });
+    if (result.ok) {
+      account.closeSignUp();
+      await account.connect("가입했어요.");
+      return;
+    }
+    if (result.error === "signup_expired" || result.error === "not_found") {
+      account.closeSignUp();
+      account.setAsk("expired");
+      return;
+    }
+    setBusy(false);
+    setError("지금은 가입이 안 돼요. 잠시 뒤 다시 눌러 주세요.");
+  };
+
+  const decline = async () => {
+    setBusy(true);
+    takeLoginReturn();
+    await callApi("POST", "/api/auth/signup/cancel", {});
+    account.closeSignUp();
+    account.setNotice("가입하지 않았어요. 리스트는 이 기기에 그대로 있어요.");
+  };
+
+  return (
+    <Sheet title="고덕링크에 처음 오셨네요" onClose={decline} stay locked={busy}>
+      <p className={SHEET_BODY}>만 14세 이상인지만 확인하면 바로 시작할 수 있어요.</p>
+      <label
+        className={`flex min-h-14 cursor-pointer items-center gap-3 rounded-xl border-[1.5px] px-4 text-base font-bold ${
+          age14 ? "border-[color:var(--point-strong)]" : "border-[color:var(--ring)]/30"
+        }`}
+      >
+        <input
+          type="checkbox"
+          checked={age14}
+          disabled={busy}
+          onChange={(event) => setAge14(event.target.checked)}
+          className="size-5 shrink-0 accent-[color:var(--point-strong)]"
+        />
+        <span>
+          만 14세 이상이에요 <span className="font-medium text-[color:var(--muted)]">(필수)</span>
+        </span>
+      </label>
+      <div className="space-y-1.5">
+        <button type="button" disabled={!age14 || busy} onClick={join} className={SHEET_PRIMARY}>
+          {busy ? "잠시만요" : "시작하기"}
+        </button>
+        <button type="button" disabled={busy} onClick={decline} className={SHEET_TEXT_BUTTON}>
+          다음에 할게요
+        </button>
+      </div>
       {error && (
         <p role="alert" className="text-sm font-bold">
           {error}
         </p>
       )}
-      <p className={NOTE}>문의용 번호: {record.owner.slice(0, 8)}</p>
-    </section>
+      <p className={SHEET_NOTE}>
+        카카오 회원번호와 리스트만 저장해요. 만 14세 미만은 가입할 수 없지만 담기와 지도 열기는 그대로 쓸 수 있어요.{" "}
+        <PrivacyLink newTab />
+      </p>
+    </Sheet>
   );
 }
 
-/** 계정에 저장하지 못하고 있을 때만 보인다. */
-function SyncNote({ sync }: { sync: SyncResult | null }) {
+function TooManyNote({ sync }: { sync: Extract<SyncResult, { status: "too_many" }> }) {
   const [asking, setAsking] = useState(false);
-  if (sync?.status === "later") {
-    return <p className={NOTE}>아직 계정과 맞추지 못했어요. 리스트는 이 기기에 그대로 있고, 연결되면 다시 맞춰요.</p>;
-  }
-  if (sync?.status !== "too_many") return null;
   return (
-    <div className="space-y-2">
+    <div className="space-y-2 border-t border-[color:var(--ring)]/12 px-4 pb-4 pt-3">
       <p role="alert" className="text-[15px] font-bold leading-relaxed">
         합치면 {sync.count}곳이에요. {MY_LIST_MAX}곳까지 저장할 수 있어서 아직 계정에 못 올렸어요. 이 기기에서 몇 곳을 빼면
         다시 맞춰요.
@@ -372,7 +334,7 @@ function OtherAccountCard() {
     setBusy(false);
   };
   return (
-    <section aria-label="계정" className={`${CARD} space-y-3`}>
+    <section aria-label="계정" className={`${CARD} space-y-3 p-5`}>
       <h2 className="text-lg font-black">이 기기에 다른 계정에서 쓰던 리스트가 있어요</h2>
       <p className={NOTE}>
         지금 계정에 더할 수도 있고, 지금 계정의 리스트만 볼 수도 있어요. 계정 리스트만 보면 이 기기에 있던 리스트는 사라져요.

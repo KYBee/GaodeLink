@@ -825,7 +825,7 @@
     "amap_search_keyword": "重庆万象城",
     "amap_search_city": "500000",
     "region_code": "500000",
-    "is_chain": true
+    "is_chain": false
   },
   {
     "id": "ckg-0042",

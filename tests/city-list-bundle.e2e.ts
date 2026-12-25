@@ -111,7 +111,7 @@ test("list tabs show counts and mark the active tab", async ({ page }) => {
   await expect(active).toHaveAttribute("aria-current", "page");
   const travel = nav.getByRole("link", { name: `여행지 ${countOf("dalian", "travel")}`, exact: true });
   await expect(travel).not.toHaveAttribute("aria-current", "page");
-  await expect(nav.getByRole("link", { name: `마트 ${countOf("dalian", "mart")}`, exact: true })).toBeVisible();
+  await expect(nav.getByRole("link", { name: `마트·쇼핑 ${countOf("dalian", "mart")}`, exact: true })).toBeVisible();
   await expect(nav.locator('[aria-current="page"]')).toHaveCount(1);
 
   // 진한 알약: 배경이 글자색(--ink)
@@ -154,7 +154,7 @@ test("list shows every place as a card linking to its place page", async ({ page
   const placeLink = first.locator('a[href="/dalian/place/xi-ding"]');
   await expect(placeLink).toBeVisible();
   await expect(first.getByRole("button", { name: /지도/ })).toBeVisible();
-  await expect(first.getByRole("button", { name: "시딩 내 리스트에 담기" })).toBeVisible();
+  await expect(first.getByRole("button", { name: "시딩(성해만 1호점) 내 리스트에 담기" })).toBeVisible();
   await placeLink.click();
   await expect(page).toHaveURL(/\/dalian\/place\/xi-ding$/);
 });
@@ -252,6 +252,7 @@ test("save-all adds all five places and then shows the done state", async ({ pag
   const done = page.getByRole("button", { name: "모두 담았어요" });
   await expect(done).toBeDisabled();
   await expect(page.getByRole("link", { name: /내 리스트\s*5/ })).toBeVisible();
+  await expect(page.getByRole("status")).toContainText("5곳 담았어요");
 
   await page.reload();
   await expect(page.getByRole("button", { name: "모두 담았어요" })).toBeDisabled();
@@ -259,13 +260,13 @@ test("save-all adds all five places and then shows the done state", async ({ pag
   await page.goto("/list");
   await expect(page.getByRole("heading", { name: /내 리스트\s*5곳/ })).toBeVisible();
   for (const slug of BUNDLE_SLUGS) {
-    await expect(page.getByRole("link", { name: new RegExp(dalianBySlug.get(slug)!.name_zh) }).first()).toBeVisible();
+    await expect(page.getByRole("link", { name: new RegExp(dalianBySlug.get(slug)!.name_zh.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")) }).first()).toBeVisible();
   }
 });
 
 test("save-all keeps places saved earlier and does not double them", async ({ page }) => {
   await page.goto("/dalian/place/xi-ding");
-  await page.getByRole("button", { name: "시딩 내 리스트에 담기" }).click();
+  await page.getByRole("button", { name: "시딩(성해만 1호점) 내 리스트에 담기" }).click();
   await page.goto("/qingdao/travel");
   await page.locator("main article").first().getByRole("button", { name: /내 리스트에 담기/ }).click();
   await expect(page.getByRole("link", { name: /내 리스트\s*2/ })).toBeVisible();

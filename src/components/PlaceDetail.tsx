@@ -4,6 +4,7 @@ import { MapButtonLabel } from "@/components/MapButtonLabel";
 import CopyButton from "@/components/CopyButton";
 import JsonLd from "@/components/JsonLd";
 import SaveButton from "@/components/SaveButton";
+import ShowLink from "@/components/ShowLink";
 import SiteHeader from "@/components/SiteHeader";
 import { buildAmapLink } from "@/lib/amap";
 import { CATEGORY_LABELS, REGION_LABELS } from "@/lib/constants";
@@ -15,6 +16,7 @@ import { getPostsForPlace } from "@/lib/placePosts";
 import { PC_WEB_BUTTON_LABEL, PC_WEB_NOTE, PHONE_OPEN_LEAD, PHONE_OPEN_TITLE, phoneOpenTarget } from "@/lib/phoneOpen";
 import { qrSvg } from "@/lib/qr";
 import { placeJsonLd } from "@/lib/seo";
+import { showPath } from "@/lib/showLink";
 import { SITE_URL } from "@/lib/site";
 import type { Brand, Place } from "@/lib/types";
 
@@ -33,10 +35,30 @@ const OUTLINE_BUTTON =
 const COPY_WRAP =
   "contents [&>button]:inline-flex [&>button]:min-h-12 [&>button]:items-center [&>button]:justify-center [&>button]:rounded-[14px] [&>button]:border-[1.5px] [&>button]:bg-[color:var(--card)] [&>button]:px-[18px] [&>button]:py-0 [&>button]:text-[15px] [&>button]:font-bold";
 
+// 주소 옆 '주소 복사'는 작은 칩. CopyButton의 기본 모양(폰에서 가로 전체)을 덮어쓴다.
+const ADDRESS_COPY_WRAP =
+  "contents [&>button]:w-auto [&>button]:min-h-9 [&>button]:rounded-full [&>button]:px-3 [&>button]:py-1 [&>button]:text-[13px] [&>button]:font-bold";
+
 const AFTER_MAP_BUTTONS = [
   { zh: "路线", ko: "길찾기" },
   { zh: "打车", ko: "택시 부르기" },
 ];
+
+/** 폰에서 중국어 이름 글자 크기. 지점명까지 붙은 긴 이름이 네 줄로 늘어져 버튼을 밀어내지 않게 줄인다. */
+function zhMobileSize(nameZh: string): string {
+  const length = Array.from(nameZh).length;
+  if (length <= 5) return "text-[64px]";
+  if (length <= 8) return "text-[48px]";
+  return "text-[40px]";
+}
+
+/** 태블릿·PC에서 중국어 이름 글자 크기. 지점명이 붙은 긴 이름이 168px로 서너 줄을 차지해 첫 화면을 덮지 않게 줄인다. */
+function zhWideSize(nameZh: string): string {
+  const length = Array.from(nameZh).length;
+  if (length <= 5) return "sm:text-[92px] md:text-[128px] lg:text-[168px]";
+  if (length <= 8) return "sm:text-[72px] md:text-[96px] lg:text-[120px]";
+  return "sm:text-[56px] md:text-[64px] lg:text-[80px]";
+}
 
 // 장소 상세 화면은 이 컴포넌트 한 벌만 쓴다. (/place/[slug], /[region]/place/[slug] 공용)
 export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
@@ -71,7 +93,9 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
               aria-label="위치"
               className="flex flex-wrap items-center gap-x-1.5 text-sm font-bold text-[color:var(--muted)]"
             >
+              {/* 위치 링크는 도시·분류 목록 전체를 미리 받게 해서(각 70KB쯤) 누를 때만 받는다. */}
               <Link
+                prefetch={false}
                 href={`/${place.region}`}
                 className="inline-flex min-h-11 items-center !underline underline-offset-4 md:min-h-0"
               >
@@ -79,6 +103,7 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
               </Link>
               <span aria-hidden="true">·</span>
               <Link
+                prefetch={false}
                 href={`/${place.region}/${place.category}`}
                 className="inline-flex min-h-11 items-center !underline underline-offset-4 md:min-h-0"
               >
@@ -87,13 +112,25 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
             </nav>
             <p
               lang="zh-CN"
-              className="zh break-words text-[64px] font-black leading-none tracking-tight sm:text-[92px] md:text-[128px] lg:text-[168px]"
+              className={`zh break-words font-black leading-none tracking-tight ${zhMobileSize(place.name_zh)} ${zhWideSize(place.name_zh)}`}
             >
               {place.name_zh}
             </p>
             <h1 className="break-words text-[26px] font-black leading-tight tracking-tight md:text-[40px]">
               {place.name_ko}
             </h1>
+            {place.address_zh && (
+              // 주소는 출처 3곳으로 확인한 곳만 있다. 복사 버튼은 주소 옆 작은 칩으로 두어, 아래 버튼과 '지도를 연 다음' 안내를 밀어내지 않는다.
+              <p className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[15px] leading-relaxed md:text-[17px]">
+                <span className="text-sm font-bold text-[color:var(--muted)]">주소</span>
+                <span lang="zh-CN" className="zh break-all font-bold">
+                  {place.address_zh}
+                </span>
+                <span className={ADDRESS_COPY_WRAP}>
+                  <CopyButton label="주소 복사" value={place.address_zh} />
+                </span>
+              </p>
+            )}
             {place.long_desc && (
               <p className="max-w-[560px] text-[15px] leading-relaxed text-[color:var(--body-text)] md:text-[17px] md:leading-[1.7]">
                 {place.long_desc}
@@ -116,6 +153,51 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
             </div>
           </header>
 
+
+          {/* 폰에서는 두 줄 두 칸으로 놓아 '지도를 연 다음' 안내까지 첫 화면에 들어오게 한다. 홀수면 마지막 버튼이 한 줄을 다 쓴다. */}
+          <div className="grid grid-flow-row-dense grid-cols-2 gap-2.5 [&>*:last-child:nth-child(odd)]:col-span-2 sm:flex sm:flex-row sm:flex-wrap sm:items-center">
+            <span className={COPY_WRAP}>
+              <CopyButton label="중국어명 복사" value={place.name_zh} />
+            </span>
+            <ShowLink
+              href={showPath(place, target.isChain)}
+              className={OUTLINE_BUTTON}
+            >
+              보여주기
+            </ShowLink>
+            <SaveButton
+              placeKey={placeKey(place)}
+              placeName={place.name_ko}
+              className="w-full sm:w-auto"
+            />
+            <span className={COPY_WRAP}>
+              <CopyButton label="링크 복사" value={mapCopyUrl} />
+            </span>
+            {dianping?.kind === "link" && (
+              <a
+                href={dianping.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={OUTLINE_BUTTON}
+              >
+                디엔핑에서 보기
+              </a>
+            )}
+            {dianping?.kind === "none" && (
+              <span
+                className="inline-flex min-h-12 w-full items-center justify-center rounded-[14px] border-[1.5px] border-dashed border-[color:var(--ring)]/25 px-[18px] text-[15px] font-bold text-[color:var(--muted)] sm:w-auto"
+              >
+                디엔핑에 없음
+              </span>
+            )}
+            {brandSearchPlace && brand && (
+              <AmapOpenButton place={brandSearchPlace} className={OUTLINE_BUTTON}>
+                더보기: {brand.name_ko} {regionLabel} 지점
+              </AmapOpenButton>
+            )}
+          </div>
+
+          {/* 가 본 후기는 버튼 아래에 둔다. 주소와 후기가 둘 다 있는 곳에서 '담기'가 폰 하단 지도 버튼 뒤로 밀리지 않게. */}
           {posts.length > 0 && (
             <section aria-labelledby="place-posts" className="flex flex-col gap-2.5">
               <h2 id="place-posts" className="text-sm font-bold text-[color:var(--muted)] md:text-[15px]">
@@ -149,48 +231,6 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
             </section>
           )}
 
-          <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center">
-            <span className={COPY_WRAP}>
-              <CopyButton label="중국어명 복사" value={place.name_zh} />
-            </span>
-            <Link
-              href={`/show?zh=${encodeURIComponent(place.name_zh)}&ko=${encodeURIComponent(place.name_ko)}`}
-              className={OUTLINE_BUTTON}
-            >
-              보여주기
-            </Link>
-            <SaveButton
-              placeKey={placeKey(place)}
-              placeName={place.name_ko}
-              className="w-full sm:w-auto"
-            />
-            <span className={COPY_WRAP}>
-              <CopyButton label="링크 복사" value={mapCopyUrl} />
-            </span>
-            {dianping?.kind === "link" && (
-              <a
-                href={dianping.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={OUTLINE_BUTTON}
-              >
-                디엔핑에서 보기
-              </a>
-            )}
-            {dianping?.kind === "none" && (
-              <span
-                className="inline-flex min-h-12 w-full items-center justify-center rounded-[14px] border-[1.5px] border-dashed border-[color:var(--ring)]/25 px-[18px] text-[15px] font-bold text-[color:var(--muted)] sm:w-auto"
-              >
-                디엔핑에 없음
-              </span>
-            )}
-            {brandSearchPlace && brand && (
-              <AmapOpenButton place={brandSearchPlace} className={OUTLINE_BUTTON}>
-                더보기: {brand.name_ko} {regionLabel} 지점
-              </AmapOpenButton>
-            )}
-          </div>
-
           <section aria-labelledby="after-map" className="flex flex-col gap-2 md:mt-3 md:gap-[18px]">
             <h2 id="after-map" className="text-sm font-bold text-[color:var(--muted)] md:text-[15px]">
               지도를 연 다음
@@ -209,7 +249,7 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
               ))}
             </ul>
             <p>
-              <Link href="/guide" className="text-[13px] font-bold text-[color:var(--ink)] !underline underline-offset-4">
+              <Link prefetch={false} href="/guide" className="text-[13px] font-bold text-[color:var(--ink)] !underline underline-offset-4">
                 고덕지도 사용법: 지도를 연 다음 누를 버튼
               </Link>
             </p>

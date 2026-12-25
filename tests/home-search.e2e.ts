@@ -70,7 +70,7 @@ test("the Hanzi city name is the biggest text on a city card", async ({ page }) 
 test("desktop home shows city taglines and step explanations; phones hide them", async ({ page, isMobile }) => {
   await page.goto("/");
   const tagline = page.locator('#regions a[href="/shanghai"]').getByText("도심 랜드마크와 로컬 미식");
-  const stepBody = page.getByText("앱이 없으면 웹에서 열려요");
+  const stepBody = page.getByText("폰은 앱으로, PC는 웹으로 열려요");
   if (isMobile) {
     await expect(tagline).toBeHidden();
     await expect(stepBody).toBeHidden();

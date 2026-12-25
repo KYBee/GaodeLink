@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { normalizeQuery, searchPath, searchPlaces, type SearchItem } from "./search";
+import { normalizeQuery, searchPath, searchPlaces, suggestPlaces, type SearchItem } from "./search";
 
 function item(partial: Partial<SearchItem> & Pick<SearchItem, "name_ko" | "name_zh">): SearchItem {
   return {
@@ -73,5 +73,44 @@ describe("normalizeQuery / searchPath", () => {
   it("builds an encoded search URL", () => {
     expect(searchPath("外滩")).toBe(`/search?q=${encodeURIComponent("外滩")}`);
     expect(searchPath("  ")).toBe("/search");
+  });
+});
+
+describe("English names from the address", () => {
+  const withSlug = [
+    item({ name_ko: "와이탄(번드)", name_zh: "外滩", href: "/shanghai/place/shanghai-the-bund" }),
+    item({ name_ko: "상하이 디즈니랜드", name_zh: "上海迪士尼乐园", href: "/shanghai/place/shanghai-disneyland" }),
+  ];
+
+  it("finds a place by the English words in its address", () => {
+    expect(searchPlaces(withSlug, "bund").map((place) => place.name_zh)).toEqual(["外滩"]);
+    expect(searchPlaces(withSlug, "Disneyland").map((place) => place.name_zh)).toEqual(["上海迪士尼乐园"]);
+  });
+});
+
+describe("suggestPlaces", () => {
+  const places = [
+    item({ name_ko: "와이탄(번드)", name_zh: "外滩" }),
+    item({ name_ko: "예원", name_zh: "豫园" }),
+    item({ name_ko: "하이디라오 훠궈", name_zh: "海底捞火锅" }),
+  ];
+
+  it("suggests the place one vowel away from a Korean typo", () => {
+    expect(suggestPlaces(places, "와이탠").map((place) => place.name_zh)).toEqual(["外滩"]);
+    expect(suggestPlaces(places, "하이디라우").map((place) => place.name_zh)).toEqual(["海底捞火锅"]);
+  });
+
+  it("does not guess for English, hanzi, one letter, or far-off words", () => {
+    expect(suggestPlaces(places, "bnud")).toEqual([]);
+    expect(suggestPlaces(places, "外摊")).toEqual([]);
+    expect(suggestPlaces(places, "예")).toEqual([]);
+    expect(suggestPlaces(places, "공항")).toEqual([]);
+  });
+});
+
+describe("search aliases", () => {
+  it("finds a place by a hidden alias such as a merged place's old name", () => {
+    const items = [item({ name_ko: "샤오양 성지엔", name_zh: "小杨生煎", search_aliases: ["양스 덤플링"] })];
+    expect(searchPlaces(items, "양스 덤플링").map((place) => place.name_zh)).toEqual(["小杨生煎"]);
   });
 });

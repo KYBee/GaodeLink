@@ -38,6 +38,7 @@ interface PlaceLike {
   amap_search_keyword?: unknown;
   amap_search_hint?: unknown;
   dianping_url?: unknown;
+  address_zh?: unknown;
 }
 
 function toText(value: unknown): string {
@@ -147,6 +148,13 @@ function validatePlace(
   if (place.dianping_url !== undefined && place.dianping_url !== null) {
     if (typeof place.dianping_url !== "string" || !isDianpingUrl(place.dianping_url.trim())) {
       errors.push(`${prefix}: dianping_url must be an https dianping.com or dpurl.cn link, or null`);
+    }
+  }
+
+  if (place.address_zh !== undefined) {
+    const address = typeof place.address_zh === "string" ? place.address_zh : "";
+    if (!address.trim() || address !== address.trim() || address.length > 120 || /[\n\r]/.test(address) || !/[\u4e00-\u9fff]/.test(address)) {
+      errors.push(`${prefix}: address_zh must be a one-line Chinese address (up to 120 characters)`);
     }
   }
 

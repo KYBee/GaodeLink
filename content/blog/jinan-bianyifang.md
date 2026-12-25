@@ -14,8 +14,8 @@ places: [jinan/bianyifang-jingsan-weisi]
 
 ::info
 - 이름: 볜이팡 便宜坊 (경삼위사점)
-- 주소: 山东省济南市市中区经三路93号(经三纬四十字路口)
-- 한글 주소: 산둥성 지난시 스중구 징싼루 93호 (징싼루·웨이쓰루 사거리)
+- 주소: 山东省济南市市中区纬四路93号(经三纬四十字路口)
+- 한글 주소: 산둥성 지난시 스중구 웨이쓰루 93호 (징싼루·웨이쓰루 사거리)
 - 따종디엔핑: [볜이팡 경삼위사점 페이지](https://www.dianping.com/shop/555742)
 
 ::place jinan/bianyifang-jingsan-weisi

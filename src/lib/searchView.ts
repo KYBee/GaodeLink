@@ -1,4 +1,4 @@
-import { SEARCH_PARAM, normalizeQuery, searchPlaces, type SearchItem } from "./search";
+import { SEARCH_PARAM, normalizeQuery, searchPlaces, suggestPlaces, type SearchItem } from "./search";
 
 // 검색 화면이 그릴 결과. 너무 많으면 앞쪽만 그린다.
 export const MAX_SHOWN_RESULTS = 60;
@@ -8,6 +8,8 @@ export interface SearchView<T> {
   total: number;
   shown: T[];
   truncated: boolean;
+  /** 결과가 없을 때만: 이름이 비슷한 장소(오타 대비) */
+  suggestions: T[];
 }
 
 export function buildSearchView<T extends SearchItem>(
@@ -16,13 +18,14 @@ export function buildSearchView<T extends SearchItem>(
   limit = MAX_SHOWN_RESULTS
 ): SearchView<T> {
   const query = rawQuery.trim();
-  if (!normalizeQuery(query)) return { query: "", total: 0, shown: [], truncated: false };
+  if (!normalizeQuery(query)) return { query: "", total: 0, shown: [], truncated: false, suggestions: [] };
   const matches = searchPlaces(items, query);
   return {
     query,
     total: matches.length,
     shown: matches.slice(0, limit),
     truncated: matches.length > limit,
+    suggestions: matches.length === 0 ? suggestPlaces(items, query) : [],
   };
 }
 

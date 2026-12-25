@@ -24,7 +24,12 @@ describe("buildSearchView", () => {
   ];
 
   it("returns nothing for a blank query", () => {
-    expect(buildSearchView(items, "   ")).toEqual({ query: "", total: 0, shown: [], truncated: false });
+    expect(buildSearchView(items, "   ")).toEqual({ query: "", total: 0, shown: [], truncated: false, suggestions: [] });
+  });
+
+  it("offers close names only when nothing matched", () => {
+    expect(buildSearchView(items, "와이탠").suggestions.map((i) => i.name_zh)).toEqual(["外滩"]);
+    expect(buildSearchView(items, "와이탄").suggestions).toEqual([]);
   });
 
   it("finds by Korean and by Hanzi", () => {

@@ -1,3 +1,4 @@
+import { PLACE_ID_ALIASES, PLACE_KEY_ALIASES } from "./placeAliases";
 import type { Place } from "./types";
 
 // Cloudflare Pages 는 한 번에 올리는 파일이 2만 개까지다.
@@ -35,7 +36,29 @@ export function resolveLegacyKeys<T extends PlaceRef>(places: T[], legacyKeys: S
       if (target && target.status === "published") resolved.set(key, target);
     }
   }
+  // 합쳐서 없앤 장소의 옛 id·slug 는 남긴 장소로 보낸다(data/place-aliases.json).
+  for (const [oldId, newId] of Object.entries(PLACE_ID_ALIASES)) {
+    const target = places.find((place) => place.id === newId && place.status === "published");
+    if (target && legacyKeys.has(oldId) && !resolved.has(oldId)) resolved.set(oldId, target);
+  }
+  for (const [oldKey, newKey] of Object.entries(PLACE_KEY_ALIASES)) {
+    const oldSlug = oldKey.split("/")[1];
+    const [region, slug] = newKey.split("/");
+    const target = places.find((place) => place.region === region && place.slug === slug && place.status === "published");
+    if (target && legacyKeys.has(oldSlug) && !resolved.has(oldSlug)) resolved.set(oldSlug, target);
+  }
   return resolved;
+}
+
+/** 합친 장소의 옛 도시 주소(/{도시}/place/{옛 slug}) → 남긴 장소 주소. */
+export function aliasPlaceRules(): string[] {
+  return Object.entries(PLACE_KEY_ALIASES)
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([oldKey, newKey]) => {
+      const [oldRegion, oldSlug] = oldKey.split("/");
+      const [region, slug] = newKey.split("/");
+      return `/${oldRegion}/place/${oldSlug} /${region}/place/${slug} 301`;
+    });
 }
 
 /** public/_redirects 내용. places 는 data.ts 순서의 전체 장소, legacyKeys 는 예전 주소를 열어 줄 키 목록. */
@@ -47,5 +70,5 @@ export function buildLegacyRedirects(places: PlaceRef[], legacyKeys: Set<string>
     return `/place/${key} /${place.region}/place/${place.slug} 301`;
   });
   const goRules = keys.map((key) => `/go/${key} /go?key=${key} 302`);
-  return `${[...REDIRECTS_HEADER, ...placeRules, ...goRules].join("\n")}\n`;
+  return `${[...REDIRECTS_HEADER, ...placeRules, ...goRules, ...aliasPlaceRules()].join("\n")}\n`;
 }

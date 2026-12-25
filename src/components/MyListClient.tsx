@@ -1,12 +1,17 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState, useSyncExternalStore } from "react";
-import AccountPanel, { AccountNotice, useAccount } from "@/components/AccountPanel";
+import { useSearchParams } from "next/navigation";
+import { Suspense, useMemo, useState, useSyncExternalStore } from "react";
+import AccountPanel, { SignUpSheet } from "@/components/AccountPanel";
 import AmapOpenButton from "@/components/AmapOpenButton";
+import LoginSheet from "@/components/LoginSheet";
 import { ChainNote, MapButtonLabel } from "@/components/MapButtonLabel";
 import PhoneQrButton from "@/components/PhoneQrButton";
-import { AfterLoginCard, CopyByHand, shareList, ShareLoginCard, shareUrlOf } from "@/components/ShareList";
+import SaveButton, { BookmarkIcon } from "@/components/SaveButton";
+import { AfterLoginSheet, CopyByHand, shareList, shareUrlOf } from "@/components/ShareList";
+import Toast from "@/components/Toast";
+import { useAccount } from "@/components/useAccount";
 import { useMyList } from "@/components/useMyList";
 import { ACCOUNT_ENABLED, mustLogIn } from "@/lib/accountClient";
 import { CATEGORY_LABELS } from "@/lib/constants";
@@ -40,23 +45,52 @@ const MAP_BUTTON =
 const OUTLINE_PILL =
   "min-h-12 rounded-full border-[1.5px] px-5 text-[15px] font-bold";
 
-const subscribeNothing = () => () => {};
-const readSearch = () => window.location.search;
-const readSearchOnServer = () => "";
 const readNameOnServer = () => "";
 
-export default function MyListClient({
-  places,
-  regions,
-}: {
+/** 공유받은 리스트에서 이미 내 리스트에 있는 장소. 여기서 눌러 빼지 않도록 표시만 한다. */
+function SavedMark({ iconOnly = false }: { iconOnly?: boolean }) {
+  return (
+    <span
+      className={`inline-flex shrink-0 items-center justify-center gap-1.5 rounded-[14px] border-[1.5px] border-[color:var(--ink)] bg-[color:var(--ink)] font-bold text-[color:var(--card)] ${
+        iconOnly ? "size-11 rounded-xl" : "min-h-12 px-4 text-[15px]"
+      }`}
+    >
+      <BookmarkIcon filled size={iconOnly ? 20 : 18} />
+      {iconOnly ? <span className="sr-only">내 리스트에 있음</span> : "담김"}
+    </span>
+  );
+}
+
+interface MyListProps {
   places: MyListPlace[];
   regions: RegionLabel[];
-}) {
+}
+
+/** 주소의 ?p=… 를 라우터에서 읽는다. 머리말 ‘내 리스트’로 /list 에 다시 오면 공유 화면에서 내 리스트로 바뀐다. */
+const subscribeNothing = () => () => {};
+
+function MyListWithSearch(props: MyListProps) {
+  const params = useSearchParams();
+  // 첫 화면은 미리 만든 HTML(주소 없음)과 똑같이 그리고, 그다음에 주소를 읽는다.
+  // 바로 읽으면 공유받은 리스트 제목이 HTML과 달라 React가 화면을 버리고 다시 그린다(오류 #418).
+  const hydrated = useSyncExternalStore(subscribeNothing, () => true, () => false);
+  return <MyListView {...props} search={hydrated ? params.toString() : ""} ready={hydrated} />;
+}
+
+/** 미리 만든 HTML에는 주소의 ?p=… 가 없으니, 그동안은 내 리스트(빈 주소)로 그린다. */
+export default function MyListClient(props: MyListProps) {
+  return (
+    <Suspense fallback={<MyListView {...props} search="" ready={false} />}>
+      <MyListWithSearch {...props} />
+    </Suspense>
+  );
+}
+
+function MyListView({ places, regions, search, ready }: MyListProps & { search: string; ready: boolean }) {
   const { keys, toggle, addMany } = useMyList();
   const account = useAccount();
   const [copied, setCopied] = useState(false);
   const [copyFailed, setCopyFailed] = useState(false);
-  const [askingLogin, setAskingLogin] = useState(false);
   const [dismissed, setDismissed] = useState(false);
 
   // 입력 중에는 친 그대로 보여 주고(띄어쓰기, 한글 조합), 저장과 공유에는 다듬은 이름을 쓴다.
@@ -65,7 +99,6 @@ export default function MyListClient({
   const listName = nameDraft === null ? savedName : normalizeListName(nameDraft);
 
   // 공유 링크(/list?p=...)로 들어오면 받은 목록을 먼저 보여 준다.
-  const search = useSyncExternalStore(subscribeNothing, readSearch, readSearchOnServer);
   const sharedKeys = useMemo(
     () => (dismissed ? [] : decodeShare(new URLSearchParams(search).get(SHARE_PARAM))),
     [dismissed, search]
@@ -95,7 +128,7 @@ export default function MyListClient({
   /** 링크도 QR도 같은 주소를 담고 있어서 똑같이 로그인을 받는다. */
   const askLoginFirst = () => {
     const ask = mustLogIn("share");
-    setAskingLogin(ask);
+    if (ask) account.setAsk("share");
     return ask;
   };
 
@@ -115,9 +148,22 @@ export default function MyListClient({
     addMany(shown.map((place) => place.key));
   };
 
+  // 미리 만든 HTML에는 이 기기의 리스트도, 주소의 공유 목록도 없다. 그동안 '0곳·아직 담은 장소가 없어요'를 보이면
+  // 친구가 보낸 링크가 빈 줄 알고 닫을 수 있어서, 화면을 그릴 때까지는 불러오는 중이라고만 적는다.
+  if (!ready) {
+    return (
+      <div className="space-y-6">
+        <h1 className="text-[28px] font-black tracking-tight md:text-[40px]">내 리스트</h1>
+        <p role="status" className="rounded-[20px] border border-dashed border-[color:var(--ring)]/30 p-8 text-center text-sm text-[color:var(--muted)]">
+          리스트를 불러오는 중이에요
+        </p>
+      </div>
+    );
+  }
+  const missingCount = isShared ? sharedKeys.length - shown.length : 0;
+
   return (
     <div className="space-y-6">
-      {ACCOUNT_ENABLED && !isShared && <AccountNotice account={account} />}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="min-w-0">
           {isShared && sharedName && (
@@ -158,11 +204,22 @@ export default function MyListClient({
           ))}
       </div>
 
-      {!isShared && account.pending && (
-        <AfterLoginCard pending={account.pending} current={current} onClose={account.closePending} />
-      )}
-      {!isShared && shown.length > 0 && askingLogin && !account.record && (
-        <ShareLoginCard list={current} onClose={() => setAskingLogin(false)} />
+      {ACCOUNT_ENABLED && !isShared && (
+        <>
+          <AccountPanel account={account} />
+          {account.signUp && <SignUpSheet account={account} />}
+          {account.ask && <LoginSheet ask={account.ask} list={current} onClose={() => account.setAsk(null)} />}
+          {account.pending && (
+            <AfterLoginSheet
+              greeting={account.notice}
+              pending={account.pending}
+              current={current}
+              onClose={account.closePending}
+            />
+          )}
+          {/* 이어서 할 일이 있으면 인사말은 그 창 안에 나온다. */}
+          <Toast text={account.pending ? "" : account.notice} onDone={account.clearNotice} />
+        </>
       )}
 
       {!isShared && shown.length > 0 && (
@@ -188,12 +245,30 @@ export default function MyListClient({
         </div>
       )}
 
+      {/* 보낸 장소 중 일부만 찾았을 때. 합친 장소의 옛 이름은 이미 남긴 장소로 바뀌어서 빠진 것으로 세지 않는다. */}
+      {isShared && shown.length > 0 && missingCount > 0 && (
+        <p role="status" className="rounded-2xl bg-[color:var(--tag-bg)] px-4 py-3 text-sm leading-relaxed">
+          보낸 리스트의 {missingCount}곳은 찾지 못했어요. 장소가 바뀌었거나 링크가 잘렸을 수 있어요.
+        </p>
+      )}
+
       {shown.length === 0 && (
         <div className="rounded-[20px] border border-dashed border-[color:var(--ring)]/30 p-8 text-center">
-          <p className="text-base font-bold">아직 담은 장소가 없어요</p>
-          <p className="mt-2 text-sm text-[color:var(--muted)]">
-            장소 카드의 ‘담기’를 누르면 여기에 모여요.
-          </p>
+          {isShared ? (
+            <>
+              <p className="text-base font-bold">이 링크의 장소를 찾지 못했어요</p>
+              <p className="mt-2 text-sm text-[color:var(--muted)]">
+                링크가 잘렸거나 장소가 바뀌었을 수 있어요. 보낸 사람에게 링크를 다시 받아 주세요.
+              </p>
+            </>
+          ) : (
+            <>
+              <p className="text-base font-bold">아직 담은 장소가 없어요</p>
+              <p className="mt-2 text-sm text-[color:var(--muted)]">
+                장소 카드의 ‘담기’를 누르면 여기에 모여요.
+              </p>
+            </>
+          )}
           <Link
             href="/#regions"
             className="mt-4 inline-flex min-h-11 items-center rounded-full border-[1.5px] border-[color:var(--ring)]/30 px-4 text-sm font-bold"
@@ -213,7 +288,7 @@ export default function MyListClient({
                 key={place.key}
                 className="flex flex-wrap items-center justify-between gap-3 rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] px-5 py-[18px]"
               >
-                <div className="flex min-w-0 flex-[1_1_6rem] flex-col gap-0.5">
+                <div className="flex min-w-0 flex-[1_1_12rem] flex-col gap-0.5">
                   <span className="text-xs font-bold text-[color:var(--accent-text)]">
                     {regionLabel(place.region)} · {CATEGORY_LABELS[place.category]}
                   </span>
@@ -229,7 +304,13 @@ export default function MyListClient({
                   <AmapOpenButton place={target.place} className={MAP_BUTTON}>
                     <MapButtonLabel target={target} />
                   </AmapOpenButton>
-                  {!isShared && (
+                  {isShared ? (
+                    keys.includes(place.key) ? (
+                      <SavedMark />
+                    ) : (
+                      <SaveButton placeKey={place.key} placeName={place.name_ko} />
+                    )
+                  ) : (
                     <button
                       type="button"
                       aria-label={`${place.name_ko} 내 리스트에서 빼기`}
@@ -283,6 +364,17 @@ export default function MyListClient({
                   >
                     <MapButtonLabel target={target} />
                   </AmapOpenButton>
+                  {isShared &&
+                    (keys.includes(place.key) ? (
+                      <SavedMark iconOnly />
+                    ) : (
+                      <SaveButton
+                        placeKey={place.key}
+                        placeName={place.name_ko}
+                        iconOnly
+                        className="size-11 min-h-11 shrink-0 rounded-xl"
+                      />
+                    ))}
                   {!isShared && (
                     <button
                       type="button"
@@ -315,13 +407,8 @@ export default function MyListClient({
         </button>
       ) : (
         shown.length > 0 &&
-        (ACCOUNT_ENABLED && account.record ? (
-          account.saving && (
-            <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:text-sm">
-              계정에 저장돼요. 다른 기기에서도 보여요.
-            </p>
-          )
-        ) : (
+        // 로그인했으면 어디에 저장되는지 위의 계정 칸이 알려 준다.
+        !(ACCOUNT_ENABLED && account.record) && (
           <>
             <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:hidden">
               이 기기에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요.
@@ -330,10 +417,8 @@ export default function MyListClient({
               이 브라우저에만 저장돼요. 여행 중에는 &quot;폰으로 보내기&quot;로 폰에 옮겨 두세요.
             </p>
           </>
-        ))
+        )
       )}
-
-      {ACCOUNT_ENABLED && !isShared && <AccountPanel account={account} />}
     </div>
   );
 }
