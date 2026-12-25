@@ -4,6 +4,7 @@ import { MapButtonLabel } from "@/components/MapButtonLabel";
 import CopyButton from "@/components/CopyButton";
 import JsonLd from "@/components/JsonLd";
 import SaveButton from "@/components/SaveButton";
+import ShowLink from "@/components/ShowLink";
 import SiteHeader from "@/components/SiteHeader";
 import { buildAmapLink } from "@/lib/amap";
 import { CATEGORY_LABELS, REGION_LABELS } from "@/lib/constants";
@@ -49,6 +50,14 @@ function zhMobileSize(nameZh: string): string {
   if (length <= 5) return "text-[64px]";
   if (length <= 8) return "text-[48px]";
   return "text-[40px]";
+}
+
+/** 태블릿·PC에서 중국어 이름 글자 크기. 지점명이 붙은 긴 이름이 168px로 서너 줄을 차지해 첫 화면을 덮지 않게 줄인다. */
+function zhWideSize(nameZh: string): string {
+  const length = Array.from(nameZh).length;
+  if (length <= 5) return "sm:text-[92px] md:text-[128px] lg:text-[168px]";
+  if (length <= 8) return "sm:text-[72px] md:text-[96px] lg:text-[120px]";
+  return "sm:text-[56px] md:text-[64px] lg:text-[80px]";
 }
 
 // 장소 상세 화면은 이 컴포넌트 한 벌만 쓴다. (/place/[slug], /[region]/place/[slug] 공용)
@@ -103,7 +112,7 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
             </nav>
             <p
               lang="zh-CN"
-              className={`zh break-words font-black leading-none tracking-tight sm:text-[92px] md:text-[128px] lg:text-[168px] ${zhMobileSize(place.name_zh)}`}
+              className={`zh break-words font-black leading-none tracking-tight ${zhMobileSize(place.name_zh)} ${zhWideSize(place.name_zh)}`}
             >
               {place.name_zh}
             </p>
@@ -146,16 +155,16 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
 
 
           {/* 폰에서는 두 줄 두 칸으로 놓아 '지도를 연 다음' 안내까지 첫 화면에 들어오게 한다. 홀수면 마지막 버튼이 한 줄을 다 쓴다. */}
-          <div className="grid grid-cols-2 gap-2.5 [&>*:last-child:nth-child(odd)]:col-span-2 sm:flex sm:flex-row sm:flex-wrap sm:items-center">
+          <div className="grid grid-flow-row-dense grid-cols-2 gap-2.5 [&>*:last-child:nth-child(odd)]:col-span-2 sm:flex sm:flex-row sm:flex-wrap sm:items-center">
             <span className={COPY_WRAP}>
               <CopyButton label="중국어명 복사" value={place.name_zh} />
             </span>
-            <Link
+            <ShowLink
               href={showPath(place, target.isChain)}
               className={OUTLINE_BUTTON}
             >
               보여주기
-            </Link>
+            </ShowLink>
             <SaveButton
               placeKey={placeKey(place)}
               placeName={place.name_ko}

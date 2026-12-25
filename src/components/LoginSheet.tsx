@@ -91,6 +91,12 @@ export default function LoginSheet({ ask, list, onClose }: { ask: LoginAsk; list
           {copied === "failed" && <CopyByHand url={shareUrlOf(list)} />}
         </div>
       )}
+      {!canCarry && ask !== "blocked" && isInAppBrowser(navigator.userAgent) && (
+        <p className={SHEET_NOTE}>
+          인스타그램·카카오톡 같은 앱 안에서는 로그인이 안 될 수 있어요. 오른쪽 위 메뉴에서 ‘브라우저로 열기’를 누른 뒤 다시 해
+          주세요.
+        </p>
+      )}
       <p className={SHEET_NOTE}>
         이름과 이메일은 받지 않아요. <PrivacyLink />
       </p>
