@@ -359,7 +359,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%AD%A3%E9%BB%84%E6%97%97%E6%B5%B7%E9%B2%9C%E7%83%A7%E7%83%A4&city=210200&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "正黄旗海鲜烧烤",
     "amap_search_city": "210200",
-    "region_code": "210200"
+    "region_code": "210200",
+    "is_chain": true
   },
   {
     "id": "dln-0038",
