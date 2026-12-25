@@ -72,6 +72,16 @@ describe("리스트 저장", () => {
     expect((await browser.write("PUT", "/api/list", list(many.slice(1)))).status).toBe(200);
   });
 
+  it("합친 장소의 옛 키는 받아서 남긴 장소의 키로 저장하고, 옛 키로 저장된 목록도 새 키로 읽는다", async () => {
+    const { world, browser } = await joined();
+    const saved = await browser.write("PUT", "/api/list", list(["shanghai/shanghai-yangs-dumpling", "dalian/xi-ding"]));
+    expect(saved.status).toBe(200);
+    expect((await browser.me()).list.keys).toEqual(["shanghai/xiaoyang-shengjian", "dalian/xi-ding"]);
+    // 합치기 전에 저장된 행(옛 키 그대로)
+    world.db.exec(`UPDATE lists SET place_keys = '${JSON.stringify(["beijing/hema-xiansheng", "beijing/hema-fresh"])}'`);
+    expect((await browser.me()).list.keys).toEqual(["beijing/hema-fresh"]);
+  });
+
   it("너무 큰 본문은 413", async () => {
     const { browser } = await joined();
     const response = await browser.write("PUT", "/api/list", list([], 0, "가".repeat(7000)));

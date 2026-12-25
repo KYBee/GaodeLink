@@ -107,3 +107,10 @@ describe("suggestPlaces", () => {
     expect(suggestPlaces(places, "공항")).toEqual([]);
   });
 });
+
+describe("search aliases", () => {
+  it("finds a place by a hidden alias such as a merged place's old name", () => {
+    const items = [item({ name_ko: "샤오양 성지엔", name_zh: "小杨生煎", search_aliases: ["양스 덤플링"] })];
+    expect(searchPlaces(items, "양스 덤플링").map((place) => place.name_zh)).toEqual(["小杨生煎"]);
+  });
+});

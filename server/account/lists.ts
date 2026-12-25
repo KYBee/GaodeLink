@@ -31,8 +31,9 @@ export async function saveList(
   const { name, keys, version } = body;
   if (typeof name !== "string" || !Array.isArray(keys) || !Number.isInteger(version)) return fail("bad_request");
   // 틀린 값을 조용히 버리면 기기와 서버가 어긋나므로, 다듬을 것이 없는 목록만 받는다.
+  // 형식은 받은 그대로 본다. 합친 장소의 옛 키는 틀린 값이 아니라서, 받은 뒤 남긴 장소의 키로 바꿔 저장한다.
+  if (normalizeKeys(keys, { resolveAliases: false }).length !== keys.length) return fail("bad_request");
   const clean = normalizeKeys(keys);
-  if (clean.length !== keys.length) return fail("bad_request");
   const placeKeys = JSON.stringify(clean);
   if (placeKeys.length > PLACE_KEYS_MAX_LENGTH) return fail("too_large");
 

@@ -52,7 +52,7 @@
 /place/bj-0116 /beijing/place/hualian-department-store 301
 /place/bj-0117 /beijing/place/wu-mart 301
 /place/bj-0118 /beijing/place/walmart-beijing 301
-/place/bj-0119 /beijing/place/hema-xiansheng 301
+/place/bj-0119 /beijing/place/hema-fresh 301
 /place/bj-0120 /beijing/place/rt-mart 301
 /place/bj-0121 /beijing/place/miniso-beijing 301
 /place/bj-0122 /beijing/place/pop-mart 301
@@ -127,7 +127,7 @@
 /place/hediu-yizixie /dalian/place/hediu-yizixie 301
 /place/heilongjiang-university-night-market /harbin/place/heilongjiang-university-night-market 301
 /place/hema-fresh /beijing/place/hema-fresh 301
-/place/hema-xiansheng /beijing/place/hema-xiansheng 301
+/place/hema-xiansheng /beijing/place/hema-fresh 301
 /place/henjiu-yiqian-lamb-skewers /beijing/place/henjiu-yiqian-lamb-skewers 301
 /place/henjiuyiqian /nanjing/place/henjiuyiqian 301
 /place/heytea /beijing/place/heytea 301
@@ -367,7 +367,7 @@
 /place/sh-0108 /shanghai/place/shanghai-wei-xiang-zhai 301
 /place/sh-0109 /shanghai/place/shanghai-lao-lao 301
 /place/sh-0110 /shanghai/place/shanghai-haidilao-hotpot 301
-/place/sh-0111 /shanghai/place/shanghai-yangs-dumpling 301
+/place/sh-0111 /shanghai/place/xiaoyang-shengjian 301
 /place/sh-0112 /shanghai/place/shanghai-xijiade-dumplings 301
 /place/sh-0113 /shanghai/place/shanghai-lillian-bakery 301
 /place/sh-0114 /shanghai/place/shanghai-xinq-kaoba 301
@@ -427,7 +427,7 @@
 /place/shanghai-xijiade-dumplings /shanghai/place/shanghai-xijiade-dumplings 301
 /place/shanghai-xinq-kaoba /shanghai/place/shanghai-xinq-kaoba 301
 /place/shanghai-xintiandi /shanghai/place/shanghai-xintiandi 301
-/place/shanghai-yangs-dumpling /shanghai/place/shanghai-yangs-dumpling 301
+/place/shanghai-yangs-dumpling /shanghai/place/xiaoyang-shengjian 301
 /place/shanghai-ye-shanghai /shanghai/place/shanghai-ye-shanghai 301
 /place/shanghai-yu-garden /shanghai/place/shanghai-yu-garden 301
 /place/shangzai-cai /xian/place/shangzai-cai 301
@@ -1166,3 +1166,5 @@
 /go/zhifu-bay /go?key=zhifu-bay 302
 /go/zhonghua-gate-city-wall /go?key=zhonghua-gate-city-wall 302
 /go/zhongshan-park-qingdao /go?key=zhongshan-park-qingdao 302
+/beijing/place/hema-xiansheng /beijing/place/hema-fresh 301
+/shanghai/place/shanghai-yangs-dumpling /shanghai/place/xiaoyang-shengjian 301

@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { normalizeKeys } from "./mylist";
 import { mergeKeys, mergeName } from "./mylistMerge";
 
 describe("장소 합치기", () => {
@@ -24,5 +25,22 @@ describe("이름 합치기", () => {
     ["양쪽에서 바꾸면 지금 맞추는 쪽", "예전", "기기", "계정", "기기"],
   ])("%s", (_, base, local, remote, expected) => {
     expect(mergeName(base, local, remote)).toBe(expected);
+  });
+});
+
+describe("합친 장소의 옛 키", () => {
+  // 계정 동기화는 기준·기기·서버 목록을 모두 normalizeKeys 로 다듬은 뒤 합친다(accountClient, accountSync, server lists).
+  const OLD = "shanghai/shanghai-yangs-dumpling";
+  const NEW = "shanghai/xiaoyang-shengjian";
+
+  it("이 기기에서 지운 장소가 서버에 옛 키로 남아 있어도 되살아나지 않는다", () => {
+    const base = normalizeKeys([OLD, "dalian/xi-ding"]);
+    const local = normalizeKeys(["dalian/xi-ding"]);
+    const remote = normalizeKeys([OLD, "dalian/xi-ding"]);
+    expect(mergeKeys(base, local, remote)).toEqual(["dalian/xi-ding"]);
+  });
+
+  it("옛 키와 새 키가 섞여 있어도 한 곳으로 센다", () => {
+    expect(mergeKeys(normalizeKeys([]), normalizeKeys([OLD]), normalizeKeys([NEW]))).toEqual([NEW]);
   });
 });

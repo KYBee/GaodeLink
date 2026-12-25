@@ -473,21 +473,22 @@
     "slug": "shanghai-henjiuyiqian-lamb-skewers-818-plaza",
     "region": "shanghai",
     "category": "food",
-    "name_ko": "헌지우이치앤(양꼬치)",
+    "name_ko": "헌지우이치앤 양꼬치(난징시루 818광장점)",
     "name_zh": "很久以前羊肉串(南京西路818广场店)",
     "tags": [
       "양꼬치",
-      "체인",
       "현지"
     ],
     "amap_poiid": "B0FFMC0SOK",
-    "amap_search_keyword": "很久以前羊肉串",
+    "amap_search_keyword": "很久以前羊肉串 南京西路818广场店",
     "amap_search_city": "310000",
     "status": "published",
-    "short_desc": "양꼬치를 판매하는 식당.",
-    "long_desc": "양꼬치를 판매하는 식당.",
+    "short_desc": "베이징에서 시작한 양꼬치 체인",
+    "long_desc": "베이징에서 시작한 양꼬치 체인이다. 이 카드는 난징시루 818광장 지하 1층 지점이다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%BE%88%E4%B9%85%E4%BB%A5%E5%89%8D%E7%BE%8A%E8%82%89%E4%B8%B2&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "is_chain": false,
+    "address_zh": "上海市静安区南京西路818号818广场B1层"
   },
   {
     "id": "sh-0102",
@@ -495,7 +496,7 @@
     "region": "shanghai",
     "category": "food",
     "name_ko": "패왕차히(Chagee)",
-    "name_zh": "霸王茶姬(正大广场店)",
+    "name_zh": "霸王茶姬",
     "tags": [
       "밀크티",
       "핫플",
@@ -508,7 +509,14 @@
     "short_desc": "장원영이 라이브 방송에서 마신 밀크티 브랜드",
     "long_desc": "아이브 장원영이 라이브 방송에서 마셔 한국에도 알려진 밀크티 브랜드다. 찻잎을 우린 차에 우유를 섞는다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E9%9C%B8%E7%8E%8B%E8%8C%B6%E5%A7%AC&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "is_chain": true,
+    "search_aliases": [
+      "차지",
+      "바왕차지",
+      "패왕차희",
+      "chagee"
+    ]
   },
   {
     "id": "sh-0103",
@@ -516,7 +524,7 @@
     "region": "shanghai",
     "category": "food",
     "name_ko": "헤이티",
-    "name_zh": "喜茶(上海来福士广场店)",
+    "name_zh": "喜茶",
     "tags": [
       "치즈티",
       "밀크티",
@@ -529,7 +537,12 @@
     "short_desc": "치즈폼을 올린 차로 이름을 알린 음료 체인",
     "long_desc": "2012년 광둥성 장먼의 작은 가게에서 시작한 음료 체인이다. 차 위에 짭짤한 치즈폼을 올린 메뉴로 이름을 알렸다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E8%8C%B6&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "is_chain": true,
+    "search_aliases": [
+      "희차",
+      "heytea"
+    ]
   },
   {
     "id": "sh-0104",
@@ -551,18 +564,18 @@
     "long_desc": "신천지(新天地) 옆 쇼핑몰 우셴지후이(无限极荟) 3층에 있는 상하이 요리 식당이다. 미쉐린 가이드에 실려 있다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%9C%E4%B8%8A%E6%B5%B7+%E6%96%B0%E5%A4%A9%E5%9C%B0&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000",
-    "dianping_url": "https://www.dianping.com/shop/k135H9w7fdjirj0Y"
+    "dianping_url": "https://www.dianping.com/shop/k135H9w7fdjirj0Y",
+    "address_zh": "上海市黄浦区湖滨路168号无限极荟3楼"
   },
   {
     "id": "sh-0106",
     "slug": "shanghai-waipojia",
     "region": "shanghai",
     "category": "food",
-    "name_ko": "와이포지아",
-    "name_zh": "外婆家",
+    "name_ko": "와이포지아(징안 다웨청점)",
+    "name_zh": "外婆家(静安大悦城店)",
     "tags": [
       "가정식",
-      "체인",
       "현지"
     ],
     "amap_poiid": "",
@@ -572,7 +585,9 @@
     "short_desc": "가격 부담이 적은 항저우 가정식 체인",
     "long_desc": "항저우 요리를 파는 체인이다. 값싼 마파두부처럼 부담 없는 메뉴가 많다. 취푸루(曲阜路)역 앞 징안 다웨청(静安大悦城)점은 쇼핑몰 남관 7층에 있다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6+%E9%9D%99%E5%AE%89%E5%A4%A7%E6%82%A6%E5%9F%8E%E5%BA%97&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "is_chain": false,
+    "address_zh": "上海市静安区西藏北路166号静安大悦城南座7楼"
   },
   {
     "id": "sh-0107",
@@ -600,21 +615,23 @@
     "slug": "shanghai-wei-xiang-zhai",
     "region": "shanghai",
     "category": "food",
-    "name_ko": "웨이샹자이(마장면)",
-    "name_zh": "味香斋",
+    "name_ko": "웨이샹자이(예원점)",
+    "name_zh": "味香斋(豫园店)",
     "tags": [
       "면",
       "전통",
       "로컬"
     ],
     "amap_poiid": "",
-    "amap_search_keyword": "味香斋",
+    "amap_search_keyword": "味香斋 豫园店",
     "amap_search_city": "310000",
     "status": "published",
     "short_desc": "고소한 깨장 비빔국수로 유명한 80년 넘은 국숫집",
     "long_desc": "깨장을 듬뿍 얹은 비빔국수 마장면(麻酱面)이 대표 메뉴인 80년 넘은 국숫집이다. 미쉐린 가이드 상하이에도 실려 있다. 본점은 옌당루(雁荡路)에 있고 지점도 여러 곳이다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%91%B3%E9%A6%99%E6%96%8B&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "is_chain": false,
+    "address_zh": "上海市黄浦区河南南路489号香港名都1楼"
   },
   {
     "id": "sh-0109",
@@ -659,32 +676,11 @@
     "region_code": "310000"
   },
   {
-    "id": "sh-0111",
-    "slug": "shanghai-yangs-dumpling",
-    "region": "shanghai",
-    "category": "food",
-    "name_ko": "양스 덤플링",
-    "name_zh": "小杨生煎",
-    "tags": [
-      "셩젠바오",
-      "간식",
-      "체인"
-    ],
-    "amap_poiid": "",
-    "amap_search_keyword": "小杨生煎",
-    "amap_search_city": "310000",
-    "status": "published",
-    "short_desc": "1994년 상하이에서 시작한 성지엔바오 체인",
-    "long_desc": "1994년 상하이에서 시작한 성지엔바오(生煎包) 체인이다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%B0%8F%E6%9D%A8%E7%94%9F%E7%85%8E&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
-  },
-  {
     "id": "sh-0112",
     "slug": "shanghai-xijiade-dumplings",
     "region": "shanghai",
     "category": "food",
-    "name_ko": "XiJiaDe(희가덕)",
+    "name_ko": "희가덕",
     "name_zh": "喜家德",
     "tags": [
       "만두",
@@ -698,7 +694,12 @@
     "short_desc": "매장에서 바로 빚는 물만두 체인",
     "long_desc": "2002년 헤이룽장성 허강에서 시작한 물만두 체인이다. 매장에서 만두를 바로 빚어 삶고, 새우가 든 만두가 대표 메뉴다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%96%9C%E5%AE%B6%E5%BE%B7&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "search_aliases": [
+      "시자더",
+      "시지아더",
+      "xijiade"
+    ]
   },
   {
     "id": "sh-0113",
@@ -716,8 +717,8 @@
     "amap_search_keyword": "莉莲蛋挞",
     "amap_search_city": "310000",
     "status": "published",
-    "short_desc": "디저트를 판매하는 식당.",
-    "long_desc": "디저트를 판매하는 식당.",
+    "short_desc": "에그타르트 전문 베이커리 체인",
+    "long_desc": "에그타르트를 주력으로 파는 베이커리 체인으로, 상하이 시내 여러 곳에 지점이 있다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%8E%89%E8%8E%B2%E8%9B%8B%E6%8C%9E&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000"
   },
@@ -726,7 +727,7 @@
     "slug": "shanghai-xinq-kaoba",
     "region": "shanghai",
     "category": "food",
-    "name_ko": "신Q烤吧",
+    "name_ko": "신큐 카오바",
     "name_zh": "新Q烤吧",
     "tags": [
       "양꼬치",
@@ -740,14 +741,20 @@
     "short_desc": "셰투루에서 양꼬치와 구운 난이 인기인 꼬치집",
     "long_desc": "셰투루(斜土路) 688호에 있는 꼬치집이다. 양꼬치와 함께 구운 난을 많이 시킨다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%96%B0Q%E7%83%A4%E5%90%A7+%E6%96%9C%E5%9C%9F%E8%B7%AF&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "search_aliases": [
+      "신Q카오바",
+      "신큐카오바",
+      "신Q烤吧"
+    ],
+    "address_zh": "上海市黄浦区斜土路688号"
   },
   {
     "id": "sh-0115",
     "slug": "shanghai-mixue",
     "region": "shanghai",
     "category": "food",
-    "name_ko": "MiXue",
+    "name_ko": "미쉐(MIXUE)",
     "name_zh": "蜜雪冰城",
     "tags": [
       "아이스크림",
@@ -761,7 +768,12 @@
     "short_desc": "싼값의 레몬수와 아이스크림으로 유명한 체인",
     "long_desc": "레몬수와 소프트아이스크림을 싸게 파는 음료 체인이다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "search_aliases": [
+      "미쉐빙청",
+      "미설빙성",
+      "mixue"
+    ]
   },
   {
     "id": "sh-0116",
@@ -779,8 +791,8 @@
     "amap_search_keyword": "乔爱来来小笼",
     "amap_search_city": "310000",
     "status": "published",
-    "short_desc": "샤오롱바오를 판매하는 식당.",
-    "long_desc": "샤오롱바오를 판매하는 식당.",
+    "short_desc": "게살 샤오롱바오로 이름난 식당",
+    "long_desc": "게살 소를 넣은 샤오롱바오로 이름난 상하이 식당으로, 식사 시간에는 대기 줄이 생기는 경우가 많다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E4%B9%94%E7%88%B1%E6%9D%A5%E6%9D%A5%E5%B0%8F%E7%AC%BC&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000"
   },
@@ -821,8 +833,8 @@
     "amap_search_keyword": "点都德",
     "amap_search_city": "310000",
     "status": "published",
-    "short_desc": "딤섬을 판매하는 식당.",
-    "long_desc": "딤섬을 판매하는 식당.",
+    "short_desc": "광저우식 딤섬 레스토랑 체인",
+    "long_desc": "광저우에서 시작한 딤섬 레스토랑 체인으로, 붉은 쌀 반죽으로 만든 홍미창펀(红米肠)이 대표 메뉴다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E7%82%B9%E9%83%BD%E5%BE%B7&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000"
   },
@@ -845,7 +857,8 @@
     "short_desc": "예원 구곡교 옆의 100년 넘은 샤오롱바오 가게",
     "long_desc": "예원 구곡교(九曲桥) 옆에 있는 100년 넘은 샤오롱바오 가게다. 고기 소와 게살 소가 있다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E7%BF%94%E9%A6%92%E5%A4%B4%E5%BA%97+%E8%B1%AB%E5%9B%AD&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "address_zh": "上海市黄浦区豫园路85号"
   },
   {
     "id": "sh-0201",
@@ -873,7 +886,7 @@
     "slug": "shanghai-miniso-land",
     "region": "shanghai",
     "category": "mart",
-    "name_ko": "MINISO 플래그십",
+    "name_ko": "미니소(MINISO) 플래그십",
     "name_zh": "名创优品旗舰店",
     "tags": [
       "쇼핑",
@@ -884,17 +897,18 @@
     "amap_search_keyword": "MINISO LAND 全球壹号店",
     "amap_search_city": "310000",
     "status": "published",
-    "short_desc": "미니소 지점.",
-    "long_desc": "미니소 지점.",
+    "short_desc": "미니소의 첫 글로벌 플래그십 매장",
+    "long_desc": "난징동루에 있는 미니소의 대형 플래그십 매장으로, 산리오, 치이카와, 해리포터 등 캐릭터 상품을 층마다 모아 판다.",
     "amap_uri": "https://uri.amap.com/search?keyword=MINISO+LAND+%E5%85%A8%E7%90%83%E5%A3%B9%E5%8F%B7%E5%BA%97&city=310000&view=list&callnative=1&src=gaodelink",
-    "region_code": "310000"
+    "region_code": "310000",
+    "is_chain": false
   },
   {
     "id": "sh-0203",
     "slug": "shanghai-lianhua-supermarket",
     "region": "shanghai",
     "category": "mart",
-    "name_ko": "연화마트(福州路店)",
+    "name_ko": "롄화 마트(푸저우루점)",
     "name_zh": "联华超市(福州路店)",
     "tags": [
       "대형마트",
@@ -905,8 +919,8 @@
     "amap_search_keyword": "联华超市 福州路",
     "amap_search_city": "310000",
     "status": "published",
-    "short_desc": "쇼핑할 수 있는 마트.",
-    "long_desc": "쇼핑할 수 있는 마트.",
+    "short_desc": "상하이 토종 슈퍼마켓 체인",
+    "long_desc": "상하이에서 오래 영업해 온 토종 슈퍼마켓 체인의 매장으로, 간식과 생활용품을 살 수 있다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%81%94%E5%8D%8E%E8%B6%85%E5%B8%82+%E7%A6%8F%E5%B7%9E%E8%B7%AF&city=310000&view=list&callnative=1&src=gaodelink",
     "region_code": "310000"
   },
@@ -1181,7 +1195,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E8%80%81%E9%A5%AD%E5%BA%97+%E8%B1%AB%E5%9B%AD%E5%BA%97&city=310000&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "上海老饭店 豫园店",
     "amap_search_city": "310000",
-    "region_code": "310000"
+    "region_code": "310000",
+    "address_zh": "上海市黄浦区福佑路242号"
   },
   {
     "id": "sh-0217",
@@ -1306,7 +1321,12 @@
     "amap_search_keyword": "小杨生煎",
     "amap_search_city": "310000",
     "region_code": "310000",
-    "is_chain": true
+    "is_chain": true,
+    "search_aliases": [
+      "양스 덤플링",
+      "yangs dumpling",
+      "샤오양 성젠"
+    ]
   },
   {
     "id": "sh-0223",
@@ -1376,7 +1396,7 @@
     "slug": "hema-shanghai",
     "region": "shanghai",
     "category": "mart",
-    "name_ko": "허마셴셩",
+    "name_ko": "허마셴성",
     "name_zh": "盒马鲜生",
     "tags": [
       "마트",
@@ -1391,7 +1411,14 @@
     "amap_search_keyword": "盒马鲜生",
     "amap_search_city": "310000",
     "region_code": "310000",
-    "is_chain": true
+    "is_chain": true,
+    "search_aliases": [
+      "허마센셩",
+      "하마선생",
+      "허마",
+      "허마 마트",
+      "hema"
+    ]
   },
   {
     "id": "sh-0227",
@@ -1497,6 +1524,7 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%98%9F%E5%B7%B4%E5%85%8B%E8%87%BB%E9%80%89%E4%B8%8A%E6%B5%B7%E7%83%98%E7%84%99%E5%B7%A5%E5%9D%8A&city=310000&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "星巴克臻选上海烘焙工坊",
     "amap_search_city": "310000",
-    "region_code": "310000"
+    "region_code": "310000",
+    "address_zh": "上海市静安区南京西路789号兴业太古汇N110-N201号"
   }
 ]

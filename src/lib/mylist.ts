@@ -10,6 +10,8 @@ export const MY_LIST_NAME_STORAGE_KEY = "gaodelink:mylist:name:v1";
 export const MY_LIST_NAME_MAX = 30;
 export const SHARE_NAME_PARAM = "n";
 
+import { resolvePlaceKey } from "./placeAliases";
+
 const KEY_PATTERN = /^[a-z0-9-]+\/[a-z0-9-]+$/;
 
 export function placeKey(place: { region: string; slug: string }): string {
@@ -20,15 +22,22 @@ export function isPlaceKey(value: unknown): value is string {
   return typeof value === "string" && KEY_PATTERN.test(value);
 }
 
-/** 순서를 지키면서 형식이 틀린 값과 중복을 버린다. */
-export function normalizeKeys(values: unknown): string[] {
+/**
+ * 순서를 지키면서 형식이 틀린 값과 중복을 버린다.
+ * 합친 장소의 옛 키는 남긴 장소의 키로 바꾼다(placeAliases). 기기 저장값·공유 링크·계정 목록·서버가 모두 이 함수를 거쳐서,
+ * 옛 키와 새 키가 섞여도 한 장소로 세고 지운 장소가 동기화로 되살아나지 않는다.
+ * resolveAliases: false 는 서버가 받은 값이 형식에 맞는지만 볼 때 쓴다.
+ */
+export function normalizeKeys(values: unknown, { resolveAliases = true }: { resolveAliases?: boolean } = {}): string[] {
   if (!Array.isArray(values)) return [];
   const seen = new Set<string>();
   const result: string[] = [];
   for (const value of values) {
-    if (!isPlaceKey(value) || seen.has(value)) continue;
-    seen.add(value);
-    result.push(value);
+    if (!isPlaceKey(value)) continue;
+    const key = resolveAliases ? resolvePlaceKey(value) : value;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    result.push(key);
     if (result.length >= MY_LIST_MAX) break;
   }
   return result;
@@ -43,8 +52,9 @@ export function parseStoredList(raw: string | null | undefined): string[] {
   }
 }
 
-export function toggleKey(keys: string[], key: string): string[] {
-  if (!isPlaceKey(key)) return keys;
+export function toggleKey(keys: string[], rawKey: string): string[] {
+  if (!isPlaceKey(rawKey)) return keys;
+  const key = resolvePlaceKey(rawKey);
   return keys.includes(key)
     ? keys.filter((item) => item !== key)
     : normalizeKeys([...keys, key]);

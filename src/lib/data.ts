@@ -270,6 +270,7 @@ export function getSearchItems(): SearchItem[] {
     amap_search_keyword: place.amap_search_keyword,
     amap_search_city: place.amap_search_city,
     amap_search_hint: place.amap_search_hint,
+    search_aliases: place.search_aliases,
     context: `${REGION_LABELS[place.region] ?? place.region} · ${CATEGORY_LABELS[place.category]}`,
   }));
 }
