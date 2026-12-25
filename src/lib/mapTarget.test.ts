@@ -53,6 +53,7 @@ describe("getMapTarget", () => {
 
   it("still labels chains and single places differently", () => {
     expect(getMapTarget(placeById("sh-0103"))).toMatchObject({ isChain: true, label: "지도에서 지점 선택" });
+    expect(getMapTarget(placeById("dln-0037"))).toMatchObject({ isChain: true, label: "지도에서 지점 선택" });
     expect(getMapTarget(placeById("sh-0001"))).toMatchObject({ isChain: false, label: "지도 열기" });
   });
 
