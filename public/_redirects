@@ -1,5 +1,5 @@
 # 자동 생성 파일: npm run gen:redirects 로 다시 만든다. 직접 고치지 않는다.
-# 예전에 공유된 장소 주소(/place, /go)를 새 주소로 보낸다.
+# 예전에 공유된 장소 주소(/place, /go)와 합친 블로그 글 주소를 새 주소로 보낸다.
 /place/1912-block /nanjing/place/1912-block 301
 /place/aeon-mall /qingdao/place/aeon-mall 301
 /place/ahn-jung-geun-memorial-hall /harbin/place/ahn-jung-geun-memorial-hall 301
@@ -1168,3 +1168,4 @@
 /go/zhongshan-park-qingdao /go?key=zhongshan-park-qingdao 302
 /beijing/place/hema-xiansheng /beijing/place/hema-fresh 301
 /shanghai/place/shanghai-yangs-dumpling /shanghai/place/xiaoyang-shengjian 301
+/blog/beijing-waipojia-solana /blog/shanghai-waipojia 301
