@@ -57,3 +57,11 @@ places: [shanghai/shanghai-waipojia, beijing/waipojia-beijing]
 **烤肉炒饭(카오러우차오판)**, 구운 고기를 넣은 볶음밥이다. 22위안(대략 4,400원)이다.
 
 ::photo /blog/shanghai-waipojia/bbq-fried-rice.jpg | 카오러우 볶음밥
+
+## 메뉴판
+
+종이 메뉴판도 있다. 대표 메뉴인 홍소육, 차샹지, 새우찜, 샤오뉴러우, 샤오롱바오는 첫 장에 사진과 함께 나와 있다.
+
+::photo /blog/shanghai-waipojia/menu-1.jpg | 메뉴판 1. 外婆红烧肉 68위안, 外婆茶香鸡 58위안, 蒜蓉粉丝虾 48위안, 外婆小牛肉 58위안, 杭州小笼包 22위안, 麻婆豆腐 9.9위안
+
+::photo /blog/shanghai-waipojia/menu-2.jpg | 메뉴판 2. 생선·고기·채소 요리, 烤肉炒饭 22위안, 米饭 2위안, 음료
