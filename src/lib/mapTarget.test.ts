@@ -39,7 +39,7 @@ describe("getMapTarget", () => {
   it("uses the search words the card news shows", () => {
     expect(openedKeyword("dln-0028")).toBe("喜鼎 星海湾壹号店");
     expect(openedKeyword("hrb-0106")).toBe("张包铺 道外店");
-    expect(openedKeyword("dln-0023")).toBe("长兴里小吃街西安路夜市");
+    expect(openedKeyword("dln-0023")).toBe("长兴里小吃街");
     expect(openedKeyword("sh-0108")).toBe("味香斋 豫园店");
   });
 

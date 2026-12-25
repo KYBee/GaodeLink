@@ -58,7 +58,7 @@
     "short_desc": "지하층에 위치한 실내 대형 야시장",
     "long_desc": "서안로 지하층에 자리한 대형 실내 야시장으로 의류·애완동물·식품 등 다양한 상점이 입점해 있으며 빅유마트와 미니소도 들어서 있다. 현지 먹거리와 쇼핑을 한 번에 즐길 수 있는 야시장",
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%E8%B7%AF%E5%A4%9C%E5%B8%82&city=210200&view=list&callnative=1&src=gaodelink",
-    "amap_search_keyword": "长兴里小吃街西安路夜市",
+    "amap_search_keyword": "长兴里小吃街",
     "amap_search_city": "210200",
     "region_code": "210200"
   },
@@ -343,7 +343,7 @@
     "region": "dalian",
     "category": "food",
     "name_ko": "정황치 해산물구이",
-    "name_zh": "正皇旗海鲜烧烤",
+    "name_zh": "正黄旗海鲜烧烤",
     "tags": [
       "해산물",
       "바베큐",
@@ -353,8 +353,8 @@
     "status": "published",
     "short_desc": "신선한 해산물과 고기를 숯불에 구워 먹는 해산물 바베큐 레스토랑",
     "long_desc": "신선한 해산물과 고기를 숯불에 구워 먹는 해산물 바베큐 레스토랑",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%AD%A3%E7%9A%87%E6%97%97%E6%B5%B7%E9%B2%9C%E7%83%A7%E7%83%A4&city=210200&view=list&callnative=1&src=gaodelink",
-    "amap_search_keyword": "正皇旗海鲜烧烤",
+    "amap_uri": "https://uri.amap.com/search?keyword=%E6%AD%A3%E9%BB%84%E6%97%97%E6%B5%B7%E9%B2%9C%E7%83%A7%E7%83%A4&city=210200&view=list&callnative=1&src=gaodelink",
+    "amap_search_keyword": "正黄旗海鲜烧烤",
     "amap_search_city": "210200",
     "region_code": "210200"
   },
