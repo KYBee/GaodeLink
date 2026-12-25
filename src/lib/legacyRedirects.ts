@@ -10,7 +10,7 @@ import type { Place } from "./types";
 
 export const REDIRECTS_HEADER = [
   "# 자동 생성 파일: npm run gen:redirects 로 다시 만든다. 직접 고치지 않는다.",
-  "# 예전에 공유된 장소 주소(/place, /go)를 새 주소로 보낸다.",
+  "# 예전에 공유된 장소 주소(/place, /go)와 합친 블로그 글 주소를 새 주소로 보낸다.",
 ];
 
 type PlaceRef = Pick<Place, "id" | "slug" | "region" | "status">;
@@ -61,6 +61,19 @@ export function aliasPlaceRules(): string[] {
     });
 }
 
+/** 합쳐서 없앤 블로그 글의 옛 slug → 남긴 글 slug. */
+export const BLOG_SLUG_ALIASES: Record<string, string> = {
+  // 베이징 솔라나점 글을 같은 메뉴의 상하이 글에 합쳤다(2026-12-25).
+  "beijing-waipojia-solana": "shanghai-waipojia",
+};
+
+/** 합친 블로그 글의 옛 주소(/blog/{옛 slug}) → 남긴 글 주소. */
+export function blogAliasRules(): string[] {
+  return Object.entries(BLOG_SLUG_ALIASES)
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([oldSlug, slug]) => `/blog/${oldSlug} /blog/${slug} 301`);
+}
+
 /** public/_redirects 내용. places 는 data.ts 순서의 전체 장소, legacyKeys 는 예전 주소를 열어 줄 키 목록. */
 export function buildLegacyRedirects(places: PlaceRef[], legacyKeys: Set<string>): string {
   const targets = resolveLegacyKeys(places, legacyKeys);
@@ -70,5 +83,5 @@ export function buildLegacyRedirects(places: PlaceRef[], legacyKeys: Set<string>
     return `/place/${key} /${place.region}/place/${place.slug} 301`;
   });
   const goRules = keys.map((key) => `/go/${key} /go?key=${key} 302`);
-  return `${[...REDIRECTS_HEADER, ...placeRules, ...goRules, ...aliasPlaceRules()].join("\n")}\n`;
+  return `${[...REDIRECTS_HEADER, ...placeRules, ...goRules, ...aliasPlaceRules(), ...blogAliasRules()].join("\n")}\n`;
 }
