@@ -34,6 +34,10 @@ const OUTLINE_BUTTON =
 const COPY_WRAP =
   "contents [&>button]:inline-flex [&>button]:min-h-12 [&>button]:items-center [&>button]:justify-center [&>button]:rounded-[14px] [&>button]:border-[1.5px] [&>button]:bg-[color:var(--card)] [&>button]:px-[18px] [&>button]:py-0 [&>button]:text-[15px] [&>button]:font-bold";
 
+// 주소 옆 '주소 복사'는 작은 칩. CopyButton의 기본 모양(폰에서 가로 전체)을 덮어쓴다.
+const ADDRESS_COPY_WRAP =
+  "contents [&>button]:w-auto [&>button]:min-h-9 [&>button]:rounded-full [&>button]:px-3 [&>button]:py-1 [&>button]:text-[13px] [&>button]:font-bold";
+
 const AFTER_MAP_BUTTONS = [
   { zh: "路线", ko: "길찾기" },
   { zh: "打车", ko: "택시 부르기" },
@@ -106,6 +110,18 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
             <h1 className="break-words text-[26px] font-black leading-tight tracking-tight md:text-[40px]">
               {place.name_ko}
             </h1>
+            {place.address_zh && (
+              // 주소는 출처 3곳으로 확인한 곳만 있다. 복사 버튼은 주소 옆 작은 칩으로 두어, 아래 버튼과 '지도를 연 다음' 안내를 밀어내지 않는다.
+              <p className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-[15px] leading-relaxed md:text-[17px]">
+                <span className="text-sm font-bold text-[color:var(--muted)]">주소</span>
+                <span lang="zh-CN" className="zh break-all font-bold">
+                  {place.address_zh}
+                </span>
+                <span className={ADDRESS_COPY_WRAP}>
+                  <CopyButton label="주소 복사" value={place.address_zh} />
+                </span>
+              </p>
+            )}
             {place.long_desc && (
               <p className="max-w-[560px] text-[15px] leading-relaxed text-[color:var(--body-text)] md:text-[17px] md:leading-[1.7]">
                 {place.long_desc}
@@ -128,38 +144,6 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
             </div>
           </header>
 
-          {posts.length > 0 && (
-            <section aria-labelledby="place-posts" className="flex flex-col gap-2.5">
-              <h2 id="place-posts" className="text-sm font-bold text-[color:var(--muted)] md:text-[15px]">
-                가 본 후기
-              </h2>
-              <ul className="flex flex-col gap-2.5">
-                {posts.map((post) => (
-                  <li key={post.slug}>
-                    <Link
-                      href={`/blog/${post.slug}`}
-                      className="flex items-center gap-3 rounded-[18px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-2.5 pr-4 transition hover:border-[color:var(--ring)]/30"
-                    >
-                      {post.cover && (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img src={post.cover} alt="" loading="lazy" className="size-16 shrink-0 rounded-xl object-cover" />
-                      )}
-                      <span className="flex min-w-0 flex-col gap-0.5">
-                        <span className="text-[15px] font-bold leading-snug">{post.title}</span>
-                        <span className="text-xs text-[color:var(--muted)]">
-                          {post.visited ? `${formatBlogDate(post.visited)} 방문` : formatBlogDate(post.date)}
-                        </span>
-                      </span>
-                      <span aria-hidden="true" className="ml-auto text-lg text-[color:var(--muted)]">›</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-              {target.isChain && (
-                <p className="text-xs text-[color:var(--muted)]">후기는 글에 적힌 지점 기준이에요. 다른 지점은 메뉴나 분위기가 다를 수 있어요.</p>
-              )}
-            </section>
-          )}
 
           {/* 폰에서는 두 줄 두 칸으로 놓아 '지도를 연 다음' 안내까지 첫 화면에 들어오게 한다. 홀수면 마지막 버튼이 한 줄을 다 쓴다. */}
           <div className="grid grid-cols-2 gap-2.5 [&>*:last-child:nth-child(odd)]:col-span-2 sm:flex sm:flex-row sm:flex-wrap sm:items-center">
@@ -203,6 +187,40 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
               </AmapOpenButton>
             )}
           </div>
+
+          {/* 가 본 후기는 버튼 아래에 둔다. 주소와 후기가 둘 다 있는 곳에서 '담기'가 폰 하단 지도 버튼 뒤로 밀리지 않게. */}
+          {posts.length > 0 && (
+            <section aria-labelledby="place-posts" className="flex flex-col gap-2.5">
+              <h2 id="place-posts" className="text-sm font-bold text-[color:var(--muted)] md:text-[15px]">
+                가 본 후기
+              </h2>
+              <ul className="flex flex-col gap-2.5">
+                {posts.map((post) => (
+                  <li key={post.slug}>
+                    <Link
+                      href={`/blog/${post.slug}`}
+                      className="flex items-center gap-3 rounded-[18px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-2.5 pr-4 transition hover:border-[color:var(--ring)]/30"
+                    >
+                      {post.cover && (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img src={post.cover} alt="" loading="lazy" className="size-16 shrink-0 rounded-xl object-cover" />
+                      )}
+                      <span className="flex min-w-0 flex-col gap-0.5">
+                        <span className="text-[15px] font-bold leading-snug">{post.title}</span>
+                        <span className="text-xs text-[color:var(--muted)]">
+                          {post.visited ? `${formatBlogDate(post.visited)} 방문` : formatBlogDate(post.date)}
+                        </span>
+                      </span>
+                      <span aria-hidden="true" className="ml-auto text-lg text-[color:var(--muted)]">›</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              {target.isChain && (
+                <p className="text-xs text-[color:var(--muted)]">후기는 글에 적힌 지점 기준이에요. 다른 지점은 메뉴나 분위기가 다를 수 있어요.</p>
+              )}
+            </section>
+          )}
 
           <section aria-labelledby="after-map" className="flex flex-col gap-2 md:mt-3 md:gap-[18px]">
             <h2 id="after-map" className="text-sm font-bold text-[color:var(--muted)] md:text-[15px]">
