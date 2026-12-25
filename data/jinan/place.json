@@ -237,7 +237,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E4%BE%BF%E5%AE%9C%E5%9D%8A%20%E7%BB%8F%E4%B8%89%E7%BA%AC%E5%9B%9B&city=370100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "便宜坊 经三纬四",
     "amap_search_city": "370100",
-    "region_code": "370100"
+    "region_code": "370100",
+    "address_zh": "山东省济南市市中区纬四路93号"
   },
   {
     "id": "jn-0013",
@@ -320,6 +321,7 @@
     "amap_search_keyword": "鱼酷 世茂广场店",
     "amap_search_city": "370100",
     "region_code": "370100",
-    "dianping_url": "https://www.dianping.com/shop/15092729"
+    "dianping_url": "https://www.dianping.com/shop/15092729",
+    "address_zh": "山东省济南市历下区泉城路26号世茂国际广场西座4层W401号"
   }
 ]

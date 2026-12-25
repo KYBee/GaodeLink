@@ -396,7 +396,8 @@
     "status": "published",
     "amap_uri": "https://uri.amap.com/search?keyword=%E7%82%89%E9%B1%BC+%E4%B8%87%E8%B1%A1%E5%9F%8E&city=370200&view=list&callnative=1&src=gaodelink",
     "region_code": "370200",
-    "is_chain": false
+    "is_chain": false,
+    "address_zh": "山东省青岛市市南区山东路6号万象城5层L511"
   },
   {
     "id": "qd-0102",
@@ -461,7 +462,8 @@
     "status": "published",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A4%96%E5%A9%86%E5%AE%B6+%E4%B8%87%E8%B1%A1%E5%9F%8E&city=370200&view=list&callnative=1&src=gaodelink",
     "region_code": "370200",
-    "is_chain": false
+    "is_chain": false,
+    "address_zh": "山东省青岛市市南区山东路6号甲华润万象城5层L515号"
   },
   {
     "id": "qd-0105",
@@ -1108,7 +1110,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=33%E5%8F%B7%E5%A4%A7%E9%99%A2+%E6%A0%88%E6%A1%A5%E5%BA%97&city=370200&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "33号大院 栈桥店",
     "amap_search_city": "370200",
-    "region_code": "370200"
+    "region_code": "370200",
+    "address_zh": "山东省青岛市市南区湖南路33号"
   },
   {
     "id": "qd-0222",
@@ -1128,7 +1131,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E4%B9%9D%E9%BE%99%E9%A4%90%E5%8E%85+%E5%A4%A7%E6%B2%BD%E8%B7%AF%E5%BA%97&city=370200&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "九龙餐厅 大沽路店",
     "amap_search_city": "370200",
-    "region_code": "370200"
+    "region_code": "370200",
+    "address_zh": "山东省青岛市市南区大沽路6号"
   },
   {
     "id": "qd-0223",

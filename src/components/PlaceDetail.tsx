@@ -15,6 +15,7 @@ import { getPostsForPlace } from "@/lib/placePosts";
 import { PC_WEB_BUTTON_LABEL, PC_WEB_NOTE, PHONE_OPEN_LEAD, PHONE_OPEN_TITLE, phoneOpenTarget } from "@/lib/phoneOpen";
 import { qrSvg } from "@/lib/qr";
 import { placeJsonLd } from "@/lib/seo";
+import { showPath } from "@/lib/showLink";
 import { SITE_URL } from "@/lib/site";
 import type { Brand, Place } from "@/lib/types";
 
@@ -166,7 +167,7 @@ export default async function PlaceDetail({ place, brand }: PlaceDetailProps) {
               <CopyButton label="중국어명 복사" value={place.name_zh} />
             </span>
             <Link
-              href={`/show?zh=${encodeURIComponent(place.name_zh)}&ko=${encodeURIComponent(place.name_ko)}`}
+              href={showPath(place, target.isChain)}
               className={OUTLINE_BUTTON}
             >
               보여주기

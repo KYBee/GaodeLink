@@ -413,7 +413,8 @@
     "short_desc": "전통 북경오리 전문점",
     "long_desc": "전통 북경오리 전문점",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%A8%E8%81%9A%E5%BE%B7+%E5%89%8D%E9%97%A8%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
-    "region_code": "110000"
+    "region_code": "110000",
+    "address_zh": "北京市东城区前门大街30号"
   },
   {
     "id": "bj-0102",
@@ -1076,7 +1077,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%8A%B1%E5%AE%B6%E6%80%A1%E5%9B%AD+%E5%9B%9B%E5%90%88%E9%99%A2%E6%80%BB%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "花家怡园 四合院总店",
     "amap_search_city": "110000",
-    "region_code": "110000"
+    "region_code": "110000",
+    "address_zh": "北京市东城区东直门内大街235号"
   },
   {
     "id": "bj-0133",
@@ -1119,7 +1121,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E4%BE%BF%E5%AE%9C%E5%9D%8A%E7%83%A4%E9%B8%AD+%E9%B2%9C%E9%B1%BC%E5%8F%A3%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "便宜坊烤鸭 鲜鱼口店",
     "amap_search_city": "110000",
-    "region_code": "110000"
+    "region_code": "110000",
+    "address_zh": "北京市东城区鲜鱼口街65-77号"
   },
   {
     "id": "bj-0135",
@@ -1140,7 +1143,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E9%83%BD%E4%B8%80%E5%A4%84%E7%83%A7%E9%BA%A6%E9%A6%86+%E5%89%8D%E9%97%A8%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "都一处烧麦馆 前门店",
     "amap_search_city": "110000",
-    "region_code": "110000"
+    "region_code": "110000",
+    "address_zh": "北京市东城区前门大街38号"
   },
   {
     "id": "bj-0136",
@@ -1182,7 +1186,8 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%8A%A4%E5%9B%BD%E5%AF%BA%E5%B0%8F%E5%90%83+%E6%8A%A4%E5%9B%BD%E5%AF%BA%E6%80%BB%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "护国寺小吃 护国寺总店",
     "amap_search_city": "110000",
-    "region_code": "110000"
+    "region_code": "110000",
+    "address_zh": "北京市西城区护国寺街93号"
   },
   {
     "id": "bj-0138",
@@ -1308,6 +1313,7 @@
     "short_desc": "왕푸징 쪽 전취덕. 테이블 옆에서 오리를 썰어 주는 베이징 오리구이 노포 지점.",
     "long_desc": "왕푸징 쪽 전취덕. 테이블 옆에서 오리를 썰어 주는 베이징 오리구이 노포 지점. 주소 北京市东城区帅府园胡同9号.",
     "region_code": "110000",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%A8%E8%81%9A%E5%BE%B7%20%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%A8%E8%81%9A%E5%BE%B7%20%E7%8E%8B%E5%BA%9C%E4%BA%95%E5%BA%97&city=110000&view=list&callnative=1&src=gaodelink",
+    "address_zh": "北京市东城区帅府园胡同9号"
   }
 ]

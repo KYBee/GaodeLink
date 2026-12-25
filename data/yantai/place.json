@@ -228,7 +228,8 @@
     "short_desc": "이연복 쉐프가 선택한 맛집",
     "long_desc": "해산물과 산둥요리를 맛볼 수 있는 현지 식당",
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%93%AC%E8%8E%B1%E6%98%A5%E9%A5%AD%E5%BA%97&city=370600&view=list&callnative=1&src=gaodelink",
-    "region_code": "370600"
+    "region_code": "370600",
+    "address_zh": "山东省烟台市芝罘区毓璜顶西路13号"
   },
   {
     "id": "ynt-0012",
@@ -1058,6 +1059,7 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%85%A8%E8%81%9A%E5%BE%B7+%E5%A4%A7%E9%A9%AC%E8%B7%AF%E5%BA%97&city=370600&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "全聚德 大马路店",
     "amap_search_city": "370600",
-    "region_code": "370600"
+    "region_code": "370600",
+    "address_zh": "山东省烟台市芝罘区大马路118号虹口大酒店内"
   }
 ]
