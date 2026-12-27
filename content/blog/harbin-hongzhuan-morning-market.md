@@ -25,7 +25,7 @@ places: [harbin/hongzhuan-morning-market]
 
 ::photo /blog/harbin-hongzhuan-morning-market/roudanbao.jpg | 러우단바오
 
-두유는 홍좐제 모리더우장(红专街茉莉豆浆) 노점에서 샀다. 큰 통마다 두유 맛이 달라서 원하는 맛을 골라 한 컵 받았다. 아침에 한 잔 들고 다니기 좋았다.
+두유는 홍좐제 모리더우장(红专街茉莉豆浆) 노점에서 샀다. 맛별로 큰 통이 나란히 놓여 있어서, 원하는 맛을 고르면 컵에 담아 준다. 아침에 한 잔 들고 다니기 좋았다.
 
 ::photo /blog/harbin-hongzhuan-morning-market/soymilk-stall.jpg | 红专街茉莉豆浆 노점
 
@@ -41,6 +41,6 @@ places: [harbin/hongzhuan-morning-market]
 
 ::photo /blog/harbin-hongzhuan-morning-market/fanbao.jpg | 大饭包 간판 (2025년 2월)
 
-양 내장탕과 양고기탕을 파는 노점도 있었다. 가격판에 양 내장탕(羊杂汤)이 12위안(대략 2,400원), 양고기탕(羊肉汤)이 20위안(대략 4,000원)으로 적혀 있었다.
+양탕을 파는 노점도 있었다. 가격판에 양 내장탕(羊杂汤)이 12위안(대략 2,400원), 양고기탕(羊肉汤)이 20위안(대략 4,000원)으로 적혀 있었다.
 
 ::photo /blog/harbin-hongzhuan-morning-market/yangtang.jpg | 양탕 노점 가격판 (2025년 2월)

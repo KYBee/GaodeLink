@@ -66,6 +66,6 @@ places: [yantai/penglaichun-restaurant]
 
 볶음밥은 달걀, 당근, 새우를 넣고 볶았다. 볶음밥도 최고였다.
 
-같은 날 저녁은 [전취덕 연태점](/blog/yantai-quanjude)에서 먹었다.
-
 ::photo /blog/yantai-penglaichun/fried-rice.jpg | 새우 달걀볶음밥
+
+같은 날 저녁은 [전취덕 연태점](/blog/yantai-quanjude)에서 먹었다.
