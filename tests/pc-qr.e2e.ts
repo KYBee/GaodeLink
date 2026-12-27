@@ -1,4 +1,4 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Page, type TestInfo } from "@playwright/test";
 
 // PC에서 지도를 열 때 폰으로 넘기는 QR 흐름.
 
@@ -10,12 +10,15 @@ function searchParams(value: string | null) {
   return url.searchParams;
 }
 
-/** 폰으로 보내기 QR은 공유 주소라 로그인한 사람만 연다. */
+/** 폰으로 보내기 QR은 공유 주소라, 로그인 없는 공유를 켜기 전에는 로그인한 사람만 연다. */
 const signIn = (page: Page) =>
   page.evaluate(() => {
     window.localStorage.setItem("gaodelink:account:v1", '{"owner":"tester","provider":"kakao","version":0,"base":null}');
     window.dispatchEvent(new Event("gaodelink:account"));
   });
+
+/** 로그인을 끈 빌드는 로그인 없는 공유를 켠 채로 만든다(playwright.config.ts). */
+const shareNeedsNoLogin = (testInfo: TestInfo) => testInfo.project.name.startsWith("login-off");
 
 const asideOf = (page: Page) => page.getByRole("complementary", { name: "폰으로 열기" });
 
@@ -193,7 +196,7 @@ test.describe("phone", () => {
     await expect(page.getByRole("region", { name: "대련" })).toBeVisible();
     await expect(page.getByRole("region", { name: "상하이" })).toBeVisible();
     await expect(page.getByRole("button", { name: "폰으로 보내기 (QR)" })).toBeHidden();
-    await expect(page.getByText("이 기기에만 저장돼요.")).toBeVisible();
+    await expect(page.getByText("이 브라우저에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요.")).toBeVisible();
   });
 });
 
@@ -231,6 +234,21 @@ test.describe("my list on desktop", () => {
     expect(url.searchParams.get("p")?.split(",")).toEqual(["dalian/xi-ding", "shanghai/shanghai-the-bund"]);
     await page.keyboard.press("Escape");
     await expect(dialog).toBeHidden();
+  });
+
+  test("without logging in, the QR opens only once sharing needs no login", async ({ page, baseURL }, testInfo) => {
+    await page.getByRole("button", { name: "폰으로 보내기 (QR)" }).click();
+    const qr = page.getByRole("dialog", { name: "폰으로 보내기" });
+    if (shareNeedsNoLogin(testInfo)) {
+      await expect(qr).toBeVisible();
+      await expect(page.getByRole("dialog")).toHaveCount(1);
+      const url = new URL((await qr.getByRole("img", { name: "폰으로 보내기 QR 코드" }).getAttribute("data-qr-url")) ?? "");
+      expect(url.origin + url.pathname).toBe(new URL("/list", baseURL).href);
+      expect(url.searchParams.get("p")?.split(",")).toEqual(["dalian/xi-ding", "shanghai/shanghai-the-bund"]);
+    } else {
+      await expect(page.getByRole("dialog", { name: "로그인하고 링크로 공유하기" })).toBeVisible();
+      await expect(qr).toHaveCount(0);
+    }
   });
 
   test("the QR link opens the same list as a shared list", async ({ page }) => {

@@ -8,6 +8,7 @@ import { CopyByHand, shareUrlOf } from "@/components/ShareList";
 import type { LoginAsk } from "@/components/useAccount";
 import { ACCOUNT_LOGIN, isInAppBrowser, type ListContent } from "@/lib/accountClient";
 import { copyToClipboard } from "@/lib/clipboard";
+import { features } from "@/lib/features";
 import { rememberLoginReturn, takeLoginReturn } from "@/lib/loginReturn";
 
 export function PrivacyLink({ newTab }: { newTab?: boolean }) {
@@ -53,8 +54,10 @@ function wordsFor(ask: LoginAsk, count: number): { title: string; body: string }
 }
 
 /** 로그인이 필요하거나 다시 해야 할 때 띄우는 창. 왜 필요한지 한 문장과 카카오 버튼만 둔다. */
-export default function LoginSheet({ ask, list, onClose }: { ask: LoginAsk; list: ListContent; onClose: () => void }) {
+export default function LoginSheet({ ask: asked, list, onClose }: { ask: LoginAsk; list: ListContent; onClose: () => void }) {
   const [copied, setCopied] = useState<"" | "copied" | "failed">("");
+  // 로그인 없는 공유를 켜면 공유 때문에 로그인을 받지 않는다. 로그인은 여러 기기에서 리스트를 맞추는 데만 쓴다.
+  const ask = asked === "share" && features.shareWithoutLogin() ? "save" : asked;
   const { title, body } = wordsFor(ask, list.keys.length);
   const start = () => {
     if (ask === "share") rememberLoginReturn({ then: "share", ...list });

@@ -125,7 +125,7 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
   const regionLabel = (id: string) => regions.find((region) => region.id === id)?.label_ko ?? id;
   const current = { name: listName, keys: shown.map((place) => place.key) };
   const shareUrl = () => shareUrlOf(current);
-  /** 링크도 QR도 같은 주소를 담고 있어서 똑같이 로그인을 받는다. */
+  /** 링크도 QR도 같은 주소를 담고 있어서 똑같이 로그인을 받는다. 로그인 없는 공유를 켜면 둘 다 받지 않는다. */
   const askLoginFirst = () => {
     const ask = mustLogIn("share");
     if (ask) account.setAsk("share");
@@ -135,6 +135,8 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
   const handleShare = async () => {
     if (askLoginFirst()) return;
     const result = await shareList(current);
+    // 공유창을 닫은 것은 공유도 실패도 아니다. 아무것도 바꾸지 않는다.
+    if (result === "cancelled") return;
     setCopyFailed(result === "failed");
     if (result === "copied") {
       setCopied(true);
@@ -161,6 +163,8 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
     );
   }
   const missingCount = isShared ? sharedKeys.length - shown.length : 0;
+  // 로그인한 사람에게는 어디에 저장되는지 알리는 칸이라 위에 둔다. 로그인 전이면 이름·공유·장소가 먼저 보이게 아래로 내린다.
+  const accountOnTop = Boolean(account.record) || account.connecting;
 
   return (
     <div className="space-y-6">
@@ -206,7 +210,7 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
 
       {ACCOUNT_ENABLED && !isShared && (
         <>
-          <AccountPanel account={account} />
+          {accountOnTop && <AccountPanel account={account} />}
           {account.signUp && <SignUpSheet account={account} />}
           {account.ask && <LoginSheet ask={account.ask} list={current} onClose={() => account.setAsk(null)} />}
           {account.pending && (
@@ -406,18 +410,22 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
           내 리스트 보기
         </button>
       ) : (
-        shown.length > 0 &&
-        // 로그인했으면 어디에 저장되는지 위의 계정 칸이 알려 준다.
-        !(ACCOUNT_ENABLED && account.record) && (
-          <>
-            <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:hidden">
-              이 기기에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요.
-            </p>
-            <p className="hidden text-sm leading-relaxed text-[color:var(--muted)] md:block">
-              이 브라우저에만 저장돼요. 여행 중에는 &quot;폰으로 보내기&quot;로 폰에 옮겨 두세요.
-            </p>
-          </>
-        )
+        <>
+          {shown.length > 0 &&
+            // 로그인했으면 어디에 저장되는지 위의 계정 칸이 알려 준다.
+            // 인스타·카톡 안의 화면과 사파리·크롬은 저장 공간이 달라서 '기기'가 아니라 '브라우저'라고 적는다.
+            !(ACCOUNT_ENABLED && account.record) && (
+              <>
+                <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:hidden">
+                  이 브라우저에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요.
+                </p>
+                <p className="hidden text-sm leading-relaxed text-[color:var(--muted)] md:block">
+                  이 브라우저에만 저장돼요. 여행 중에는 &quot;폰으로 보내기&quot;로 폰에 옮겨 두세요.
+                </p>
+              </>
+            )}
+          {ACCOUNT_ENABLED && !accountOnTop && <AccountPanel account={account} />}
+        </>
       )}
     </div>
   );

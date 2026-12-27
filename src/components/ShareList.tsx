@@ -9,26 +9,30 @@ import { copyToClipboard } from "@/lib/clipboard";
 import type { LoginReturn } from "@/lib/loginReturn";
 import { buildShareUrl } from "@/lib/mylist";
 
-/** 폰의 기본 공유창을 연다. 공유창이 없거나 열지 못했으면 false. 그냥 닫은 것은 실패로 보지 않는다. */
-async function openShareSheet(data: ShareData): Promise<boolean> {
-  if (typeof navigator.share !== "function" || !isMobileUserAgent(navigator.userAgent)) return false;
+/** shared: 공유창에 넘김(실제로 보냈는지는 알 수 없다), copied: 링크 복사, cancelled: 공유창을 닫음, failed: 복사도 못 함 */
+export type ShareResult = "shared" | "copied" | "cancelled" | "failed";
+
+/** 폰의 기본 공유창을 연다. 공유창이 없거나 열지 못했으면 "unavailable"이고, 그때는 복사로 넘어간다. */
+async function openShareSheet(data: ShareData): Promise<"shared" | "cancelled" | "unavailable"> {
+  if (typeof navigator.share !== "function" || !isMobileUserAgent(navigator.userAgent)) return "unavailable";
   try {
     await navigator.share(data);
-    return true;
+    return "shared";
   } catch (error) {
-    // AbortError: 사용자가 닫음, InvalidStateError: 공유창이 이미 떠 있음
+    // AbortError: 사용자가 닫음, InvalidStateError: 공유창이 이미 떠 있음. 둘 다 공유한 것도, 복사할 일도 아니다.
     const name = error instanceof DOMException ? error.name : "";
-    return name === "AbortError" || name === "InvalidStateError";
+    return name === "AbortError" || name === "InvalidStateError" ? "cancelled" : "unavailable";
   }
 }
 
 export const shareUrlOf = ({ name, keys }: ListContent) => buildShareUrl(window.location.origin, keys, name);
 
 /** 누른 바로 그때 불러야 폰의 공유창이 열린다. */
-export async function shareList(list: ListContent): Promise<"shared" | "copied" | "failed"> {
+export async function shareList(list: ListContent): Promise<ShareResult> {
   const url = shareUrlOf(list);
   const title = list.name || "내 리스트";
-  if (await openShareSheet({ title, text: `${title} (${list.keys.length}곳)`, url })) return "shared";
+  const sheet = await openShareSheet({ title, text: `${title} (${list.keys.length}곳)`, url });
+  if (sheet !== "unavailable") return sheet;
   return (await copyToClipboard(url)) ? "copied" : "failed";
 }
 
@@ -89,6 +93,8 @@ export function AfterLoginSheet({
       onClose();
       return;
     }
+    // 공유창을 닫았으면 이 창을 그대로 두어 다시 누를 수 있게 한다.
+    if (result === "cancelled") return;
     setCopied(result === "copied" ? which : "");
     setFailedUrl(result === "failed" ? shareUrlOf(list) : "");
   };

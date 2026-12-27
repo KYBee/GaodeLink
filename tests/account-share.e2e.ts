@@ -76,6 +76,50 @@ test("after logging in, the list I was about to share is ready to send", async (
   await expect(askCard(page)).toHaveCount(0);
 });
 
+test("closing the phone share sheet after logging in keeps the ready card open", async ({ page, context, isMobile }) => {
+  test.skip(!isMobile, "공유창은 폰에서만 연다");
+  await createFakeAccount({ signedIn: true }).attach(context);
+  await openList(page);
+  await page.getByRole("button", { name: "링크로 공유" }).click();
+  await askCard(page).getByRole("link", { name: "카카오 로그인" }).click();
+  await page.goto("/list?login=ok");
+  await expect(readyCard(page).getByRole("button", { name: "링크로 공유" })).toBeVisible();
+  await page.evaluate(() => {
+    Object.defineProperty(navigator, "share", {
+      configurable: true,
+      value: async () => {
+        document.documentElement.dataset.sheet = "closed";
+        throw new DOMException("closed", "AbortError");
+      },
+    });
+  });
+  await readyCard(page).getByRole("button", { name: "링크로 공유" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-sheet", "closed");
+  // 닫은 것을 보낸 것으로 보지 않는다. 창이 그대로 있어 다시 누를 수 있고, 복사도 하지 않는다.
+  await expect(readyCard(page).getByRole("button", { name: "링크로 공유" })).toBeVisible();
+  expect(await page.locator("html").getAttribute("data-out")).toBeNull();
+  await expect(readyCard(page).getByLabel("공유 주소")).toHaveCount(0);
+});
+
+test("before logging in the account card comes after the places, and goes back on top once logged in", async ({ page, context }) => {
+  await createFakeAccount({ signedIn: true }).attach(context);
+  await openList(page);
+  const card = page.getByRole("region", { name: "계정" });
+  const place = page.getByRole("link", { name: /外滩/ }).filter({ visible: true });
+  const cardIsBelow = async () => (await card.boundingBox())!.y > (await place.boundingBox())!.y;
+  await expect(card).toContainText("로그인하고 리스트 저장하기");
+  expect(await cardIsBelow()).toBe(true);
+  // 이름 칸과 공유 버튼이 로그인 칸보다 먼저 보인다.
+  expect((await page.getByLabel("리스트 이름").boundingBox())!.y).toBeLessThan((await card.boundingBox())!.y);
+
+  await page.evaluate(() => {
+    window.localStorage.setItem("gaodelink:account:v1", '{"owner":"tester","provider":"kakao","version":0,"base":null}');
+    window.dispatchEvent(new Event("gaodelink:account"));
+  });
+  await expect(card).toContainText("카카오로 로그인했어요");
+  expect(await cardIsBelow()).toBe(false);
+});
+
 test("a login that ran out can be tried again without losing the share", async ({ page, context }) => {
   await createFakeAccount({ signedIn: true }).attach(context);
   await openList(page);
