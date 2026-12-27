@@ -1,9 +1,10 @@
 // 화면에서 일어난 일을 한곳으로 모은다. 화면은 track()만 부르고, 어디로 보낼지는 여기서 정한다.
-// 지금은 자체 숫자(countClient)로만 보낸다. 다른 곳(예: 애널리틱스)을 더할 때는 SINKS 에 하나를 더하면 되고
-// 화면은 고치지 않는다.
+// 자체 숫자(countClient)와 구글 애널리틱스(ga, 허용한 브라우저만)로 보낸다. 다른 곳을 더할 때는 SINKS 에 하나를
+// 더하면 되고 화면은 고치지 않는다.
 // 리스트 이름, 장소 키, 검색어, 주소는 받지 않는다. 받을 수 있는 값은 아래 허용 목록뿐이고 나머지는 버린다.
 import { count } from "./countClient";
 import { isCountSource, type CountSource } from "./counts";
+import { gaEvent } from "./ga";
 
 /**
  * visit: 탭을 처음 엶, share: 리스트를 공유창에 넘기거나 복사함(취소·QR·옮기기는 빼고),
@@ -71,7 +72,10 @@ const countSink: Sink = (event, params) => {
   else if (event === "open_shared") void count("open", { source: "link" });
 };
 
-const SINKS: readonly Sink[] = [countSink];
+/** 구글 애널리틱스: 허용 목록을 거친 값만 넘긴다. 허용하지 않은 브라우저에서는 ga.ts 가 아무것도 하지 않는다. */
+const gaSink: Sink = (event, params) => gaEvent(event, params);
+
+const SINKS: readonly Sink[] = [countSink, gaSink];
 
 /** 이 탭에서 이미 알린 것(once 값의 해시). 예: ["open_shared:1a2b3c4d"] */
 export const MEASURE_ONCE_KEY = "gaodelink:measure-once:v1";
