@@ -1,6 +1,6 @@
 # 로그인 없는 공유와 방문·공유 숫자
 
-> 상태: 뼈대. 공개 API 입구(`server/public`), 표 `0002`, 숫자 서버(`/api/public/count`, `/api/stats`)까지 만들었다. 공유 화면, 짧은 링크, 애널리틱스는 뒤 작업이 만들고, 이 문서의 나머지는 마지막에 정리한다.
+> 상태: 코드는 다 들어갔고 스위치는 꺼져 있다(2026-12-28). 켜는 순서는 8장. 화면 쪽: 로그인 없는 공유와 PC QR(`ShareList.tsx`, `src/lib/account.ts`), 사파리·크롬으로 옮기기(`CarryToBrowser.tsx`, `src/lib/carry.ts`), 숫자 연결(`src/lib/measure.ts`, `Measurement.tsx`), 운영자 화면(`/stats`), 짧은 링크로 보내기(`src/lib/shortLink.ts`), 애널리틱스(`src/lib/ga.ts`, `AnalyticsConsent.tsx`), 처리방침 개정(`PrivacyBody.tsx`).
 > 로그인과 계정 리스트는 `docs/11_ACCOUNT_DESIGN.md`. 이 문서의 기능은 로그인 스위치(`NEXT_PUBLIC_ACCOUNT_PROVIDERS`)와 상관없이 켜고 끈다.
 
 ## 1. 설정값
@@ -13,8 +13,8 @@ Cloudflare Pages의 Preview와 Production에 **따로** 넣는다. 바꾼 뒤에
 | `NEXT_PUBLIC_COUNT_FROM` | 자체 숫자 세기를 켜는 날 | 화면, 서버 | 세지 않는다. 서버도 204만 주고 적지 않는다 |
 | `NEXT_PUBLIC_SHORT_LINKS_FROM` | 짧은 링크 새로 만들기를 켜는 날 | 화면, 서버(PR8) | 긴 링크로 공유한다. 이미 만든 짧은 링크 열기는 늘 된다 |
 | `NEXT_PUBLIC_GA_ID` | `G-`로 시작하는 측정 ID | 화면 | 구글을 불러오지 않는다 |
-| `NEXT_PUBLIC_GA_FROM` | 애널리틱스를 켜는 날(동의한 브라우저만) | 화면 | 구글을 불러오지 않는다 |
-| `NEXT_PUBLIC_PRIVACY_V2_FROM` | 새 처리방침 시행일. 그날 전이면 '바뀌는 내용' 예고를 보인다 | 화면 | 지금 처리방침 그대로 |
+| `NEXT_PUBLIC_GA_FROM` | 애널리틱스를 켜는 날(동의한 브라우저만). `NEXT_PUBLIC_PRIVACY_V2_FROM`과 같은 날이나 그 뒤로 둔다(동의 안내의 '처리방침' 링크가 새 방침의 분석 설정 칸으로 가서) | 화면 | 구글을 불러오지 않는다 |
+| `NEXT_PUBLIC_PRIVACY_V2_FROM` | 새 처리방침 시행일. 그날 전이면 '바뀌는 내용' 예고를 보인다. 이 값을 넣으면 `NEXT_PUBLIC_OPERATOR_NAME`, `NEXT_PUBLIC_PRIVACY_CONTACT`도 있어야 빌드된다(새 방침이 짧은 링크 삭제 요청을 연락처로 받아서) | 화면 | 지금 처리방침 그대로 |
 | `STATS_OWNER_ID` | `/stats`를 볼 운영자의 내부 계정 ID **전체**(6장) | 서버 | `/api/stats`는 누구에게나 403 |
 
 - `NEXT_PUBLIC_`으로 시작하는 값은 빌드할 때 브라우저 코드에 박힌다. 날짜 스위치는 서버도 같은 이름으로 `env`에서 다시 읽어 확인하므로 시계가 틀린 기기나 직접 부른 요청은 서버가 거른다.
@@ -130,8 +130,46 @@ Cloudflare Pages의 Preview와 Production에 **따로** 넣는다. 바꾼 뒤에
 - 공개 저장소라서 이 ID는 코드나 문서에 적지 않는다. 브라우저로 보내지 않는 값이라 `NEXT_PUBLIC_`을 붙이지 않는다.
 - 탈퇴하고 다시 가입하면 ID가 바뀌니 값도 바꾼다.
 
-## 7. 켜기 전에 운영자가 할 일
+## 7. 짧은 링크
+
+`POST /api/public/share` 본문 `{"name","keys"}`. 같은 출처, JSON, 20KB 이하만 받는다. 화면은 공유 버튼을 누른 때만 부르고, 1.5초 안에 200이 오지 않으면 긴 링크로 보낸다. 같은 탭에서 같은 리스트를 다시 보내면 기억한 링크를 쓴다. 기다린 뒤 폰이 공유창을 막으면(사파리) "링크가 준비됐어요" 창에서 한 번 더 누른다.
+
+| 응답 | 언제 |
+|---|---|
+| `200 {"id"}` | 만들었거나 같은 리스트가 이미 있음(한도가 차도 같은 리스트면 그 id) |
+| `404` | 스위치 꺼짐(`NEXT_PUBLIC_SHORT_LINKS_FROM` 전) |
+| `429` | 그날(UTC) 새 링크 500개를 다 씀, 또는 표가 5만 줄에 참 |
+| `503` | 표가 없음, D1 오류 |
+| `400`·`403`·`413` | 틀린 본문, 다른 출처, 20KB 초과 |
+
+- ID는 정리한 `이름 + 장소 키`의 해시 10자다. 같은 리스트는 한 줄만 쓴다. 겹치면 내용을 비교해 다시 만든다.
+- 공개 장소에 없는 키는 버린다(옛 키는 `placeAliases`로 바꾼 뒤 본다). 장소 키 목록은 `server/public/placeKeys.generated.ts`이고, `data/`를 바꾸면 `npm run gen:place-keys`로 다시 만든다. 어긋나면 단위 시험이 실패한다.
+- 전체 줄 수는 그날 만든 수가 25의 배수일 때만 센다. 그래서 49,976줄부터 막힐 수 있다.
+- 정리: 그날 첫 링크와 100개마다, 1년 넘게 안 연 링크를 50개까지 지운다. `last_opened_at`은 30일에 한 번만 고친다.
+- `GET /s/{id}`는 스위치와 상관없이 열린다. 미리보기(`og:title` = `리스트 이름 · N곳`)를 주고 `/list?p=…&n=…`로 넘긴다. 없는 링크 404, 서버 문제 503("잠시 뒤 다시 열어 주세요"). `pages.dev`에서는 캐시하지 않는다.
+- 짧은 링크를 지워 달라는 요청은 D1 Console에서 `DELETE FROM shares WHERE id = '…';`.
+
+## 8. 구글 애널리틱스
+
+- `NEXT_PUBLIC_GA_ID`와 `NEXT_PUBLIC_GA_FROM`이 있고, 방문자가 아래 안내에서 '허용'을 누른 브라우저만 구글 태그를 불러온다. 고르기 전이나 '거절'이면 구글 요청, 쿠키, `dataLayer`가 없다. 고른 값은 `localStorage`의 `gaodelink:analytics-consent:v1`.
+- 광고 저장·맞춤·구글 신호 데이터는 끈다. `_ga` 쿠키 만료는 60일.
+- 보내는 화면 주소·제목·앞 화면은 허용 목록으로 다시 만든다. 검색어, 리스트 이름·장소, 짧은 링크 경로, 로그인 값, 정해 두지 않은 `utm` 값은 보내지 않는다. `/stats`, 받은 리스트, `/s`는 화면 조회를 보내지 않는다.
+- 이벤트: `page_view`, `share`, `open_shared`, `shared_list_save`, `carry_copy`, `map_open`. 모두 `src/lib/measure.ts`의 `track()` 한 곳을 지난다.
+- 처리방침의 '분석 설정'에서 끄면 `ga-disable-<ID>`를 켜고 `_ga*` 쿠키를 지운다.
+- 자동 시험 브라우저(`navigator.webdriver`)에는 안내를 띄우지 않는다. `tests/ga.e2e.ts`만 `gaodelink:analytics-test`를 넣어 본다.
+
+운영자가 할 일(약관 동의가 있어 대신 하지 않는다): analytics.google.com에서 속성을 만들고(시간대 대한민국), 웹 스트림의 **향상된 측정을 끄고**, 광고·구글 신호를 끄고, 데이터 보관을 2개월로 두고, `G-`로 시작하는 측정 ID를 `NEXT_PUBLIC_GA_ID`에 넣는다.
+
+## 9. 켜는 순서
+
+1. **배포한 날(D-0)**: 사파리·크롬으로 옮기기는 스위치 없이 바로 켜진다. `NEXT_PUBLIC_PRIVACY_V2_FROM`에 D+8을 넣어 처리방침 위에 '바뀌는 내용'을 띄운다.
+2. **D+8**: `NEXT_PUBLIC_SHARE_NO_LOGIN_FROM`, `NEXT_PUBLIC_COUNT_FROM`을 같은 날로(배포할 때 미리 넣어 두면 그날 0시에 저절로 켜진다). 그 전에 표 `0002`와 `STATS_OWNER_ID`.
+3. **그 뒤 하나씩**: 실제 폰과 카카오톡 미리보기를 본 뒤 `NEXT_PUBLIC_SHORT_LINKS_FROM`, 측정 ID를 받은 뒤 `NEXT_PUBLIC_GA_ID`·`NEXT_PUBLIC_GA_FROM`.
+
+## 10. 켜기 전에 운영자가 할 일
 
 1. D1 Console에서 `0002_public.sql` 실행(4장)
 2. `STATS_OWNER_ID` 넣기(6장)
-3. 켜는 날 넣고 다시 배포(1장). 되돌릴 때는 release를 되돌리지 말고 날짜를 지우고 다시 배포한다. 표는 지우지 않는다.
+3. 켜는 날 넣고 다시 배포(1장, 9장). 되돌릴 때는 release를 되돌리지 말고 날짜를 지우고 다시 배포한다. 짧은 링크 열기는 끄지 않는다. 표는 지우지 않는다.
+4. 실제 폰(아이폰 사파리·인스타그램, 안드로이드 크롬·인스타그램·카카오톡)에서 공유, 옮기기, 짧은 링크와 카카오톡 미리보기를 본다.
+5. 인스타그램 프로필 링크에 `?utm_source=instagram`을 붙인다.
