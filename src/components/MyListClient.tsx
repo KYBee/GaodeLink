@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { Suspense, useMemo, useState, useSyncExternalStore } from "react";
 import AccountPanel, { SignUpSheet } from "@/components/AccountPanel";
 import AmapOpenButton from "@/components/AmapOpenButton";
+import CarryToBrowser from "@/components/CarryToBrowser";
 import LoginSheet from "@/components/LoginSheet";
 import { ChainNote, MapButtonLabel } from "@/components/MapButtonLabel";
 import PhoneQrButton from "@/components/PhoneQrButton";
@@ -13,7 +14,8 @@ import { AfterLoginSheet, CopyByHand, shareList, shareUrlOf } from "@/components
 import Toast from "@/components/Toast";
 import { useAccount } from "@/components/useAccount";
 import { useMyList } from "@/components/useMyList";
-import { ACCOUNT_ENABLED, mustLogIn } from "@/lib/accountClient";
+import { ACCOUNT_ENABLED, isInAppBrowser, mustLogIn } from "@/lib/accountClient";
+import { carrySaveMessage, listOpenKind } from "@/lib/carry";
 import { CATEGORY_LABELS } from "@/lib/constants";
 import { getMapTarget, type MapTargetPlace } from "@/lib/mapTarget";
 import {
@@ -25,6 +27,7 @@ import {
   readListName,
   subscribeMyList,
   writeListName,
+  type AddManyResult,
 } from "@/lib/mylist";
 import type { CategoryId } from "@/lib/types";
 
@@ -44,6 +47,8 @@ const MAP_BUTTON =
   "min-h-12 shrink-0 whitespace-nowrap rounded-[14px] bg-[color:var(--point-strong)] px-5 text-[15px] font-bold text-white transition hover:opacity-90";
 const OUTLINE_PILL =
   "min-h-12 rounded-full border-[1.5px] px-5 text-[15px] font-bold";
+const BIG_BUTTON =
+  "inline-flex min-h-12 w-full items-center justify-center rounded-[14px] bg-[color:var(--ink)] px-6 text-[15px] font-bold text-[color:var(--card)] md:w-auto";
 
 const readNameOnServer = () => "";
 
@@ -92,6 +97,7 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
   const [copied, setCopied] = useState(false);
   const [copyFailed, setCopyFailed] = useState(false);
   const [dismissed, setDismissed] = useState(false);
+  const [carrySaved, setCarrySaved] = useState<AddManyResult | null>(null);
 
   // 입력 중에는 친 그대로 보여 주고(띄어쓰기, 한글 조합), 저장과 공유에는 다듬은 이름을 쓴다.
   const savedName = useSyncExternalStore(subscribeMyList, readListName, readNameOnServer);
@@ -110,6 +116,8 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
 
   const byKey = useMemo(() => new Map(places.map((place) => [place.key, place])), [places]);
   const isShared = sharedKeys.length > 0;
+  // 다른 브라우저에서 옮겨 온 리스트(…&carry=1). 받은 공유가 아니라 내 리스트를 이 브라우저에 저장하는 화면이다.
+  const isCarry = isShared && listOpenKind(search) === "carry";
   const shownKeys = isShared ? sharedKeys : keys;
   const shown = shownKeys
     .map((key) => byKey.get(key))
@@ -144,6 +152,19 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
     }
   };
 
+  const showMyList = () => {
+    window.history.replaceState(null, "", "/list");
+    setDismissed(true);
+  };
+
+  /** 옮겨 온 곳을 이 브라우저에 더한다. 있던 곳은 지우지 않고, 이름은 이 브라우저에 이름이 없을 때만 가져온다. */
+  const handleCarrySave = () => {
+    const result = addMany(shown.map((place) => place.key));
+    if (!result) return; // 로그인 안내로 넘어갔다.
+    if (!result.failed && !savedName && sharedName) writeListName(sharedName);
+    setCarrySaved(result);
+  };
+
   const handleSaveAll = () => {
     // 비어 있던 리스트에 통째로 담을 때만 받은 이름도 가져온다 (PC에서 폰으로 옮길 때).
     if (keys.length === 0 && !savedName && sharedName && !mustLogIn("save")) writeListName(sharedName);
@@ -165,20 +186,33 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
   const missingCount = isShared ? sharedKeys.length - shown.length : 0;
   // 로그인한 사람에게는 어디에 저장되는지 알리는 칸이라 위에 둔다. 로그인 전이면 이름·공유·장소가 먼저 보이게 아래로 내린다.
   const accountOnTop = Boolean(account.record) || account.connecting;
+  // 인스타그램·카카오톡 안의 화면이면 옮기기를 위에 크게, 아니면 아래에 작게 둔다.
+  const inApp = isInAppBrowser(navigator.userAgent);
+  const carryList = isShared ? { name: sharedName, keys: current.keys } : current;
+  const canCarry = shown.length > 0 && !isCarry;
 
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="min-w-0">
-          {isShared && sharedName && (
-            <p className="text-sm font-bold text-[color:var(--accent-text)]">공유받은 리스트</p>
-          )}
-          <h1 className="break-words text-[28px] font-black tracking-tight md:text-[40px]">
-            {isShared ? sharedName || "공유받은 리스트" : "내 리스트"}{" "}
-            <span className="text-base text-[color:var(--muted)] md:text-xl">{shown.length}곳</span>
-          </h1>
-        </div>
+        {isCarry ? (
+          <div className="min-w-0">
+            <p className="text-sm font-bold text-[color:var(--accent-text)]">다른 브라우저에서 가져온 리스트</p>
+            <h1 className="break-words text-[28px] font-black tracking-tight md:text-[40px]">가져온 {shown.length}곳</h1>
+            {sharedName && <p className="mt-1 break-words text-[15px] font-bold text-[color:var(--muted)]">{sharedName}</p>}
+          </div>
+        ) : (
+          <div className="min-w-0">
+            {isShared && sharedName && (
+              <p className="text-sm font-bold text-[color:var(--accent-text)]">공유받은 리스트</p>
+            )}
+            <h1 className="break-words text-[28px] font-black tracking-tight md:text-[40px]">
+              {isShared ? sharedName || "공유받은 리스트" : "내 리스트"}{" "}
+              <span className="text-base text-[color:var(--muted)] md:text-xl">{shown.length}곳</span>
+            </h1>
+          </div>
+        )}
         {shown.length > 0 &&
+          !isCarry &&
           (isShared ? (
             <button
               type="button"
@@ -207,6 +241,31 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
             </div>
           ))}
       </div>
+
+      {inApp && canCarry && <CarryToBrowser list={carryList} variant="card" received={isShared} />}
+
+      {isCarry && shown.length > 0 && (
+        <div className="space-y-3 rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-4 md:max-w-xl">
+          {carrySaved ? (
+            <p role="status" className="text-[15px] font-bold leading-relaxed">
+              {carrySaveMessage(carrySaved)}
+            </p>
+          ) : (
+            <p className="text-[15px] leading-relaxed text-[color:var(--muted)]">
+              아직 이 브라우저에는 저장되지 않았어요. 저장해도 원래 있던 곳은 그대로 남아요.
+            </p>
+          )}
+          {carrySaved && !carrySaved.failed ? (
+            <button type="button" onClick={showMyList} className={BIG_BUTTON}>
+              내 리스트 보기
+            </button>
+          ) : (
+            <button type="button" onClick={handleCarrySave} className={BIG_BUTTON}>
+              이 브라우저에 저장하기
+            </button>
+          )}
+        </div>
+      )}
 
       {ACCOUNT_ENABLED && !isShared && (
         <>
@@ -399,16 +458,16 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
       ))}
 
       {isShared ? (
-        <button
-          type="button"
-          onClick={() => {
-            window.history.replaceState(null, "", "/list");
-            setDismissed(true);
-          }}
-          className="inline-flex min-h-11 items-center text-sm font-bold underline underline-offset-4"
-        >
-          내 리스트 보기
-        </button>
+        <div className="flex flex-wrap items-center gap-x-6">
+          <button
+            type="button"
+            onClick={showMyList}
+            className="inline-flex min-h-11 items-center text-sm font-bold underline underline-offset-4"
+          >
+            내 리스트 보기
+          </button>
+          {!inApp && canCarry && <CarryToBrowser list={carryList} variant="link" />}
+        </div>
       ) : (
         <>
           {shown.length > 0 &&
@@ -424,6 +483,7 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
                 </p>
               </>
             )}
+          {!inApp && canCarry && <CarryToBrowser list={carryList} variant="link" />}
           {ACCOUNT_ENABLED && !accountOnTop && <AccountPanel account={account} />}
         </>
       )}

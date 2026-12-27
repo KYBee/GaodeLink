@@ -50,6 +50,19 @@ test("sharing asks for a login first and makes no link", async ({ page, context,
   expect(account.calls).toEqual([]);
 });
 
+test("with Kakao login on, sharing needs no login once the share switch opens", async ({ page, context }) => {
+  // 이 빌드의 켜는 날(2099-01-01, playwright.config.ts)이 지난 것처럼 시계를 옮긴다. 한국 0시 직후.
+  await page.clock.setFixedTime(new Date("2099-01-01T00:00:05+09:00"));
+  const account = createFakeAccount();
+  await account.attach(context);
+  await openList(page);
+  await page.getByRole("button", { name: "링크로 공유" }).click();
+  expect(await sentPlaces(page)).toEqual({ keys: SAVED, name: "대련 여행" });
+  await expect(askCard(page)).toHaveCount(0);
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  expect(account.calls).toEqual([]);
+});
+
 test("after logging in, the list I was about to share is ready to send", async ({ page, context }) => {
   const account = createFakeAccount();
   await account.attach(context);

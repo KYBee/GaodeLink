@@ -2,7 +2,8 @@ import { defineConfig, devices } from "@playwright/test";
 
 const baseURL = "http://127.0.0.1:4179";
 // 로그인을 끈 빌드. 카카오는 꺼 두고 로그인 없는 공유는 켠다(스위치를 켠 날 뒤의 모습).
-// 로그인을 켠 빌드는 스위치를 켜지 않아 지금처럼 공유할 때 로그인을 받는다.
+// 로그인을 켠 빌드는 켜는 날을 먼 뒤(2099-01-01)로 두어 지금처럼 공유할 때 로그인을 받는다.
+// 그날이 지난 모습은 시험 안에서 브라우저 시계를 옮겨 본다(account-share.e2e.ts).
 const loginOffURL = "http://127.0.0.1:4180";
 
 // 묶음 화면을 시험하려고 연습용 묶음(tests/fixtures/bundles.json)을 넣어 빌드한다.
@@ -36,7 +37,7 @@ export default defineConfig({
       "rm -rf out-login-off",
       `NEXT_PUBLIC_ACCOUNT_PROVIDERS= NEXT_PUBLIC_SHARE_NO_LOGIN_FROM=2000-01-01 ${operator} ${build}`,
       "mv out out-login-off",
-      `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao NEXT_PUBLIC_SHARE_NO_LOGIN_FROM= ${operator} NEXT_PUBLIC_PRIVACY_V2_FROM=${PRIVACY_V2_FROM} ${build}`,
+      `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao NEXT_PUBLIC_SHARE_NO_LOGIN_FROM=2099-01-01 ${operator} NEXT_PUBLIC_PRIVACY_V2_FROM=${PRIVACY_V2_FROM} ${build}`,
       `(OUT_DIR=out-login-off npm run preview -- -l ${loginOffURL.replace("http", "tcp")} & npm run preview -- -l ${baseURL.replace("http", "tcp")})`,
     ].join(" && "),
     url: baseURL,
