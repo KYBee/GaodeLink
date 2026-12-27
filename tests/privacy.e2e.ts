@@ -17,3 +17,11 @@ test("the privacy page is reachable from the home page and the login sheet, and 
   await page.getByRole("region", { name: "계정" }).getByRole("button").click();
   await expect(page.getByRole("dialog").getByRole("link", { name: "개인정보 처리방침" })).toHaveAttribute("href", "/privacy");
 });
+
+test("the privacy page announces dated changes and says what is counted", async ({ page }) => {
+  await page.goto("/privacy");
+  await expect(page.getByText(/2026년 1월 1일부터: 로그인하지 않고 만든 공유 링크도/)).toBeVisible();
+  await expect(page.getByText(/2026년 1월 2일부터: 방문 통계를 보려고 구글 애널리틱스를 쓰고/)).toBeVisible();
+  await expect(page.getByText(/하루 합계와 들어온 곳의 종류/)).toBeVisible();
+  await expect(page.getByRole("cell", { name: /^Google LLC/ })).toBeVisible();
+});

@@ -6,6 +6,7 @@ import type { AccountEnv, Deps } from "./config";
 import { encodeJson } from "./crypto";
 import type { Db, Statement } from "./db";
 import { handleAccountRequest } from "./router";
+import { openShare } from "../share/shares";
 
 export const ORIGIN = "https://list.example";
 export const START = Date.UTC(2026, 11, 22, 3, 0, 0);
@@ -25,7 +26,9 @@ export function createTestDb(withTables = true): TestDb {
   const sqlite = new DatabaseSync(":memory:");
   sqlite.exec("PRAGMA foreign_keys = ON");
   if (withTables) {
-    sqlite.exec(readFileSync(join(process.cwd(), "server/account/schema/0001_account.sql"), "utf8"));
+    for (const file of ["0001_account.sql", "0002_share_counts.sql"]) {
+      sqlite.exec(readFileSync(join(process.cwd(), "server/account/schema", file), "utf8"));
+    }
   }
 
   const prepare = (sql: string, values: unknown[] = []): Statement => ({
@@ -74,6 +77,7 @@ export function createWorld(overrides: Partial<AccountEnv> = {}) {
     KAKAO_REST_API_KEY: "test-rest-key",
     KAKAO_CLIENT_SECRET: "test-client-secret",
     KAKAO_ADMIN_KEY: ADMIN_KEY,
+    NEXT_PUBLIC_SHARE_LINKS_FROM: "2026-12-22",
     ...overrides,
   };
   const calls: KakaoCall[] = [];
@@ -141,7 +145,8 @@ export function createWorld(overrides: Partial<AccountEnv> = {}) {
         headers: { ...(cookie ? { Cookie: cookie } : {}), ...init.headers },
         body: init.body,
       });
-      const response = await handleAccountRequest(request, env, deps);
+      const handle = url.pathname.startsWith("/s/") ? openShare : handleAccountRequest;
+      const response = await handle(request, env, deps);
       for (const line of response.headers.getSetCookie()) {
         const [pair] = line.split(";");
         const split = pair.indexOf("=");

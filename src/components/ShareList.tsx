@@ -1,35 +1,39 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
-import Sheet, { SHEET_BODY, SHEET_OUTLINE, SHEET_PRIMARY } from "@/components/Sheet";
+import Sheet, { SHEET_BODY, SHEET_PRIMARY } from "@/components/Sheet";
 import { isMobileUserAgent } from "@/lib/amap";
 import type { ListContent } from "@/lib/accountClient";
 import { copyToClipboard } from "@/lib/clipboard";
+import { count } from "@/lib/countClient";
+import { sendShareEvent } from "@/lib/ga";
 import type { LoginReturn } from "@/lib/loginReturn";
-import { buildShareUrl } from "@/lib/mylist";
 
-/** 폰의 기본 공유창을 연다. 공유창이 없거나 열지 못했으면 false. 그냥 닫은 것은 실패로 보지 않는다. */
-async function openShareSheet(data: ShareData): Promise<boolean> {
-  if (typeof navigator.share !== "function" || !isMobileUserAgent(navigator.userAgent)) return false;
+/** 폰의 기본 공유창을 연다. 공유창이 없거나 열지 못했으면 failed */
+async function openShareSheet(data: ShareData): Promise<"shared" | "closed" | "failed"> {
+  if (typeof navigator.share !== "function" || !isMobileUserAgent(navigator.userAgent)) return "failed";
   try {
     await navigator.share(data);
-    return true;
+    return "shared";
   } catch (error) {
     // AbortError: 사용자가 닫음, InvalidStateError: 공유창이 이미 떠 있음
     const name = error instanceof DOMException ? error.name : "";
-    return name === "AbortError" || name === "InvalidStateError";
+    return name === "AbortError" || name === "InvalidStateError" ? "closed" : "failed";
   }
 }
 
-export const shareUrlOf = ({ name, keys }: ListContent) => buildShareUrl(window.location.origin, keys, name);
+export type SendResult = "shared" | "closed" | "copied" | "failed";
 
-/** 누른 바로 그때 불러야 폰의 공유창이 열린다. */
-export async function shareList(list: ListContent): Promise<"shared" | "copied" | "failed"> {
-  const url = shareUrlOf(list);
+/** 버튼을 누른 바로 그때 불러야 폰의 공유창이 열린다. 보낸 것만 세고, 공유창을 그냥 닫은 것은 세지 않는다. */
+export async function sendList(list: ListContent, url: string): Promise<SendResult> {
   const title = list.name || "내 리스트";
-  if (await openShareSheet({ title, text: `${title} (${list.keys.length}곳)`, url })) return "shared";
-  return (await copyToClipboard(url)) ? "copied" : "failed";
+  let result: SendResult = await openShareSheet({ title, text: `${title} (${list.keys.length}곳)`, url });
+  if (result === "failed" && (await copyToClipboard(url))) result = "copied";
+  if (result === "shared" || result === "copied") {
+    count("share");
+    sendShareEvent();
+  }
+  return result;
 }
 
 /** 복사가 막힌 브라우저에서 주소를 직접 고를 수 있게 보여 준다. */
@@ -52,68 +56,44 @@ export function CopyByHand({ url }: { url: string }) {
   );
 }
 
-const sameContent = (a: ListContent, b: ListContent) =>
-  a.name === b.name && a.keys.length === b.keys.length && a.keys.every((key) => b.keys.includes(key));
+/** 링크를 만드는 사이 폰이 공유창을 막았을 때. 만들어 둔 링크를 한 번 더 눌러 보낸다. */
+export function LinkReadySheet({
+  list,
+  url,
+  onClose,
+}: {
+  list: ListContent;
+  url: string;
+  onClose: (result: SendResult) => void;
+}) {
+  return (
+    <Sheet title="링크가 준비됐어요" onClose={() => onClose("closed")} closeButton>
+      <p className={SHEET_BODY}>담아 둔 {list.keys.length}곳을 링크 하나로 보내요. 받는 사람도 로그인하지 않아도 돼요.</p>
+      <button type="button" onClick={async () => onClose(await sendList(list, url))} className={SHEET_PRIMARY}>
+        링크 보내기
+      </button>
+    </Sheet>
+  );
+}
 
-/** 로그인하고 돌아왔을 때 하던 일을 이어 준다. 폰의 공유창은 직접 눌러야 열려서 한 번 더 누르게 한다. */
+/** 담으려다가 로그인하고 돌아왔을 때 보던 곳으로 이어 준다. */
 export function AfterLoginSheet({
   greeting,
   pending,
-  current,
   onClose,
 }: {
   greeting: string;
   pending: LoginReturn;
-  current: ListContent;
   onClose: () => void;
 }) {
-  const [copied, setCopied] = useState("");
-  const [failedUrl, setFailedUrl] = useState("");
-
-  if (pending.then === "save") {
-    return (
-      <Sheet title="담았어요" onClose={onClose} closeButton>
-        {greeting && <p className={SHEET_BODY}>{greeting}</p>}
-        {pending.back && (
-          <Link href={pending.back} className={SHEET_PRIMARY}>
-            보던 곳으로 돌아가기
-          </Link>
-        )}
-      </Sheet>
-    );
-  }
-
-  const share = async (which: string, list: ListContent) => {
-    const result = await shareList(list);
-    if (result === "shared") {
-      onClose();
-      return;
-    }
-    setCopied(result === "copied" ? which : "");
-    setFailedUrl(result === "failed" ? shareUrlOf(list) : "");
-  };
-  const button = (which: string, label: string, list: ListContent, style: string) => (
-    <button type="button" onClick={() => share(which, list)} className={style}>
-      {copied === which ? "링크 복사됨" : label}
-    </button>
-  );
-  // 계정에 있던 곳이 더해졌으면, 모르고 함께 보내지 않게 고르게 한다.
-  const unchanged = sameContent(pending, current);
-
   return (
-    <Sheet title="이제 링크를 보낼 수 있어요" onClose={onClose} closeButton>
+    <Sheet title="담았어요" onClose={onClose} closeButton>
       {greeting && <p className={SHEET_BODY}>{greeting}</p>}
-      <div className="space-y-2.5">
-        {unchanged ? (
-          button("current", "링크로 공유", current, SHEET_PRIMARY)
-        ) : (
-          <>
-            {button("before", `아까 고른 ${pending.keys.length}곳 보내기`, pending, SHEET_PRIMARY)}
-            {button("current", `지금 리스트 ${current.keys.length}곳 보내기`, current, SHEET_OUTLINE)}
-          </>
-        )}
-      </div>
-      {failedUrl && <CopyByHand url={failedUrl} />}
+      {pending.back && (
+        <Link href={pending.back} className={SHEET_PRIMARY}>
+          보던 곳으로 돌아가기
+        </Link>
+      )}
     </Sheet>
   );
 }

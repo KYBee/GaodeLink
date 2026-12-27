@@ -2,19 +2,20 @@
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { Suspense, useMemo, useState, useSyncExternalStore } from "react";
+import { Suspense, useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import AccountPanel, { SignUpSheet } from "@/components/AccountPanel";
 import AmapOpenButton from "@/components/AmapOpenButton";
 import LoginSheet from "@/components/LoginSheet";
 import { ChainNote, MapButtonLabel } from "@/components/MapButtonLabel";
 import PhoneQrButton from "@/components/PhoneQrButton";
 import SaveButton, { BookmarkIcon } from "@/components/SaveButton";
-import { AfterLoginSheet, CopyByHand, shareList, shareUrlOf } from "@/components/ShareList";
+import { AfterLoginSheet, CopyByHand, LinkReadySheet, sendList, type SendResult } from "@/components/ShareList";
 import Toast from "@/components/Toast";
 import { useAccount } from "@/components/useAccount";
 import { useMyList } from "@/components/useMyList";
-import { ACCOUNT_ENABLED, mustLogIn } from "@/lib/accountClient";
+import { ACCOUNT_ENABLED, isInAppBrowser, mustLogInToSave } from "@/lib/accountClient";
 import { CATEGORY_LABELS } from "@/lib/constants";
+import { countOncePerTab } from "@/lib/countClient";
 import { getMapTarget, type MapTargetPlace } from "@/lib/mapTarget";
 import {
   MY_LIST_NAME_MAX,
@@ -26,6 +27,7 @@ import {
   subscribeMyList,
   writeListName,
 } from "@/lib/mylist";
+import { makeShareUrl } from "@/lib/shareLink";
 import type { CategoryId } from "@/lib/types";
 
 export interface MyListPlace extends MapTargetPlace {
@@ -90,7 +92,10 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
   const { keys, toggle, addMany } = useMyList();
   const account = useAccount();
   const [copied, setCopied] = useState(false);
-  const [copyFailed, setCopyFailed] = useState(false);
+  const [making, setMaking] = useState(false);
+  /** 만들었지만 아직 못 보낸 링크 */
+  const [readyUrl, setReadyUrl] = useState("");
+  const [failedUrl, setFailedUrl] = useState("");
   const [dismissed, setDismissed] = useState(false);
 
   // 입력 중에는 친 그대로 보여 주고(띄어쓰기, 한글 조합), 저장과 공유에는 다듬은 이름을 쓴다.
@@ -122,29 +127,34 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
     .filter((group) => group.items.length > 0);
   const notSavedYet = shown.filter((place) => !keys.includes(place.key));
 
+  useEffect(() => {
+    if (isShared) countOncePerTab("open");
+  }, [isShared]);
+
   const regionLabel = (id: string) => regions.find((region) => region.id === id)?.label_ko ?? id;
   const current = { name: listName, keys: shown.map((place) => place.key) };
-  const shareUrl = () => shareUrlOf(current);
-  /** 링크도 QR도 같은 주소를 담고 있어서 똑같이 로그인을 받는다. */
-  const askLoginFirst = () => {
-    const ask = mustLogIn("share");
-    if (ask) account.setAsk("share");
-    return ask;
-  };
 
-  const handleShare = async () => {
-    if (askLoginFirst()) return;
-    const result = await shareList(current);
-    setCopyFailed(result === "failed");
+  const afterSend = (result: SendResult, url: string) => {
+    setFailedUrl(result === "failed" ? url : "");
     if (result === "copied") {
       setCopied(true);
       setTimeout(() => setCopied(false), 1600);
     }
   };
+  const handleShare = async () => {
+    if (making) return;
+    setMaking(true);
+    const { url, waited } = await makeShareUrl(current);
+    setMaking(false);
+    const result = await sendList(current, url);
+    // 링크를 만드느라 기다린 사이 폰이 공유창을 막았으면, 한 번 더 누르게 한다.
+    if (result === "failed" && waited) setReadyUrl(url);
+    else afterSend(result, url);
+  };
 
   const handleSaveAll = () => {
     // 비어 있던 리스트에 통째로 담을 때만 받은 이름도 가져온다 (PC에서 폰으로 옮길 때).
-    if (keys.length === 0 && !savedName && sharedName && !mustLogIn("save")) writeListName(sharedName);
+    if (keys.length === 0 && !savedName && sharedName && !mustLogInToSave()) writeListName(sharedName);
     addMany(shown.map((place) => place.key));
   };
 
@@ -188,8 +198,7 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
             <div className="flex gap-2.5">
               {/* PC에서 담은 목록을 폰으로 옮긴다. */}
               <PhoneQrButton
-                getUrl={shareUrl}
-                onBeforeOpen={() => !askLoginFirst()}
+                getUrl={async () => (await makeShareUrl(current)).url}
                 description="폰 카메라로 찍으면 이 리스트가 폰에서 열려요. 폰에서 ‘내 리스트에 모두 담기’를 누르세요."
                 className={`hidden items-center border-[color:var(--ring)]/30 bg-transparent md:inline-flex ${OUTLINE_PILL}`}
               />
@@ -198,7 +207,7 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
                 onClick={handleShare}
                 className="min-h-11 rounded-full border-[1.5px] border-[color:var(--ink)] bg-[color:var(--ink)] px-4 text-sm font-bold text-[color:var(--card)] md:min-h-12 md:px-5 md:text-[15px]"
               >
-                {copied ? "링크 복사됨" : "링크로 공유"}
+                {copied ? "링크 복사됨" : making ? "링크 만드는 중" : "링크로 공유"}
               </button>
             </div>
           ))}
@@ -213,13 +222,23 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
             <AfterLoginSheet
               greeting={account.notice}
               pending={account.pending}
-              current={current}
               onClose={account.closePending}
             />
           )}
           {/* 이어서 할 일이 있으면 인사말은 그 창 안에 나온다. */}
           <Toast text={account.pending ? "" : account.notice} onDone={account.clearNotice} />
         </>
+      )}
+
+      {readyUrl && (
+        <LinkReadySheet
+          list={current}
+          url={readyUrl}
+          onClose={(result) => {
+            setReadyUrl("");
+            afterSend(result, readyUrl);
+          }}
+        />
       )}
 
       {!isShared && shown.length > 0 && (
@@ -241,7 +260,7 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
               className="min-h-11 w-full rounded-xl border-[1.5px] border-[color:var(--ring)]/30 bg-[color:var(--field)] px-3.5 text-base font-medium outline-none placeholder:text-[color:var(--muted)] focus:border-[color:var(--point-strong)]"
             />
           </label>
-          {copyFailed && <CopyByHand url={shareUrl()} />}
+          {failedUrl && <CopyByHand url={failedUrl} />}
         </div>
       )}
 
@@ -411,7 +430,9 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
         !(ACCOUNT_ENABLED && account.record) && (
           <>
             <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:hidden">
-              이 기기에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요.
+              {isInAppBrowser(navigator.userAgent)
+                ? "인스타그램·카카오톡 안에서 담은 곳은 크롬이나 사파리에서 안 보여요. ‘링크로 공유’로 받은 주소를 크롬이나 사파리에 붙여 넣으면 그대로 옮겨져요."
+                : "이 기기에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요."}
             </p>
             <p className="hidden text-sm leading-relaxed text-[color:var(--muted)] md:block">
               이 브라우저에만 저장돼요. 여행 중에는 &quot;폰으로 보내기&quot;로 폰에 옮겨 두세요.

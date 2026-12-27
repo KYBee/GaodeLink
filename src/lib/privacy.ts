@@ -27,3 +27,26 @@ export function readPrivacySettings(
   }
   return { operatorName, contact };
 }
+
+export interface PolicyChange {
+  day: string;
+  text: string;
+}
+
+/**
+ * 날짜를 정해 둔 바뀜. 처리방침 11장이 시행 7일 전에 알린다고 약속해서, 날짜를 넣어 배포하면 먼저 알리고 그날 켜진다.
+ * 구글 애널리틱스는 측정 ID까지 있어야 적는다.
+ */
+export function readPolicyChanges(shareLinksFrom: string | null, gaFrom: string | null): PolicyChange[] {
+  const changes: PolicyChange[] = [];
+  if (shareLinksFrom) {
+    changes.push({
+      day: shareLinksFrom,
+      text: "로그인하지 않고 만든 공유 링크도 짧은 주소로 저장합니다. 이때 리스트 이름과 담은 장소를 저장합니다.",
+    });
+  }
+  if (gaFrom) {
+    changes.push({ day: gaFrom, text: "방문 통계를 보려고 구글 애널리틱스를 쓰고, 이때 구글의 통계 쿠키를 만듭니다." });
+  }
+  return changes.sort((a, b) => a.day.localeCompare(b.day));
+}
