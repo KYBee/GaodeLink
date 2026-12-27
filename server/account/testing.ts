@@ -5,7 +5,7 @@ import { join } from "node:path";
 import type { AccountEnv, Deps } from "./config";
 import { encodeJson } from "./crypto";
 import type { Db, Statement } from "./db";
-import { handleAccountRequest } from "./router";
+import { handleApiRequest } from "../public/router";
 
 export const ORIGIN = "https://list.example";
 export const START = Date.UTC(2026, 11, 22, 3, 0, 0);
@@ -25,7 +25,10 @@ export function createTestDb(withTables = true): TestDb {
   const sqlite = new DatabaseSync(":memory:");
   sqlite.exec("PRAGMA foreign_keys = ON");
   if (withTables) {
-    sqlite.exec(readFileSync(join(process.cwd(), "server/account/schema/0001_account.sql"), "utf8"));
+    // 운영자가 D1 Console 에서 차례로 실행하는 파일과 같은 순서로 만든다.
+    for (const file of ["0001_account.sql", "0002_public.sql"]) {
+      sqlite.exec(readFileSync(join(process.cwd(), "server/account/schema", file), "utf8"));
+    }
   }
 
   const prepare = (sql: string, values: unknown[] = []): Statement => ({
@@ -141,7 +144,8 @@ export function createWorld(overrides: Partial<AccountEnv> = {}) {
         headers: { ...(cookie ? { Cookie: cookie } : {}), ...init.headers },
         body: init.body,
       });
-      const response = await handleAccountRequest(request, env, deps);
+      // functions/api/[[path]].ts 와 같은 입구를 지난다.
+      const response = await handleApiRequest(request, env, deps);
       for (const line of response.headers.getSetCookie()) {
         const [pair] = line.split(";");
         const split = pair.indexOf("=");
