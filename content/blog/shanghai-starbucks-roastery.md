@@ -9,7 +9,7 @@ cover: /blog/shanghai-starbucks-roastery/cask.jpg
 places: [shanghai/shanghai-starbucks-reserve-roastery]
 ---
 
-세계에서 제일 큰 스타벅스라길래 가 봤다. 2017년에 문 열 때 그렇게 소개됐던 곳이다. 넓이가 2,700㎡쯤 되는 2층 매장이고, 2019년에 도쿄와 시카고에 더 큰 로스터리가 생기면서 제일 큰 자리는 내줬다.
+세계에서 제일 큰 스타벅스라길래 가 봤다. 2017년에 문 열 때 그렇게 소개됐던 곳이다. 2019년에 도쿄와 시카고에 더 큰 로스터리가 생기면서 제일 큰 자리는 내줬다.
 
 중국어 이름은 **星巴克臻选上海烘焙工坊(싱바커 전쉬안 상하이 훙베이궁팡)**, 스타벅스 리저브 상하이 로스터리라는 뜻이다. 난징시루(南京西路)에 있는 쇼핑몰 싱예타이구후이(兴业太古汇) 안에 있다.
 
@@ -20,7 +20,9 @@ places: [shanghai/shanghai-starbucks-reserve-roastery]
 - 주소: 上海市静安区南京西路789号 兴业太古汇
 - 한글 주소: 상하이시 징안구 난징시루 789호 싱예타이구후이
 
-고덕지도에서는 '星巴克臻选烘焙工坊'으로 검색하면 된다. 지하철은 난징시루(南京西路)역에서 내린다. 매일 08:00~23:00에 연다.
+::place shanghai/shanghai-starbucks-reserve-roastery
+
+고덕지도에서는 '星巴克臻选上海烘焙工坊'으로 검색하면 된다. 지하철은 난징시루(南京西路)역에서 내린다. 매일 08:00~23:00에 연다.
 
 ## 들어가면 큰 구리 통부터
 
@@ -30,9 +32,9 @@ places: [shanghai/shanghai-starbucks-reserve-roastery]
 
 ::photo /blog/shanghai-starbucks-roastery/cask.jpg | 위층에서 내려다본 매장. 왼쪽이 구리 통
 
-1층 로스팅 구역에서는 볶은 원두가 관을 타고 이동한다.
-
 층마다 파는 게 다르다. 1층에는 커피 바와 이탈리아 베이커리 프린치(Princi), 기념품 매장이 있다. 2층에는 차를 파는 티바나(Teavana) 바와 칵테일 바인 바 믹사토(Bar Mixato)가 있다. 커피 칵테일은 2층에서 시킨다.
+
+1층 로스팅 구역에서는 볶은 원두가 관을 타고 이동한다.
 
 ::photo /blog/shanghai-starbucks-roastery/roasting-wikimedia.jpg | 1층 로스팅 구역
 
@@ -42,9 +44,9 @@ places: [shanghai/shanghai-starbucks-reserve-roastery]
 
 ::photo /blog/shanghai-starbucks-roastery/menu.jpg | 커피 칵테일 메뉴
 
-칵테일과 가격은 이렇다(2025년 6월).
+2025년 6월에 본 칵테일 메뉴와 가격은 이렇다.
 
-| 메뉴판 이름 | 뜻 | 가격 |
+| 메뉴 | 어떤 음식 | 가격 |
 |---|---|---|
 | 绯红冰川(페이훙빙촨), Berry Velvet | '붉은 빙하'. 보드카, 라즈베리 셔벗, 콜드브루 | 108위안(대략 21,600원) |
 | 云上海岛(윈상하이다오), Java on the Clouds | '구름 위의 섬'. 럼, 콜드브루, 파인애플 커피 크림 | 108위안(대략 21,600원) |

@@ -9,7 +9,7 @@ cover: /blog/yantai-penglaichun/guotie.jpg
 places: [yantai/penglaichun-restaurant]
 ---
 
-연태(옌타이, 烟台) 둘째 날 점심은 산둥요리집 봉래춘(蓬莱春)에서 먹었다. 이연복 셰프가 다녀간 집이다([영상](https://www.youtube.com/watch?v=Gwbo9D2r2TM)).
+연태(烟台, 옌타이) 둘째 날 점심은 산둥요리집 봉래춘(蓬莱春)에서 먹었다. 이연복 셰프가 다녀간 집이다([영상](https://www.youtube.com/watch?v=Gwbo9D2r2TM)).
 
 여럿이 가서 원탁에 둘러앉아 접시를 하나씩 시켜 나눠 먹었다. 우리가 간 곳은 위황딩(毓璜顶) 쪽 지점이다.
 
@@ -21,7 +21,7 @@ places: [yantai/penglaichun-restaurant]
 
 ::place yantai/penglaichun-restaurant
 
-고덕지도에서는 '蓬莱春'으로 검색해서 위황딩(毓璜顶)점을 고르면 된다. 영업시간은 11:00~14:00, 17:30~21:00이고, 점심과 저녁 사이에는 문을 닫는다.
+고덕지도에서는 '蓬莱春饭店'으로 검색해서 위황딩(毓璜顶)점을 고르면 된다. 영업시간은 11:00~14:00, 17:30~21:00이고, 점심과 저녁 사이에는 문을 닫는다.
 
 봉래춘은 메뉴판 책을 보고 고르는 집이 아니다. 홀 한쪽 벽에 요리 사진이 걸려 있고 그 아래에 해산물이 진열되어 있어서, 직원과 같이 보면서 고른다. 말이 안 통해도 사진을 가리키면 된다.
 
@@ -65,5 +65,7 @@ places: [yantai/penglaichun-restaurant]
 ::photo /blog/yantai-penglaichun/pork-pepper.jpg | 위샹러우쓰
 
 볶음밥은 달걀, 당근, 새우를 넣고 볶았다. 볶음밥도 최고였다.
+
+같은 날 저녁은 [전취덕 연태점](/blog/yantai-quanjude)에서 먹었다.
 
 ::photo /blog/yantai-penglaichun/fried-rice.jpg | 새우 달걀볶음밥
