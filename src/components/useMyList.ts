@@ -3,12 +3,13 @@
 import { useCallback, useMemo, useSyncExternalStore } from "react";
 import { mustLogIn } from "@/lib/accountClient";
 import {
-  addKeys,
+  addMany as addManyToList,
   parseStoredList,
   readRawList,
   subscribeMyList,
   toggleKey,
   writeList,
+  type AddManyResult,
 } from "@/lib/mylist";
 import { askLoginToSave } from "@/lib/saveLogin";
 
@@ -25,9 +26,13 @@ export function useMyList() {
     if (!current.includes(key) && mustLogIn("save")) return askLoginToSave([key]);
     writeList(toggleKey(current, key));
   }, []);
-  const addMany = useCallback((extra: string[]) => {
-    if (mustLogIn("save")) return askLoginToSave(extra);
-    writeList(addKeys(parseStoredList(readRawList()), extra));
+  /** 담은 결과를 돌려준다. 로그인 안내로 넘겼으면(아무것도 담지 않음) null. 결과를 쓰지 않아도 된다. */
+  const addMany = useCallback((extra: string[]): AddManyResult | null => {
+    if (mustLogIn("save")) {
+      askLoginToSave(extra);
+      return null;
+    }
+    return addManyToList(extra);
   }, []);
   const has = useCallback((key: string) => keys.includes(key), [keys]);
 
