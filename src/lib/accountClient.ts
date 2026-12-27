@@ -1,10 +1,9 @@
 // 화면에서 쓰는 로그인 도우미. 서버가 함께 쓰는 규칙은 account.ts 에 있다.
 import {
   isAccountProvider,
-  needsLogin,
+  needsLoginToSave,
   parseAccountProviders,
   type AccountProvider,
-  type GatedAction,
 } from "./account";
 import { normalizeKeys, normalizeListName } from "./mylist";
 
@@ -88,12 +87,9 @@ export function subscribeAccount(onChange: () => void): () => void {
   };
 }
 
-/**
- * 지금 로그인을 받아야 하는지. 서버에 묻지 않고 기기의 기록으로 본다.
- * 폰의 공유창은 누른 바로 그때 열어야 하고, 신호가 약해도 담기와 공유는 되어야 한다.
- */
-export function mustLogIn(action: GatedAction): boolean {
-  return needsLogin(action, {
+/** 담으려면 지금 로그인을 받아야 하는지. 신호가 약해도 담기가 되도록, 서버에 묻지 않고 기기의 기록으로 본다. */
+export function mustLogInToSave(): boolean {
+  return needsLoginToSave({
     providers: ACCOUNT_LOGIN.providers,
     saveRequiresLogin: SAVE_REQUIRES_LOGIN,
     hasAccount: parseAccountRecord(readRawAccount()) !== null,

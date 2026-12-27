@@ -102,8 +102,6 @@ test.describe("sharing my list", () => {
     // 이름 기능이 생기기 전에 저장된 목록에서 시작한다.
     await page.addInitScript(() => {
       window.localStorage.setItem("gaodelink:mylist:v1", '["dalian/xi-ding","shanghai/shanghai-the-bund"]');
-      // 공유는 로그인한 사람만 한다. 로그인을 끈 빌드에서는 이 값이 있어도 아무 일이 없다.
-      window.localStorage.setItem("gaodelink:account:v1", '{"owner":"tester","provider":"kakao","version":0,"base":null}');
     });
   });
 
@@ -206,7 +204,7 @@ test.describe("sharing my list", () => {
     expect(url.searchParams.has("n")).toBe(false);
   });
 
-  test("when copying fails the address is shown for copying by hand", async ({ page }) => {
+  test("when copying fails the address is shown for copying by hand", async ({ page }, testInfo) => {
     await page.addInitScript(() => {
       Object.defineProperty(navigator, "share", { configurable: true, value: undefined });
       Object.defineProperty(navigator, "clipboard", {
@@ -219,6 +217,8 @@ test.describe("sharing my list", () => {
     await page.goto("/list");
     await page.getByLabel("리스트 이름").fill("대련 여행");
     await page.getByRole("button", { name: "링크로 공유" }).click();
+    // 짧은 링크를 만들어 본 빌드에서는, 기다린 탓에 막힌 것일 수 있어 한 번 더 누르게 한다.
+    if (testInfo.project.name !== "login-off") await page.getByRole("button", { name: "링크 보내기" }).click();
     await expect(page.getByText("링크를 복사하지 못했어요. 아래 주소를 직접 복사해 주세요.")).toBeVisible();
     const url = new URL(await page.getByLabel("공유 주소").inputValue());
     expect(url.searchParams.get("p")).toBe("dalian/xi-ding,shanghai/shanghai-the-bund");

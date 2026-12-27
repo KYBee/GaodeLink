@@ -7,6 +7,8 @@ import { handleKakaoUnlinkWebhook } from "./kakao";
 import { LIST_BODY_MAX_BYTES, readList, saveList } from "./lists";
 import { cancelSignUp, finishLogin, signUp, startLogin } from "./oauth";
 import { endSession, readSession, staleSessionCookies } from "./sessions";
+import { addCount, readStats } from "../share/counts";
+import { createShare } from "../share/shares";
 
 const SMALL_BODY_MAX_BYTES = 1024;
 
@@ -15,7 +17,7 @@ function errorCode(error: unknown): string {
   return error instanceof Error && error.message.includes("no such table") ? "db_no_table" : "unexpected";
 }
 
-/** /api/* 로 들어온 모든 요청. 주소 목록은 docs/11_ACCOUNT_DESIGN.md 4.1. */
+/** /api/* 로 들어온 모든 요청. 주소 목록은 docs/11_ACCOUNT_DESIGN.md 4.1, docs/12_SHARE_AND_COUNTS.md 2장. */
 export async function handleAccountRequest(request: Request, env: AccountEnv, deps: Deps): Promise<Response> {
   const config = readConfig(env);
   if (!config) return fail("not_found");
@@ -65,7 +67,14 @@ async function routeApi(request: Request, url: URL, config: AccountConfig, deps:
     return json({ user: { id: session.user.id, provider: session.user.provider }, list }, session.cookies);
   }
 
+  if (route === "GET /api/stats") {
+    const session = await readSession(config, request, deps.now());
+    return session ? readStats(config, session, deps.now()) : fail("signed_out", {}, staleSessionCookies(request));
+  }
+
   const known = [
+    "POST /api/share",
+    "POST /api/count",
     "POST /api/auth/signup",
     "POST /api/auth/signup/cancel",
     "POST /api/auth/logout",
@@ -79,11 +88,15 @@ async function routeApi(request: Request, url: URL, config: AccountConfig, deps:
   if (request.headers.get("Origin") !== config.appOrigin) return fail("bad_origin");
   const type = (request.headers.get("Content-Type") ?? "").split(";")[0].trim().toLowerCase();
   if (type !== "application/json") return fail("bad_request");
-  const text = await readText(request, route === "PUT /api/list" ? LIST_BODY_MAX_BYTES : SMALL_BODY_MAX_BYTES);
+  const sendsList = route === "PUT /api/list" || route === "POST /api/share";
+  const text = await readText(request, sendsList ? LIST_BODY_MAX_BYTES : SMALL_BODY_MAX_BYTES);
   if (text === null) return fail("too_large");
   const body = parseJsonObject(text);
   if (!body) return fail("bad_request");
 
+  // 로그인하지 않아도 되는 두 가지
+  if (route === "POST /api/share") return createShare(config, deps, body);
+  if (route === "POST /api/count") return addCount(config.db, body, deps.now());
   if (route === "POST /api/auth/signup") return signUp(request, config, deps, body);
   if (route === "POST /api/auth/signup/cancel") return cancelSignUp(request, config, deps);
   if (route === "POST /api/auth/logout") {

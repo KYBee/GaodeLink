@@ -11,6 +11,10 @@ export interface AccountEnv {
   KAKAO_REST_API_KEY?: string;
   KAKAO_CLIENT_SECRET?: string;
   KAKAO_ADMIN_KEY?: string;
+  /** 짧은 공유 링크를 켜는 날. docs/12_SHARE_AND_COUNTS.md */
+  NEXT_PUBLIC_SHARE_LINKS_FROM?: string;
+  /** /stats 를 볼 수 있는 회원의 문의용 번호(users.id 앞 8자) */
+  STATS_OWNER?: string;
 }
 
 export type SecretName = Exclude<keyof AccountEnv, "DB">;

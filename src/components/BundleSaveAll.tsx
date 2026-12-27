@@ -4,7 +4,7 @@ import { useCallback, useState } from "react";
 import { BookmarkIcon, SaveToast } from "@/components/SaveButton";
 import { useMyList } from "@/components/useMyList";
 import { missingKeys } from "@/lib/cityOverview";
-import { mustLogIn } from "@/lib/accountClient";
+import { mustLogInToSave } from "@/lib/accountClient";
 import { MY_LIST_MAX } from "@/lib/mylist";
 
 interface BundleSaveAllProps {
@@ -26,7 +26,7 @@ export default function BundleSaveAll({ placeKeys, className = "" }: BundleSaveA
     const added = Math.min(missing.length, room);
     addMany(placeKeys);
     // 담기에 로그인을 받는 설정이면 로그인 창이 대신 뜨므로 알리지 않는다.
-    if (mustLogIn("save")) return;
+    if (mustLogInToSave()) return;
     // 리스트가 100곳을 넘으면 뒤의 곳은 담기지 않으니, 몇 곳이 빠졌는지 알린다.
     setToast(
       added === missing.length

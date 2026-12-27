@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
-import { mustLogIn } from "@/lib/accountClient";
+import { mustLogInToSave } from "@/lib/accountClient";
 import { MY_LIST_MAX } from "@/lib/mylist";
 import { useMyList } from "@/components/useMyList";
 
@@ -76,7 +76,7 @@ export default function SaveButton({ placeKey, placeName, className = "", iconOn
             setToast(LIST_FULL_TEXT);
             return;
           }
-          setToast(saved || mustLogIn("save") ? "" : `${placeName} 담았어요`);
+          setToast(saved || mustLogInToSave() ? "" : `${placeName} 담았어요`);
           toggle(placeKey);
         }}
         // 글자 없는 버튼은 좌우 여백을 두지 않는다. 여백(px-4)이 남으면 44px 버튼 안에서 그림이 9px로 줄어든다.

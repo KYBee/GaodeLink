@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { readPrivacySettings } from "./privacy";
+import { readPolicyChanges, readPrivacySettings } from "./privacy";
 
 const on = {
   NEXT_PUBLIC_ACCOUNT_PROVIDERS: "kakao",
@@ -22,5 +22,13 @@ describe("처리방침에 필요한 값", () => {
     expect(() => readPrivacySettings({ ...on, CF_PAGES_BRANCH: "release" }, ["시행 날짜"])).toThrow("시행 날짜");
     expect(readPrivacySettings({ ...on, CF_PAGES_BRANCH: "main" }, ["시행 날짜"])).not.toBeNull();
     expect(readPrivacySettings({ ...on, CF_PAGES_BRANCH: "release" }, [])).not.toBeNull();
+  });
+});
+
+describe("미리 알리는 바뀜", () => {
+  it("날짜를 넣은 것만 이른 순서로 알린다", () => {
+    expect(readPolicyChanges(null, null)).toEqual([]);
+    expect(readPolicyChanges("2027-01-05", null).map(({ day }) => day)).toEqual(["2027-01-05"]);
+    expect(readPolicyChanges("2027-01-05", "2027-01-03").map(({ day }) => day)).toEqual(["2027-01-03", "2027-01-05"]);
   });
 });

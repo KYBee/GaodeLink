@@ -12,7 +12,7 @@ async function saveOnThisDevice(page: Page, keys: string[]) {
   await page.evaluate((value) => window.localStorage.setItem("gaodelink:mylist:v1", JSON.stringify(value)), keys);
 }
 
-test("a visitor who never logged in does not call the server", async ({ page, context }) => {
+test("a visitor who never logged in does not call the account server", async ({ page, context }) => {
   const account = createFakeAccount();
   await account.attach(context);
   for (const path of ["/", "/dalian", "/dalian/place/heytea", "/list", "/list?p=dalian/xi-ding"]) {

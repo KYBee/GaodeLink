@@ -5,8 +5,8 @@ const STORAGE_KEY = "gaodelink:login-return";
 const VALID_MS = 30 * 60 * 1000;
 
 export interface LoginReturn {
-  /** share: 이 리스트를 공유하려던 중, save: 이 장소를 담으려던 중 */
-  then: "share" | "save";
+  /** save: 이 장소를 담으려던 중 */
+  then: "save";
   keys: string[];
   name: string;
   /** 담던 화면의 주소. 이 사이트 안의 경로만 둔다. */
@@ -23,7 +23,7 @@ export function parseLoginReturn(raw: string | null | undefined, now: number): L
   if (!raw) return null;
   try {
     const value = JSON.parse(raw) as Record<string, unknown> | null;
-    if (!value || (value.then !== "share" && value.then !== "save")) return null;
+    if (!value || value.then !== "save") return null;
     if (typeof value.at !== "number" || value.at > now || now - value.at > VALID_MS) return null;
     const keys = normalizeKeys(value.keys);
     if (keys.length === 0) return null;
@@ -33,7 +33,7 @@ export function parseLoginReturn(raw: string | null | undefined, now: number): L
   }
 }
 
-export function rememberLoginReturn(value: { then: "share" | "save"; keys: string[]; name?: string; back?: string }): void {
+export function rememberLoginReturn(value: { then: "save"; keys: string[]; name?: string; back?: string }): void {
   try {
     // 카카오톡을 거쳐 새 탭으로 돌아와도 읽히도록 sessionStorage 를 쓰지 않는다.
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify({ name: "", back: "", ...value, at: Date.now() }));

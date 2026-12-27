@@ -4,11 +4,12 @@ import Link from "next/link";
 import { useState } from "react";
 import LoginButton from "@/components/LoginButton";
 import Sheet, { SHEET_BODY, SHEET_NOTE, SHEET_OUTLINE, SHEET_TEXT_BUTTON } from "@/components/Sheet";
-import { CopyByHand, shareUrlOf } from "@/components/ShareList";
+import { CopyByHand } from "@/components/ShareList";
 import type { LoginAsk } from "@/components/useAccount";
 import { ACCOUNT_LOGIN, isInAppBrowser, type ListContent } from "@/lib/accountClient";
 import { copyToClipboard } from "@/lib/clipboard";
-import { rememberLoginReturn, takeLoginReturn } from "@/lib/loginReturn";
+import { takeLoginReturn } from "@/lib/loginReturn";
+import { longShareUrl } from "@/lib/shareLink";
 
 export function PrivacyLink({ newTab }: { newTab?: boolean }) {
   return (
@@ -22,13 +23,8 @@ export function PrivacyLink({ newTab }: { newTab?: boolean }) {
   );
 }
 
-function wordsFor(ask: LoginAsk, count: number): { title: string; body: string } {
+function wordsFor(ask: LoginAsk): { title: string; body: string } {
   switch (ask) {
-    case "share":
-      return {
-        title: "로그인하고 링크로 공유하기",
-        body: `담아 둔 ${count}곳을 링크 하나로 보내요. 받는 사람은 로그인하지 않아도 볼 수 있어요.`,
-      };
     case "expired":
       return {
         title: "한 번만 다시 로그인해 주세요",
@@ -55,9 +51,8 @@ function wordsFor(ask: LoginAsk, count: number): { title: string; body: string }
 /** 로그인이 필요하거나 다시 해야 할 때 띄우는 창. 왜 필요한지 한 문장과 카카오 버튼만 둔다. */
 export default function LoginSheet({ ask, list, onClose }: { ask: LoginAsk; list: ListContent; onClose: () => void }) {
   const [copied, setCopied] = useState<"" | "copied" | "failed">("");
-  const { title, body } = wordsFor(ask, list.keys.length);
+  const { title, body } = wordsFor(ask);
   const start = () => {
-    if (ask === "share") rememberLoginReturn({ then: "share", ...list });
     // 계정 칸에서 누르면 하던 일이 없다. 예전에 적어 둔 것이 튀어나오지 않게 지운다. 다시 로그인할 때는 남긴다.
     if (ask === "save") takeLoginReturn();
   };
@@ -83,12 +78,12 @@ export default function LoginSheet({ ask, list, onClose }: { ask: LoginAsk; list
           </p>
           <button
             type="button"
-            onClick={async () => setCopied((await copyToClipboard(shareUrlOf(list))) ? "copied" : "failed")}
+            onClick={async () => setCopied((await copyToClipboard(longShareUrl(list))) ? "copied" : "failed")}
             className={SHEET_OUTLINE}
           >
             {copied === "copied" ? "주소를 복사했어요" : "크롬이나 사파리에서 이어서 하기"}
           </button>
-          {copied === "failed" && <CopyByHand url={shareUrlOf(list)} />}
+          {copied === "failed" && <CopyByHand url={longShareUrl(list)} />}
         </div>
       )}
       {!canCarry && ask !== "blocked" && isInAppBrowser(navigator.userAgent) && (

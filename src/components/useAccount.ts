@@ -16,10 +16,10 @@ import { addKeys } from "@/lib/mylist";
 import type { SyncResult } from "@/lib/mylistSync";
 
 /**
- * 로그인 창을 띄운 까닭. save: 계정 칸을 누름, share: 공유하려던 중,
+ * 로그인 창을 띄운 까닭. save: 계정 칸을 누름,
  * blocked: 로그인했는데 쿠키가 저장되지 않는 브라우저
  */
-export type LoginAsk = "save" | "share" | "blocked" | LoginFailure;
+export type LoginAsk = "save" | "blocked" | LoginFailure;
 
 export interface AccountState {
   record: AccountRecord | null;
@@ -71,9 +71,8 @@ export function useAccount(): AccountState {
       return;
     }
     setNotice(connectNotice(greeting, result));
-    // 맞추지 못했어도 하던 일은 이어서 할 수 있다. 공유 주소는 기기에 있는 값으로 만든다.
     const before = takeLoginReturn();
-    if (before?.then === "save") {
+    if (before) {
       const { name, keys } = browserStore.readList();
       browserStore.writeList({ name, keys: addKeys(keys, before.keys) });
     }
