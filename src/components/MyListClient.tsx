@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { Suspense, useMemo, useState, useSyncExternalStore } from "react";
+import { Suspense, useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import AccountPanel, { SignUpSheet } from "@/components/AccountPanel";
 import AmapOpenButton from "@/components/AmapOpenButton";
 import CarryToBrowser from "@/components/CarryToBrowser";
@@ -18,6 +18,7 @@ import { ACCOUNT_ENABLED, isInAppBrowser, mustLogIn } from "@/lib/accountClient"
 import { carrySaveMessage, listOpenKind } from "@/lib/carry";
 import { CATEGORY_LABELS } from "@/lib/constants";
 import { getMapTarget, type MapTargetPlace } from "@/lib/mapTarget";
+import { track } from "@/lib/measure";
 import {
   MY_LIST_NAME_MAX,
   SHARE_NAME_PARAM,
@@ -130,6 +131,14 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
     .filter((group) => group.items.length > 0);
   const notSavedYet = shown.filter((place) => !keys.includes(place.key));
 
+  // 받은 리스트를 열어 장소가 보이면 한 번 알린다(같은 탭, 같은 리스트는 한 번). 옮겨 온 리스트는 받은 링크가 아니다.
+  const openedShared = ready && isShared && listOpenKind(search) === "shared" && shown.length > 0;
+  const openedOnce = openedShared ? `${sharedKeys.join(",")}\n${sharedName}` : "";
+  const openedPlaces = shown.length;
+  useEffect(() => {
+    if (openedOnce) track("open_shared", { places: openedPlaces }, { once: openedOnce });
+  }, [openedOnce, openedPlaces]);
+
   const regionLabel = (id: string) => regions.find((region) => region.id === id)?.label_ko ?? id;
   const current = { name: listName, keys: shown.map((place) => place.key) };
   const shareUrl = () => shareUrlOf(current);
@@ -168,7 +177,8 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
   const handleSaveAll = () => {
     // 비어 있던 리스트에 통째로 담을 때만 받은 이름도 가져온다 (PC에서 폰으로 옮길 때).
     if (keys.length === 0 && !savedName && sharedName && !mustLogIn("save")) writeListName(sharedName);
-    addMany(shown.map((place) => place.key));
+    const result = addMany(shown.map((place) => place.key));
+    if (result && !result.failed && result.added > 0) track("shared_list_save", { places: result.added });
   };
 
   // 미리 만든 HTML에는 이 기기의 리스트도, 주소의 공유 목록도 없다. 그동안 '0곳·아직 담은 장소가 없어요'를 보이면

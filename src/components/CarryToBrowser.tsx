@@ -6,6 +6,7 @@ import { CopyByHand } from "@/components/ShareList";
 import type { ListContent } from "@/lib/accountClient";
 import { buildCarryUrl, inAppName, targetBrowserName } from "@/lib/carry";
 import { copyToClipboard } from "@/lib/clipboard";
+import { track } from "@/lib/measure";
 
 export const CARRY_LABEL = "사파리·크롬으로 옮기기";
 
@@ -18,7 +19,10 @@ type Copied = { ok: boolean; url: string } | null;
 /** 보고 있는 리스트를 옮기기 링크로 복사한다. 실패하면 주소를 직접 고를 수 있게 돌려준다. */
 async function copyCarryLink(list: ListContent): Promise<{ ok: boolean; url: string }> {
   const url = buildCarryUrl(window.location.origin, list.keys, list.name);
-  return { ok: await copyToClipboard(url), url };
+  const ok = await copyToClipboard(url);
+  // 옮기기는 공유가 아니라서 공유 숫자에는 넣지 않는다.
+  if (ok) track("carry_copy");
+  return { ok, url };
 }
 
 function pasteHint(browser: string) {

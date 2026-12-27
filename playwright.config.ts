@@ -1,7 +1,8 @@
 import { defineConfig, devices } from "@playwright/test";
 
 const baseURL = "http://127.0.0.1:4179";
-// 로그인을 끈 빌드. 카카오는 꺼 두고 로그인 없는 공유는 켠다(스위치를 켠 날 뒤의 모습).
+// 로그인을 끈 빌드. 카카오는 꺼 두고 로그인 없는 공유와 숫자 세기는 켠다(스위치를 켠 날 뒤의 모습).
+// 숫자 세기는 자동 시험 브라우저(navigator.webdriver)를 세지 않아서, 다른 시험은 요청을 보내지 않는다.
 // 로그인을 켠 빌드는 켜는 날을 먼 뒤(2099-01-01)로 두어 지금처럼 공유할 때 로그인을 받는다.
 // 그날이 지난 모습은 시험 안에서 브라우저 시계를 옮겨 본다(account-share.e2e.ts).
 const loginOffURL = "http://127.0.0.1:4180";
@@ -23,7 +24,7 @@ export default defineConfig({
     {
       name: "login-off",
       use: { ...devices["Pixel 7"], baseURL: loginOffURL },
-      testMatch: ["**/account-off.e2e.ts", "**/mylist.e2e.ts"],
+      testMatch: ["**/account-off.e2e.ts", "**/mylist.e2e.ts", "**/measurement.e2e.ts"],
     },
     // PC의 '폰으로 보내기 (QR)'를 로그인 없이 여는지 본다.
     {
@@ -35,7 +36,7 @@ export default defineConfig({
   webServer: {
     command: [
       "rm -rf out-login-off",
-      `NEXT_PUBLIC_ACCOUNT_PROVIDERS= NEXT_PUBLIC_SHARE_NO_LOGIN_FROM=2000-01-01 ${operator} ${build}`,
+      `NEXT_PUBLIC_ACCOUNT_PROVIDERS= NEXT_PUBLIC_SHARE_NO_LOGIN_FROM=2000-01-01 NEXT_PUBLIC_COUNT_FROM=2000-01-01 ${operator} ${build}`,
       "mv out out-login-off",
       `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao NEXT_PUBLIC_SHARE_NO_LOGIN_FROM=2099-01-01 ${operator} NEXT_PUBLIC_PRIVACY_V2_FROM=${PRIVACY_V2_FROM} ${build}`,
       `(OUT_DIR=out-login-off npm run preview -- -l ${loginOffURL.replace("http", "tcp")} & npm run preview -- -l ${baseURL.replace("http", "tcp")})`,
