@@ -15,17 +15,26 @@ test("nothing about logging in is shown or requested before release", async ({ p
     await page.goto(path);
     await expect(page.getByRole("heading").first()).toBeVisible();
     // 장소 설명에도 "로그인", "가입"이라는 말이 있어서 글자 대신 계정 칸과 링크를 찾는다.
-    const login = '[href^="/api"], [href="/privacy"], [aria-label="계정"], dialog.sheet';
+    // 처리방침 링크는 로그인과 상관없이 첫 화면에 있다.
+    const login = '[href^="/api"], [aria-label="계정"], dialog.sheet';
     await expect(page.locator(login)).toHaveCount(0);
   }
   await expect(page.getByRole("heading", { name: /내 리스트\s*1곳/ })).toBeVisible();
   expect(apiCalls).toEqual([]);
 });
 
-test("the privacy page is not there before release", async ({ page, request }) => {
-  await page.goto("/privacy");
-  await expect(page.getByText("개인정보 처리방침")).toHaveCount(0);
-  expect(await (await request.get("/sitemap.xml")).text()).not.toContain("/privacy");
+test("the privacy page is there even with login off", async ({ page, request }) => {
+  await page.goto("/");
+  await page.getByRole("link", { name: "개인정보 처리방침" }).click();
+  await expect(page).toHaveURL(/\/privacy$/);
+  await expect(page.getByRole("heading", { level: 1, name: "개인정보 처리방침" })).toBeVisible();
+  await expect(page.getByText("개인정보 보호책임자: 시험운영자")).toBeVisible();
+  // 이 빌드에는 새 방침 시행일이 없어서 지금 방침만, 예고 없이 보인다.
+  await expect(page.getByRole("region", { name: /바뀌는 내용/ })).toHaveCount(0);
+  await expect(page.getByText("이 방침은 2026년 12월 23일부터 적용합니다.")).toBeVisible();
+  await expect(page.locator('meta[name="robots"]')).toHaveCount(0);
+  expect((await request.get("/privacy")).status()).toBe(200);
+  expect(await (await request.get("/sitemap.xml")).text()).toContain("/privacy");
 });
 
 test("sharing works without an account before release", async ({ page }) => {
