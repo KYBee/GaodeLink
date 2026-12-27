@@ -1,6 +1,6 @@
 # 로그인 없는 공유와 방문·공유 숫자
 
-> 상태: 코드는 다 들어갔고 스위치는 꺼져 있다(2026-12-28). 켜는 순서는 8장. 화면 쪽: 로그인 없는 공유와 PC QR(`ShareList.tsx`, `src/lib/account.ts`), 사파리·크롬으로 옮기기(`CarryToBrowser.tsx`, `src/lib/carry.ts`), 숫자 연결(`src/lib/measure.ts`, `Measurement.tsx`), 운영자 화면(`/stats`), 짧은 링크로 보내기(`src/lib/shortLink.ts`), 애널리틱스(`src/lib/ga.ts`, `AnalyticsConsent.tsx`), 처리방침 개정(`PrivacyBody.tsx`).
+> 상태: 코드는 다 들어갔고 스위치는 꺼져 있다(2026-12-28). 켜는 순서는 9장. 화면 쪽: 로그인 없는 공유와 PC QR(`ShareList.tsx`, `src/lib/account.ts`), 사파리·크롬으로 옮기기(`CarryToBrowser.tsx`, `src/lib/carry.ts`), 숫자 연결(`src/lib/measure.ts`, `Measurement.tsx`), 운영자 화면(`/stats`), 짧은 링크로 보내기(`src/lib/shortLink.ts`), 애널리틱스(`src/lib/ga.ts`, `AnalyticsConsent.tsx`), 처리방침 개정(`PrivacyBody.tsx`).
 > 로그인과 계정 리스트는 `docs/11_ACCOUNT_DESIGN.md`. 이 문서의 기능은 로그인 스위치(`NEXT_PUBLIC_ACCOUNT_PROVIDERS`)와 상관없이 켜고 끈다.
 
 ## 1. 설정값
