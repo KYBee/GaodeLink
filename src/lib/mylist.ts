@@ -64,6 +64,52 @@ export function addKeys(keys: string[], extra: string[]): string[] {
   return normalizeKeys([...keys, ...extra]);
 }
 
+/** 여러 곳을 한 번에 담은 결과. failed 면 아무것도 저장되지 않았고 added 는 0이다. */
+export interface AddManyResult {
+  /** 새로 담은 곳 */
+  added: number;
+  /** 이미 담겨 있던 곳 */
+  already: number;
+  /** 100곳(MY_LIST_MAX)을 넘어서 담지 못한 곳 */
+  overflow: number;
+  /** 브라우저가 저장을 막았다(사생활 보호 모드, 저장 공간 가득 등) */
+  failed: boolean;
+}
+
+/**
+ * 담을 곳을 지금 목록 뒤에 붙이고 몇 곳이 어떻게 됐는지 센다. 저장은 하지 않는다.
+ * 형식이 틀린 값은 세지 않고, 옛 키는 남긴 장소로 바꿔 한 곳으로 센다.
+ */
+export function mergeKeys(
+  keys: string[],
+  extra: string[]
+): { keys: string[]; added: number; already: number; overflow: number } {
+  const current = normalizeKeys(keys);
+  const saved = new Set(current);
+  const next = [...current];
+  const handled = new Set<string>();
+  let added = 0;
+  let already = 0;
+  let overflow = 0;
+  for (const value of extra) {
+    if (!isPlaceKey(value)) continue;
+    const key = resolvePlaceKey(value);
+    if (handled.has(key)) continue;
+    handled.add(key);
+    if (saved.has(key)) {
+      already += 1;
+      continue;
+    }
+    if (next.length >= MY_LIST_MAX) {
+      overflow += 1;
+      continue;
+    }
+    next.push(key);
+    added += 1;
+  }
+  return { keys: next, added, already, overflow };
+}
+
 /** 공유 링크에 담는 값. 예: "dalian/xi-ding,shanghai/shanghai-the-bund" */
 export function encodeShare(keys: string[]): string {
   return normalizeKeys(keys).join(",");
@@ -114,15 +160,32 @@ export function readRawList(): string {
   }
 }
 
-export function writeList(keys: string[]): void {
+/** 저장했으면 true. 저장이 막힌 브라우저(사생활 보호 모드 등)에서는 조용히 넘어가고 false. */
+export function writeList(keys: string[]): boolean {
+  let saved = false;
   try {
-    storage()?.setItem(MY_LIST_STORAGE_KEY, JSON.stringify(normalizeKeys(keys)));
+    const store = storage();
+    if (store) {
+      const value = JSON.stringify(normalizeKeys(keys));
+      store.setItem(MY_LIST_STORAGE_KEY, value);
+      // 오류 없이 넘어가고도 저장하지 않는 브라우저가 있어서 다시 읽어 본다.
+      saved = store.getItem(MY_LIST_STORAGE_KEY) === value;
+    }
   } catch {
-    // 저장이 막힌 브라우저(사생활 보호 모드 등)에서는 조용히 넘어간다.
+    saved = false;
   }
   if (typeof window !== "undefined") {
     window.dispatchEvent(new Event(MY_LIST_EVENT));
   }
+  return saved;
+}
+
+/** 이 기기 목록에 여러 곳을 담는다. 새로 담을 곳이 없으면 저장하지 않는다. */
+export function addMany(extra: string[]): AddManyResult {
+  const merged = mergeKeys(parseStoredList(readRawList()), extra);
+  if (merged.added === 0) return { added: 0, already: merged.already, overflow: merged.overflow, failed: false };
+  const failed = !writeList(merged.keys);
+  return { added: failed ? 0 : merged.added, already: merged.already, overflow: merged.overflow, failed };
 }
 
 export function readListName(): string {
