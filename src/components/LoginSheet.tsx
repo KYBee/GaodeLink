@@ -1,13 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import CarryToBrowser from "@/components/CarryToBrowser";
 import LoginButton from "@/components/LoginButton";
-import Sheet, { SHEET_BODY, SHEET_NOTE, SHEET_OUTLINE, SHEET_TEXT_BUTTON } from "@/components/Sheet";
-import { CopyByHand, shareUrlOf } from "@/components/ShareList";
+import Sheet, { SHEET_BODY, SHEET_NOTE, SHEET_TEXT_BUTTON } from "@/components/Sheet";
 import type { LoginAsk } from "@/components/useAccount";
 import { ACCOUNT_LOGIN, isInAppBrowser, type ListContent } from "@/lib/accountClient";
-import { copyToClipboard } from "@/lib/clipboard";
 import { features } from "@/lib/features";
 import { rememberLoginReturn, takeLoginReturn } from "@/lib/loginReturn";
 
@@ -55,7 +53,6 @@ function wordsFor(ask: LoginAsk, count: number): { title: string; body: string }
 
 /** 로그인이 필요하거나 다시 해야 할 때 띄우는 창. 왜 필요한지 한 문장과 카카오 버튼만 둔다. */
 export default function LoginSheet({ ask: asked, list, onClose }: { ask: LoginAsk; list: ListContent; onClose: () => void }) {
-  const [copied, setCopied] = useState<"" | "copied" | "failed">("");
   // 로그인 없는 공유를 켜면 공유 때문에 로그인을 받지 않는다. 로그인은 여러 기기에서 리스트를 맞추는 데만 쓴다.
   const ask = asked === "share" && features.shareWithoutLogin() ? "save" : asked;
   const { title, body } = wordsFor(ask, list.keys.length);
@@ -76,24 +73,8 @@ export default function LoginSheet({ ask: asked, list, onClose }: { ask: LoginAs
           {ask === "blocked" ? "닫기" : "다음에 할게요"}
         </button>
       </div>
-      {/* 앱 안의 화면에서 로그인이 안 되는 사람이 리스트를 잃지 않게 하는 단 하나의 예외 */}
-      {canCarry && (
-        <div className="space-y-3 border-t border-[color:var(--ring)]/12 pt-4">
-          <p className={SHEET_NOTE}>
-            {copied === "copied"
-              ? "크롬이나 사파리 주소창에 붙여 넣으면 담아 둔 곳이 그대로 열려요."
-              : "여기서 로그인이 안 되면 주소를 복사해 크롬이나 사파리에서 이어서 할 수 있어요."}
-          </p>
-          <button
-            type="button"
-            onClick={async () => setCopied((await copyToClipboard(shareUrlOf(list))) ? "copied" : "failed")}
-            className={SHEET_OUTLINE}
-          >
-            {copied === "copied" ? "주소를 복사했어요" : "크롬이나 사파리에서 이어서 하기"}
-          </button>
-          {copied === "failed" && <CopyByHand url={shareUrlOf(list)} />}
-        </div>
-      )}
+      {/* 앱 안의 화면에서 로그인이 안 되는 사람이 리스트를 잃지 않게 한다. 리스트 화면의 '사파리·크롬으로 옮기기'와 같은 링크를 쓴다. */}
+      {canCarry && <CarryToBrowser list={list} variant="inline" />}
       {!canCarry && ask !== "blocked" && isInAppBrowser(navigator.userAgent) && (
         <p className={SHEET_NOTE}>
           인스타그램·카카오톡 같은 앱 안에서는 로그인이 안 될 수 있어요. 오른쪽 위 메뉴에서 ‘브라우저로 열기’를 누른 뒤 다시 해
