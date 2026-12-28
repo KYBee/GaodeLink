@@ -6,6 +6,7 @@ import {
   type AccountProvider,
   type GatedAction,
 } from "./account";
+import { features } from "./features";
 import { normalizeKeys, normalizeListName } from "./mylist";
 
 /** 비어 있으면 로그인에 관한 것은 아무것도 그리지 않고 서버도 부르지 않는다. */
@@ -97,6 +98,7 @@ export function mustLogIn(action: GatedAction): boolean {
     providers: ACCOUNT_LOGIN.providers,
     saveRequiresLogin: SAVE_REQUIRES_LOGIN,
     hasAccount: parseAccountRecord(readRawAccount()) !== null,
+    shareWithoutLogin: features.shareWithoutLogin(),
   });
 }
 

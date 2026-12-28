@@ -1,4 +1,7 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type TestInfo } from "@playwright/test";
+
+/** 로그인을 끈 빌드는 로그인 없는 공유를 켠 채로 만든다(playwright.config.ts). 로그인을 켠 빌드는 아직 로그인을 받는다. */
+const shareNeedsNoLogin = (testInfo: TestInfo) => testInfo.project.name.startsWith("login-off");
 
 test("a place saved from the list shows up in my list and survives a reload", async ({ page }) => {
   await page.goto("/dalian/food");
@@ -166,32 +169,36 @@ test.describe("sharing my list", () => {
     await receiver.close();
   });
 
-  test("closing the share sheet neither copies nor shows an error", async ({ page, isMobile }) => {
-    test.skip(!isMobile, "공유창은 폰에서만 연다");
-    await page.addInitScript(() => {
-      Object.defineProperty(navigator, "share", {
-        configurable: true,
-        value: async () => {
-          document.documentElement.dataset.shared = "opened";
-          throw new DOMException("closed", "AbortError");
-        },
-      });
-      Object.defineProperty(navigator, "clipboard", {
-        configurable: true,
-        value: {
-          writeText: async () => {
-            document.documentElement.dataset.copied = "yes";
+  // AbortError: 공유창을 닫음, InvalidStateError: 공유창이 이미 떠 있음
+  for (const reason of ["AbortError", "InvalidStateError"]) {
+    test(`closing the share sheet neither copies nor shows an error or success (${reason})`, async ({ page, isMobile }) => {
+      test.skip(!isMobile, "공유창은 폰에서만 연다");
+      await page.addInitScript((errorName) => {
+        Object.defineProperty(navigator, "share", {
+          configurable: true,
+          value: async () => {
+            document.documentElement.dataset.shared = "opened";
+            throw new DOMException("closed", errorName);
           },
-        },
-      });
+        });
+        Object.defineProperty(navigator, "clipboard", {
+          configurable: true,
+          value: {
+            writeText: async () => {
+              document.documentElement.dataset.copied = "yes";
+            },
+          },
+        });
+      }, reason);
+      await page.goto("/list");
+      await page.getByRole("button", { name: "링크로 공유" }).click();
+      await expect(page.locator("html")).toHaveAttribute("data-shared", "opened");
+      await expect(page.getByRole("button", { name: "링크로 공유" })).toBeVisible();
+      await expect(page.getByRole("button", { name: "링크 복사됨" })).toHaveCount(0);
+      await expect(page.getByLabel("공유 주소")).toHaveCount(0);
+      expect(await page.locator("html").getAttribute("data-copied")).toBeNull();
     });
-    await page.goto("/list");
-    await page.getByRole("button", { name: "링크로 공유" }).click();
-    await expect(page.locator("html")).toHaveAttribute("data-shared", "opened");
-    await expect(page.getByRole("button", { name: "링크로 공유" })).toBeVisible();
-    await expect(page.getByLabel("공유 주소")).toHaveCount(0);
-    expect(await page.locator("html").getAttribute("data-copied")).toBeNull();
-  });
+  }
 
   test("without a share sheet the link is copied", async ({ page, context }) => {
     await context.grantPermissions(["clipboard-read", "clipboard-write"]);
@@ -223,6 +230,46 @@ test.describe("sharing my list", () => {
     const url = new URL(await page.getByLabel("공유 주소").inputValue());
     expect(url.searchParams.get("p")).toBe("dalian/xi-ding,shanghai/shanghai-the-bund");
     expect(url.searchParams.get("n")).toBe("대련 여행");
+  });
+});
+
+test.describe("sharing my list without logging in", () => {
+  test.beforeEach(async ({ page }) => {
+    await page.addInitScript(() => {
+      window.localStorage.setItem("gaodelink:mylist:v1", '["dalian/xi-ding","shanghai/shanghai-the-bund"]');
+      window.localStorage.setItem("gaodelink:mylist:name:v1", "대련 여행");
+      // 폰 공유창이든 PC 복사든, 밖으로 나간 주소를 html 의 data-out 에 적는다.
+      const out = (url: string) => {
+        document.documentElement.dataset.out = url;
+      };
+      Object.defineProperty(navigator, "share", { configurable: true, value: async (data: ShareData) => out(data.url ?? "") });
+      Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: async (text: string) => out(text) } });
+    });
+  });
+
+  test("'링크로 공유' hands over the long link at once, or asks to log in before the switch", async ({ page, browser }, testInfo) => {
+    await page.goto("/list");
+    await page.getByRole("button", { name: "링크로 공유" }).click();
+    if (!shareNeedsNoLogin(testInfo)) {
+      await expect(page.getByRole("dialog", { name: "로그인하고 링크로 공유하기" })).toBeVisible();
+      expect(await page.locator("html").getAttribute("data-out")).toBeNull();
+      return;
+    }
+    await expect(page.locator("html")).toHaveAttribute("data-out", /^http/);
+    await expect(page.getByRole("dialog")).toHaveCount(0);
+    const address = (await page.locator("html").getAttribute("data-out")) ?? "";
+    const url = new URL(address);
+    expect(url.pathname).toBe("/list");
+    expect(url.searchParams.get("p")).toBe("dalian/xi-ding,shanghai/shanghai-the-bund");
+    expect(url.searchParams.get("n")).toBe("대련 여행");
+
+    // 저장된 것이 없는 새 브라우저에서 받은 주소를 연다.
+    const receiver = await browser.newContext();
+    const received = await receiver.newPage();
+    await received.goto(address);
+    await expect(received.getByRole("heading", { level: 1 })).toHaveText("대련 여행 2곳");
+    await expect(received.getByRole("button", { name: "내 리스트에 모두 담기" })).toBeVisible();
+    await receiver.close();
   });
 });
 

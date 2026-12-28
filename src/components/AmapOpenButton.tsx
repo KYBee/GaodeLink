@@ -8,6 +8,7 @@ import {
   isMobileUserAgent,
   type AmapSearchPlaceInput,
 } from "@/lib/amap";
+import { track } from "@/lib/measure";
 import {
   PC_WEB_BUTTON_LABEL,
   PC_WEB_NOTE,
@@ -45,10 +46,12 @@ export default function AmapOpenButton({
   const handleClick = () => {
     const userAgent = navigator.userAgent ?? "";
     const target = buildAmapOpenTarget(place, userAgent, window.location.origin);
+    const showQr = target.kind === "web" && desktop === "qr" && !isMobileUserAgent(userAgent);
+    track("map_open", { target: target.kind !== "web" ? "app" : showQr ? "qr" : "web" });
 
     if (target.kind === "web") {
       // PC 웹은 로그인 창이 뜰 수 있어서 폰으로 넘기는 QR을 먼저 보여 준다.
-      if (desktop === "qr" && !isMobileUserAgent(userAgent)) {
+      if (showQr) {
         setWebUrl(target.url);
         return;
       }

@@ -1,13 +1,15 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import {
   MY_LIST_MAX,
   MY_LIST_NAME_MAX,
   MY_LIST_STORAGE_KEY,
   addKeys,
+  addMany,
   buildShareUrl,
   decodeShare,
   encodeShare,
   normalizeKeys,
+  mergeKeys,
   normalizeListName,
   parseStoredList,
   placeKey,
@@ -120,5 +122,93 @@ describe("합친 장소의 옛 키", () => {
 
   it("형식만 볼 때는 옛 키를 그대로 둔다", () => {
     expect(normalizeKeys(["beijing/hema-xiansheng", "beijing/hema-fresh"], { resolveAliases: false })).toHaveLength(2);
+  });
+});
+
+describe("여러 곳 한 번에 담기 결과", () => {
+  it("새로 담은 곳과 이미 있던 곳을 따로 센다", () => {
+    expect(mergeKeys(["dalian/xi-ding"], ["dalian/xi-ding", "dalian/heytea", "dalian/heytea"])).toEqual({
+      keys: ["dalian/xi-ding", "dalian/heytea"],
+      added: 1,
+      already: 1,
+      overflow: 0,
+    });
+  });
+
+  it("형식이 틀린 값은 세지 않고, 옛 키는 남긴 장소로 한 번만 센다", () => {
+    expect(mergeKeys(["beijing/hema-fresh"], ["<b>", "beijing/hema-xiansheng", "beijing/hema-fresh"])).toEqual({
+      keys: ["beijing/hema-fresh"],
+      added: 0,
+      already: 1,
+      overflow: 0,
+    });
+  });
+
+  it("100곳을 넘는 곳은 담지 않고 넘친 수로 센다", () => {
+    const full = Array.from({ length: MY_LIST_MAX - 1 }, (_, i) => `dalian/p-${i}`);
+    const result = mergeKeys(full, ["dalian/p-0", "dalian/a", "dalian/b", "dalian/c"]);
+    expect(result).toMatchObject({ added: 1, already: 1, overflow: 2 });
+    expect(result.keys).toHaveLength(MY_LIST_MAX);
+    expect(result.keys.at(-1)).toBe("dalian/a");
+  });
+});
+
+describe("이 기기에 담기", () => {
+  function fakeStorage({ blocked = false, ignoresWrites = false } = {}) {
+    const values = new Map<string, string>();
+    return {
+      values,
+      getItem: (key: string) => values.get(key) ?? null,
+      setItem: (key: string, value: string) => {
+        if (blocked) throw new DOMException("막힘", "QuotaExceededError");
+        if (!ignoresWrites) values.set(key, value);
+      },
+      removeItem: (key: string) => values.delete(key),
+    };
+  }
+
+  function useWindow(localStorage: ReturnType<typeof fakeStorage>) {
+    const dispatchEvent = vi.fn();
+    vi.stubGlobal("window", { localStorage, dispatchEvent });
+    return dispatchEvent;
+  }
+
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  it("담고 저장한 결과를 돌려주고 화면에 알린다", () => {
+    const store = fakeStorage();
+    store.values.set(MY_LIST_STORAGE_KEY, '["dalian/xi-ding"]');
+    const notify = useWindow(store);
+    expect(addMany(["dalian/xi-ding", "dalian/heytea"])).toEqual({ added: 1, already: 1, overflow: 0, failed: false });
+    expect(parseStoredList(store.values.get(MY_LIST_STORAGE_KEY))).toEqual(["dalian/xi-ding", "dalian/heytea"]);
+    expect(notify).toHaveBeenCalled();
+  });
+
+  it("새로 담을 곳이 없으면 저장하지 않고 실패로 보지 않는다", () => {
+    const store = fakeStorage({ blocked: true });
+    useWindow(store);
+    expect(addMany(["<b>"])).toEqual({ added: 0, already: 0, overflow: 0, failed: false });
+  });
+
+  it("저장이 막히면 담았다고 하지 않는다", () => {
+    useWindow(fakeStorage({ blocked: true }));
+    expect(addMany(["dalian/xi-ding", "dalian/heytea"])).toEqual({ added: 0, already: 0, overflow: 0, failed: true });
+  });
+
+  it("오류 없이 저장을 건너뛰는 브라우저도 실패로 본다", () => {
+    useWindow(fakeStorage({ ignoresWrites: true }));
+    expect(addMany(["dalian/xi-ding"])).toMatchObject({ added: 0, failed: true });
+  });
+
+  it("저장소를 열 수조차 없어도 실패로 본다", () => {
+    vi.stubGlobal("window", {
+      get localStorage(): Storage {
+        throw new DOMException("막힘", "SecurityError");
+      },
+      dispatchEvent: vi.fn(),
+    });
+    expect(addMany(["dalian/xi-ding"])).toMatchObject({ added: 0, failed: true });
   });
 });

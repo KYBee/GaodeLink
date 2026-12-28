@@ -2,9 +2,10 @@
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { Suspense, useMemo, useState, useSyncExternalStore } from "react";
+import { Suspense, useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import AccountPanel, { SignUpSheet } from "@/components/AccountPanel";
 import AmapOpenButton from "@/components/AmapOpenButton";
+import CarryToBrowser from "@/components/CarryToBrowser";
 import LoginSheet from "@/components/LoginSheet";
 import { ChainNote, MapButtonLabel } from "@/components/MapButtonLabel";
 import PhoneQrButton from "@/components/PhoneQrButton";
@@ -13,9 +14,11 @@ import { AfterLoginSheet, CopyByHand, shareList, shareUrlOf } from "@/components
 import Toast from "@/components/Toast";
 import { useAccount } from "@/components/useAccount";
 import { useMyList } from "@/components/useMyList";
-import { ACCOUNT_ENABLED, mustLogIn } from "@/lib/accountClient";
+import { ACCOUNT_ENABLED, isInAppBrowser, mustLogIn } from "@/lib/accountClient";
+import { carrySaveMessage, listOpenKind } from "@/lib/carry";
 import { CATEGORY_LABELS } from "@/lib/constants";
 import { getMapTarget, type MapTargetPlace } from "@/lib/mapTarget";
+import { track } from "@/lib/measure";
 import {
   MY_LIST_NAME_MAX,
   SHARE_NAME_PARAM,
@@ -25,6 +28,7 @@ import {
   readListName,
   subscribeMyList,
   writeListName,
+  type AddManyResult,
 } from "@/lib/mylist";
 import type { CategoryId } from "@/lib/types";
 
@@ -44,6 +48,8 @@ const MAP_BUTTON =
   "min-h-12 shrink-0 whitespace-nowrap rounded-[14px] bg-[color:var(--point-strong)] px-5 text-[15px] font-bold text-white transition hover:opacity-90";
 const OUTLINE_PILL =
   "min-h-12 rounded-full border-[1.5px] px-5 text-[15px] font-bold";
+const BIG_BUTTON =
+  "inline-flex min-h-12 w-full items-center justify-center rounded-[14px] bg-[color:var(--ink)] px-6 text-[15px] font-bold text-[color:var(--card)] md:w-auto";
 
 const readNameOnServer = () => "";
 
@@ -92,6 +98,7 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
   const [copied, setCopied] = useState(false);
   const [copyFailed, setCopyFailed] = useState(false);
   const [dismissed, setDismissed] = useState(false);
+  const [carrySaved, setCarrySaved] = useState<AddManyResult | null>(null);
 
   // 입력 중에는 친 그대로 보여 주고(띄어쓰기, 한글 조합), 저장과 공유에는 다듬은 이름을 쓴다.
   const savedName = useSyncExternalStore(subscribeMyList, readListName, readNameOnServer);
@@ -110,6 +117,8 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
 
   const byKey = useMemo(() => new Map(places.map((place) => [place.key, place])), [places]);
   const isShared = sharedKeys.length > 0;
+  // 다른 브라우저에서 옮겨 온 리스트(…&carry=1). 받은 공유가 아니라 내 리스트를 이 브라우저에 저장하는 화면이다.
+  const isCarry = isShared && listOpenKind(search) === "carry";
   const shownKeys = isShared ? sharedKeys : keys;
   const shown = shownKeys
     .map((key) => byKey.get(key))
@@ -122,10 +131,18 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
     .filter((group) => group.items.length > 0);
   const notSavedYet = shown.filter((place) => !keys.includes(place.key));
 
+  // 받은 리스트를 열어 장소가 보이면 한 번 알린다(같은 탭, 같은 리스트는 한 번). 옮겨 온 리스트는 받은 링크가 아니다.
+  const openedShared = ready && isShared && listOpenKind(search) === "shared" && shown.length > 0;
+  const openedOnce = openedShared ? `${sharedKeys.join(",")}\n${sharedName}` : "";
+  const openedPlaces = shown.length;
+  useEffect(() => {
+    if (openedOnce) track("open_shared", { places: openedPlaces }, { once: openedOnce });
+  }, [openedOnce, openedPlaces]);
+
   const regionLabel = (id: string) => regions.find((region) => region.id === id)?.label_ko ?? id;
   const current = { name: listName, keys: shown.map((place) => place.key) };
   const shareUrl = () => shareUrlOf(current);
-  /** 링크도 QR도 같은 주소를 담고 있어서 똑같이 로그인을 받는다. */
+  /** 링크도 QR도 같은 주소를 담고 있어서 똑같이 로그인을 받는다. 로그인 없는 공유를 켜면 둘 다 받지 않는다. */
   const askLoginFirst = () => {
     const ask = mustLogIn("share");
     if (ask) account.setAsk("share");
@@ -135,6 +152,8 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
   const handleShare = async () => {
     if (askLoginFirst()) return;
     const result = await shareList(current);
+    // 공유창을 닫은 것은 공유도 실패도 아니다. 아무것도 바꾸지 않는다.
+    if (result === "cancelled") return;
     setCopyFailed(result === "failed");
     if (result === "copied") {
       setCopied(true);
@@ -142,10 +161,24 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
     }
   };
 
+  const showMyList = () => {
+    window.history.replaceState(null, "", "/list");
+    setDismissed(true);
+  };
+
+  /** 옮겨 온 곳을 이 브라우저에 더한다. 있던 곳은 지우지 않고, 이름은 이 브라우저에 이름이 없을 때만 가져온다. */
+  const handleCarrySave = () => {
+    const result = addMany(shown.map((place) => place.key));
+    if (!result) return; // 로그인 안내로 넘어갔다.
+    if (!result.failed && !savedName && sharedName) writeListName(sharedName);
+    setCarrySaved(result);
+  };
+
   const handleSaveAll = () => {
     // 비어 있던 리스트에 통째로 담을 때만 받은 이름도 가져온다 (PC에서 폰으로 옮길 때).
     if (keys.length === 0 && !savedName && sharedName && !mustLogIn("save")) writeListName(sharedName);
-    addMany(shown.map((place) => place.key));
+    const result = addMany(shown.map((place) => place.key));
+    if (result && !result.failed && result.added > 0) track("shared_list_save", { places: result.added });
   };
 
   // 미리 만든 HTML에는 이 기기의 리스트도, 주소의 공유 목록도 없다. 그동안 '0곳·아직 담은 장소가 없어요'를 보이면
@@ -161,20 +194,35 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
     );
   }
   const missingCount = isShared ? sharedKeys.length - shown.length : 0;
+  // 로그인한 사람에게는 어디에 저장되는지 알리는 칸이라 위에 둔다. 로그인 전이면 이름·공유·장소가 먼저 보이게 아래로 내린다.
+  const accountOnTop = Boolean(account.record) || account.connecting;
+  // 인스타그램·카카오톡 안의 화면이면 옮기기를 위에 크게, 아니면 아래에 작게 둔다.
+  const inApp = isInAppBrowser(navigator.userAgent);
+  const carryList = isShared ? { name: sharedName, keys: current.keys } : current;
+  const canCarry = shown.length > 0 && !isCarry;
 
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="min-w-0">
-          {isShared && sharedName && (
-            <p className="text-sm font-bold text-[color:var(--accent-text)]">공유받은 리스트</p>
-          )}
-          <h1 className="break-words text-[28px] font-black tracking-tight md:text-[40px]">
-            {isShared ? sharedName || "공유받은 리스트" : "내 리스트"}{" "}
-            <span className="text-base text-[color:var(--muted)] md:text-xl">{shown.length}곳</span>
-          </h1>
-        </div>
+        {isCarry ? (
+          <div className="min-w-0">
+            <p className="text-sm font-bold text-[color:var(--accent-text)]">다른 브라우저에서 가져온 리스트</p>
+            <h1 className="break-words text-[28px] font-black tracking-tight md:text-[40px]">가져온 {shown.length}곳</h1>
+            {sharedName && <p className="mt-1 break-words text-[15px] font-bold text-[color:var(--muted)]">{sharedName}</p>}
+          </div>
+        ) : (
+          <div className="min-w-0">
+            {isShared && sharedName && (
+              <p className="text-sm font-bold text-[color:var(--accent-text)]">공유받은 리스트</p>
+            )}
+            <h1 className="break-words text-[28px] font-black tracking-tight md:text-[40px]">
+              {isShared ? sharedName || "공유받은 리스트" : "내 리스트"}{" "}
+              <span className="text-base text-[color:var(--muted)] md:text-xl">{shown.length}곳</span>
+            </h1>
+          </div>
+        )}
         {shown.length > 0 &&
+          !isCarry &&
           (isShared ? (
             <button
               type="button"
@@ -204,9 +252,34 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
           ))}
       </div>
 
+      {inApp && canCarry && <CarryToBrowser list={carryList} variant="card" received={isShared} />}
+
+      {isCarry && shown.length > 0 && (
+        <div className="space-y-3 rounded-[20px] border border-[color:var(--ring)]/12 bg-[color:var(--card)] p-4 md:max-w-xl">
+          {carrySaved ? (
+            <p role="status" className="text-[15px] font-bold leading-relaxed">
+              {carrySaveMessage(carrySaved)}
+            </p>
+          ) : (
+            <p className="text-[15px] leading-relaxed text-[color:var(--muted)]">
+              아직 이 브라우저에는 저장되지 않았어요. 저장해도 원래 있던 곳은 그대로 남아요.
+            </p>
+          )}
+          {carrySaved && !carrySaved.failed ? (
+            <button type="button" onClick={showMyList} className={BIG_BUTTON}>
+              내 리스트 보기
+            </button>
+          ) : (
+            <button type="button" onClick={handleCarrySave} className={BIG_BUTTON}>
+              이 브라우저에 저장하기
+            </button>
+          )}
+        </div>
+      )}
+
       {ACCOUNT_ENABLED && !isShared && (
         <>
-          <AccountPanel account={account} />
+          {accountOnTop && <AccountPanel account={account} />}
           {account.signUp && <SignUpSheet account={account} />}
           {account.ask && <LoginSheet ask={account.ask} list={current} onClose={() => account.setAsk(null)} />}
           {account.pending && (
@@ -395,29 +468,34 @@ function MyListView({ places, regions, search, ready }: MyListProps & { search: 
       ))}
 
       {isShared ? (
-        <button
-          type="button"
-          onClick={() => {
-            window.history.replaceState(null, "", "/list");
-            setDismissed(true);
-          }}
-          className="inline-flex min-h-11 items-center text-sm font-bold underline underline-offset-4"
-        >
-          내 리스트 보기
-        </button>
+        <div className="flex flex-wrap items-center gap-x-6">
+          <button
+            type="button"
+            onClick={showMyList}
+            className="inline-flex min-h-11 items-center text-sm font-bold underline underline-offset-4"
+          >
+            내 리스트 보기
+          </button>
+          {!inApp && canCarry && <CarryToBrowser list={carryList} variant="link" />}
+        </div>
       ) : (
-        shown.length > 0 &&
-        // 로그인했으면 어디에 저장되는지 위의 계정 칸이 알려 준다.
-        !(ACCOUNT_ENABLED && account.record) && (
-          <>
-            <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:hidden">
-              이 기기에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요.
-            </p>
-            <p className="hidden text-sm leading-relaxed text-[color:var(--muted)] md:block">
-              이 브라우저에만 저장돼요. 여행 중에는 &quot;폰으로 보내기&quot;로 폰에 옮겨 두세요.
-            </p>
-          </>
-        )
+        <>
+          {shown.length > 0 &&
+            // 로그인했으면 어디에 저장되는지 위의 계정 칸이 알려 준다.
+            // 인스타·카톡 안의 화면과 사파리·크롬은 저장 공간이 달라서 '기기'가 아니라 '브라우저'라고 적는다.
+            !(ACCOUNT_ENABLED && account.record) && (
+              <>
+                <p className="text-[13px] leading-relaxed text-[color:var(--muted)] md:hidden">
+                  이 브라우저에만 저장돼요. 다른 기기나 일행에게는 ‘링크로 공유’로 보내세요.
+                </p>
+                <p className="hidden text-sm leading-relaxed text-[color:var(--muted)] md:block">
+                  이 브라우저에만 저장돼요. 여행 중에는 &quot;폰으로 보내기&quot;로 폰에 옮겨 두세요.
+                </p>
+              </>
+            )}
+          {!inApp && canCarry && <CarryToBrowser list={carryList} variant="link" />}
+          {ACCOUNT_ENABLED && !accountOnTop && <AccountPanel account={account} />}
+        </>
       )}
     </div>
   );
