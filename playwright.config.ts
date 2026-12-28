@@ -39,7 +39,7 @@ export default defineConfig({
       "rm -rf out-login-off",
       `NEXT_PUBLIC_ACCOUNT_PROVIDERS= NEXT_PUBLIC_SHARE_NO_LOGIN_FROM=2000-01-01 NEXT_PUBLIC_COUNT_FROM=2000-01-01 NEXT_PUBLIC_SHORT_LINKS_FROM=2000-01-01 ${operator} ${build}`,
       "mv out out-login-off",
-      `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao NEXT_PUBLIC_SHARE_NO_LOGIN_FROM=2099-01-01 ${operator} NEXT_PUBLIC_PRIVACY_V2_FROM=${PRIVACY_V2_FROM} ${build}`,
+      `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao NEXT_PUBLIC_SHARE_NO_LOGIN_FROM=2099-01-01 ${operator} NEXT_PUBLIC_PRIVACY_V2_FROM=${PRIVACY_V2_FROM} NEXT_PUBLIC_GA_ID=G-TEST123 NEXT_PUBLIC_GA_FROM=2000-01-01 ${build}`,
       `(OUT_DIR=out-login-off npm run preview -- -l ${loginOffURL.replace("http", "tcp")} & npm run preview -- -l ${baseURL.replace("http", "tcp")})`,
     ].join(" && "),
     url: baseURL,

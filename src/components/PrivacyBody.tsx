@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore, type ReactNode } from "react";
+import { AnalyticsSettings } from "@/components/AnalyticsConsent";
 import { features } from "@/lib/features";
 import { koreanDateText, privacyVersion, type PrivacyVersion } from "@/lib/privacy";
 
@@ -212,7 +213,7 @@ export default function PrivacyBody({
               </p>
             </Part>
             <Part title="분석 설정" id="analytics-settings">
-              <p className="text-[color:var(--muted)]">지금은 구글 애널리틱스를 쓰지 않아 바꿀 것이 없습니다.</p>
+              <AnalyticsSettings />
             </Part>
           </>
         )}
