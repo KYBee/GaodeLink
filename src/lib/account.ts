@@ -25,13 +25,13 @@ export function parseAccountProviders(value: string | undefined): AccountSwitch 
 export type GatedAction = "share" | "save";
 
 /**
- * 이 일을 하기 전에 로그인을 받아야 하는지. 공유 링크 만들기는 받고, 담기는 설정을 켰을 때만 받는다.
- * 로그인할 방법이 없으면(공개 전, 멈춤) 아무것도 막지 않는다.
+ * 이 일을 하기 전에 로그인을 받아야 하는지. 공유 링크 만들기는 로그인 없는 공유를 켜기 전까지 받고,
+ * 담기는 설정을 켰을 때만 받는다. 로그인할 방법이 없으면(공개 전, 멈춤) 아무것도 막지 않는다.
  */
 export function needsLogin(
   action: GatedAction,
-  state: { providers: readonly string[]; saveRequiresLogin: boolean; hasAccount: boolean }
+  state: { providers: readonly string[]; saveRequiresLogin: boolean; hasAccount: boolean; shareWithoutLogin: boolean }
 ): boolean {
   if (state.providers.length === 0 || state.hasAccount) return false;
-  return action === "share" || state.saveRequiresLogin;
+  return action === "share" ? !state.shareWithoutLogin : state.saveRequiresLogin;
 }
