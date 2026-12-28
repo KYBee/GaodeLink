@@ -14,6 +14,7 @@
     "lint": "eslint",
     "validate": "tsx scripts/validate-data.ts",
     "gen:redirects": "tsx scripts/gen-legacy-redirects.ts",
+    "gen:place-keys": "tsx scripts/gen-place-keys.ts",
     "sync:region-code": "node scripts/sync_region_code.mjs",
     "migrate:places": "node scripts/migrate_places_links.mjs",
     "normalize:places": "node scripts/normalize_places.mjs",
