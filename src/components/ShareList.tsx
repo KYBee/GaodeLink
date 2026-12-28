@@ -7,6 +7,7 @@ import { isMobileUserAgent } from "@/lib/amap";
 import type { ListContent } from "@/lib/accountClient";
 import { copyToClipboard } from "@/lib/clipboard";
 import type { LoginReturn } from "@/lib/loginReturn";
+import { track } from "@/lib/measure";
 import { buildShareUrl } from "@/lib/mylist";
 
 /** shared: 공유창에 넘김(실제로 보냈는지는 알 수 없다), copied: 링크 복사, cancelled: 공유창을 닫음, failed: 복사도 못 함 */
@@ -32,8 +33,10 @@ export async function shareList(list: ListContent): Promise<ShareResult> {
   const url = shareUrlOf(list);
   const title = list.name || "내 리스트";
   const sheet = await openShareSheet({ title, text: `${title} (${list.keys.length}곳)`, url });
-  if (sheet !== "unavailable") return sheet;
-  return (await copyToClipboard(url)) ? "copied" : "failed";
+  const result: ShareResult = sheet !== "unavailable" ? sheet : (await copyToClipboard(url)) ? "copied" : "failed";
+  // 공유창에 넘겼거나 복사했을 때만 센다. 닫음·실패는 세지 않는다.
+  if (result === "shared" || result === "copied") track("share", { method: result === "shared" ? "sheet" : "copy" });
+  return result;
 }
 
 /** 복사가 막힌 브라우저에서 주소를 직접 고를 수 있게 보여 준다. */

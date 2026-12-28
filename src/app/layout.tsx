@@ -1,6 +1,7 @@
 import "./globals.css";
 import type { Metadata } from "next";
 import AccountSync from "@/components/AccountSync";
+import Measurement from "@/components/Measurement";
 import SaveLoginDialog from "@/components/SaveLoginDialog";
 import { ACCOUNT_ENABLED, SAVE_REQUIRES_LOGIN } from "@/lib/accountClient";
 import { SHARE_IMAGE, SITE_ICONS } from "@/lib/seo";
@@ -51,6 +52,7 @@ export default function RootLayout({
       </head>
       <body className="antialiased">
         {children}
+        <Measurement />
         {ACCOUNT_ENABLED && <AccountSync />}
         {ACCOUNT_ENABLED && SAVE_REQUIRES_LOGIN && <SaveLoginDialog />}
       </body>
