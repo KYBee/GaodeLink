@@ -61,5 +61,16 @@
       "yantai/quanjude-yantai",
       "yantai/yantai-university-food-alley"
     ]
+  },
+  {
+    "id": "harbin-markets-2",
+    "region": "harbin",
+    "title": "하얼빈 직접 가 본 시장 2곳",
+    "eyebrow": "하얼빈 시장",
+    "intro": "인스타 카드뉴스에서 본 그 목록이에요",
+    "places": [
+      "harbin/hongzhuan-morning-market",
+      "harbin/harbin-normal-university-night-market"
+    ]
   }
 ]
