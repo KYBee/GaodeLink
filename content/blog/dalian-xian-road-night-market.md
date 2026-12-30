@@ -23,8 +23,6 @@ places: [dalian/west-street-night-market]
 
 ::photo /blog/dalian-first-night/night-market-grill.jpg | 꼬치 노점. 아래 칸이 번데기
 
-과일을 컵에 담아 파는 곳도 있었다.
-
 ::photo /blog/dalian-first-night/night-market-fruit.jpg | 과일 컵과 꼬치
 
 철판에 얇게 편 아이스크림을 돌돌 말아 주는 노점도 구경했다.

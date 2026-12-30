@@ -38,7 +38,7 @@ places: [shanghai/shanghai-waipojia, beijing/waipojia-beijing]
 
 ::photo /blog/shanghai-waipojia/garlic-shrimp.jpg | 마늘 당면 새우찜
 
-**麻婆豆腐(마포더우푸)**, 마파두부. 9.9위안(대략 1,980원)으로 저렴하다. 한국에서 만 원 넘게 받아도 시켜 먹을 맛이다. **米饭(미판)**, 공깃밥(2위안, 대략 400원)을 하나 시켜서 비벼 먹으면 좋다.
+**麻婆豆腐(마포더우푸)**, 마파두부. 9.9위안(대략 2,000원)으로 저렴하다. 한국에서 만 원 넘게 받아도 시켜 먹을 맛이다. **米饭(미판)**, 공깃밥은 2위안(대략 400원)이다. 하나 시켜서 비벼 먹으면 좋다.
 
 ::photo /blog/shanghai-waipojia/mapo-tofu.jpg | 마파두부
 
@@ -62,6 +62,6 @@ places: [shanghai/shanghai-waipojia, beijing/waipojia-beijing]
 
 종이 메뉴판도 있다. 대표 메뉴인 홍소육, 차샹지, 새우찜, 샤오뉴러우, 샤오롱바오는 첫 장에 사진과 함께 나와 있다.
 
-::photo /blog/shanghai-waipojia/menu-1.jpg | 메뉴판 1. 外婆红烧肉 68위안, 外婆茶香鸡 58위안, 蒜蓉粉丝虾 48위안, 外婆小牛肉 58위안, 杭州小笼包 22위안, 麻婆豆腐 9.9위안
+::photo /blog/shanghai-waipojia/menu-1.jpg | 메뉴판 1. 홍소육, 차샹지, 마늘 당면 새우찜, 샤오뉴러우, 샤오롱바오, 마파두부
 
-::photo /blog/shanghai-waipojia/menu-2.jpg | 메뉴판 2. 생선·고기·채소 요리, 烤肉炒饭 22위안, 米饭 2위안, 음료
+::photo /blog/shanghai-waipojia/menu-2.jpg | 메뉴판 2. 생선·고기·채소 요리, 구운 고기 볶음밥, 공깃밥, 음료

@@ -9,7 +9,7 @@ cover: /blog/harbin-shida-night-market/street.jpg
 places: [harbin/harbin-normal-university-night-market]
 ---
 
-하얼빈 셋째 날 밤에는 사대 야시장(师大夜市, 하얼빈 사범대 야시장)에 갔다. 난강구(南岗区) 원싱제(文兴街)에 하얼빈사범대학(哈尔滨师范大学) 캠퍼스를 끼고 서는 야시장이다.
+하얼빈 셋째 날 밤에는 사대 야시장(师大夜市, 하얼빈 사범대 야시장)에 갔다. 난강구(南岗区) 하얼빈사범대학(哈尔滨师范大学) 캠퍼스 옆 원싱제(文兴街)에 서는 야시장이다.
 
 우리는 지하철 1호선을 타고 옌창(烟厂)역에서 내려 걸어갔다. 허싱루(和兴路)역에서도 걸어갈 수 있다. 영업시간은 저녁 5시부터 밤 10시까지이고, 춘절 연휴에는 쉰다.
 
@@ -17,7 +17,7 @@ places: [harbin/harbin-normal-university-night-market]
 
 ::place harbin/harbin-normal-university-night-market
 
-가운데쯤에 무대가 있다. 무대 위 왕관 모양 간판에 師大夜市라고 적혀 있다.
+시장 가운데쯤에 무대가 있다.
 
 ::photo /blog/harbin-shida-night-market/stage.jpg | 師大夜市 무대
 
@@ -29,7 +29,7 @@ places: [harbin/harbin-normal-university-night-market]
 
 ## 둘러본 노점
 
-**榴莲贵妃酥(류롄구이페이쑤)**, 두리안 소를 넣어 구운 페이스트리다. 한 상자에 5개 15위안(대략 3,000원), 7개 20위안(대략 4,000원)이었다.
+**榴莲贵妃酥(류롄구이페이쑤)**, 두리안 소를 넣어 구운 페이스트리다. 5개짜리 한 상자는 15위안(대략 3,000원), 7개짜리는 20위안(대략 4,000원)이었다.
 
 ::photo /blog/harbin-shida-night-market/durian-pastry.jpg | 두리안 페이스트리 노점 (2025년 2월)
 
@@ -39,7 +39,7 @@ places: [harbin/harbin-normal-university-night-market]
 
 ::photo /blog/harbin-shida-night-market/tteok-squid.jpg | 양념에 담가 둔 어묵과 떡
 
-**烤活珠子(카오훠주쯔)**, 부화하던 달걀을 껍질째 구운 것이다. 마늘 맛(蒜香)과 매운맛(香辣)이 있다.
+**烤活珠子(카오훠주쯔)**, 부화 중이던 달걀을 껍질째 구운 것이다. 마늘 맛(蒜香)과 매운맛(香辣)이 있다.
 
 ::photo /blog/harbin-shida-night-market/huozhuzi.jpg | 烤活珠子 노점
 

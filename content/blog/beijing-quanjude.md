@@ -58,7 +58,7 @@ places: [beijing/quanjude-wangfujing]
 
 오리는 한 마리나 반 마리로 시킨다. 반 마리는 54점이고, 둘이면 반 마리가 알맞다.
 
-왕푸징점 오리 메뉴판은 [따종디엔핑](https://www.dianping.com/photos/1622132687)에 올라온 사진으로 볼 수 있다. 2019년 사진이라 지금 가격과 다를 수 있다.
+왕푸징점 오리 메뉴판은 [따종디엔핑](https://www.dianping.com/photos/1622132687)에 올라온 사진으로 볼 수 있다. 예전 사진이라 지금 가격과 다를 수 있다.
 
 ::photo /blog/beijing-quanjude/menu-dianping.jpg | 全聚德(王府井店) 성스무단 오리 메뉴판 (2019년 6월에 올라온 사진)
 
@@ -70,6 +70,6 @@ places: [beijing/quanjude-wangfujing]
 
 ::photo /blog/beijing-quanjude/hongshao-rou.jpg | 홍소육
 
-맥주는 옌징 맥주(燕京啤酒)를 마셨다. 옌징은 베이징 맥주라 이 집에서만 파는 건 아니고, 베이징 식당이면 어디에나 있다. 칭다오보다는 약간 밍밍한 맛이었는데 나는 괜찮았다. 맥주는 확실히 중국이 맛있다.
+맥주는 옌징 맥주(燕京啤酒)를 마셨다. 옌징은 베이징 맥주라 이 집에서만 파는 건 아니고, 베이징 식당 어디서나 흔히 판다. 칭다오보다는 약간 밍밍한 맛이었는데 나는 괜찮았다. 맥주는 확실히 중국이 맛있다.
 
 ::photo /blog/beijing-quanjude/beer.jpg | 같이 마신 옌징 맥주
