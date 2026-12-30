@@ -25,8 +25,6 @@ places: [shanghai/shanghai-ye-shanghai]
 
 고덕지도에서 夜上海만 치면 이름이 같은 다른 가게도 같이 나와서, '夜上海 新天地'로 검색하는 게 편하다.
 
-입구 간판 오른쪽 벽에 미쉐린 인증패가 줄줄이 걸려 있다.
-
 ::photo /blog/shanghai-ye-shanghai/sign.jpg | 입구 간판과 미쉐린 인증패
 
 메뉴판에는 딤섬 같은 작은 요리도 사진과 함께 실려 있다. 메뉴판 사진은 찍어 두지 못해서 [따종디엔핑](https://www.dianping.com/photos/5440160037)에서 찾았다. 지금은 가격이 달라졌을 수 있다. 다른 메뉴는 따종디엔핑 [예상하이 페이지](https://www.dianping.com/shop/k135H9w7fdjirj0Y)에서 볼 수 있다.
