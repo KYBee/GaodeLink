@@ -1,10 +1,12 @@
 {
   "keys": {
     "shanghai/shanghai-yangs-dumpling": "shanghai/xiaoyang-shengjian",
-    "beijing/hema-xiansheng": "beijing/hema-fresh"
+    "beijing/hema-xiansheng": "beijing/hema-fresh",
+    "xian/de-fa-chang": "xian/de-fazhang-dumplings"
   },
   "ids": {
     "sh-0111": "sh-0222",
-    "bj-0119": "bj-0105"
+    "bj-0119": "bj-0105",
+    "xan-0016": "xan-0103"
   }
 }
