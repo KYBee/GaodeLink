@@ -363,20 +363,25 @@
     "slug": "mingyue-shan-haijian-night-city",
     "region": "qingdao",
     "category": "travel",
-    "name_ko": "명월산해간 불야성",
-    "name_zh": "明月山海间不夜城",
+    "name_ko": "기환산해간(옛 명월산해간)",
+    "name_zh": "奇幻山海间",
     "tags": [
       "야경",
       "야시장",
       "핫플"
     ],
-    "short_desc": "야경과 먹거리 중심의 야간 테마 거리",
-    "long_desc": "밤에 즐기기 좋은 테마형 야간 거리로, 조명 연출과 포토존 분위기가 강하며 먹거리·구경 요소가 많은 ‘불야성’ 콘셉트 명소",
-    "amap_search_keyword": "明月山海间不夜城",
+    "short_desc": "야경과 먹거리가 있는 유료 야간 테마 거리",
+    "long_desc": "밤에 즐기기 좋은 테마형 거리로, 조명 연출과 포토존, 먹거리가 많다. 2026년 5월에 명월산해간에서 이름을 바꾸면서 입장권을 사야 들어갈 수 있게 됐다. 2026년 9월 말부터 시설을 고치느라 문을 닫은 적이 있으니, 가기 전에 영업하는지 확인하는 것이 좋다.",
+    "amap_search_keyword": "奇幻山海间",
     "amap_search_city": "370200",
     "status": "published",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E6%98%8E%E6%9C%88%E5%B1%B1%E6%B5%B7%E9%97%B4%E4%B8%8D%E5%A4%9C%E5%9F%8E&city=370200&view=list&callnative=1&src=gaodelink",
-    "region_code": "370200"
+    "amap_uri": "https://uri.amap.com/search?keyword=%E5%A5%87%E5%B9%BB%E5%B1%B1%E6%B5%B7%E9%97%B4&city=370200&view=list&callnative=1&src=gaodelink",
+    "region_code": "370200",
+    "search_aliases": [
+      "명월산해간 불야성",
+      "明月山海间不夜城",
+      "明月·山海间"
+    ]
   },
   {
     "id": "qd-0101",

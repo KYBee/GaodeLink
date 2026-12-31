@@ -60,7 +60,10 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%BC%A0%E8%A3%95%E9%85%92%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86&city=370600&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "张裕酒文化博物馆",
     "amap_search_city": "370600",
-    "region_code": "370600"
+    "region_code": "370600",
+    "search_aliases": [
+      "장유 와인 박물관"
+    ]
   },
   {
     "id": "ynt-0004",
@@ -628,7 +631,10 @@
     "amap_uri": "https://uri.amap.com/search?keyword=%E7%83%9F%E5%A4%A7%E5%B0%8F%E5%90%83%E8%A1%97+%E7%A5%A5%E9%9A%86%E4%B8%87%E8%B1%A1%E5%9F%8E&city=370600&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "烟大小吃街 祥隆万象城",
     "amap_search_city": "370600",
-    "region_code": "370600"
+    "region_code": "370600",
+    "search_aliases": [
+      "연대 먹자골목"
+    ]
   },
   {
     "id": "ynt-0031",

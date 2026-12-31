@@ -321,26 +321,6 @@
     "region_code": "440100"
   },
   {
-    "id": "can-0017",
-    "slug": "redtory",
-    "region": "guangzhou",
-    "category": "travel",
-    "name_ko": "레드토리",
-    "name_zh": "红专厂",
-    "tags": [
-      "예술구",
-      "사진 명소"
-    ],
-    "amap_poiid": "",
-    "status": "published",
-    "short_desc": "옛 통조림 공장을 바꾼 예술 단지",
-    "long_desc": "옛 공장 건물을 갤러리·디자인 숍·카페로 재활용한 창의 산업 단지다.",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E7%BA%A2%E4%B8%93%E5%8E%82&city=440100&view=list&callnative=1&src=gaodelink",
-    "amap_search_keyword": "红专厂",
-    "amap_search_city": "440100",
-    "region_code": "440100"
-  },
-  {
     "id": "can-0018",
     "slug": "dongshankou",
     "region": "guangzhou",
