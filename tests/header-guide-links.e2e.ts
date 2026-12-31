@@ -28,3 +28,36 @@ test("the header links to the emergency Chinese phrases on phone and PC", async 
   await link.click();
   await expect(page).toHaveURL(/\/phrases$/);
 });
+
+test("the header links to the card news on phones and PCs", async ({ page }) => {
+  const menu = page.getByRole("navigation", { name: "사이트 이동" });
+  for (const path of ["/", "/dalian", "/phrases"]) {
+    await page.goto(path);
+    await expect(menu.getByRole("link", { name: "카드뉴스", exact: true })).toBeVisible();
+  }
+  await menu.getByRole("link", { name: "카드뉴스", exact: true }).click();
+  await expect(page).toHaveURL(/\/cardnews\/?$/);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("카드뉴스");
+});
+
+test("the phone header keeps its buttons on one line at narrow widths", async ({ page, isMobile }) => {
+  test.skip(!isMobile, "폰 머리말만 본다");
+  const menu = page.getByRole("navigation", { name: "사이트 이동" });
+  for (const width of [320, 360, 390]) {
+    await page.setViewportSize({ width, height: 800 });
+    // 로고가 있는 화면과 '뒤로' 글자가 가장 긴 화면(도시 고르기).
+    for (const [path, first] of [["/", "고덕링크"], ["/dalian", "도시 고르기"]]) {
+      await page.goto(path);
+      const firstBox = await menu.getByRole("link", { name: first, exact: true }).first().boundingBox();
+      const listBox = await menu.getByRole("link", { name: "내 리스트" }).boundingBox();
+      expect(firstBox!.height, `${path} ${width}px`).toBeLessThanOrEqual(45);
+      expect(Math.abs(firstBox!.y + firstBox!.height / 2 - (listBox!.y + listBox!.height / 2)), `${path} ${width}px`).toBeLessThan(4);
+      expect(listBox!.x + listBox!.width, `${path} ${width}px`).toBeLessThanOrEqual(width);
+      for (const name of ["블로그", "카드뉴스"]) {
+        const box = await menu.getByRole("link", { name, exact: true }).boundingBox();
+        expect(box!.height).toBeGreaterThanOrEqual(44);
+        expect(box!.y).toBeGreaterThan(listBox!.y);
+      }
+    }
+  }
+});
