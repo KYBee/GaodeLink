@@ -387,7 +387,10 @@
     "short_desc": "꿔바로우와 동북식 돼지고기 요리가 유명한 백년 음식점",
     "long_desc": "꿔바로우와 동북식 돼지고기 요리가 유명한 백년 음식점",
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%80%81%E5%8E%A8%E5%AE%B6&city=230100&view=list&callnative=1&src=gaodelink",
-    "region_code": "230100"
+    "region_code": "230100",
+    "search_aliases": [
+      "라오추자"
+    ]
   },
   {
     "id": "hrb-0103",
@@ -493,7 +496,10 @@
     "amap_search_keyword": "塔道斯西餐厅",
     "amap_search_city": "230100",
     "region_code": "230100",
-    "address_zh": "黑龙江省哈尔滨市道里区中央大街127号"
+    "address_zh": "黑龙江省哈尔滨市道里区中央大街127号",
+    "search_aliases": [
+      "타톡"
+    ]
   },
   {
     "id": "hrb-0108",
@@ -611,25 +617,6 @@
     "long_desc": "패션·잡화·식당이 입점한 대형 쇼핑몰",
     "amap_uri": "https://uri.amap.com/search?keyword=%E6%9B%BC%E5%93%88%E9%A1%BF%E8%B4%AD%E7%89%A9%E4%B8%AD%E5%BF%83&city=230100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "曼哈顿购物中心",
-    "amap_search_city": "230100",
-    "region_code": "230100"
-  },
-  {
-    "id": "hrb-0113",
-    "slug": "carrefour-harbin",
-    "region": "harbin",
-    "category": "mart",
-    "name_ko": "까르푸(家乐福)",
-    "name_zh": "家乐福",
-    "tags": [
-      "대형마트",
-      "쇼핑"
-    ],
-    "status": "published",
-    "short_desc": "프랑스계 하이퍼마켓 체인점으로 식료품과 생활용품이 풍부한 곳",
-    "long_desc": "프랑스계 하이퍼마켓 체인점으로 식료품과 생활용품이 풍부한 곳",
-    "amap_uri": "https://uri.amap.com/search?keyword=%E5%AE%B6%E4%B9%90%E7%A6%8F&city=230100&view=list&callnative=1&src=gaodelink",
-    "amap_search_keyword": "家乐福",
     "amap_search_city": "230100",
     "region_code": "230100"
   },

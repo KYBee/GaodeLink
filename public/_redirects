@@ -57,7 +57,6 @@
 /place/bj-0121 /beijing/place/miniso-beijing 301
 /place/bj-0122 /beijing/place/pop-mart 301
 /place/capital-museum /beijing/place/capital-museum 301
-/place/carrefour-harbin /harbin/place/carrefour-harbin 301
 /place/central-street /harbin/place/central-street 301
 /place/century-jinhua-mall /xian/place/century-jinhua-mall 301
 /place/chagee-beijing /beijing/place/chagee-beijing 301
@@ -162,7 +161,6 @@
 /place/hrb-0110 /harbin/place/bawang-chaji 301
 /place/hrb-0111 /harbin/place/xijiade 301
 /place/hrb-0112 /harbin/place/manhattan-shopping-center 301
-/place/hrb-0113 /harbin/place/carrefour-harbin 301
 /place/hrb-0114 /harbin/place/hongzhuan-morning-market 301
 /place/hrb-0115 /harbin/place/heilongjiang-university-night-market 301
 /place/hrb-0116 /harbin/place/harbin-normal-university-night-market 301
@@ -640,7 +638,6 @@
 /go/bj-0121 /go?key=bj-0121 302
 /go/bj-0122 /go?key=bj-0122 302
 /go/capital-museum /go?key=capital-museum 302
-/go/carrefour-harbin /go?key=carrefour-harbin 302
 /go/central-street /go?key=central-street 302
 /go/century-jinhua-mall /go?key=century-jinhua-mall 302
 /go/chagee-beijing /go?key=chagee-beijing 302
@@ -745,7 +742,6 @@
 /go/hrb-0110 /go?key=hrb-0110 302
 /go/hrb-0111 /go?key=hrb-0111 302
 /go/hrb-0112 /go?key=hrb-0112 302
-/go/hrb-0113 /go?key=hrb-0113 302
 /go/hrb-0114 /go?key=hrb-0114 302
 /go/hrb-0115 /go?key=hrb-0115 302
 /go/hrb-0116 /go?key=hrb-0116 302
