@@ -2,7 +2,7 @@ import "server-only";
 import fs from "node:fs";
 import path from "node:path";
 import { parseBundles, type Bundle } from "./bundles";
-import { CATEGORY_LABELS, REGION_LABELS, REGIONS } from "./constants";
+import { CATEGORY_LABELS, REGION_LABELS, REGION_SEARCH_ALIASES, REGIONS } from "./constants";
 import { resolveLegacyKeys } from "./legacyRedirects";
 import { placeKey } from "./mylist";
 import type { SearchItem } from "./search";
@@ -254,6 +254,12 @@ export function getBundlePlaces(bundle: Bundle): Place[] {
 
 // ── 검색 ──────────────────────────────────────────────
 
+/** 장소의 다른 이름에 도시의 다른 이름을 더한다. 둘 다 없으면 비워 둔다. */
+function withRegionAliases(place: Place): string[] | undefined {
+  const names = [...(place.search_aliases ?? []), ...(REGION_SEARCH_ALIASES[place.region] ?? [])];
+  return names.length > 0 ? names : undefined;
+}
+
 /** 검색 화면에 넘길 가벼운 장소 목록 */
 export function getSearchItems(): SearchItem[] {
   return publishedPlaces.map((place) => ({
@@ -270,7 +276,7 @@ export function getSearchItems(): SearchItem[] {
     amap_search_keyword: place.amap_search_keyword,
     amap_search_city: place.amap_search_city,
     amap_search_hint: place.amap_search_hint,
-    search_aliases: place.search_aliases,
+    search_aliases: withRegionAliases(place),
     context: `${REGION_LABELS[place.region] ?? place.region} · ${CATEGORY_LABELS[place.category]}`,
   }));
 }

@@ -138,6 +138,14 @@ export const CATEGORY_LABELS = CATEGORIES.reduce<Record<CategoryId, string>>(
   }
 );
 
+/** 화면에는 안 보이고 검색에만 쓰는 도시의 다른 이름(한자를 우리 음으로 읽은 이름). 검색하면 그 도시 장소가 나온다. */
+export const REGION_SEARCH_ALIASES: Readonly<Record<RegionId, string[]>> = {
+  chongqing: ["중경"],
+  chengdu: ["성도"],
+  shenzhen: ["심천"],
+  jinan: ["제남"],
+};
+
 export const REGION_LABELS = REGIONS.reduce<Record<RegionId, string>>(
   (acc, cur) => {
     acc[cur.id] = cur.label_ko;

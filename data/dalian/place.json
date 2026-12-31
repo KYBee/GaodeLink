@@ -382,7 +382,10 @@
     "amap_search_keyword": "卢布里 星海广场",
     "amap_search_city": "210200",
     "region_code": "210200",
-    "address_zh": "辽宁省大连市沙河口区滨海西路555号"
+    "address_zh": "辽宁省大连市沙河口区滨海西路555号",
+    "search_aliases": [
+      "루브리"
+    ]
   },
   {
     "id": "dln-0039",
