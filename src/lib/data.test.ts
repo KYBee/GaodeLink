@@ -41,6 +41,9 @@ describe("getSearchItems", () => {
     expect(first("연대 먹자골목")).toBe("yantai/yantai-university-food-alley");
     expect(first("장유 와인 박물관")).toBe("yantai/changyu-wine-culture-museum");
     expect(first("명월산해간 불야성")).toBe("qingdao/mingyue-shan-haijian-night-city");
+    // 덕발장으로 합친 옛 이름, 바꾼 옛 이름
+    expect(first("더파창")).toBe("xian/de-fazhang-dumplings");
+    expect(first("장유지 포스티커")).toBe("nanjing/jiang-you-ji-restaurant");
   });
 
   it("finds a city's places by the Korean reading of its hanzi name", () => {

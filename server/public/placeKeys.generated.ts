@@ -535,7 +535,6 @@ export const PLACE_KEYS: readonly string[] = [
   "xian/chonghui-mutton-soup",
   "xian/daming-palace",
   "xian/daxingshan-temple",
-  "xian/de-fa-chang",
   "xian/de-fazhang-dumplings",
   "xian/drum-tower-xian",
   "xian/fanji-roujiamo",

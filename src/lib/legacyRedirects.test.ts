@@ -69,5 +69,7 @@ describe("public/_redirects (예전 /place, /go 주소)", () => {
     expect(rules).toContain("/shanghai/place/shanghai-yangs-dumpling /shanghai/place/xiaoyang-shengjian 301");
     expect(rules).toContain("/beijing/place/hema-xiansheng /beijing/place/hema-fresh 301");
     expect(data.getLegacyKeyTargets().get("bj-0119")?.slug).toBe("hema-fresh");
+    expect(rules).toContain("/place/xan-0016 /xian/place/de-fazhang-dumplings 301");
+    expect(rules).toContain("/xian/place/de-fa-chang /xian/place/de-fazhang-dumplings 301");
   });
 });

@@ -71,7 +71,7 @@
 /place/dahafu-yangkkochi /qingdao/place/dahafu-yangkkochi 301
 /place/daming-palace /xian/place/daming-palace 301
 /place/darunfa /nanjing/place/darunfa 301
-/place/de-fa-chang /xian/place/de-fa-chang 301
+/place/de-fa-chang /xian/place/de-fazhang-dumplings 301
 /place/de-fazhang-dumplings /xian/place/de-fazhang-dumplings 301
 /place/deji-plaza /nanjing/place/deji-plaza 301
 /place/dln-0021 /dalian/place/xinghai-square 301
@@ -488,7 +488,7 @@
 /place/xan-0013 /xian/place/xian-museum 301
 /place/xan-0014 /xian/place/kaiyuan-shopping-mall 301
 /place/xan-0015 /xian/place/saga-it-mall 301
-/place/xan-0016 /xian/place/de-fa-chang 301
+/place/xan-0016 /xian/place/de-fazhang-dumplings 301
 /place/xan-0017 /xian/place/liu-xiang-noodle-restaurant 301
 /place/xan-0018 /xian/place/jiasan-soup-dumpling 301
 /place/xan-0019 /xian/place/ma-hu-noodle-house 301
@@ -1164,4 +1164,5 @@
 /go/zhongshan-park-qingdao /go?key=zhongshan-park-qingdao 302
 /beijing/place/hema-xiansheng /beijing/place/hema-fresh 301
 /shanghai/place/shanghai-yangs-dumpling /shanghai/place/xiaoyang-shengjian 301
+/xian/place/de-fa-chang /xian/place/de-fazhang-dumplings 301
 /blog/beijing-waipojia-solana /blog/shanghai-waipojia 301
