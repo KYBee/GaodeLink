@@ -77,7 +77,7 @@
     "amap_poiid": "",
     "status": "published",
     "short_desc": "명대 난징성 남문인 중화문 성문과 성벽",
-    "long_desc": "명나라 초기에 21년에 걸쳐 축조된 난징성벽 남쪽의 주 출입문이다. 성벽 전체는 원둘레 약 35km로 높이 14~21m, 폭 14m이며, 350만 장의 벽돌마다 산지와 감독자의 이름이 새겨져 있다. 중화문은 계단식으로 4개 성루와 방어시설을 갖춘 중국 최대의 보루식 문루로, 성벽 위 산책과 시내 조망을 즐길 수 있다.",
+    "long_desc": "명나라 초기에 21년에 걸쳐 축조된 난징성벽 남쪽의 주 출입문이다. 성벽 전체는 원둘레 약 35km로 높이 14~21m, 폭 14m이며, 약 3억5000만 장의 벽돌마다 산지와 감독자의 이름이 새겨져 있다. 중화문은 계단식으로 4개 성루와 방어시설을 갖춘 중국 최대의 보루식 문루로, 성벽 위 산책과 시내 조망을 즐길 수 있다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E4%B8%AD%E5%8D%8E%E9%97%A8%E5%9F%8E%E5%A0%A1&city=320100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "中华门城堡",
     "amap_search_city": "320100",
@@ -218,15 +218,15 @@
     "name_zh": "马祥兴菜馆",
     "tags": [
       "할랄",
-      "만다린피쉬",
+      "쏘가리",
       "가성비"
     ],
     "amap_poiid": "",
     "amap_search_keyword": "马祥兴菜馆",
     "amap_search_city": "320100",
     "status": "published",
-    "short_desc": "할랄 중국식 요리와 만다린피시",
-    "long_desc": "할랄 중국식 요리와 만다린피시",
+    "short_desc": "할랄 중국식 요리와 쏘가리 튀김 쑹수위(松鼠鱼)",
+    "long_desc": "할랄 중국식 요리와 쏘가리 튀김 쑹수위(松鼠鱼)",
     "amap_uri": "https://uri.amap.com/search?keyword=%E9%A9%AC%E7%A5%A5%E5%85%B4%E8%8F%9C%E9%A6%86&city=320100&view=list&callnative=1&src=gaodelink",
     "region_code": "320100"
   },
@@ -260,15 +260,15 @@
     "name_zh": "奇芳阁",
     "tags": [
       "전통요리",
-      "참깨케이크",
+      "사오빙",
       "만두"
     ],
     "amap_poiid": "",
     "amap_search_keyword": "奇芳阁",
     "amap_search_city": "320100",
     "status": "published",
-    "short_desc": "참깨케이크와 전통 만두",
-    "long_desc": "참깨케이크와 전통 만두",
+    "short_desc": "참깨 사오빙(烧饼)과 전통 만두",
+    "long_desc": "참깨 사오빙(烧饼)과 전통 만두",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%A5%87%E8%8A%B3%E9%98%81&city=320100&view=list&callnative=1&src=gaodelink",
     "region_code": "320100"
   },
@@ -277,10 +277,10 @@
     "slug": "jiang-you-ji-restaurant",
     "region": "nanjing",
     "category": "food",
-    "name_ko": "장유지 포스티커",
+    "name_ko": "장유지 군만두",
     "name_zh": "蒋有记",
     "tags": [
-      "쇠고기만두",
+      "소고기 군만두",
       "노포",
       "간식"
     ],
@@ -288,10 +288,13 @@
     "amap_search_keyword": "蒋有记",
     "amap_search_city": "320100",
     "status": "published",
-    "short_desc": "쇠고기 만두와 포스티커",
-    "long_desc": "쇠고기 만두와 포스티커",
+    "short_desc": "소고기 군만두(锅贴)로 알려진 노포",
+    "long_desc": "소고기 군만두(锅贴)로 알려진 노포",
     "amap_uri": "https://uri.amap.com/search?keyword=%E8%92%8B%E6%9C%89%E8%AE%B0&city=320100&view=list&callnative=1&src=gaodelink",
-    "region_code": "320100"
+    "region_code": "320100",
+    "search_aliases": [
+      "장유지 포스티커"
+    ]
   },
   {
     "id": "nkg-0015",
@@ -496,8 +499,8 @@
     ],
     "amap_poiid": "",
     "status": "published",
-    "short_desc": "원둘레 35km 중 21km가 남은 명나라 수도 성벽",
-    "long_desc": "명나라 초 황제가 남경을 수도로 삼으면서 1366년부터 21년간 축조한 도성 성벽으로 원둘레는 약 35km, 높이 14~21m, 폭 14m에 달한다. 현재는 약 21km가 남아 있으며 난징이 중국에서 몇 안 되는 성벽 도시라는 사실을 보여준다. 축성에는 약 3억5000만 장의 벽돌이 사용됐고 각 벽돌에는 제작지와 감독관 이름이 새겨져 있어 역사적 가치를 더한다. 성벽은 외성, 내성, 황성, 궁성 네 부분으로 구성되며 산과 강을 지형에 따라 활용한 뛰어난 도시 방어 유적으로 평가된다.",
+    "short_desc": "원둘레 35km 중 25km가 남은 명나라 수도 성벽",
+    "long_desc": "명나라 초 황제가 남경을 수도로 삼으면서 1366년부터 21년간 축조한 도성 성벽으로 원둘레는 약 35km, 높이 14~21m, 폭 14m에 달한다. 현재는 약 25km가 남아 있으며 난징이 중국에서 몇 안 되는 성벽 도시라는 사실을 보여준다. 축성에는 약 3억5000만 장의 벽돌이 사용됐고 각 벽돌에는 제작지와 감독관 이름이 새겨져 있어 역사적 가치를 더한다. 성벽은 외성, 내성, 황성, 궁성 네 부분으로 구성되며 산과 강을 지형에 따라 활용한 뛰어난 도시 방어 유적으로 평가된다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%E5%9F%8E%E5%A2%99&city=320100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "南京城墙",
     "amap_search_city": "320100",
@@ -539,7 +542,7 @@
     "amap_poiid": "",
     "status": "published",
     "short_desc": "300년에 세워진 난징의 고찰과 벚꽃 명소",
-    "long_desc": "현무호 북쪽에 자리한 짐밍사(고계명사)는 서진 시기인 300년에 세워진 난징에서 가장 오래된 사찰 가운데 하나다. 처음에는 도교 사원이었으나 남북조와 명나라를 거치며 불교 사찰로 확장되었고 1387년 명 태조가 대규모로 중건하면서 ‘짐밍사’라 명명했다. 청명절에는 사찰 앞 도로를 따라 벚꽃이 만개하고 여름에는 약사불탑에 올라 현무호의 연꽃을 내려다볼 수 있어 많은 관광객이 찾는다.",
+    "long_desc": "현무호 북쪽에 자리한 지밍사(고계명사)는 서진 시기인 300년에 세워진 난징에서 가장 오래된 사찰 가운데 하나다. 처음에는 도교 사원이었으나 남북조와 명나라를 거치며 불교 사찰로 확장되었고 1387년 명 태조가 대규모로 중건하면서 ‘지밍사’라 명명했다. 청명절에는 사찰 앞 도로를 따라 벚꽃이 만개하고 여름에는 약사불탑에 올라 현무호의 연꽃을 내려다볼 수 있어 많은 관광객이 찾는다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E9%B8%A1%E9%B8%A3%E5%AF%BA&city=320100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "鸡鸣寺",
     "amap_search_city": "320100",
@@ -560,7 +563,7 @@
     "amap_poiid": "",
     "status": "published",
     "short_desc": "불정사리를 봉안한 거대한 지하 궁전",
-    "long_desc": "우수산 문화공원에 자리한 불정궁은 부처님의 두정 사리를 모시기 위해 지하에 건설된 궁전형 사찰이다. 건물은 길이 220m, 너비 160m, 높이 89.3m에 달하며 면적이 약 13만6000㎡에 이르는 대규모 복합 단지로, 지상에는 큰 돔과 작은 돔이 솟아 Foding 광장 위 52m 높이를 자랑한다. 지하에는 56개의 비천문과 구름문 기둥으로 이뤄진 연꽃좌가 있으며, 1930~1950년대 철광 채굴로 생긴 깊이 60m의 갱도를 활용해 조성되었다. 내부에는 천불전과 만불회랑 등이 있어 장엄한 불교 예술을 감상할 수 있다.",
+    "long_desc": "우수산 문화공원에 자리한 불정궁은 부처님의 두정 사리를 모시기 위해 지하에 건설된 궁전형 사찰이다. 건물은 길이 220m, 너비 160m, 높이 89.3m에 달하며 면적이 약 13만6000㎡에 이르는 대규모 복합 단지로, 지상에는 큰 돔과 작은 돔이 솟아 불정 광장 위 52m 높이를 자랑한다. 지하에는 56개의 비천문과 구름문 기둥으로 이뤄진 연꽃좌가 있으며, 1930~1950년대 철광 채굴로 생긴 깊이 60m의 갱도를 활용해 조성되었다. 내부에는 천불전과 만불회랑 등이 있어 장엄한 불교 예술을 감상할 수 있다.",
     "amap_uri": "https://uri.amap.com/search?keyword=%E7%89%9B%E9%A6%96%E5%B1%B1%E4%BD%9B%E9%A1%B6%E5%AE%AB&city=320100&view=list&callnative=1&src=gaodelink",
     "amap_search_keyword": "牛首山佛顶宫",
     "amap_search_city": "320100",
