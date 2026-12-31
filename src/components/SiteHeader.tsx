@@ -2,6 +2,7 @@ import Link from "next/link";
 import HeaderSearch from "@/components/HeaderSearch";
 import MyListLink from "@/components/MyListLink";
 import ThemeToggle from "@/components/ThemeToggle";
+import { getAllCardNews } from "@/lib/cardnews";
 import { hasBlogPosts } from "@/lib/data";
 
 export interface HeaderBack {
@@ -24,27 +25,24 @@ export function BackChevron() {
   );
 }
 
-function BlogIcon() {
-  return (
-    <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M6 3h9l3 3v15H6z" />
-      <path d="M9 10h6M9 14h6M9 18h4" />
-    </svg>
-  );
-}
+const NAV_LINK_BASE = "min-h-11 items-center text-[15px] font-bold transition hover:text-[color:var(--accent-text)]";
+const NAV_LINK = `inline-flex ${NAV_LINK_BASE}`;
+// 폰에서는 숨기고 PC 메뉴에만 보이는 링크.
+const NAV_LINK_PC = `hidden ${NAV_LINK_BASE} md:inline-flex`;
 
-const NAV_LINK = "inline-flex min-h-11 items-center text-[15px] font-bold transition hover:text-[color:var(--accent-text)]";
-
-// 폰: 로고(또는 뒤로) + 블로그 + 중국어 + 화면 모드 + 내 리스트. PC: 위쪽 띠에 메뉴와 전체 검색까지.
+// 폰: 첫 줄에 로고(또는 뒤로) + 중국어 + 화면 모드 + 내 리스트, 둘째 줄에 글자 메뉴(블로그, 카드뉴스).
+// 첫 줄에 둥근 버튼을 하나 더 넣으면 좁은 폰에서 로고가 밀려서, 읽을거리는 둘째 줄에 글자로 둔다.
+// PC: 위쪽 띠에 메뉴와 전체 검색까지.
 // 머리말 링크는 모든 화면에 있어서 미리 받아 두지 않는다(prefetch={false}). 미리 받으면 화면마다
 // 내 리스트(장소 전체 목록)와 도시 화면까지 수백 KB를 더 받아 느린 로밍에서 화면이 늦게 뜬다.
 export default function SiteHeader({ back, hideSearch = false }: SiteHeaderProps) {
   const showBlog = hasBlogPosts();
+  const showCardNews = getAllCardNews().length > 0;
   return (
     <header className="md:border-b md:border-[color:var(--ring)]/12 md:bg-[color:var(--card)]">
       <nav
         aria-label="사이트 이동"
-        className="container flex items-center justify-between gap-2 pt-4 md:flex-wrap md:gap-x-7 md:gap-y-3 md:py-3.5"
+        className="container flex flex-wrap items-center justify-between gap-x-2 pt-4 md:justify-start md:gap-x-7 md:gap-y-3 md:py-3.5"
       >
         {back ? (
           <>
@@ -61,8 +59,8 @@ export default function SiteHeader({ back, hideSearch = false }: SiteHeaderProps
             고덕링크
           </Link>
         )}
-        <div className="hidden gap-6 md:flex">
-          <Link prefetch={false} href="/#regions" className={NAV_LINK}>
+        <div className="order-last flex w-full gap-5 md:order-none md:w-auto md:gap-6">
+          <Link prefetch={false} href="/#regions" className={NAV_LINK_PC}>
             도시
           </Link>
           {showBlog && (
@@ -70,10 +68,15 @@ export default function SiteHeader({ back, hideSearch = false }: SiteHeaderProps
               블로그
             </Link>
           )}
-          <Link prefetch={false} href="/guide" className={NAV_LINK}>
+          {showCardNews && (
+            <Link prefetch={false} href="/cardnews" className={NAV_LINK}>
+              카드뉴스
+            </Link>
+          )}
+          <Link prefetch={false} href="/guide" className={NAV_LINK_PC}>
             고덕지도 안내
           </Link>
-          <Link prefetch={false} href="/phrases" className={NAV_LINK}>
+          <Link prefetch={false} href="/phrases" className={NAV_LINK_PC}>
             급할 때 중국어
           </Link>
         </div>
@@ -81,18 +84,7 @@ export default function SiteHeader({ back, hideSearch = false }: SiteHeaderProps
           {!hideSearch && (
             <HeaderSearch className="hidden max-w-80 flex-[1_1_200px] md:block" inputClassName="h-11 text-sm" />
           )}
-          {/* 폰에는 메뉴 줄이 없어서 블로그로 가는 작은 버튼을 둔다. */}
-          {showBlog && (
-            <Link
-              prefetch={false}
-              href="/blog"
-              aria-label="블로그"
-              className="flex size-11 shrink-0 items-center justify-center rounded-full border-[1.5px] border-[color:var(--ring)]/30 transition hover:border-[color:var(--ring)]/60 md:hidden"
-            >
-              <BlogIcon />
-            </Link>
-          )}
-          {/* 폰에는 메뉴 줄이 없어서 급할 때 쓰는 중국어로 바로 가는 작은 버튼을 둔다. */}
+          {/* 폰에서는 급할 때 쓰는 중국어로 바로 가는 작은 버튼을 첫 줄에 둔다. */}
           <Link
             prefetch={false}
             href="/phrases"
