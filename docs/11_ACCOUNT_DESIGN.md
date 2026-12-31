@@ -72,15 +72,15 @@ Cloudflare 화면의 Preview와 Production에 **따로** 넣는다. 바꾼 뒤�
 | 이름 | 종류 | Preview 값 | Production 값 |
 |---|---|---|---|
 | `DB` | D1 바인딩 | `gaodelink-account-preview` | `gaodelink-account` |
-| `NEXT_PUBLIC_ACCOUNT_PROVIDERS` | 일반 | `kakao` | 공개 전까지 **없음**, 공개할 때 `kakao` |
+| `NEXT_PUBLIC_ACCOUNT_PROVIDERS` | 일반 | `kakao`. 카카오 값이 없어서 로그인 화면까지만 볼 수 있다 | 공개 전까지 **없음**, 공개할 때 `kakao` |
 | `NEXT_PUBLIC_SAVE_REQUIRES_LOGIN` | 일반 | **없음**. 시험할 때만 `1` | **없음**. 담기에도 로그인을 받을 때 `1`(4.9) |
 | `APP_ORIGIN` | 일반 | `https://main.gaodelink.pages.dev` | `https://gaodelink.pages.dev`, 도메인을 옮긴 뒤 새 주소 |
 | `NEXT_PUBLIC_OLD_ORIGIN` | 일반 | **없음** | 도메인을 옮긴 뒤 `https://gaodelink.pages.dev`(10.1) |
-| `ACCOUNT_SECRET` | 비밀 | 무작위 32바이트 | 다른 무작위 32바이트 |
-| `KAKAO_APP_ID` | 일반 | 시험 앱 | 실제 앱 |
-| `KAKAO_REST_API_KEY` | 일반 | 시험 앱 | 실제 앱 |
-| `KAKAO_CLIENT_SECRET` | 비밀 | 시험 앱 | 실제 앱 |
-| `KAKAO_ADMIN_KEY` | 비밀 | 시험 앱 | 실제 앱 |
+| `ACCOUNT_SECRET` | 비밀 | **없음** | 무작위 32바이트 |
+| `KAKAO_APP_ID` | 일반 | **없음** | 카카오 앱 `고덕링크` |
+| `KAKAO_REST_API_KEY` | 일반 | **없음** | 카카오 앱 `고덕링크` |
+| `KAKAO_CLIENT_SECRET` | 비밀 | **없음** | 카카오 앱 `고덕링크` |
+| `KAKAO_ADMIN_KEY` | 비밀 | **없음** | 카카오 앱 `고덕링크` |
 | `GOOGLE_CLIENT_ID`(나중에) | 일반 | 시험 프로젝트 | 실제 프로젝트 |
 | `GOOGLE_CLIENT_SECRET`(나중에) | 비밀 | 시험 프로젝트 | 실제 프로젝트 |
 | `NEXT_PUBLIC_OPERATOR_NAME` | 일반 | `시험` | 처리방침에 보일 운영자 이름 |
@@ -157,7 +157,7 @@ Cloudflare 화면의 Preview와 Production에 **따로** 넣는다. 바꾼 뒤�
 
 로그인에 필요한 값(카카오 키 네 개와 `ACCOUNT_SECRET`) 중 하나라도 비어 있으면 카카오로 보내지 않고 `/list?login=error`로 돌려보내며, 비어 있는 값의 **이름만** 기록한다. 관리자 키가 없는 채로 가입을 받으면 탈퇴를 시킬 수 없기 때문이다.
 
-PKCE는 두 회사 모두 공개 설정 문서(`openid-configuration`)에 S256 지원으로 나오지만, 안내 문서의 요청 표에는 없다. 클라이언트 시크릿과 `state`가 이미 있으니, 미리보기에서 PKCE 때문에 막히면 빼고 이 문서에 적는다.
+PKCE는 두 회사 모두 공개 설정 문서(`openid-configuration`)에 S256 지원으로 나오지만, 안내 문서의 요청 표에는 없다. 클라이언트 시크릿과 `state`가 이미 있으니, 로그인을 켠 직후(구글은 미리보기) PKCE 때문에 막히면 빼고 이 문서에 적는다.
 
 ### 4.3 돌아옴
 
@@ -581,9 +581,9 @@ D1 대신 Node 22에 들어 있는 SQLite를 쓴다. 새 패키지가 필요 없
 - 담기에 로그인을 받는 설정은 켠 빌드가 따로 필요하다. 브라우저 시험은 하지 않고 단위 시험과 미리보기(9.3)로 확인한다.
 - 꺼진 상태는 `login-off` 프로젝트가 끈 빌드를 열어 확인한다. 로그인에 관한 글자와 `/api` 요청이 없고, `/privacy`가 없고, 공유가 로그인 없이 되는지 본다.
 
-### 9.3 미리보기에서 손으로
+### 9.3 손으로
 
-`https://main.gaodelink.pages.dev/list`에서 한다. PR 미리보기는 주소가 달라 로그인이 되지 않는다.
+카카오 앱을 하나만 써서 미리보기에서는 로그인이 되지 않는다. 카카오는 로그인을 켠 직후 `https://gaodelink.pages.dev/list`에서 한다. 7번은 실제 사이트에 넣지 않고, 담기에도 로그인을 받기로 할 때 시험용 앱을 따로 만들어 본다.
 
 1. PC 크롬: 가입, 로그아웃, 다시 로그인, 탈퇴, 탈퇴 뒤 다시 가입
 2. 안드로이드 크롬과 아이폰 사파리: 카카오톡 앱이 있을 때와 없을 때
@@ -751,26 +751,24 @@ PR #64(리스트 이름)가 `main`에 합쳐진 뒤 시작한다. 모두 꺼진 
 
 약관 동의, 계정과 앱 만들기, 비밀 키 다루기는 운영자가 직접 한다. 비밀 키는 채팅, PR, 문서에 붙이지 말고 Cloudflare 화면에만 넣는다. 메뉴 이름은 콘솔이 바뀌면 조금 다를 수 있다.
 
-시험용과 실제용을 따로 만든다. 시험하다가 탈퇴나 알림이 실제 회원을 건드리지 않게 하려는 것이다. 구글은 정책으로 따로 만들라고 한다. 카카오의 "테스트 앱"은 비즈 앱에서만 되므로 그냥 앱을 두 개 만든다.
+카카오 앱은 실제 사이트에서 쓸 것 하나만 만든다(운영자가 2026-12-22에 정함). 처음에는 시험용 앱을 따로 두려고 했지만, 미리보기에서 시험하지 않고 실제 사이트에 바로 공개하기로 했다. 그래서 미리보기(Preview)에는 카카오 값을 넣지 않고, 미리보기에서는 카카오 로그인이 되지 않는다. 시험용 앱의 키를 Preview에 넣으면 언제든 다시 나눌 수 있다. 구글은 정책에 따라 시험용과 실제용을 따로 만든다(D, E).
 
-### A. PR 1이 합쳐지기 전: 카카오 시험
-
-Cloudflare에 넣은 값은 그다음 배포부터 적용된다. 12번까지 먼저 하고 PR 1을 합치면 따로 다시 배포하지 않아도 된다.
+### A. 카카오 앱과 Cloudflare 준비
 
 **카카오디벨로퍼스 (developers.kakao.com)**
 
-1. 카카오계정으로 로그인한다. 처음이면 개발자 등록 화면과 약관이 나온다. 읽고 직접 동의한다. 앱 목록에서 [앱 생성]을 누르고 앱 이름 `고덕링크 시험`, 회사명(개인이면 본인을 나타내는 이름), 카테고리를 넣는다. 앱 대표 도메인을 물으면 `https://main.gaodelink.pages.dev`. 운영 정책 확인은 읽고 직접 체크한 뒤 [저장]. 사업자등록과 비즈 앱 전환은 하지 않는다.
+1. 오래 쓸 카카오계정으로 로그인한다. 앱을 만든 계정이 소유자가 되고, 어드민 키는 소유자만 볼 수 있다. 처음이면 개발자 등록 화면과 약관이 나온다. 읽고 직접 동의한다. 앱 목록에서 [앱 생성]을 누르고 앱 이름 `고덕링크`, 회사명(개인이면 본인을 나타내는 이름), 카테고리를 넣는다. 앱 대표 도메인을 물으면 `https://gaodelink.pages.dev`. 운영 정책 확인은 읽고 직접 체크한 뒤 [저장]. 사업자등록과 비즈 앱 전환은 하지 않는다. 도메인을 옮긴 뒤에도 이 앱을 계속 쓴다.
 2. 앱 관리 화면 위쪽에 보이는 **앱 ID**(숫자)를 확인한다.
 3. [앱] > [플랫폼 키] > [REST API 키]를 연다.
-   - 카카오 로그인 리다이렉트 URI에 `https://main.gaodelink.pages.dev/api/auth/kakao/callback`을 넣고 저장한다. 끝에 `/`를 붙이지 않는다.
+   - 카카오 로그인 리다이렉트 URI에 `https://gaodelink.pages.dev/api/auth/kakao/callback`을 넣고 저장한다. 끝에 `/`를 붙이지 않는다.
    - **REST API 키**와 **클라이언트 시크릿**을 확인한다. 시크릿은 켜진 상태 그대로 둔다.
    - 호출 허용 IP는 비워 둔다.
 4. [카카오 로그인] > [사용 설정]에서 상태를 **ON**으로 바꾼다.
 5. [카카오 로그인] > [OpenID Connect]에서 상태를 **ON**으로 바꾼다.
 6. [카카오 로그인] > [동의항목]은 닉네임, 이메일을 포함해 아무것도 켜지 않는다.
-7. [앱] > [어드민 키]에서 키를 확인한다. [사용 가능 API]에서 [특정 API 사용 가능]을 고르고 **연결 끊기**만 남긴다. 목록에 없으면 [모든 API 사용 가능]으로 둔다. [호출 허용 IP 주소]는 비워 둔다. 이 메뉴는 앱을 만든 계정만 볼 수 있다.
+7. [앱] > [어드민 키]에서 키를 확인한다. [사용 가능 API]에서 [특정 API 사용 가능]을 고르고 **카카오 로그인**만 남긴다. 연결 끊기가 여기에 들어 있다. [호출 허용 IP 주소]는 비워 둔다.
 
-네 값은 이렇게 옮긴다. 화면에서 복사해 Cloudflare에 바로 붙이고 다른 곳에 저장하지 않는다.
+네 값은 이렇게 옮긴다. 화면에서 복사해 Cloudflare의 **Production**에 바로 붙이고 다른 곳에 저장하지 않는다.
 
 | 카카오 화면 | Cloudflare 이름 | 비밀 |
 |---|---|---|
@@ -781,29 +779,17 @@ Cloudflare에 넣은 값은 그다음 배포부터 적용된다. 12번까지 먼
 
 **Cloudflare**
 
-8. D1 SQL database 화면에서 [Create Database]. 이름 `gaodelink-account-preview`, Location은 **Asia-Pacific**, [Create]. 나중에 위치를 바꿀 수 있는지는 문서에 없으니 처음에 고른다.
-9. 만든 데이터베이스의 [Console]에 `server/account/schema/0001_account.sql` 내용을 붙이고 [Execute]. [Tables]에 `users`, `sessions`, `lists`가 보이면 된다. SQL은 5장 첫 상자와 같다.
-10. [Workers & Pages] > gaodelink > [Settings] > [Bindings] > [Add] > [D1 database bindings]. **Preview** 환경에 이름 `DB`, 데이터베이스는 8번 것.
-11. [Settings] > [Variables and Secrets]의 **Preview**에 3장 표의 카카오 값, `APP_ORIGIN`, `ACCOUNT_SECRET`, `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao`, 운영자 이름과 연락처 자리의 `시험`을 넣는다. 표에서 "비밀"인 것은 [Encrypt]를 누른다. `ACCOUNT_SECRET`은 맥 터미널에서 `openssl rand -base64 32`로 만든다.
-12. **Production에는 아무것도 넣지 않는다.**
-
-**PR 1이 `main`에 합쳐진 뒤**
-
-13. `https://main.gaodelink.pages.dev/api/me`를 연다. `{"user":null}`이 보이면 데이터베이스 연결이 맞다. `not_found`면 10~11번 값이 Preview에 없거나 아직 배포 전이고, `server_error`면 9번의 표가 없다.
-14. `https://main.gaodelink.pages.dev/api/auth/kakao/start`를 연다. 카카오 로그인 뒤 주소가 `/list?login=new`로 끝나면 키가 모두 맞다. 아직 가입 화면이 없어 아무것도 저장되지 않는다.
-15. 카카오 [앱] > [웹훅] > [연결 해제 웹훅] > [웹훅 등록]에 `https://main.gaodelink.pages.dev/api/webhooks/kakao/unlink`를 **POST**로 등록한다.
+8. D1 `gaodelink-account`를 **Asia-Pacific**에 만들고 [Console]에서 `server/account/schema/0001_account.sql`을 실행한다. [Tables]에 `users`, `sessions`, `lists`가 보이면 된다.
+9. [Workers & Pages] > gaodelink > [Settings] > [Bindings]의 **Production**에 이름 `DB`로 8번 데이터베이스를 연결한다.
+10. [Settings] > [Variables and Secrets]의 **Production**에 카카오 값 네 개, `APP_ORIGIN`, `ACCOUNT_SECRET`, 운영자 이름과 연락처를 넣는다. `ACCOUNT_SECRET`은 맥 터미널에서 `openssl rand -base64 32`로 만든다. `NEXT_PUBLIC_ACCOUNT_PROVIDERS`는 아직 넣지 않는다.
 
 ### B. 카카오 공개 (지금 주소에서)
 
-1. PR 1~5가 실서비스에 나간 뒤 시작한다. 처리방침의 빈자리를 정하고 `/privacy`를 확인한다.
-2. 실제 카카오 앱 `고덕링크`를 만든다. 순서는 A의 1~7번과 같고 이것만 다르다.
-   - 앱 이름은 `고덕링크`. 앱 아이콘은 250KB보다 작게.
-   - 리다이렉트 URI는 `https://gaodelink.pages.dev/api/auth/kakao/callback`.
-   - 이 앱은 도메인을 옮긴 뒤에도 계속 쓴다. 오래 쓸 카카오계정으로 만든다. 앱을 만든 계정이 소유자가 되고, 관리자 키는 소유자만 볼 수 있다.
-3. D1 `gaodelink-account`를 만들고 SQL을 넣은 뒤 **Production**에 `DB`로 연결한다.
-4. **Production**에 3장 표의 카카오 값과 운영자 이름, 연락처를 넣는다. `APP_ORIGIN`은 `https://gaodelink.pages.dev`, `ACCOUNT_SECRET`은 새로 만든다. `NEXT_PUBLIC_ACCOUNT_PROVIDERS`는 아직 넣지 않는다.
-5. 다시 배포한 뒤 실제 앱의 연결 해제 웹훅에 `https://gaodelink.pages.dev/api/webhooks/kakao/unlink`를 POST로 등록한다.
-6. `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao`를 넣고 다시 배포한다. 가입, 다른 기기, 탈퇴를 한 번씩 해 본다. 문제가 있으면 이 값을 `paused`로 바꾸고 다시 배포한다.
+1. 로그인을 끈 채로 PR 1~5를 실제 사이트에 올린다. 담기와 공유가 그대로인지 보고 `https://gaodelink.pages.dev/api/me`를 연다. `{"user":null}`이면 데이터베이스 연결이 맞다. `not_found`면 A의 9~10번 값이 없고, `server_error`면 표가 없다.
+2. 처리방침의 빈자리와 시행 날짜를 채운 PR을 합친다. 빈자리가 남아 있으면 로그인을 켠 배포가 실패하게 되어 있다.
+3. 카카오 [앱] > [웹훅] > [연결 해제 웹훅] > [웹훅 등록]에 `https://gaodelink.pages.dev/api/webhooks/kakao/unlink`를 **POST**로 등록한다.
+4. Production에 `NEXT_PUBLIC_ACCOUNT_PROVIDERS=kakao`를 넣고 다시 배포한다. 화면을 만들 때 들어가는 값이라 배포해야 바뀐다.
+5. 바로 가입, 다른 기기, 공유, 로그아웃, 탈퇴를 한 번씩 해 본다. 문제가 있으면 이 값을 `paused`로 바꾸고 다시 배포한다. 새 로그인만 멈추고 공유는 누구나 로그인 없이 된다.
 
 **여기까지가 첫 공개다.** 아래 C, D, E는 나중에 하기로 했고 날짜는 정하지 않았다. 인스타그램 홍보는 이것을 기다리지 않는다.
 
@@ -844,6 +830,7 @@ Cloudflare에 넣은 값은 그다음 배포부터 적용된다. 12번까지 먼
 |---|---|
 | 이메일은 받지 않는다. 나중에 구글을 더해도 같다 | 4.2, 4.4. 요청하지 않고, 저장할 칸도 없다. 회원번호만으로 같은 사람인지 안다 |
 | 첫 공개는 카카오만, 지금 주소에서 한다. 인스타그램 홍보는 도메인을 기다리지 않는다. 구글과 도메인은 날짜 없이 나중으로 둔다 | 10장 PR 1~5, 12장 A와 B. 나중 일은 10.1과 12장 C, D, E |
+| 카카오 앱은 하나만 쓴다. 미리보기 시험 없이 실제 사이트에 바로 공개한다 | 3장, 12장 A와 B |
 | 만 14세 미만은 가입을 막는다 | 4.5 |
 | 담기는 로그인 없이, 공유 링크를 만들 때만 로그인. 담기에도 로그인을 받는 것은 나중에 설정 하나로 바꾼다 | 4.9 |
 
@@ -858,9 +845,8 @@ Cloudflare에 넣은 값은 그다음 배포부터 적용된다. 12번까지 먼
 | 내용 | 언제 확인하나 |
 |---|---|
 | 구글이 `openid`만으로 로그인을 받아 주는지. 문서는 `profile`이나 `email`을 함께 넣으라고 한다 | PR 7 미리보기 |
-| 두 회사의 PKCE. 공개 설정에는 있고 안내 문서의 요청 표에는 없다 | PR 1, PR 7 미리보기 |
+| 두 회사의 PKCE. 공개 설정에는 있고 안내 문서의 요청 표에는 없다 | 카카오는 로그인을 켠 직후, 구글은 PR 7 미리보기 |
 | 구글 시험 프로젝트에 `main.gaodelink.pages.dev`를 돌아올 주소로 넣을 수 있는지. 공용 도메인을 어떻게 다루는지 문서에 분명하지 않다 | 12장 D의 4번 |
-| 카카오 어드민 키의 [사용 가능 API] 목록에 연결 끊기가 따로 있는지. 고르는 칸이 있는 것까지는 문서에서 봤다 | 12장 A의 7번 |
 | 인스타그램과 카카오톡 앱 안에서 카카오 로그인이 같은 화면으로 돌아오는지, 그동안 담은 리스트가 그 앱 안에 남아 있는지 | 9.3의 폰 확인 |
 | 주소를 옮긴 뒤에도 카카오 회원번호가 그대로인지. 앱이 같으니 그대로일 것으로 봤다 | 12장 C의 7번 |
 | Bulk Redirects가 미리보기 주소까지 넘기는지 | 12장 C의 9번 |
